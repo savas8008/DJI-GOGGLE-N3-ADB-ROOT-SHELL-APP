@@ -86,6 +86,9 @@ _ADDED_IP = None
 
 
 def _ps(cmd: str, timeout: float = 8.0):
+    # Read raw bytes and decode leniently: PowerShell writes the OEM code page,
+    # and device names such as "USB Yığın ..." are not valid in the locale
+    # codec, which used to raise and silently turn into an empty result.
     try:
         r = subprocess.run(
             ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", cmd],
@@ -254,7 +257,7 @@ def _n3_usb_devices():
     out, _err = _ps(
         "Get-PnpDevice -PresentOnly -ErrorAction SilentlyContinue | "
         "Where-Object { $_.InstanceId -like 'USB\\VID_2CA3*' } | ForEach-Object { "
-        "$_.Class + '|' + $_.FriendlyName + '|' + $_.InstanceId }", 10)
+        "$_.Class + '|' + $_.FriendlyName + '|' + $_.InstanceId }", 25)
     devs = []
     for line in out.splitlines():
         cls, _sep, rest = line.strip().partition("|")
@@ -562,7 +565,11 @@ def start_root(log=_noop) -> bool:
         log("Root shell is already running on %s:%d." % (HOST, PORT))
         return True
     if not _EXPLICIT_HOST:
-        if not _n3_usb_devices_settled():
+        # _n3_usb_devices_settled() retries the PnP query; goggles_adapter()
+        # is a second opinion from a different query (Get-NetAdapter) for the
+        # rarer case where PnP enumeration fails outright instead of just
+        # lagging.
+        if not _n3_usb_devices_settled() and not goggles_adapter():
             log("No DJI N3 on USB (VID 2CA3). Connect it directly with a "
                 "data-capable cable and power it on.")
             return False
