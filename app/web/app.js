@@ -923,7 +923,7 @@ async function runSparrow(method) {
   out.textContent = text;
   restartAnimation(out);
   $("#sparrowSource").textContent = `${def.label} · ${stamp()}`;
-  if (res.ok !== false) toast(`${def.label} loaded`, "success", "Sparrow2");
+  if (res.ok !== false) toast(`${def.label} loaded`, "success", "Radio");
 }
 
 /* ==========================================================================
@@ -1518,7 +1518,7 @@ function paletteItems() {
     { label: "Refresh mods", hint: "Mods & UI", icon: "layers", run: () => { go("mods"); loadMods(true); } },
   ].map((it) => ({ group: "Tools", ...it }));
   const sparrow = Object.entries(SPARROW).map(([m, d]) => ({
-    group: "Sparrow2", label: `Sparrow2 ${d.label.toLowerCase()}`, hint: "Read-only", icon: "radio", run: () => { go("sparrow"); runSparrow(m); },
+    group: "Radio (Sparrow2)", label: d.label, hint: "Read-only", icon: "radio", run: () => { go("sparrow"); runSparrow(m); },
   }));
   const prefs = [
     { label: state.prefs.motion === false ? "Turn motion on" : "Turn motion off", hint: "Animations and transitions", icon: "sparkle",
@@ -1760,7 +1760,7 @@ function createMock() {
   const mods = [
     { id: "capture", name: "Screen Capture", version: "0.3.1", type: "capture", risk: "safe", installed: true, experimental: false,
       description: "Grabs the goggles framebuffer for screenshots and the live preview.",
-      notes: "Writes only to /data/local/tmp/n3cap. Removing it disables E420Z." },
+      notes: "Writes only to /data/local/tmp/n3cap. Removing it disables Live View." },
     { id: "n3live", name: "N3 Live", version: "0.2.0", type: "stream", risk: "experimental", installed: true, experimental: true,
       description: "Low-latency JPEG stream of the goggles display over USB.",
       notes: "Starting a stream restarts the glasses UI." },
