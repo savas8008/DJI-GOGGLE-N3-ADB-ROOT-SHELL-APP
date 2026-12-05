@@ -36,9 +36,9 @@ const FORCE_REDUCE = new URLSearchParams(location.search).get("motion") === "0";
 const PAGES = [
   { id: "connection", title: "Connection", group: "Device", icon: "plug", risk: "RISKY",
     subtitle: "USB link, root session, ADB and stock-UI recovery." },
-  { id: "live", title: "E420Z", group: "Device", icon: "goggles", risk: "EXPERIMENTAL",
+  { id: "live", title: "Live View", group: "Device", icon: "goggles", risk: "EXPERIMENTAL",
     subtitle: "Live mirror of the goggles display and on-demand screenshots." },
-  { id: "sparrow", title: "Sparrow2", group: "Device", icon: "radio", risk: "SAFE",
+  { id: "sparrow", title: "Radio (Sparrow2)", group: "Device", icon: "radio", risk: "SAFE",
     subtitle: "Read-only inspection of the radio subsystem." },
   { id: "pcstream", title: "PC → Goggles", group: "Device", icon: "monitor", risk: "EXPERIMENTAL",
     subtitle: "1080p60 hardware tunnel into the goggles video plane." },
@@ -1511,9 +1511,9 @@ function paletteItems() {
     group: "Device actions", label: a.label, hint: a.desc, icon: a.icon, risk: a.risk, run: () => runAction(id),
   }));
   const live = [
-    { label: "Start live preview", hint: "E420Z · restarts the goggles UI", icon: "play", risk: "EXPERIMENTAL", run: () => { go("live"); startLive(); } },
-    { label: "Stop live preview", hint: "E420Z", icon: "stop", run: () => { go("live"); stopLive(); } },
-    { label: "Capture screenshot", hint: "E420Z · saved on the goggles", icon: "camera", run: () => { go("live"); captureScreen(); } },
+    { label: "Start live preview", hint: "Live View · restarts the goggles UI", icon: "play", risk: "EXPERIMENTAL", run: () => { go("live"); startLive(); } },
+    { label: "Stop live preview", hint: "Live View", icon: "stop", run: () => { go("live"); stopLive(); } },
+    { label: "Capture screenshot", hint: "Live View · saved on the goggles", icon: "camera", run: () => { go("live"); captureScreen(); } },
     { label: "Refresh status", hint: "Poll USB, root and ADB now", icon: "refresh", kbd: "Ctrl R", run: () => refreshStatus({ manual: true }) },
     { label: "Refresh mods", hint: "Mods & UI", icon: "layers", run: () => { go("mods"); loadMods(true); } },
   ].map((it) => ({ group: "Tools", ...it }));
