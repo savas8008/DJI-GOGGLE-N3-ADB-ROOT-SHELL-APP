@@ -730,9 +730,13 @@ def main() -> int:
         text_select=True,
     )
     try:
+        # private_mode=True: WebView2 otherwise keeps a persistent disk cache
+        # across restarts, so edited index.html/app.js can keep showing the
+        # old version even after a full relaunch. Nothing here relies on
+        # browser-side storage (prefs are server-side in state/web_prefs.json).
         webview.start(_selftest if selftest else None, window,
                       http_server=True, debug="--debug" in sys.argv,
-                      private_mode=False)
+                      private_mode=True)
     finally:
         try:
             if api._gstream is not None:
