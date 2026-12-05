@@ -350,3 +350,26 @@ interactive root shell instead of going through `enable_adb()`'s
 `push_file()` step. Whether `app/n3ctl.py`'s `enable_adb()` should be
 rewritten to do this directly (typing the commands through `run_root()`
 instead of pushing a file) is a follow-up, not done in this session.
+
+**Update, same session, after `enable_adb()`/`restore_stock()` were
+moved to `write_script()`:** `push_file()` itself (still unchanged, still
+the original `nc`-based implementation) was tried again for
+`background.install()` - three real files, the largest over 1.2 MB
+(`n3bg.so`, `background.jpg`, `background_idle.jpg`) - and **it worked**,
+all three pushed and sha256-verified on the first attempt, no
+`ECONNREFUSED`. Between the earlier repeated failures and this success,
+the device was power-cycled and the app was restarted multiple times
+(for the `enable_adb()` fix and the branch mixup in this session).
+
+This does not explain the earlier failure, but it narrows it: `push_file()`
+is not fundamentally broken on this device's busybox/`nc`, firmware, or
+app code. The most consistent explanation left standing is that the
+many consecutive manual `nc -l -p <port>` attempts in section 7 left the
+device in some stuck/transient state (a lingering process, a half-open
+socket, or something similar) that a power cycle and fresh root-shell
+session cleared - **not proven, but the practical upshot is that
+`push_file()` can be trusted again**, and the planned base64-over-the-
+existing-connection rewrite is no longer necessary. If `push_file()`
+fails again in a future session, retrying after a fresh power cycle
+(rather than immediately assuming the code is broken) is the first
+thing to try.
