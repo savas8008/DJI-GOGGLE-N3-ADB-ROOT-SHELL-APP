@@ -1,0 +1,567 @@
+##### sdr_shell
+#!/system/bin/sh
+
+tmp_file="/tmp/sdr_shell.tmp"
+
+alias v1_sender="dji_mb_ctrl -S test -R diag"
+alias sed="busybox sed"
+
+sdr_shell() {
+	host=14
+	if [ $# -gt 1 ] && [ "$1" = "peer" ]; then
+		host=9
+		shift
+		cmd="$@\r"
+	fi
+	#add \r as cmd tail
+	data=`echo "$@\r" | xxd -p`
+	v1_sender -g $host -t 0 -s 0x9 -c 0x55 00640018$data > $tmp_file
+	line=`cat $tmp_file | grep -n "Resp message" | cut -d: -f1`
+	if [ -z "$line" ]; then
+		echo "cmd $@ no response"
+	else
+		line=$((line + 1))
+		# get data from Resp message
+		rsp=`tail -n+$line $tmp_file`
+		#convert hex to string
+		rsp=`echo $rsp | xxd -r -p`
+		echo "$rsp"
+	fi
+}
+
+sdr_shell "$@"
+##### test_rf.sh
+#!/system/bin/sh
+
+
+
+flight_latest=`cat /blackbox/flight_latest`
+flight_file=$(printf '/blackbox/flight%04d/sdrs' $flight_latest)
+uart_file_latest=`cat $flight_file/idx/SDRUART_latest`
+uart_file=$(printf '/blackbox/flight%04d/sdrs/SDRUART-%04d-%02d.log' $flight_latest $flight_latest $uart_file_latest)
+
+cat $uart_file | busybox awk -F: 'BEGIN {pre=0;cnt=1;} /cps/ {if($6==pre) cnt++; pre=$6;} END {if(cnt>=3) {print "S2 cp state aging test FAIL"; exit 1;} else {print "S2 cp state aging test PASS";exit 0;}}'
+##### test_sparrow2_link.sh
+#!/system/bin/sh
+
+fail_num=0
+timeout=5
+cmd_set=0
+cmd_id=1
+target=(28 25)
+index=(1 2)
+name=("S2_USB0" "S2_UART1")
+
+#send 0001 test
+i=0
+while [ $i -lt ${#target[@]} ]
+do
+    j=0
+    data=$(printf '%02x%02x%02x%02x%02x%02x%02x' 0x00 0x64 0x00 0x05 $((${index[$i]}<<5 |${target[$i]})) $cmd_set $cmd_id)
+    while [ $j -lt $timeout ]
+    do
+        ack=`dji_mb_ctrl -S test -R diag -o 1000000 -g 14 -t 0 -s 9 -c 0x55 $data`
+        if [ $? -eq 0 ]; then
+            break
+        fi
+
+        let j=j+1;
+    done
+
+    if [ $j -eq $timeout ]; then
+        ((fail_num=$fail_num|$((1<<$i))))
+        echo "the ${name[$i]} target=${target[$i]} index=${index[$i]} link test fail"
+    else
+        echo "the ${name[$i]} target=${target[$i]} index=${index[$i]} link test pass"
+    fi
+
+    let i=i+1;
+done
+
+#test s2 uart0 log
+flight_latest=`cat /blackbox/flight_latest`
+flight_file=$(printf '/blackbox/flight%04d/sdrs/' $flight_latest)
+size=0
+total=$(find $flight_file -name "SDRUART-*" -exec ls -l {} \;| cut -d " " -f5 )
+for file_size in $total
+do
+    let size+=file_size;
+done
+
+if [ $size -eq 0 ]; then
+    ((fail_num=$fail_num|$((1<<$i))))
+    echo "the S2_UART0 link test fail"
+else
+    echo "the S2_UART0 link test pass"
+fi
+let i++;
+
+#test s2 uart04 gfsk stick
+tmp_file="/tmp/s2_uart4_test.tmp"
+dji_mb_ctrl -S test -R diag -m 0 -o 1000000 -g 14 -t 0 -q 1 -s 7 -c ad -2 0009 > $tmp_file
+if [ $? -eq 0 ]; then
+    rsp_data=$(tail -n 1 $tmp_file)
+    id_0=$(echo $rsp_data | busybox awk '{print $6}')
+    id_1=$(echo $rsp_data | busybox awk '{print $7}')
+    id_0_dec=$((16#$id_0))
+    id_1_dec=$((16#$id_1))
+    if [[ $id_0_dec -eq 0 && $id_1_dec -eq 0 ]]; then
+        echo "the S2_UART4 link test get err code:$id_0_dec $id_1_dec"
+        ((fail_num=$fail_num|$((1<<$i))))
+        echo "the S2_UART4 link test fail"
+    else
+        echo "the S2_UART4 link test pass"
+    fi
+else
+    ((fail_num=$fail_num|$((1<<$i))))
+    echo "the S2_UART4 link test fail"
+fi
+let i++;
+
+#get board id test
+tmp_file="/tmp/modem_info.tmp"
+dji_mb_ctrl -S test -R diag -g 14 -t 0 -s 9 -c 0x2c 544D190500000000 > $tmp_file
+rsp_data=$(tail -n 2 $tmp_file)
+id_0=$(echo $rsp_data | busybox awk '{print $9}')
+id_1=$(echo $rsp_data | busybox awk '{print $10}')
+id_2=$(echo $rsp_data | busybox awk '{print $11}')
+id_3=$(echo $rsp_data | busybox awk '{print $12}')
+id_0_dec=$((16#$id_0))
+id_1_dec=$((16#$id_1))
+id_2_dec=$((16#$id_2))
+id_3_dec=$((16#$id_3))
+if [[ $id_2_dec -eq 0 && $id_3_dec -eq 0 ]]; then
+    ((fail_num=$fail_num|$((1<<$i))))
+    busybox printf "the S2_HW_VER fail, board id: %02x.%02x.%02x.%02x\n" $id_3_dec $id_2_dec $id_1_dec $id_0_dec
+else
+    busybox printf "the S2_HW_VER pass, board id: %02x.%02x.%02x.%02x\n" $id_3_dec $id_2_dec $id_1_dec $id_0_dec
+fi
+let i++;
+
+#test heatchase io
+dji_mb_ctrl -S test -R diag  -o 100000 -g 25 -t 2 -s 3 -c f9 880B0AE701 > $tmp_file
+if [ $? -eq 0 ]; then
+    rsp_data=$(tail -n 1 $tmp_file)
+    id_0=$(echo $rsp_data | busybox awk '{print $1}')
+    id_0_dec=$((16#$id_0))
+    if [[ $id_0_dec -eq 0 ]]; then
+        echo "send force open heatchase success"
+    else
+        echo "fc not support force send heatchase, return fail:$id_0_dec"
+    fi
+else
+    echo "fc not support force send heatchase cmd"
+fi
+
+usleep 100000
+dji_mb_ctrl -S test -R diag -o 100000 -g 14 -t 00 -s 07 -c ad 1a0001 > $tmp_file
+usleep 100000
+dji_mb_ctrl -S test -R diag  -o 100000 -g 14 -t 00 -s 07 -c ad 1a0000 > $tmp_file
+if [ $? -eq 0 ]; then
+    rsp_data=$(tail -n 1 $tmp_file)
+    id_0=$(echo $rsp_data | busybox awk '{print $1}')
+    id_0_dec=$((16#$id_0))
+    if [[ $id_0_dec -eq 0 ]]; then
+        echo "the heatchase io test pass"
+    else
+        echo "the heatchase io test get err code:$id_0_dec"
+        ((fail_num=$fail_num|$((1<<$i))))
+        echo "the heatchase io test fail"
+    fi
+else
+    ((fail_num=$fail_num|$((1<<$i))))
+    echo "the heatchase io test fail"
+fi
+#close fc headchase send
+dji_mb_ctrl -S test -R diag  -o 100000 -g 25 -t 2 -s 3 -c f9 880B0AE700 > $tmp_file
+if [ $? -eq 0 ]; then
+    rsp_data=$(tail -n 1 $tmp_file)
+    id_0=$(echo $rsp_data | busybox awk '{print $1}')
+    id_0_dec=$((16#$id_0))
+    if [[ $id_0_dec -eq 0 ]]; then
+        echo "close force heatchase send success"
+    else
+        echo "fc not support close force send heatchase, return fail:$id_0_dec"
+    fi
+else
+    echo "fc not support close force send heatchase cmd"
+fi
+let i++;
+
+if [ $fail_num -eq 0 ]; then
+    echo "PASS"
+else
+    echo "FAIL"
+fi
+
+exit $fail_num
+##### test_sparrow2_tsync.sh
+#!/system/bin/sh
+
+flight_latest=`cat /blackbox/flight_latest`
+flight_file=$(printf '/blackbox/flight%04d/sdrs' $flight_latest)
+uart_file_latest=`cat $flight_file/idx/SDRUART_latest`
+uart_file=$(printf '/blackbox/flight%04d/sdrs/SDRUART-%04d-%02d.log' $flight_latest $flight_latest $uart_file_latest)
+fail_num=0
+i=0
+tmp_file="/tmp/tsync.tmp"
+
+cat $uart_file | busybox awk -F: 'BEGIN {pre=0;cnt=1;} /recv irq total cnt/ {if($3-pre==3) cnt++; pre=$3;} END {if(cnt>=3) {print "S2 time sync gpio test PASS";} else {print "S2 time sync gpio test FAIL"; }}' > $tmp_file
+res=$(cat $tmp_file | busybox awk '{print $6}')
+cat $tmp_file
+if [ $res == "PASS" ]; then
+    echo "PASS"
+else
+    echo "FAIL"
+    ((fail_num=$fail_num|$((1<<$i))))
+fi
+let i++;
+
+cat $uart_file | busybox awk -F: 'BEGIN {pre=0;cnt=1;} /gnss cnt/ {if($3-pre==1) cnt++; pre=$3;} END {if(cnt>=3) {print "S2 gnss cnt test PASS";} else {print "S2 gnss cnt test FAIL"; }}' > $tmp_file
+res=$(cat $tmp_file | busybox awk '{print $5}')
+cat $tmp_file
+if [ $res == "PASS" ]; then
+    echo "PASS"
+else
+    echo "FAIL"
+    ((fail_num=$fail_num|$((1<<$i))))
+fi
+let i++;
+exit $fail_num
+##### test_sparrow2_hw_ver.sh
+#!/system/bin/sh
+
+#get board id test
+tmp_file="/tmp/modem_hw_ver.tmp"
+dji_mb_ctrl -S test -R diag -g 14 -t 0 -s 9 -c 0x2c 544D190500000000 > $tmp_file
+rsp_data=$(tail -n 2 $tmp_file)
+id_0=$(echo $rsp_data | busybox awk '{print $9}')
+id_1=$(echo $rsp_data | busybox awk '{print $10}')
+id_2=$(echo $rsp_data | busybox awk '{print $11}')
+id_3=$(echo $rsp_data | busybox awk '{print $12}')
+id_0_dec=$((16#$id_0))
+id_1_dec=$((16#$id_1))
+id_2_dec=$((16#$id_2))
+id_3_dec=$((16#$id_3))
+hw_id=$(($(( $id_3_dec * 256 )) + $id_2_dec))
+hw_id_m_s=$((hw_id & 3))
+hw_id_pcb=$((($((hw_id >> 2))) & 15))
+hw_id_type=$((($((hw_id >> 6))) & 7))
+hw_omc=$(($hw_id_m_s + $((hw_id_pcb << 1)) + $((hw_id_type << 5))))
+omc_vins_0=$((hw_omc % 14))
+omc_vins_1=$((hw_omc / 14))
+
+if [ $omc_vins_1 -gt 13 ]; then
+    echo "S2 OMC hardware version test fail"
+    busybox printf "S2_HW_VER read, hw id: %d %x %x %x %d %d %d\n" $hw_id $hw_id_m_s $hw_id_pcb $hw_id_type $hw_omc $omc_vins_0 $omc_vins_1
+    exit 1
+fi
+
+busybox printf "V%d\n" $((hw_id_pcb + 1))
+
+exit 0
+##### test_reset_s2_link.sh
+#!/system/bin/sh
+
+echo "Start test the boot pin about s2"
+
+result=`dji_mb_ctrl -R diag -o 1000000 -g 14 -t 0 -s 0 -c 01`
+if [ $? -ne 0 ]; then
+    echo $result
+    echo "Abnormal, S2 not running"
+    exit 1
+fi
+
+echo 0 > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio0/direction
+echo 0 > /sys/class/gpio/gpio0/value
+sleep 3
+
+result=`dji_mb_ctrl -R diag -o 1000000 -g 14 -t 0 -s 0 -c 01`
+if [ $? -eq 0 ]; then
+    echo $result
+    echo "test the boot pin (s2) failed"
+    exit 1
+fi
+
+echo 1 > /sys/class/gpio/gpio0/value
+sleep 10
+
+result=`dji_mb_ctrl -R diag -o 1000000 -g 14 -t 0 -s 0 -c 01`
+if [ $? -ne 0 ]; then
+    echo $result
+    echo "test the boot pin (s2) failed"
+    exit 1
+fi
+
+echo "test S2 boot pin success"
+exit 0
+##### test_sdrlog_e3t_uart5_link.sh
+#!/system/bin/sh
+
+E3T_UART_NODE="/dev/ttyS1"
+PIGEON_UART_NODE="/dev/ttyS2"
+UART_LOG_FILE="/data/uart_test_log1.dat"
+UART_TEST_DATA="uart link test `date`"
+
+e3t_uart_rx()
+{
+    cat $1 &
+}
+
+pigeon_uart_tx()
+{
+    echo "p1 uart tx:"
+    print "####################"
+    print ${UART_TEST_DATA}
+    print "####################"
+    adb shell "echo '${UART_TEST_DATA}' > $1"
+}
+
+result_print()
+{
+    echo " e3t uart rx data is at" $1
+    print "*********************"
+    cat $1
+    print "*********************"
+    len=`wc -c $1 | busybox awk '{print $1}'`
+    printf "len = %d\n" $len
+    if [ $len -lt 40 ]; then
+        echo "did not find result str"
+        return 1
+    else
+        return 0
+    fi
+}
+
+uart_test()
+{
+    #set baud rate
+    busybox stty -F $1 ispeed 921600 ospeed 921600 cs8
+    adb shell "busybox stty -F $2 ispeed 921600 ospeed 921600 cs8"
+
+    e3t_uart_rx $1 > $3
+    uart_pid1=$!
+    echo "e3t uart rx pid $uart_pid1"
+
+    pigeon_uart_tx $2
+    sleep 1 && sync
+
+    kill -9 $uart_pid1
+
+    result_print $3
+    return $?
+}
+
+#disable sdrs_agent service
+setprop dji.sdrs_agent_service 0
+sleep 1
+flag=0
+
+echo "\n=================================================="
+echo "start sdrlog e3t uart5 test"
+echo "=================================================="
+
+rm -f $UART_LOG_FILE
+uart_test $E3T_UART_NODE $PIGEON_UART_NODE $UART_LOG_FILE
+if [ $? == 0 ]; then
+	echo "sdrlog_e3t_uart5_test ok"
+else
+	flag=1
+	echo "sdrlog_e3t_uart5_test error!"
+	echo "sdrlog_link_to_p1_uart __fail"
+fi
+
+
+#enable sdrs_agent service
+setprop dji.sdrs_agent_service 1
+
+if [ $flag == 0 ]; then
+    echo "test_sdrlog_e3t_uart5_link.sh success ..."
+else
+    echo "test_sdrlog_e3t_uart5_link.sh __fail ..."
+fi
+
+exit $flag
+##### pro_sparrow2_0.sh
+setprop dji.sdrs_agent_service 0
+
+# reboot slave chip
+echo 0 > /sys/class/gpio/unexport
+echo 0 > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio0/direction
+echo 0 > /sys/class/gpio/gpio0/value
+sleep 1
+echo 1 > /sys/class/gpio/gpio0/value
+
+brload /tmp/encrypt/bootarea.img
+[ $? -ne 0 ] && echo "loading bootarea failed" && exit 1
+
+fastboot flash cmpu_pro /tmp/encrypt/bootarea.img
+[ $? -ne 0 ] && echo "change production failed" && exit 8
+
+fastboot reboot
+[ $? -ne 0 ] && echo "reboot failed" && exit 7
+
+setprop dji.sdrs_agent_service 1
+
+exit 0
+##### get_upload_sparrow2_0.sh
+#!/system/bin/sh
+
+setprop dji.sdrs_agent_service 0
+
+# reboot slave chip
+sleep 1
+echo 0 > /sys/class/gpio/unexport
+echo 0 > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio0/direction
+echo 0 > /sys/class/gpio/gpio0/value
+sleep 1
+echo 1 > /sys/class/gpio/gpio0/value
+
+/system/bin/brload /tmp/encrypt/bootarea.img
+[ $? -ne 0 ] && echo "loading bootarea failed" && exit 1
+
+/system/bin/fastboot flash cmpu_ver /tmp/encrypt/pro_prak_rsa3k.pub.mon
+[ $? -ne 0 ] && echo "fail to get cmpu ver" && exit 4
+
+/system/bin/fastboot flash cmpu_kdr /tmp/encrypt/pro_prak_rsa3k.pub.mon
+[ $? -ne 0 ] && echo "flash kdr failed" && exit 2
+
+/system/bin/fastboot get_staged /tmp/encrypt/upload.bin
+[ $? -ne 0 ] && echo "get upload.bin failed" && exit 3
+
+exit 0
+##### burn_otp_sparrow2_0.sh
+#!/system/bin/sh
+
+/system/bin/fastboot flash cmpu_otp /tmp/encrypt/otp.sec
+[ $? -ne 0 ] && echo "cmpu otp failed" && exit 5
+
+/system/bin/fastboot reboot
+[ $? -ne 0 ] && echo "reboot failed" && exit 6
+
+setprop dji.sdrs_agent_service 1
+
+exit 0
+##### prepare_factory_test.sh
+#!/system/bin/sh
+
+#diable suspend and shutdown
+if [ "$1" = "enter" ]; then
+    # disable suspend/resume
+    if [ ! -f /data/us-bak.db ]; then
+        mv -f /data/us.db /data/us-bak.db
+        echo "backup us.db!!"
+    fi
+    cp -rf /data/us_factory.db /data/us.db
+    sync
+    echo "enter factory test mode" > /dev/kmsg
+elif [ "$1" = "exit" ]; then
+    # enable suspend/resume
+    if [ -f /data/us-bak.db ]; then
+        mv -f /data/us-bak.db /data/us.db
+        echo "recover us.db!!"
+    fi
+    sync
+    echo "exit factory test mode" > /dev/kmsg
+fi
+
+exit 0
+##### lib_test_utils.sh
+. lib_test.sh
+
+# set direction $2 to gpio $1
+# example: set "out" to gpio165
+#    gpio_set_dir 165 out
+gpio_set_dir()
+{
+    local gpio=/sys/class/gpio/gpio$1
+    if [ ! -d $gpio ]; then
+        echo $1 > /sys/class/gpio/export
+    fi
+    local dir=`cat $gpio/direction`
+# note 1: after test, for output, must set direction first,
+#         otherwise, will get wrong output
+# note 2: if already set direction as "out", then do NOT set
+#         it again, otherwise, will get wrong output
+    if [ "$2"x != "$dir"x ]; then
+        echo $2 > $gpio/direction
+    fi
+}
+
+# write value $2 to gpio $1
+# example: write "1" to gpio165
+#    gpio_write 165 1
+gpio_write()
+{
+    gpio_set_dir $1 out
+    local gpio=/sys/class/gpio/gpio$1
+    echo $2 > $gpio/value
+}
+
+# read from gpio $1
+# example: read from gpio165
+#    gpio_read 165
+gpio_read()
+{
+    gpio_set_dir $1 out
+    local gpio=/sys/class/gpio/gpio$1
+    cat $gpio/value
+}
+
+# send command
+#   $1: receiver type
+#   $2: receiver index
+#   $3: cmd set
+#   $4: cmd id
+#   $5: hex data
+# example:
+#    send_cmd 12 0 0 2 deadbeef
+send_cmd()
+{
+    dji_mb_ctrl -S test -R diag -g $1 -t $2 -s $3 -c $4 $5
+}
+
+# check version with recever type($1) & index($2)
+# return 0 if succeed to get version, others if failed
+# example: check link path with flyctrl (0300)
+#    cmd_check_ver flyctrl 3 0 || return $?
+cmd_check_ver()
+{
+    send_cmd $2 $3 0 1
+    local r=$?
+    local result
+
+    if [ $r == 0 ]; then
+        echo cmd_check_ver\($1\): PASSED
+    else
+        sleep 1
+        result=`send_cmd $2 $3 0 1`
+        r=$?
+        if [ $r == 0 ]; then
+            echo cmd_check_ver\($1\): FIRST FAILED, SECOND PASSED
+            echo cmd_check_ver\($1\): FIRST FAILED, SECOND PASSED >> $dir/warning
+        else
+            echo $result
+            local res2=${result##*error:}
+            echo "mb_ctrl to $1 __failed, error: $res2"
+            echo cmd_check_ver\($1\): FIRST FAILED, SECOND FAILED, errno=$r
+            echo cmd_check_ver\($1\): FIRST FAILED, SECOND FAILED, errno=$r >> $dir/warning
+        fi
+    fi
+    return $r
+}
+
+cmd_check_ver_without_try()
+{
+    send_cmd $2 $3 0 1
+    local r=$?
+    if [ $r == 0 ]; then
+        echo cmd_check_ver\($1\): PASSED
+    else
+        echo cmd_check_ver\($1\): FAILED, errno=$r
+    fi
+    return $r
+}

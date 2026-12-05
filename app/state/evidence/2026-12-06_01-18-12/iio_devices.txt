@@ -1,0 +1,6 @@
+/sys/bus/iio
+/sys/bus/iio/uevent
+/sys/bus/iio/drivers_autoprobe
+/sys/bus/iio/devices
+/sys/bus/iio/drivers_probe
+/sys/bus/iio/drivers

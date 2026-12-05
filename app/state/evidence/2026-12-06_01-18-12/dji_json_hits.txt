@@ -1,0 +1,97 @@
+/system/etc/dji.json:          "sdrs_agent":{
+/system/etc/dji.json:                {"name":"da_log_store",    "id":1, "active":1, "max_flow":7000, "input":"", "output":["sdr_da"]},
+/system/etc/dji.json:                {"name":"uart_log_store",  "id":2, "active":1, "max_flow":8000, "input":"", "output":["sdr_uart"]},
+/system/etc/dji.json:                {"name":"ap_crash_store",  "id":3, "active":1, "max_flow":8000, "input":"", "output":["sdr_ap_crash"]},
+/system/etc/dji.json:                {"name":"cp_crash_store",  "id":4, "active":1, "max_flow":8000, "input":"", "output":["sdr_cp_crash"]},
+/system/etc/dji.json:                {"name":"l1c_crash_store", "id":5, "active":1, "max_flow":8000, "input":"", "output":["sdr_l1c_crash"]},
+/system/etc/dji.json:                {"name":"dsp_crash_store", "id":6, "active":1, "max_flow":8000, "input":"", "output":["sdr_dsp_crash"]}
+/system/etc/dji.json:              {"name": "sdr_da", "active": 1, "type":"file",
+/system/etc/dji.json:                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "S2Whole",   "file_num_limit":99, "file_max_size": 100, "space_limit": 1910, "cache_size": 1024, "burst_size": 16}},
+/system/etc/dji.json:              {"name": "sdr_uart",    "active": 1, "type":"file",
+/system/etc/dji.json:                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "SDRUART", "file_num_limit":99, "file_max_size": 5, "space_limit": 50, "cache_size": 0, "burst_size": 0}},
+/system/etc/dji.json:              {"name": "sdr_ap_crash", "active": 1, "type":"file",
+/system/etc/dji.json:                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "APDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+/system/etc/dji.json:              {"name": "sdr_cp_crash",     "active": 1, "type":"file",
+/system/etc/dji.json:                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "CPDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+/system/etc/dji.json:              {"name": "sdr_l1c_crash",     "active": 1, "type":"file",
+/system/etc/dji.json:                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "L1CDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+/system/etc/dji.json:              {"name": "sdr_dsp_crash",     "active": 1, "type":"file",
+/system/etc/dji.json:                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "DSPDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+/system/etc/dji.json:            {"name": "pigeon", "host": 14, "index": 1},
+/system/etc/dji.json:              {"name": "/bulk/s2_sdrdump",         "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+/system/etc/dji.json:      "dji_sdrs_agent": {
+/system/etc/dji.json:                                "start_video", "stop_video", "start_play", "stop_play", "start_sdr", "stop_sdr"],
+/system/etc/dji.json:                          {"name": "sdr",             "event": ["start_sdr"],                           "in": {"action": "P3", "lpc_client": ["0x1C07", "0"]}},
+/system/etc/dji.json:          "dji_sdrs_agent":{
+/system/etc/dji.json:                  "base_dir"          : "/blackbox/dji_sdrs_agent",
+/system/etc/dji.json:              "gls_sdr": {
+/system/etc/dji.json:      "sdrs_agent_service": {
+/system/etc/dji.json:              "sdrs_agent": {
+/system/etc/dji.json:                    "brload": "/vendor/modem_firmware/sparrow2/bootarea.img",
+/system/etc/dji.json:                        {"gpt": "modem-pub_key",         "image": "/vendor/modem_firmware/sparrow2/bootarea.img", "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-scp",     "image": "/vendor/modem_firmware/sparrow2/scp.img",      "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-info",    "image": "/cali/sdr/nvram/share_info.bin",               "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-amt",     "image": "/cali/sdr/nvram/amt.bin",                      "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-pwr",     "image": "/vendor/modem_firmware/sparrow2/pwr.bin",      "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-cpnvram", "image": "/cali/sdr/nvram/cp_nvram.bin",                 "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-rfnvram", "image": "/cali/sdr/nvram/rf_nvram.bin",                 "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-ipc",     "image": "/vendor/modem_firmware/sparrow2/ipc.bin",      "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-dsp",     "image": "/vendor/modem_firmware/sparrow2/dsp.img",      "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-l1c",     "image": "/vendor/modem_firmware/sparrow2/l1c.img",      "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-cp",      "image": "/vendor/modem_firmware/sparrow2/cp.img",       "timeout_ms": 2000},
+/system/etc/dji.json:                        {"gpt": "modem-sparrow-ap",      "image": "/vendor/modem_firmware/sparrow2/ap.img",       "timeout_ms": 2000}
+/system/etc/dji.json:                "cp_nvram":   {"vendor": "/vendor/modem_firmware/sparrow2/cp_nvram.bin", "original": "/cali/sdr/nvram/cp_nvram.bin",
+/system/etc/dji.json:                               "backup": "/cali/sdr/nvram/cp_nvram_bak.bin"},
+/system/etc/dji.json:                "rf_nvram":   {"vendor": "/vendor/modem_firmware/sparrow2/rf_nvram.bin", "original": "/cali/sdr/nvram/rf_nvram.bin",
+/system/etc/dji.json:                               "backup": "/cali/sdr/nvram/rf_nvram_bak.bin"},
+/system/etc/dji.json:                "amt":        {"vendor": "/vendor/modem_firmware/sparrow2/amt.bin", "original": "/cali/sdr/nvram/amt.bin",
+/system/etc/dji.json:                               "backup": "/cali/sdr/nvram/amt_bak.bin"},
+/system/etc/dji.json:                "pwr":        {"vendor": "/vendor/modem_firmware/sparrow2/pwr.bin", "original": "/cali/sdr/nvram/pwr.bin",
+/system/etc/dji.json:                               "backup": "/cali/sdr/nvram/pwr_bak.bin", "need_check": false},
+/system/etc/dji.json:                "share_info": {"vendor": "/vendor/modem_firmware/sparrow2/share_info.bin", "original": "/cali/sdr/nvram/share_info.bin",
+/system/etc/dji.json:                               "backup": "/cali/sdr/nvram/share_info_bak.bin"}
+/system/etc/dji.json:                    "multi_default": "/vendor/modem_firmware/sparrow2/",    "nvram_default": "/cali/sdr/nvram/",
+/system/etc/dji.json:                    "multi_firware": "/vendor/modem_firmware/sparrow2/",    "nvram_firmware": "/cali/sdr/nvram/"
+/system/etc/dji.json:                        {"drone_type": 104, "sdr_id": 42497, "drone_name": "wa521",     "firmware_fold": "wa521",      "nvram_fold": "nvram_wa521"},
+/system/etc/dji.json:                        {"drone_type": 94,  "sdr_id": 34817, "drone_name": "wa520",     "firmware_fold": "wa520",      "nvram_fold": "nvram_wa520"},
+/system/etc/dji.json:                        {"drone_type": 113, "sdr_id": 48641, "drone_name": "za530_lite","firmware_fold": "za530_lite", "nvram_fold": "nvram_za530_lite"},
+/system/etc/dji.json:                        {"drone_type": 114, "sdr_id": 48129, "drone_name": "za530_pro", "firmware_fold": "za530_pro",  "nvram_fold": "nvram_za530_pro"},
+/system/etc/dji.json:                        {"drone_type": 124, "sdr_id": 158,   "drone_name": "wa020",     "firmware_fold": "wa020",      "nvram_fold": "nvram_wa020"},
+/system/etc/dji.json:                        {"drone_type": 127, "sdr_id": 159,   "drone_name": "wa530",     "firmware_fold": "wa530",      "nvram_fold": "nvram_wa530"}
+/system/etc/dji.json:            "sdrs_log": {
+/system/etc/dji.json:                    "modem_da_log": {"status": 1, "channel": "bulk_single", "buf_size": 524288, "output": ["da_log_store"],
+/system/etc/dji.json:                    "da_log_out": {"status": 0, "channel": "socket", "buf_size": 524288, "output": ["modem_da_log"],
+/system/etc/dji.json:                    "sdr_dump": {"status": 0, "channel": "bulk_single", "buf_size": 524288, "output": ["dump_store"],
+/system/etc/dji.json:                        "bulk_single":{"dev":"/bulk/s2_sdrdump", "reconnect":false, "host": true, "recv":true, "vid":"2CA3","pid":"1020","interface":6,"ep_in":"87","ep_out":"07"}
+/system/etc/wlm_cfg.json:        "sdr_enable":             1,
+/system/etc/wlm_cfg.json:        "sdr_agent_host_id":      "0x0e00",
+/system/etc/wlm_cfg.json:        "sdrs_agent_host_id":     "0x0e04",
+/system/etc/wlm_cfg.json:            "sdr"  : {"enable" : 1, "host_id": "0x0e00"},
+/system/etc/wlm_cfg.json:            "subscribe":    ["sdr", "lte", "rmc"]
+/system/etc/wlm_cfg.json:        "sdr_enable":           1,
+/system/etc/wlm_cfg.json:                    "sdr":     [1, 1, 5, 5, 5, 5],
+/system/etc/wlm_cfg.json:                    "sdr":     [-1, -1],
+/system/etc/wlm_cfg.json:                    "sdr":     [-1, -1],
+/system/etc/wlm_cfg.json:                    "sdr":     [1, 0, 1],
+/system/etc/wlm_cfg.json:                    "sdr":     [0],
+/system/etc/wlm_cfg.json:                    "sdr":     [0],
+/system/etc/wlm_cfg.json:                    "sdr":     [5],
+/system/etc/wlm_cfg.json:                    "sdr":     [0],
+/system/etc/wlm_cfg.json:                    "sdr":     [5],
+/system/etc/wlm_cfg.json:        "sdr_threshold_kbps":       4000,
+/system/etc/wlm_cfg.json:        "sdr_rpt_tunnel_map":       [0, 1, 2],
+/system/etc/wlm_cfg.json:            "SDR": {
+/system/etc/wlm_cfg.json:            "SDR": {
+/system/etc/wlm_cfg.json:            "skip_set_sdr": 1
+/system/etc/wlm_cfg.json:                "1": {"scene": "SDR_ONLY",
+/system/etc/wlm_cfg.json:                "3": {"scene": "HYBRID_LTE_SDR",
+/system/etc/wlm_cfg.json:        "multipack_sdr_enable":      0,
+/system/etc/wlm_cfg.json:        "aggregate_sdr_enable":      1,
+/system/etc/wlm_cfg.json:            "hybrid_type_lte_sdr": true,
+/system/etc/wlm_cfg.json:            "hybrid_type_sdr_wifi": false,
+/system/etc/wlm_cfg.json:                        "link_sdr": {
+/system/etc/wlm_cfg.json:                            "mode_sdr_only": {
+/system/etc/wlm_cfg.json:                            "mode_sdr_only": {
+/system/etc/wlm_cfg.json:                            "mode_sdr_only": {
+/system/etc/wlm_cfg.json:                            "mode_sdr_only": {
+/system/etc/wlm_cfg.json:                            "mode_sdr_only": {

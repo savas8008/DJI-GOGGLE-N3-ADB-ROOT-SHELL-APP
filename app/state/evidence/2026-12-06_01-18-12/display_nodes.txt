@@ -1,0 +1,50 @@
+total 0
+-r--r--r-- 1 root root 0 2026-11-12 03:05 feature
+-r--r--r-- 1 root root 0 2026-11-12 03:05 irq
+-r--r--r-- 1 root root 0 2026-11-12 03:05 plane
+-r--r--r-- 1 root root 0 2026-11-12 03:05 regcfg
+-r--r--r-- 1 root root 0 2026-11-12 03:05 status
+-r--r--r-- 1 root root 0 2026-11-12 03:05 testcmd
+-r--r--r-- 1 root root 0 2026-11-12 03:05 timing
+VOP 0 - vop_lcdc0:
+	plane 4 - video:
+		status   : user disabled, actually disabled, src: offline
+		frame    : no input frame
+		crop     : disabled
+		blending : pos: 0-0, order: 0, alpha: 0, alg: 0
+	plane 5 - gfx0:
+		status   : user enabled, actually enabled, src: offline
+		frame    : res: 1920x1080, fmt: argb8888, idx: 0, phy: 0x2d590000
+		           frame cnt: 2032, in queue: 0, out queue: 1
+		           frame total drop: 0, repeat: 2, total repeat: 9483
+		           frame cfg_frame_by_sequence: 0, cfg_frame_delay_cnt: 0
+		crop     : disabled
+		blending : pos: 0-0, order: 2, alpha: pixel, alg: 0
+	plane 6 - gfx1:
+		status   : user enabled, actually enabled, src: offline
+		frame    : res: 1920x1080, fmt: argb8888, idx: 0, phy: 0x2cda7000
+		           frame cnt: 1, in queue: 0, out queue: 1
+		           frame total drop: 0, repeat: 11564, total repeat: 11564
+		           frame cfg_frame_by_sequence: 0, cfg_frame_delay_cnt: 0
+		crop     : disabled
+		blending : pos: 0-0, order: 1, alpha: pixel, alg: 0
+	plane 7 - wrb:
+		status   : user enabled, actually enabled, src: offline
+		frame    : res: 1920x1080, fmt: rgb888-i32, idx: 4, phy: 0x2a21c000
+		           frame cnt: 11596, in queue: 1, out queue: 1
+		           frame total drop: 0, repeat: 0, total repeat: 0
+		           frame cfg_frame_by_sequence: 0, cfg_frame_delay_cnt: 0
+		wrb ref  : none-0
+VOP 1 - vop_lcdc1:
+	NOT IN USED!
+--- SUPPORT TEST COMMAND ---
+1. dumpregs
+2. dumpframe
+3. setparam
+4. print
+
+usage:
+	echo [cmd],[param]=[value],[param]=[value],... > /proc/display/testcmd
+get cmd params:
+	echo [cmd],help > /proc/display/testcmd
+crw------- 1 root root 10, 123 1970-01-01 03:00 /dev/dji_display

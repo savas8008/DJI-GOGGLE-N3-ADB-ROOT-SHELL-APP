@@ -1,0 +1,19 @@
+snd_usb_audio 274432 0 - Live 0xffffffc008b80000
+spi_slave_nrf52810_rx 290816 2 - Live 0xffffffc008b38000
+spi_nrf52810_rx 24576 2 - Live 0xffffffc008b31000
+snd_usbmidi_lib 36864 1 snd_usb_audio, Live 0xffffffc008b22000
+snd_rawmidi 36864 1 snd_usbmidi_lib, Live 0xffffffc008b13000
+snd_hwdep 20480 1 snd_usb_audio, Live 0xffffffc008aa2000
+snd_soc_dji_dummy_codec 16384 1 - Live 0xffffffc008b0e000
+designware_i2s 28672 2 - Live 0xffffffc008b06000
+snd_soc_simple_card 24576 0 - Live 0xffffffc008afb000
+snd_soc_simple_card_utils 24576 1 snd_soc_simple_card, Live 0xffffffc008ad7000
+vc_decoder 69632 0 - Live 0xffffffc008ae9000 (O)
+vc_encoder 40960 0 - Live 0xffffffc008ade000 (O)
+codec_h264e_e3t 110592 1 - Live 0xffffffc008abb000 (O)
+codec_r2t_e3t 53248 1 - Live 0xffffffc008aa8000 (O)
+codec_cdma_e3t 61440 1 - Live 0xffffffc008a92000 (O)
+codec_h265e_e3t 131072 0 - Live 0xffffffc008a71000 (O)
+codec_pm 24576 4 vc_decoder,vc_encoder,codec_h264e_e3t,codec_h265e_e3t, Live 0xffffffc008a6a000 (O)
+vc_encoder_pm_jpeg 24576 1 vc_encoder, Live 0xffffffc008a5f000 (O)
+icc_chnl 188416 4 - Live 0xffffffc008a30000 (O)

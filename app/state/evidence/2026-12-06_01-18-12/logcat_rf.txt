@@ -1,0 +1,200 @@
+11-12 03:05:39.728   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:39.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7702, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:40.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7723, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:40.266   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:40.531   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(693): no scene care the agent SDR power_level, use default 1
+11-12 03:05:40.531   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(696): SDR power_level: power_level 1 cacl_done 0
+11-12 03:05:40.532   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(492): link_mode: cmd SDR_ONLY, lv SDR_ONLY, download SDR_ONLY, comp_lk_mode SDR_ONLY, liveview_service 0 download_service 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk: 0
+11-12 03:05:40.532   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(546): after mode_change: SDR 1 , LTE 5 , WIFI 0 GFSK 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk 0, wlm_power_ctrl_strip_lk_mode
+11-12 03:05:40.532   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_task(1214): power_level_cmd: sdr 1, lte 5, wifi 0, gfsk 0, external_pl: sdr 0, lte 0, wifi 0, gfsk 0, internal_pl: sdr 0, lte 0, wifi 0, gfsk 0, normal_pl: sdr 1, lte 5, wifi 0, gfsk 0, ext_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, int_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, ev_data 0, ctrl_all 1
+11-12 03:05:40.535   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(161): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:40.535   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(168): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:40.535   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(262): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:40.535   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(269): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:40.535   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe04 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:40.535   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe00 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:40.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:40.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:40.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:40.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:40.694   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4044
+11-12 03:05:40.729   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:40.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7744, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:40.857   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:41.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7766, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:41.452   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:41.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:41.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:41.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:41.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:41.730   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:41.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7784, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:41.960   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4042
+11-12 03:05:42.048   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:42.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7806, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:42.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:42.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:42.559   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:42.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:42.658   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:42.730   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:42.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7826, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:43.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7847, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:43.239   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4038
+11-12 03:05:43.264   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,39,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,39],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:43.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:43.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:43.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:43.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:43.733   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:43.733   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7866, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:43.855   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,39],[68,0,0],[66,39,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:44.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7889, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:44.450   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,39],[60,0,0],[58,0,0],[10,39,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:44.501   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4072
+11-12 03:05:44.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:44.560   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:44.561   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:44.561   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:44.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7908, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:44.733   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:45.051   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,39,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,39],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:45.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7930, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:45.532   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(693): no scene care the agent SDR power_level, use default 1
+11-12 03:05:45.533   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(696): SDR power_level: power_level 1 cacl_done 0
+11-12 03:05:45.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(492): link_mode: cmd SDR_ONLY, lv SDR_ONLY, download SDR_ONLY, comp_lk_mode SDR_ONLY, liveview_service 0 download_service 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk: 0
+11-12 03:05:45.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(546): after mode_change: SDR 1 , LTE 5 , WIFI 0 GFSK 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk 0, wlm_power_ctrl_strip_lk_mode
+11-12 03:05:45.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_task(1214): power_level_cmd: sdr 1, lte 5, wifi 0, gfsk 0, external_pl: sdr 0, lte 0, wifi 0, gfsk 0, internal_pl: sdr 0, lte 0, wifi 0, gfsk 0, normal_pl: sdr 1, lte 5, wifi 0, gfsk 0, ext_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, int_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, ev_data 0, ctrl_all 1
+11-12 03:05:45.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(161): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:45.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(168): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:45.539   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(262): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:45.539   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe04 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:45.540   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(269): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:45.540   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe00 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:45.561   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:45.561   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:45.561   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:45.561   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:45.661   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:45.733   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7950, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:45.736   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:45.767   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4076
+11-12 03:05:46.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7971, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:46.267   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:46.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:46.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:46.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:46.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:46.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7991, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:46.735   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:46.853   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:47.039   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4004
+11-12 03:05:47.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8013, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:47.448   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,39],[60,0,0],[58,0,0],[10,39,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:47.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:47.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:47.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:47.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:47.733   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8031, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:47.737   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:48.049   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,39,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,39],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:48.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8053, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:48.316   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4026
+11-12 03:05:48.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:48.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:48.562   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:48.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:48.659   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,39],[68,0,0],[66,39,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:48.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8073, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:48.739   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:49.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8095, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:49.265   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,39],[60,0,0],[58,0,0],[10,39,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:49.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:49.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:49.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:49.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:49.579   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4080
+11-12 03:05:49.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8114, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:49.741   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:49.855   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,39,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,39],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:50.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8136, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:50.454   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(693): no scene care the agent SDR power_level, use default 1
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(696): SDR power_level: power_level 1 cacl_done 0
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(492): link_mode: cmd SDR_ONLY, lv SDR_ONLY, download SDR_ONLY, comp_lk_mode SDR_ONLY, liveview_service 0 download_service 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk: 0
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(546): after mode_change: SDR 1 , LTE 5 , WIFI 0 GFSK 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk 0, wlm_power_ctrl_strip_lk_mode
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_task(1214): power_level_cmd: sdr 1, lte 5, wifi 0, gfsk 0, external_pl: sdr 0, lte 0, wifi 0, gfsk 0, internal_pl: sdr 0, lte 0, wifi 0, gfsk 0, normal_pl: sdr 1, lte 5, wifi 0, gfsk 0, ext_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, int_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, ev_data 0, ctrl_all 1
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(161): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(168): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(262): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:50.538   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(269): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:50.539   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe04 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:50.539   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe00 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:50.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:50.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:50.563   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:50.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:50.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8156, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:50.741   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:50.838   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4022
+11-12 03:05:51.053   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:51.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8178, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:51.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:51.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:51.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:51.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:51.657   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:51.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8197, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:51.745   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:52.111   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4042
+11-12 03:05:52.232   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8218, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:52.263   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:52.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:52.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:52.564   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:52.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:52.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8238, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:52.744   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:52.853   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,39,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,39],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:53.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8260, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:53.377   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4078
+11-12 03:05:53.449   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,39],[68,0,0],[66,39,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:53.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:53.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:53.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:53.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:53.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8278, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:53.745   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:54.050   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,39],[60,0,0],[58,0,0],[10,39,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:54.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8302, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:54.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:54.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:54.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:54.565   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:54.646   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4066
+11-12 03:05:54.660   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,39,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,39],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:54.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8322, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:54.746   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:55.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8343, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:55.266   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2466,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:55.540   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(693): no scene care the agent SDR power_level, use default 1
+11-12 03:05:55.540   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_turn_scene(696): SDR power_level: power_level 1 cacl_done 0
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(492): link_mode: cmd SDR_ONLY, lv SDR_ONLY, download SDR_ONLY, comp_lk_mode SDR_ONLY, liveview_service 0 download_service 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk: 0
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_strip_lk_mode(546): after mode_change: SDR 1 , LTE 5 , WIFI 0 GFSK 0, ext_ctrl_mask sdr 0, lte 0, wifi 0, gfsk 0, wlm_power_ctrl_strip_lk_mode
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_task(1214): power_level_cmd: sdr 1, lte 5, wifi 0, gfsk 0, external_pl: sdr 0, lte 0, wifi 0, gfsk 0, internal_pl: sdr 0, lte 0, wifi 0, gfsk 0, normal_pl: sdr 1, lte 5, wifi 0, gfsk 0, ext_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, int_ctrl_mask: sdr 0, lte 0, wifi 0, gfsk 0, ev_data 0, ctrl_all 1
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(161): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_sdrs_agent_v2(168): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(262): sdr_comm_set: version 0 , seq_id 0, ack_type 0, agent_type SDR, power_level 1 , scenario 0 , priv_len 36 
+11-12 03:05:55.541   920  1025 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_hdvt(269): sdr_set: sub_ver 0 , motor_status 0 , temp_status 0 , cam_work_mode 0 , distance 0.000000 , hight 0.000000 , speed 0.000000 , log_export 0, factory_status 0, allow_wifi_access 0
+11-12 03:05:55.541   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe04 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:55.542   920  1002 I DUSS73  : wl_mgr: power_ctrl: wlm_power_ctrl_set_agent_ack(3121): ver 0, agt_type SDR, host_id 0xe00 seq_id 0, ack_sync 0, result 0, wlm_power_ctrl_set_agent_ack
+11-12 03:05:55.566   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_bw_ifram_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:55.566   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_ext_info ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:55.566   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_info_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:55.566   920   920 I DUSS73  : wl_mgr: ds_comm: wlm_ds_common_dump(228): DUMP_LEVEL_3 msg_id: sdr_link_test_recv ,recv_cnt 0 ,recv_bytes 0 , freq 0 ,bitrate 0 bps
+11-12 03:05:55.732   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8363, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:55.748   308   644 E DUSS6C  : report_pigeon_state_2_wlm ok: state = 0, by_wlm=0
+11-12 03:05:55.856   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,119]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 03:05:55.914   308   654 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4044
+11-12 03:05:56.233   910  1419 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 8385, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 03:05:56.457   947  1204 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2472,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]

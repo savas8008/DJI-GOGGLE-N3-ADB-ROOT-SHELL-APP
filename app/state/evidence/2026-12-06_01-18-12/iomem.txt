@@ -1,0 +1,72 @@
+00000000-3b9fffff : System RAM
+  00080000-00eaffff : Kernel code
+  00eb0000-00f3ffff : reserved
+  00f40000-01cf4fff : Kernel data
+  01e00000-029fffff : Crash kernel
+  04080000-040a8fff : reserved
+  04400000-04e8efff : reserved
+  1e800000-1edfffff : reserved
+  1efff000-1fdfffff : reserved
+  1fe0d000-1fed9fff : reserved
+  1fedc000-1fedcfff : reserved
+  1fedd000-1feddfff : reserved
+  1fede000-1fee0fff : reserved
+  1fee1000-3b9fffff : reserved
+f0586000-f0586fff : ff211000.illegal_address_monitor illegal_address_monitor@ff211000
+f3000000-f3057fff : f3000000.e3t-camera raw_fe_base
+f3100000-f314bfff : f3000000.e3t-camera yuv_pp_base
+f3180000-f3195fff : f3000000.e3t-camera raw_pp_base
+f3304000-f3304fff : f3304000.vi_i2c0 vi_i2c0@f3304000
+f3309000-f3309fff : f3000000.e3t-camera vi_sc_base
+f3400000-f340067f : f3400000.stitch stitch_base
+f3501000-f3501fff : f3501000.video_tx cs_isp_vbus2ipi_cfg
+f3820000-f383ffff : f3820000.vtx mctf_wrap_base
+f3840000-f3843fff : f3840000.gdc2 gdc2_base
+f3c04000-f3c05fff : avc_enc
+f3c08000-f3c08623 : hantrodec0
+f3c08800-f3c08e23 : hantrodec0
+f3c0c000-f3c0cfff : hx280enc
+f3c0d000-f3c0dfff : cmd_dma_ip
+f3c0e000-f3c0efff : r2t
+f5e45000-f5e45fff : pinctrl-single
+f5e46000-f5e46fff : f5e46000.m0_i2c0 m0_i2c0@f5e46000
+f5f0c000-f5f0cfff : f5f0c000.illegal_ddr_monitor illegal_ddr_monitor@f5f0c000
+f5f0f000-f5f0ffff : f5f0f000.ddr_trace ddr_trace@f5f0f000
+f8000000-f8000fff : ff211000.illegal_address_monitor illegal_address_monitor@ff211000
+f8020000-f802001f : serial
+f8022000-f802201f : serial
+f8025000-f802501f : serial
+f802b000-f802bfff : f802b000.spi spi@f802b000
+f8031000-f8031fff : f8031000.i2c0 i2c0@f8031000
+f8036000-f8036fff : f8036000.gpio0 gpio0@f8036000
+f8037000-f8037fff : f8037000.gpio1 gpio1@f8037000
+f8038000-f8038fff : f8038000.gpio2 gpio2@f8038000
+f8039000-f8039fff : f8039000.gpio3 gpio3@f8039000
+f8041000-f8041fff : f8041000.hw_lock_nsec hw_lock_nsec@F8041000
+f8046000-f8046fff : f8046000.omc omc@f8046000
+f8048000-f8048fff : f8048000.spi_slave spi_slave@f8048000
+f8049000-f8049fff : f8049000.i2s0 i2s0@f8049000
+f804c000-f804cfff : f804c000.pwm0 pwm0@f804c000
+f804f000-f804ffff : f804f000.wd wd@f804f000
+f8059000-f8059fff : f8059000.i2c7 i2c7@f8059000
+f805d000-f805dfff : f805d000.i2c11 i2c11@f805d000
+f805e000-f805efff : f805e000.i2c12 i2c12@f805e000
+f8110000-f8110fff : f8110000.dmac0 chan-cfg-shift
+f8111000-f8111fff : f8111000.dmac1 chan-cfg-shift
+f8112000-f8112fff : f8112000.nsec_ipcm nsec_ipcm@f8112000
+f8114000-f8114fff : f8114000.oct_3_84M oct_3_84M@f8114000
+f8116000-f8116fff : f8116000.peri_timestamp peri_timestamp@f8116000
+f811a000-f811afff : f811a000.dx_cc44p dx_cc44p@f811a000
+f9000000-f9007fff : usb@f9000000
+  f9000000-f9007fff : xhci-hcd.1.auto usb@f9000000
+f900c100-f900ffff : f9000000.usb usb@f9000000
+f9100000-f9107fff : usb@f9100000
+  f9100000-f9107fff : xhci-hcd.0.auto usb@f9100000
+f910c100-f910ffff : f9100000.usb usb@f9100000
+f9300000-f9303fff : f9300000.dwmmc0 sdhci_base
+f9304000-f9307fff : f9304000.dwsd0 sdhci_base
+f9310000-f9310fff : f9310000.usbphy usbphy@f9310000
+f9311000-f9311fff : f9311000.usbphy usbphy@f9311000
+f9313000-f9313fff : f9300000.dwmmc0 apb_base
+f9314000-f9314fff : f9304000.dwsd0 apb_base
+ff211000-ff211fff : ff211000.illegal_address_monitor illegal_address_monitor@ff211000

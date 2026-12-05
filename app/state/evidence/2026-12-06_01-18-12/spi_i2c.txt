@@ -1,0 +1,11 @@
+/sys/bus/spi/devices/spi1.0 spi:wl-nrf52810-master 
+/sys/bus/i2c/devices/0-003e of:Nsgm3804T(null)Csgmicro,sgm3804 sgm3804
+/sys/bus/i2c/devices/11-0036 of:Naw99703-blT(null)Cdji,aw99703-bl aw99703-bl
+/sys/bus/i2c/devices/12-0051 of:NrtcT(null)Cnxp,pcf85063a pcf85063a
+/sys/bus/i2c/devices/7-0010 of:NmfiT(null)Cmfi mfi
+/sys/bus/i2c/devices/i2c-0  Synopsys DesignWare I2C adapter
+/sys/bus/i2c/devices/i2c-11  Synopsys DesignWare I2C adapter
+/sys/bus/i2c/devices/i2c-12  Synopsys DesignWare I2C adapter
+/sys/bus/i2c/devices/i2c-13  Synopsys DesignWare I2C adapter
+/sys/bus/i2c/devices/i2c-15  Synopsys DesignWare I2C adapter
+/sys/bus/i2c/devices/i2c-7  Synopsys DesignWare I2C adapter

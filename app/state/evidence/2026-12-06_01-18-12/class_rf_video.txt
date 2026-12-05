@@ -1,0 +1,59 @@
+/sys/class/drm:
+total 0
+-r--r--r-- 1 root root 4096 2026-11-12 03:05 version
+
+/sys/class/net:
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 lo -> ../../devices/virtual/net/lo
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 rndis0 -> ../../devices/platform/soc/f0000000.ahb/f9100000.usb/gadget/net/rndis0
+
+/sys/class/udc:
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 f9100000.usb -> ../../devices/platform/soc/f0000000.ahb/f9100000.usb/udc/f9100000.usb
+
+/sys/class/video4linux:
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev0 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev0
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev1 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev1
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev10 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev10
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev11 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev11
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev12 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev12
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev13 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev13
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev14 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev14
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev15 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev15
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev16 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev16
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev17 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev17
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev18 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev18
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev19 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev19
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev2 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev2
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev20 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev20
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev21 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev21
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev22 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev22
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev23 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev23
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev3 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev3
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev4 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev4
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev5 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev5
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev6 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev6
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev7 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev7
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev8 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev8
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 v4l-subdev9 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/v4l-subdev9
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video1 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video1
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video10 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video10
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video11 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video11
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video12 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video12
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video13 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video13
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video14 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video14
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video15 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video15
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video16 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video16
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video17 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video17
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video18 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video18
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video19 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video19
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video2 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video2
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video20 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video20
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video3 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video3
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video4 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video4
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video5 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video5
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video6 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video6
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video7 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video7
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video8 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video8
+lrwxrwxrwx 1 root root 0 2026-11-12 03:05 video9 -> ../../devices/platform/soc/soc:cam_loader/f3000000.e3t-camera/video4linux/video9

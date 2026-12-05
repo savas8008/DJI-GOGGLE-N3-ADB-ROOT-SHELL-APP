@@ -1,0 +1,250 @@
+[    0.530528] (vop0_dly_work_t) djidssI dsi_g3_phy_calc_rate\x09[933]:use fix mipi clk
+[    0.530531] (vop0_dly_work_t) djidssI dsi_g3_phy_calc_rate\x09[942]:pll_M:252, pll_N:12, output_div:1 output clk:504000000Hz, req clk:490050kHz
+[    0.530536] (vop0_dly_work_t) djidssI dsi_get_g3_phy_params\x09[967]:***phy_real_kbps:1008000, phy_rqst_kbps:980100***
+[    0.535778] (vop0_dly_work_t) djidssI dsi_mipi_init\x09[1336]:lanes=4, pixel_clk=148500 kHz, bytes_freq=126000 kHz, bpp: 24, dphy_req_kHz: 980100, lanebyteIdx: 110
+[    0.535794] (vop0_dly_work_t) djidssI dsi_enable_lcd\x09[2293]:dsi enabled, switch to CMD mode
+[    0.546374] (kworker/2:1) mmc1: new ultra high speed SDR104 SDHC card at address aaaa, erase_shift:13, pref_erase:8192
+[    0.735153] (init) start dji_sdrs_agent.
+[    0.735324] (init) init: starting service 'dji_sdrs_agent'...
+[    0.766396] (vop0_dly_work_t) djidssI lcdc_vop_output_ctrl\x09[1266]:vop 0: lcdc out_en = 1
+[    0.779205] (vop0_dly_work_t) djidssI lcdc_vop_output_ctrl\x09[1266]:vop 0: lcdc out_en = 1
+[    0.781900] (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle\x09[8220]:vop 0 - video: lcdc config 1st frame
+[    0.783058] (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process\x09[8933]:vop 0 - video: lcdc display 1st frame
+[    1.447797] (dji_sdrs_agent) enter dji_sdrs_agent main()
+[    1.679828] (dji_sdrs_agent) EXT4-fs (mmcblk0p16): re-mounted. Opts: (null)
+[    1.733900] (dji_sdrs_agent) release P1/S1 reset pin
+[    1.791994] (dji_sdrs_agent) dw-apb-uart f8025000.uart: rx get dma dma1chan2
+[    1.792008] (dji_sdrs_agent) dw-apb-uart f8025000.uart: tx get dma dma1chan3
+[    1.792019] (dji_sdrs_agent) WARNING: there's no temporary state configured for serial port f8025000.uart!!!
+[    1.792077] (dji_sdrs_agent) WARNING: there's no temporary state configured for serial port f8025000.uart!!!
+[    1.803033] (brload) path set:/vendor/modem_firmware/sparrow2/bootarea.img
+[    1.826537] (brload) claimed interface
+[    1.879037] (dji_sdrs_agent) heartbeat monitor parse configuration fail: -1015
+[    2.623385] (insmod) dji,wl-nrf52810-master:spimaster_nrf52810_probe: no sync gpio provided
+[    2.675610] (insmod) dji,wl-mic-rx-slave:spislave_nrf52810_probe: no sync gpio provided
+[    2.675625] (insmod) dji,wl-mic-rx-slave:spislave_nrf52810_probe: no rf pwr 3v3 gpio provided
+[    2.675633] (insmod) dji,wl-mic-rx-slave:spislave_nrf52810_probe: no rf pwr 1v8 gpio provided
+[    2.690997] (fastboot) flash:modem-pub_key:OKAY [  0.011s]
+[    2.768547] (fastboot) flash:modem-sparrow-scp:OKAY [  0.088s]
+[    2.771717] (fastboot) flash:modem-sparrow-info:OKAY [  0.081s]
+[    2.856679] (fastboot) flash:modem-sparrow-amt:OKAY [  0.088s]
+[    2.892935] (fastboot) flash:modem-sparrow-pwr:OKAY [  0.121s]
+[    2.931184] (fastboot) flash:modem-sparrow-cpnvram:OKAY [  0.045s]
+[    2.941795] (fastboot) flash:modem-sparrow-rfnvram:OKAY [  0.049s]
+[    2.949253] (fastboot) flash:modem-sparrow-ipc:OKAY [  0.048s]
+[    3.038461] (fastboot) flash:modem-sparrow-dsp:OKAY [  0.097s]
+[    3.153177] (fastboot) flash:modem-sparrow-l1c:OKAY [  0.204s]
+[    3.254245] (fastboot) flash:modem-sparrow-cp:OKAY [  0.216s]
+[    3.347660] (fastboot) flash:modem-sparrow-ap:OKAY [  0.194s]
+[    5.501824] (dji_media_serve) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xffffff80174ba000
+[    5.501846] (dji_media_serve) djidssI disp_vop_init\x09[456]:vop 0: create instance: 0xffffff80174ba000, pid: 914, tid: 914
+[    5.727916] (12_OMX.dji.iv_r) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xffffff8014f7a8c0
+[    5.727938] (12_OMX.dji.iv_r) djidssI disp_vop_init\x09[456]:vop 0: create instance: 0xffffff8014f7a8c0, pid: 914, tid: 1142
+[    5.731811] (12_OMX.dji.iv_r) djidssI disp_lcdc_release_plane\x09[5181]:vop 0: user release plane video
+[    5.731843] (12_OMX.dji.iv_r) djidssI disp_lcdc_set_plane_src\x09[4976]:vop 0, plane 4: src: 0, th/vop: 0, mode: 0, w: 0, h: 0, fmt: 0
+[    5.731849] (12_OMX.dji.iv_r) djidssI disp_lcdc_set_plane_src\x09[5064]:vop 0 - video: same src, do nothing
+[    5.731856] (12_OMX.dji.iv_r) djidssI disp_lcdc_check_frame\x09[4924]:vop 0 - video: hold 1 frames
+[    5.731890] (irq/221-vop0_bl) djidssW dji_fb_unref_all_frame_node\x09[219]:outq st:0 1 2 pa:0x2001a000 size:8294400
+[    5.731897] (irq/221-vop0_bl) djidssI lcdc_vop_push_buildin_frame\x09[2177]:vop 0: plane video no need change buildin frame
+[    5.733088] (12_OMX.dji.iv_r) djidssI disp_vop_release_plane\x09[1511]:vop 0, plane 4: recycle 1 frames
+[    5.733118] (12_OMX.dji.iv_r) djidssI dji_logo_display_event_cb\x09[1254]:release vop 0 plane 4
+[    5.733124] (12_OMX.dji.iv_r) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 4 callback
+[    5.733132] (12_OMX.dji.iv_r) djidssI disp_lcdc_aquire_plane\x09[5139]:vop 0: user apply to plane video
+[    5.733434] (12_OMX.dji.iv_r) djidssI disp_lcdc_plane_set_blending\x09[5371]:vop 0, plane 4: en: 1, alpha: 255, alg: 0, order: 0, x: 0, y: 0
+[    5.939576] (27_OMX.dji.vide) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xffffff8015bd9500
+[    5.939593] (27_OMX.dji.vide) djidssI disp_vop_init\x09[456]:vop 0: create instance: 0xffffff8015bd9500, pid: 914, tid: 1265
+[    5.951682] (27_OMX.dji.vide) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 4 callback
+[    5.951704] (27_OMX.dji.vide) djidssI disp_lcdc_aquire_plane\x09[5139]:vop 0: user apply to plane wrb
+[    5.966611] (lcdcwb_producer) djidssW disp_lcdc_push_frame\x09[4814]:vop 0 - wrb: lcdc receive 1st frame, id: 0, ts: 0
+[    5.966631] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    5.981914] (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle\x09[8220]:vop 0 - wrb: lcdc config 1st frame
+[    5.983106] (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process\x09[8933]:vop 0 - wrb: lcdc display 1st frame
+[    5.983230] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.000305] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.016503] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.033117] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.045331] (dji_sys) usbcore: registered new interface driver apple_roleswitch
+[    6.050113] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.055938] (dji_sys) usbcore: registered new interface driver usb_aoa
+[    6.066554] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.083259] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.100423] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.116588] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.133175] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.149939] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.166571] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.183523] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.199903] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.216544] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.233127] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.249853] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.266592] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.283121] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.299974] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.316472] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.333289] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.359694] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.366521] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.383238] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.399792] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.417179] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.433243] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.445593] (CompositorPrivT) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xffffff800c8be380
+[    6.445616] (CompositorPrivT) djidssI disp_vop_init\x09[456]:vop 0: create instance: 0xffffff800c8be380, pid: 1112, tid: 1473
+[    6.446213] (CompositorPrivT) djidssI disp_port_enable\x09[892]:vop 0: set port 3 enable
+[    6.446232] (CompositorPrivT) djidssI disp_lcdc_port_enable\x09[4249]:vop 0, port 3: set port 1
+[    6.446237] (CompositorPrivT) djidssI disp_lcdc_port_enable\x09[4263]:vop 0: port MIPI-DSI is already enabled
+[    6.446242] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1262]:vop_event: be careful, no event 1 matched
+[    6.446246] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 1 callback
+[    6.450300] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.466857] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.480662] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 4 callback
+[    6.480683] (CompositorPrivT) djidssI disp_lcdc_aquire_plane\x09[5139]:vop 0: user apply to plane gfx1
+[    6.480798] (CompositorPrivT) djidssI disp_lcdc_plane_set_blending\x09[5371]:vop 0, plane 6: en: 1, alpha: -1, alg: 0, order: 1, x: 0, y: 0
+[    6.480889] (CompositorPrivT) djidssW disp_lcdc_push_frame\x09[4814]:vop 0 - gfx1: lcdc receive 1st frame, id: 0, ts: 0
+[    6.480898] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.481916] (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle\x09[8220]:vop 0 - gfx1: lcdc config 1st frame
+[    6.483096] (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process\x09[8933]:vop 0 - gfx1: lcdc display 1st frame
+[    6.483160] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.499475] (irq/221-vop0_bl) djidssW vop_irq_delay_check\x09[8320]:vop: 0, vblank@60Hz delay 14219us 1 times
+[    6.499804] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.516610] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.533442] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.549866] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.561572] (dji_glasses) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xffffff800c8c4380
+[    6.561595] (dji_glasses) djidssI disp_vop_init\x09[456]:vop 0: create instance: 0xffffff800c8c4380, pid: 910, tid: 910
+[    6.564570] (dji_glasses) djidssI disp_port_enable\x09[892]:vop 0: set port 3 enable
+[    6.564591] (dji_glasses) djidssI dji_logo_display_event_cb\x09[1262]:vop_event: be careful, no event 1 matched
+[    6.564595] (dji_glasses) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 1 callback
+[    6.566805] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.583499] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.599933] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.616530] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.633558] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.650437] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.666597] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.683428] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.699819] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.716644] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.733483] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.738332] (CompositorPrivT) djidssI disp_port_enable\x09[892]:vop 0: set port 3 enable
+[    6.738350] (CompositorPrivT) djidssI disp_port_enable\x09[938]:vop 0, port 3 is already enabled
+[    6.750127] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.766466] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.783814] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.799798] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.813411] (event_task) sdr ready to peer
+[    6.817797] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.835418] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.850003] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.866717] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.883129] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.900137] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.916781] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.933578] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.949801] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.966746] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    6.983130] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.000322] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.016646] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.033826] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.049838] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.066685] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.083337] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.099796] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.116710] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.133178] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.149951] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.166535] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.183280] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.199851] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.216523] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.233228] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.249962] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.266488] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.283141] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.299832] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.312615] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 4 callback
+[    7.312639] (CompositorPrivT) djidssI disp_lcdc_aquire_plane\x09[5139]:vop 0: user apply to plane gfx0
+[    7.312710] (CompositorPrivT) djidssI disp_lcdc_plane_set_blending\x09[5371]:vop 0, plane 5: en: 1, alpha: -1, alg: 0, order: 2, x: 0, y: 0
+[    7.312803] (CompositorPrivT) djidssW disp_lcdc_push_frame\x09[4814]:vop 0 - gfx0: lcdc receive 1st frame, id: 0, ts: 0
+[    7.312812] (CompositorPrivT) djidssI dji_logo_check_end_cond\x09[1129]:logo control match termination condition
+[    7.312816] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1224]:vop 0 plane 5 is updated by user, stop logo
+[    7.315247] (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle\x09[8220]:vop 0 - gfx0: lcdc config 1st frame
+[    7.316441] (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process\x09[8933]:vop 0 - gfx0: lcdc display 1st frame
+[    7.316499] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1206]:dji_logo is disabled, do nothing
+[    7.333144] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1206]:dji_logo is disabled, do nothing
+[    7.342715] (boot_logo) djidssI logo_kthread_main\x09[1428]:stopping...
+[    7.342730] (boot_logo) djidssI disp_vop_deinit\x09[502]:vop deinit, vop id: 0
+[    7.342736] (boot_logo) djidssI logo_kthread_main\x09[1434]:done
+[    7.342813] (CompositorPrivT) djidssI dji_logo_stop\x09[1472]:stop logo thread
+[    7.342818] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    8.502012] (init) init: Received control message 'start' for 'sys_perf_log' from pid: 1741 (start sys_perf_log)
+[    8.502051] (init) init: Received control message 'start' for 'sys_perf_log' from ppid: 322 (/system/bin/sh /system/bin/start_dji_system.sh)
+[    8.502070] (init) init: Received control message 'start' for 'sys_perf_log' from pgid: 322 (/system/bin/sh /system/bin/start_dji_system.sh)
+[    8.502379] (init) init: starting service 'sys_perf_log'...
+[    8.527833] (sys_perf_monito) sys_perf_monitor parse product.conf fail, use common.conf
+[    8.534674] (sys_perf_monito) sys_perf logpath /blackbox/system/sys_perf
+[    8.535003] (sys_perf_monito) ddr-trace f5f0f000.ddr_trace: [WARNING] DDR Trace is already disabled
+[    8.535194] (sys_perf_monito) ret: 0, mode: 21, rw: 0, master_set: 16213d70, master_mask :ffffffc0
+[    8.535203] (sys_perf_monito) \x0a<ERR> wrong parameter, right format is: echo clear > master_filter\x0aecho mode(0) flag(0/1) > master_filter\x0aOR\x0aecho mode(1) flag(0/1) set mask > master_filter\x0aclear: delete all filter\x0amode: 0: delete a filter, 1: add a filter\x0aflag: 0: read filter, 1: write filter
+[    8.535244] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 0, master_mask :7
+[    8.535250] (sys_perf_monito) add a read master filter: 80070000
+[    8.535280] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 0, master_mask :7
+[    8.535285] (sys_perf_monito) add a write master filter: 80070000
+[    8.535315] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 1, master_mask :7
+[    8.535320] (sys_perf_monito) add a read master filter: 80070001
+[    8.535349] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 1, master_mask :7
+[    8.535354] (sys_perf_monito) add a write master filter: 80070001
+[    8.535381] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 2, master_mask :7
+[    8.535386] (sys_perf_monito) add a read master filter: 80070002
+[    8.535416] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 2, master_mask :7
+[    8.535421] (sys_perf_monito) add a write master filter: 80070002
+[    8.535451] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 3, master_mask :7
+[    8.535455] (sys_perf_monito) add a read master filter: 80070003
+[    8.535482] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 3, master_mask :7
+[    8.535487] (sys_perf_monito) add a write master filter: 80070003
+[    8.535514] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 4, master_mask :7
+[    8.535518] (sys_perf_monito) add a read master filter: 80070004
+[    8.535544] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 4, master_mask :7
+[    8.535548] (sys_perf_monito) add a write master filter: 80070004
+[    8.535575] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 5, master_mask :7
+[    8.535579] (sys_perf_monito) add a read master filter: 80070005
+[    8.535609] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 5, master_mask :7
+[    8.535613] (sys_perf_monito) add a write master filter: 80070005
+[    8.535737] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 6, master_mask :7
+[    8.535744] (sys_perf_monito) add a read master filter: 80070006
+[    8.535772] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 6, master_mask :7
+[    8.535777] (sys_perf_monito) add a write master filter: 80070006
+[    8.535806] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 0, master_mask :0
+[    8.535810] (sys_perf_monito) add a read master filter: 80000000
+[    8.536051] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 0, master_mask :0
+[    8.536058] (sys_perf_monito) add a write master filter: 80000000
+[    8.536222] (sys_perf_monito) /system/bin/light_perf not exist, so disable light_perf
+[    8.536430] (sys_perf_monito) enter ktop_enable_store, set val 0
+[    8.536505] (sys_perf_monito) enable ktop tracing
+[    8.536519] (sys_perf_monito) ktop: interval set to 500 ms
+[    8.536883] (sys_perf_monito) Kevent log path(/blackbox/system/sys_perf/2/kevent.log) set successful
+[    8.536888] (sys_perf_monito) ktop: set log directory to : /blackbox/system/sys_perf/2/
+[    8.536899] (sys_perf_monito) ktop: set log path to : /blackbox/system/sys_perf/2/ktop.log
+[    8.536906] (sys_perf_monito) ktop: set info path to : /blackbox/system/sys_perf/2/ktop_info.log
+[    8.536914] (sys_perf_monito) ktop: log_size_mb set to 10
+[    8.536922] (sys_perf_monito) enter ktop_enable_store, set val 1
+[    8.537191] (sys_perf_monito) fname: /blackbox/system/sys_perf/2/pm0.data
+[    8.538872] (sys_perf_monito) icc1.4[icc_dev_proc_write,598]<inf> got cmd:monitor path /blackbox/system/sys_perf/2
+[    8.538932] (sys_perf_monito) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 1
+[    8.538939] (sys_perf_monito) icc1.4[icc_mon_filp_create,534]<inf> creating icc_mon filp!
+[    8.538947] (sys_perf_monito) icc1.4[icc_mon_filp_create,549]<inf> filp file name : /blackbox/system/sys_perf/2/icc-config1.0
+[    8.539392] (sys_perf_monito) icc1.4[icc_mon_start,921]<inf> start monitoring icc!!
+[    8.552860] (ktop) ktop: open log: /blackbox/system/sys_perf/2/ktop.log.0
+[    8.553032] (ktop) ktop: open info: /blackbox/system/sys_perf/2/ktop_info.log.0
+[    9.618464] (start_dji_syste) sys_perf cgroup: set limit 10000 us/ 100000 us
+[    9.687714] (start_dji_syste) sys_perf cgroup: get pid of sys_perf_log service success, pid=1742
+[    9.688112] (start_dji_syste) sys_perf cgroup: add 1742 to /dev/cpuctl/sys_perf/cgroup.procs
+[    9.862915] (insmod) usbcore: registered new interface driver snd-usb-audio
+[   16.536054] (12_OMX.dji.iv_r) djidssI disp_lcdc_release_plane\x09[5181]:vop 0: user release plane video
+[   16.536101] (12_OMX.dji.iv_r) djidssI disp_lcdc_set_plane_src\x09[4976]:vop 0, plane 4: src: 0, th/vop: 0, mode: 0, w: 0, h: 0, fmt: 0
+[   16.536109] (12_OMX.dji.iv_r) djidssI disp_lcdc_set_plane_src\x09[5064]:vop 0 - video: same src, do nothing
+[   16.536117] (12_OMX.dji.iv_r) djidssI disp_lcdc_check_frame\x09[4924]:vop 0 - video: hold 0 frames
+[   16.536122] (12_OMX.dji.iv_r) djidssI disp_vop_release_plane\x09[1511]:vop 0, plane 4: recycle 0 frames
+[   16.550155] (12_OMX.dji.iv_r) djidssI disp_vop_deinit\x09[502]:vop deinit, vop id: 0

@@ -1,0 +1,112 @@
+none on /config type configfs (rw,nosuid,nodev,noexec,relatime)
+/sys/kernel/debug on /sys/kernel/debug type debugfs (rw,seclabel,relatime,mode=755)
+none on /sys/kernel/config type configfs (rw,relatime)
+adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
+bulk on /dev/usb-ffs/bulk type functionfs (rw,relatime)
+bulk4 on /dev/usb-ffs/bulk4 type functionfs (rw,relatime)
+bulk5 on /dev/usb-ffs/bulk5 type functionfs (rw,relatime)
+bulk6 on /dev/usb-ffs/bulk6 type functionfs (rw,relatime)
+bulk1 on /dev/usb-ffs/bulk1 type functionfs (rw,relatime)
+total 0
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 asoc
+drwxr-xr-x   7 root root 0 1970-01-01 03:00 bdi
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 binder
+drwxr-xr-x   6 root root 0 1970-01-01 03:00 block
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 boot_reason
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 cam_uio
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 ccree
+--w-------   1 root root 0 1970-01-01 03:00 clear_warn_once
+drwxr-xr-x 415 root root 0 1970-01-01 03:00 clk
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 cma
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 cpumon
+-r--r--r--   1 root root 0 1970-01-01 03:00 crashk_usable_mem
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 ddr_temp_monitor
+-rw-r--r--   1 root root 0 1970-01-01 03:00 debug_enabled
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 device_component
+-r--r--r--   1 root root 0 1970-01-01 03:00 devices_deferred
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dji_breakpoint
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 dji_lcdc_debug
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dma_buf
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dri
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 dsi_host0
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dw_spi1
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dynamic_debug
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 e3t-camera
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 e3t_ycc
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 error_injection
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 extfrag
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 f9000000.usb
+drwxr-xr-x  26 root root 0 1970-01-01 03:00 f9100000.usb
+-rw-r--r--   1 root root 0 1970-01-01 03:00 fault_around_bytes
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 freq_monitor
+-rw-------   1 root root 0 1970-01-01 03:00 fulldump_enable
+-rw-------   1 root root 0 1970-01-01 03:00 fulldump_offset
+-rw-------   1 root root 0 1970-01-01 03:00 fulldump_size
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 gdc2
+-r--r--r--   1 root root 0 1970-01-01 03:00 gpio
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 hid
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 icc
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 iio
+
+T:  Bus=01 Lev=00 Prnt=00 Port=00 Cnt=00 Dev#=  1 Spd=480  MxCh= 1
+B:  Alloc=  0/800 us ( 0%), #Int=  0, #Iso=  0
+D:  Ver= 2.00 Cls=09(hub  ) Sub=00 Prot=01 MxPS=64 #Cfgs=  1
+P:  Vendor=1d6b ProdID=0002 Rev= 5.04
+S:  Manufacturer=Linux 5.4.123-rt59-g9f5c230d0af7-ab29024 xhci-hcd
+S:  Product=xHCI Host Controller
+S:  SerialNumber=xhci-hcd.1.auto
+C:* #Ifs= 1 Cfg#= 1 Atr=e0 MxPwr=  0mA
+I:* If#= 0 Alt= 0 #EPs= 1 Cls=09(hub  ) Sub=00 Prot=00 Driver=hub
+E:  Ad=81(I) Atr=03(Int.) MxPS=   4 Ivl=256ms
+
+T:  Bus=02 Lev=00 Prnt=00 Port=00 Cnt=00 Dev#=  1 Spd=5000 MxCh= 1
+B:  Alloc=  0/800 us ( 0%), #Int=  0, #Iso=  0
+D:  Ver= 3.00 Cls=09(hub  ) Sub=00 Prot=03 MxPS= 9 #Cfgs=  1
+P:  Vendor=1d6b ProdID=0003 Rev= 5.04
+S:  Manufacturer=Linux 5.4.123-rt59-g9f5c230d0af7-ab29024 xhci-hcd
+S:  Product=xHCI Host Controller
+S:  SerialNumber=xhci-hcd.1.auto
+C:* #Ifs= 1 Cfg#= 1 Atr=e0 MxPwr=  0mA
+I:* If#= 0 Alt= 0 #EPs= 1 Cls=09(hub  ) Sub=00 Prot=00 Driver=hub
+E:  Ad=81(I) Atr=03(Int.) MxPS=   4 Ivl=256ms
+
+T:  Bus=02 Lev=01 Prnt=01 Port=00 Cnt=01 Dev#=  2 Spd=5000 MxCh= 0
+D:  Ver= 3.10 Cls=ef(misc ) Sub=02 Prot=01 MxPS= 9 #Cfgs=  1
+P:  Vendor=2ca3 ProdID=1020 Rev= 4.04
+S:  Manufacturer=DJI
+S:  Product=C5
+S:  SerialNumber=123456789abcdef
+C:* #Ifs=11 Cfg#= 1 Atr=80 MxPwr=  8mA
+I:* If#= 0 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=01(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=81(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 1 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=02(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=82(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 2 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=03(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=83(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 3 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=84(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=04(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 4 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=usbfs
+E:  Ad=05(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=85(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 5 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=06(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=86(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 6 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=07(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=87(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 7 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=usbfs
+E:  Ad=08(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=88(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 8 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=usbfs
+E:  Ad=09(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=89(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#= 9 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=usbfs
+E:  Ad=0a(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=8a(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+I:* If#=10 Alt= 0 #EPs= 2 Cls=ff(vend.) Sub=43 Prot=01 Driver=(none)
+E:  Ad=0b(O) Atr=02(Bulk) MxPS=1024 Ivl=0ms
+E:  Ad=8b(I) Atr=02(Bulk) MxPS=1024 Ivl=0ms

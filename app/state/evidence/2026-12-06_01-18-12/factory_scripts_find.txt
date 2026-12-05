@@ -1,0 +1,15 @@
+===== test_sparrow2_link.sh
+/system/bin/test_sparrow2_link.sh
+===== test_sparrow2_tsync.sh
+/system/bin/test_sparrow2_tsync.sh
+===== test_sparrow2_hw_ver.sh
+/system/bin/test_sparrow2_hw_ver.sh
+===== test_reset_s2_link.sh
+/system/bin/test_reset_s2_link.sh
+===== test_sdrlog_e3t_uart5_link.sh
+/system/bin/test_sdrlog_e3t_uart5_link.sh
+===== test_usb_link_e3t_s2.sh
+===== test_rf.sh
+/system/bin/test_rf.sh
+===== prepare_factory_test.sh
+/system/bin/prepare_factory_test.sh

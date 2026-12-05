@@ -1,0 +1,350 @@
+[    7.010658] (unrd) unrd_get_item Pid: 1628, Opt: Read, Size: 2, Partition: /dev/block/by-name/env 
+[    7.016646] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.033826] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.049838] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.066685] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.083337] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.099796] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.104446] (sh) user change otg state, state is idle, action is 0
+[    7.104463] (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 0
+[    7.113127] (ImLd-Worker0) hantrodec: open success!
+[    7.113794] (ImLd-Worker0) hantrodec: open success!
+[    7.113825] (ImLd-Worker0) hantrodec: close success!
+[    7.113845] (ImLd-Worker0) hantrodec: open success!
+[    7.113858] (ImLd-Worker0) hantrodec: close success!
+[    7.113918] (ImLd-Worker0) hantrodec: open success!
+[    7.114052] (ImLd-Worker0) hantrodec: close success!
+[    7.114170] (ImLd-Worker0) hantrodec: open success!
+[    7.114580] (ImLd-Worker0) hantrodec: close success!
+[    7.114627] (ImLd-Worker0) hantrodec: open success!
+[    7.114641] (ImLd-Worker0) hantrodec: close success!
+[    7.114659] (ImLd-Worker0) hantrodec: open success!
+[    7.114670] (ImLd-Worker0) hantrodec: close success!
+[    7.115055] (ImLd-Worker0) hantrodec: open success!
+[    7.115071] (ImLd-Worker0) hantrodec: close success!
+[    7.116710] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.133178] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.149951] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.166535] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.183280] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.199851] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.213368] (ImLd-Worker1) hantrodec: open success!
+[    7.213406] (ImLd-Worker1) hantrodec: close success!
+[    7.213749] (ImLd-Worker1) hantrodec: open success!
+[    7.213774] (ImLd-Worker1) hantrodec: close success!
+[    7.216523] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.223847] (unrd) unrd_get_item Pid: 1648, Opt: Read, Size: 2615, Partition: /dev/block/by-name/env 
+[    7.233228] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.249962] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.266488] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.283141] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.289621] (lcdcwb_producer) fg_rpm_get_sync is called
+[    7.299832] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.312615] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 4 callback
+[    7.312639] (CompositorPrivT) djidssI disp_lcdc_aquire_plane\x09[5139]:vop 0: user apply to plane gfx0
+[    7.312710] (CompositorPrivT) djidssI disp_lcdc_plane_set_blending\x09[5371]:vop 0, plane 5: en: 1, alpha: -1, alg: 0, order: 2, x: 0, y: 0
+[    7.312803] (CompositorPrivT) djidssW disp_lcdc_push_frame\x09[4814]:vop 0 - gfx0: lcdc receive 1st frame, id: 0, ts: 0
+[    7.312812] (CompositorPrivT) djidssI dji_logo_check_end_cond\x09[1129]:logo control match termination condition
+[    7.312816] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1224]:vop 0 plane 5 is updated by user, stop logo
+[    7.315247] (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle\x09[8220]:vop 0 - gfx0: lcdc config 1st frame
+[    7.316441] (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process\x09[8933]:vop 0 - gfx0: lcdc display 1st frame
+[    7.316499] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1206]:dji_logo is disabled, do nothing
+[    7.333144] (lcdcwb_producer) djidssI dji_logo_display_event_cb\x09[1206]:dji_logo is disabled, do nothing
+[    7.342715] (boot_logo) djidssI logo_kthread_main\x09[1428]:stopping...
+[    7.342730] (boot_logo) djidssI disp_vop_deinit\x09[502]:vop deinit, vop id: 0
+[    7.342736] (boot_logo) djidssI logo_kthread_main\x09[1434]:done
+[    7.342813] (CompositorPrivT) djidssI dji_logo_stop\x09[1472]:stop logo thread
+[    7.342818] (CompositorPrivT) djidssI dji_logo_display_event_cb\x09[1266]:finish display event 3 callback
+[    7.349316] (get_gfsk_rtc_ut) do_settimeofday64: ts: 1794441756 ts_delta: 13523 
+[    7.356042] (init) init: Untracked pid 1653 exited with status 0
+[    7.378602] (unrd) ioctl 80287587 7fa7628060 returned -22
+[    7.410540] (unrd) ioctl 80287587 72fda28060 returned -22
+[    7.447623] (unrd) ioctl 80287587 7886828060 returned -22
+[    7.470167] (unicore_state) ttyS4 - failed to request DMA
+[    7.470187] (unicore_state) WARNING: there's no temporary state configured for serial port f8022000.uart!!!
+[    7.470380] (unicore_state) WARNING: there's no temporary state configured for serial port f8022000.uart!!!
+[    7.477582] (unrd) ioctl 80287587 7ef2428060 returned -22
+[    7.812813] (sh) user change otg state, state is idle, action is 1
+[    7.812882] (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 1
+[    7.812903] (sh) typec-dji-otg f910c000.typecotg: change from state idle to peripheral
+[    7.812913] (sh) typec-dji-otg f910c000.typecotg: gadget on
+[    7.882508] (sh) dwc3 f9100000.usb: dwc3_core_on
+[    7.882523] (sh) dji_composite_phy f9311000.usbphy: control phy power: 1
+[    7.882545] (sh) USBSUB0: Power-on latency 7031 ns, start: 7880282289 ns
+[    7.882556] (sh) dji_composite_phy f9311000.usbphy: comp_phy_runtime_resume
+[    7.882564] (sh) dwc3 f9100000.usb: dwc3_clk_enable
+[    7.882752] (sh) dji_composite_phy f9311000.usbphy: comp_phy_init
+[    8.094355] (irq/59-ttyS1) random: crng init done
+[    8.094374] (irq/59-ttyS1) random: 7 urandom warning(s) missed due to ratelimiting
+[    8.255722] (unrd) unrd_set_item Pid: 1725, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+[    8.307375] (kworker/0:0) android_work: g1 sent uevent USB_STATE=CONNECTED
+[    8.338833] (unrd) ioctl 80287587 70e2628060 returned -22
+[    8.423134] (irq/11-dwc3) configfs-gadget gadget: high-speed config #1: c
+[    8.423281] (irq/11-dwc3) send_signal sig=10 current->comm=irq/11-dwc3 current->tgid=1694 t->comm=file-storage t->tgid=795
+[    8.423394] (file-storage) FSG_STATE_CONFIG_CHANGE, new_fsg = 00000000a9c11777
+[    8.424258] (kworker/0:0) android_work: g1 sent uevent USB_STATE=CONFIGURED
+[    8.441935] (dji_cpu_pll_fre) acpu_pll check: The product is e3t_zv300, acpu_pll is 1200000000HZ.
+[    8.493124] (Binder:312_2) exFAT-fs (mmcblk1p1): trying to unmount
+[    8.493155] (Binder:312_2) exFAT-fs (mmcblk1p1): unmount success
+[    8.502012] (init) init: Received control message 'start' for 'sys_perf_log' from pid: 1741 (start sys_perf_log)
+[    8.502051] (init) init: Received control message 'start' for 'sys_perf_log' from ppid: 322 (/system/bin/sh /system/bin/start_dji_system.sh)
+[    8.502070] (init) init: Received control message 'start' for 'sys_perf_log' from pgid: 322 (/system/bin/sh /system/bin/start_dji_system.sh)
+[    8.502379] (init) init: starting service 'sys_perf_log'...
+[    8.527833] (sys_perf_monito) sys_perf_monitor parse product.conf fail, use common.conf
+[    8.528120] (sh) fsg_lun_opts_file_store: lun_id: 0
+[    8.528195] (sh) fsg_store_file: suc, count = 24
+[    8.534674] (sys_perf_monito) sys_perf logpath /blackbox/system/sys_perf
+[    8.535003] (sys_perf_monito) ddr-trace f5f0f000.ddr_trace: [WARNING] DDR Trace is already disabled
+[    8.535194] (sys_perf_monito) ret: 0, mode: 21, rw: 0, master_set: 16213d70, master_mask :ffffffc0
+[    8.535203] (sys_perf_monito) \x0a<ERR> wrong parameter, right format is: echo clear > master_filter\x0aecho mode(0) flag(0/1) > master_filter\x0aOR\x0aecho mode(1) flag(0/1) set mask > master_filter\x0aclear: delete all filter\x0amode: 0: delete a filter, 1: add a filter\x0aflag: 0: read filter, 1: write filter
+[    8.535244] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 0, master_mask :7
+[    8.535250] (sys_perf_monito) add a read master filter: 80070000
+[    8.535280] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 0, master_mask :7
+[    8.535285] (sys_perf_monito) add a write master filter: 80070000
+[    8.535315] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 1, master_mask :7
+[    8.535320] (sys_perf_monito) add a read master filter: 80070001
+[    8.535349] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 1, master_mask :7
+[    8.535354] (sys_perf_monito) add a write master filter: 80070001
+[    8.535381] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 2, master_mask :7
+[    8.535386] (sys_perf_monito) add a read master filter: 80070002
+[    8.535416] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 2, master_mask :7
+[    8.535421] (sys_perf_monito) add a write master filter: 80070002
+[    8.535451] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 3, master_mask :7
+[    8.535455] (sys_perf_monito) add a read master filter: 80070003
+[    8.535482] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 3, master_mask :7
+[    8.535487] (sys_perf_monito) add a write master filter: 80070003
+[    8.535514] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 4, master_mask :7
+[    8.535518] (sys_perf_monito) add a read master filter: 80070004
+[    8.535544] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 4, master_mask :7
+[    8.535548] (sys_perf_monito) add a write master filter: 80070004
+[    8.535575] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 5, master_mask :7
+[    8.535579] (sys_perf_monito) add a read master filter: 80070005
+[    8.535609] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 5, master_mask :7
+[    8.535613] (sys_perf_monito) add a write master filter: 80070005
+[    8.535737] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 6, master_mask :7
+[    8.535744] (sys_perf_monito) add a read master filter: 80070006
+[    8.535772] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 6, master_mask :7
+[    8.535777] (sys_perf_monito) add a write master filter: 80070006
+[    8.535806] (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 0, master_mask :0
+[    8.535810] (sys_perf_monito) add a read master filter: 80000000
+[    8.536051] (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 0, master_mask :0
+[    8.536058] (sys_perf_monito) add a write master filter: 80000000
+[    8.536222] (sys_perf_monito) /system/bin/light_perf not exist, so disable light_perf
+[    8.536430] (sys_perf_monito) enter ktop_enable_store, set val 0
+[    8.536505] (sys_perf_monito) enable ktop tracing
+[    8.536519] (sys_perf_monito) ktop: interval set to 500 ms
+[    8.536883] (sys_perf_monito) Kevent log path(/blackbox/system/sys_perf/2/kevent.log) set successful
+[    8.536888] (sys_perf_monito) ktop: set log directory to : /blackbox/system/sys_perf/2/
+[    8.536899] (sys_perf_monito) ktop: set log path to : /blackbox/system/sys_perf/2/ktop.log
+[    8.536906] (sys_perf_monito) ktop: set info path to : /blackbox/system/sys_perf/2/ktop_info.log
+[    8.536914] (sys_perf_monito) ktop: log_size_mb set to 10
+[    8.536922] (sys_perf_monito) enter ktop_enable_store, set val 1
+[    8.537191] (sys_perf_monito) fname: /blackbox/system/sys_perf/2/pm0.data
+[    8.538872] (sys_perf_monito) icc1.4[icc_dev_proc_write,598]<inf> got cmd:monitor path /blackbox/system/sys_perf/2
+[    8.538932] (sys_perf_monito) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 1
+[    8.538939] (sys_perf_monito) icc1.4[icc_mon_filp_create,534]<inf> creating icc_mon filp!
+[    8.538947] (sys_perf_monito) icc1.4[icc_mon_filp_create,549]<inf> filp file name : /blackbox/system/sys_perf/2/icc-config1.0
+[    8.539392] (sys_perf_monito) icc1.4[icc_mon_start,921]<inf> start monitoring icc!!
+[    8.544595] (kworker/2:1) [VC8000EJ pm] suspend...
+[    8.544626] (kworker/2:1) [VC8000EJ pm] suspend completed
+[    8.552363] (ktop) ktop is running now, KTOP_API_VERSION:1.8
+[    8.552860] (ktop) ktop: open log: /blackbox/system/sys_perf/2/ktop.log.0
+[    8.553032] (ktop) ktop: open info: /blackbox/system/sys_perf/2/ktop_info.log.0
+[    8.554385] (ktop) => total tasks 869
+[    8.554413] (ktop) => write2 group_i 0, tasks 869
+[    8.690547] (unrd) ioctl 80287587 7309228060 returned -22
+[    9.046810] (unrd) unrd_get_item Pid: 1758, Opt: Read, Size: 4, Partition: /dev/block/by-name/env 
+[    9.048275] (start_dji_syste) startup_counter:0x2a8
+[    9.207337] (unrd) unrd_get_item Pid: 1771, Opt: Read, Size: 4, Partition: /dev/block/by-name/env 
+[    9.233238] (cat) ===================================================================\x0a                      Fastboot Timestamp Summary\x0a    - LK Stat\x0a\x09*** no record here ***\x0a\x09*** Reason: lk timestamp NOT ready ***\x0a    - Kernel Stat\x0a\x09+ start_kernel            :   2.475013  [ 2475 ms ]\x0a\x09+ time_init_end           :   2.586854  [  111 ms ]\x0a\x09+ start_of_do_initcalls   :   2.651380  [   64 ms ]\x0a\x09+ end_of_do_initcalls     :   2.884713  [  233 ms ]\x0a\x09+ End_of_kernel_init      :   2.884861  [    0 ms ]\x0a===================================================================
+[    9.235815] (start_dji_syste) set prefetch = 0
+[    9.235898] (start_dji_syste) set para value success: value=0
+[    9.235908] (start_dji_syste) Modify cpuectlr module loaded
+[    9.236255] (my_thread) Modify cpuectlr enter
+[    9.236426] (my_thread) Modify cpuectlr enter
+[    9.236432] (my_thread) Modify cpuectlr enter
+[    9.237876] (my_thread) Modify cpuectlr enter
+[    9.259011] (start_upgrade_t) try to reload the upgrade test
+[    9.511305] (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=322 t->comm=trace_mmc.sh t->tgid=1752
+[    9.522483] (kexception) Kevent: Get flight is 657
+[    9.535590] (init) init: Untracked pid 1795 exited with status 0
+[    9.618464] (start_dji_syste) sys_perf cgroup: set limit 10000 us/ 100000 us
+[    9.687714] (start_dji_syste) sys_perf cgroup: get pid of sys_perf_log service success, pid=1742
+[    9.688112] (start_dji_syste) sys_perf cgroup: add 1742 to /dev/cpuctl/sys_perf/cgroup.procs
+[    9.832160] (init) init: Untracked pid 1782 exited with status 0
+[    9.862915] (insmod) usbcore: registered new interface driver snd-usb-audio
+[   10.211618] (unrd) unrd_get_item Pid: 1808, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   10.219089] (low-power) hantrodec: close success!
+[   10.722318] (kworker/0:0) clk: Disabling unused clocks
+[   10.722535] (kworker/0:0) VISUB: Power-on latency 33854 ns, start: 10720244789 ns
+[   10.722547] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720292445 ns
+[   10.722584] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 521 ns, start: 10720329945 ns
+[   10.722617] (kworker/0:0) VISUB: Power-off latency 27084 ns, start: 10720335934 ns
+[   10.722645] (kworker/0:0) VISUB: Power-on latency 20312 ns, start: 10720371091 ns
+[   10.722649] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 261 ns, start: 10720395309 ns
+[   10.722666] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720411716 ns
+[   10.722695] (kworker/0:0) VISUB: Power-off latency 25260 ns, start: 10720416143 ns
+[   10.722722] (kworker/0:0) VISUB: Power-on latency 20052 ns, start: 10720448434 ns
+[   10.722726] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720472393 ns
+[   10.722742] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 261 ns, start: 10720487757 ns
+[   10.722771] (kworker/0:0) VISUB: Power-off latency 25000 ns, start: 10720492184 ns
+[   10.722798] (kworker/0:0) VISUB: Power-on latency 19791 ns, start: 10720524216 ns
+[   10.722802] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720548174 ns
+[   10.722817] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 261 ns, start: 10720563278 ns
+[   10.722847] (kworker/0:0) VISUB: Power-off latency 25000 ns, start: 10720567705 ns
+[   10.722873] (kworker/0:0) VISUB: Power-on latency 19531 ns, start: 10720599476 ns
+[   10.722877] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720623174 ns
+[   10.722892] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720638018 ns
+[   10.722921] (kworker/0:0) VISUB: Power-off latency 25000 ns, start: 10720642184 ns
+[   10.722948] (kworker/0:0) VISUB: Power-on latency 19531 ns, start: 10720674216 ns
+[   10.722952] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720697914 ns
+[   10.722967] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720712497 ns
+[   10.722995] (kworker/0:0) VISUB: Power-off latency 24740 ns, start: 10720716924 ns
+[   10.723022] (kworker/0:0) VISUB: Power-on latency 19532 ns, start: 10720748434 ns
+[   10.723026] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720771872 ns
+[   10.723040] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720786455 ns
+[   10.723069] (kworker/0:0) VISUB: Power-off latency 24739 ns, start: 10720790622 ns
+[   10.723096] (kworker/0:0) VISUB: Power-on latency 19532 ns, start: 10720822132 ns
+[   10.723100] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720845570 ns
+[   10.723114] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720860414 ns
+[   10.723143] (kworker/0:0) VISUB: Power-off latency 25000 ns, start: 10720864320 ns
+[   10.723169] (kworker/0:0) VISUB: Power-on latency 19531 ns, start: 10720895830 ns
+[   10.723173] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720919268 ns
+[   10.723188] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720933851 ns
+[   10.723217] (kworker/0:0) VISUB: Power-off latency 25000 ns, start: 10720937757 ns
+[   10.723243] (kworker/0:0) VISUB: Power-on latency 20052 ns, start: 10720969268 ns
+[   10.723247] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720992966 ns
+[   10.723261] (kworker/0:0) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10721007549 ns
+[   10.723290] (kworker/0:0) VISUB: Power-off latency 25000 ns, start: 10721011455 ns
+[   10.916567] (dji_sys) pps_open: 908:908
+[   10.916582] (dji_sys) pps dev open refcnt(0x1)
+[   14.924271] (start_dji_syste) [BOOTUP]: start_dji_system end. 
+[   14.926785] (init) init: Service 'start_dji_system' (pid 322) exited with status 0
+[   16.527405] (sysmode_sm_thre) scene change: (init)->(active)
+[   16.530157] (sysmode_interpr) send_signal sig=10 current->comm=sysmode_interpr current->tgid=908 t->comm=lpc_timer t->tgid=908
+[   16.530207] (lpc_timer) handle_signal sig=10 current->comm=lpc_timer current->tgid=908
+[   16.531117] (vdec_decode_loo) codec: [codec_pm_opp_restore_rate, 490], before: total_ref_cnt:2, old_freq:700800000, freq:700800000, old u_volt:800000, u_volt:800000
+[   16.531134] (vdec_decode_loo) codec: [codec_pm_opp_restore_rate, 511], dev_name:f3c08000.vc_dec, can_vol_scaling_down:1
+[   16.531229] (vdec_decode_loo) codec: [codec_pm_opp_restore_rate, 548], after: total_ref_cnt:2, clk_name:vdec_core0_clk, freq:700800000, u_volt:800000, codec_noc freq:700800000
+[   16.531668] (9_OMX.dji.video) pps_open: 914:1139
+[   16.531679] (9_OMX.dji.video) pps dev open refcnt(0x2)
+[   16.536054] (12_OMX.dji.iv_r) djidssI disp_lcdc_release_plane\x09[5181]:vop 0: user release plane video
+[   16.536101] (12_OMX.dji.iv_r) djidssI disp_lcdc_set_plane_src\x09[4976]:vop 0, plane 4: src: 0, th/vop: 0, mode: 0, w: 0, h: 0, fmt: 0
+[   16.536109] (12_OMX.dji.iv_r) djidssI disp_lcdc_set_plane_src\x09[5064]:vop 0 - video: same src, do nothing
+[   16.536117] (12_OMX.dji.iv_r) djidssI disp_lcdc_check_frame\x09[4924]:vop 0 - video: hold 0 frames
+[   16.536122] (12_OMX.dji.iv_r) djidssI disp_vop_release_plane\x09[1511]:vop 0, plane 4: recycle 0 frames
+[   16.550155] (12_OMX.dji.iv_r) djidssI disp_vop_deinit\x09[502]:vop deinit, vop id: 0
+[   16.679932] (17_OMX.dji.vide) hantrodec: close success!
+[   20.114804] (unrd) unrd_get_item Pid: 1838, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   22.927714] (kworker/1:1) hantrodec: dec/pp suspend...
+[   22.927740] (kworker/1:1) hantrodec: dec/pp suspend completed
+[   22.927761] (kworker/1:1) DEC0: Power-off latency 12760 ns, start: 22925491141 ns
+[   30.562365] (kworker/0:0) efuse-power: disabling
+[   30.562380] (kworker/0:0) vdd_mipi_cdphy_rx: disabling
+[   32.091040] (unrd) unrd_get_item Pid: 1844, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   34.597709] (spc_manager) INFO, path: /blackbox, size: 3554.59MB -> 3581.75MB, rate: 54.3203MB/min
+[   37.217795] (ImLd-Worker0) DEC0: Power-on latency 25521 ns, start: 37215507805 ns
+[   37.217834] (ImLd-Worker0) hantrodec: dec/pp resume...
+[   37.217951] (ImLd-Worker0) hantrodec: dec/pp resume completed
+[   37.217961] (ImLd-Worker0) hantrodec: open success!
+[   37.218668] (ImLd-Worker0) hantrodec: open success!
+[   37.218701] (ImLd-Worker0) hantrodec: close success!
+[   37.219292] (ImLd-Worker0) hantrodec: open success!
+[   37.219317] (ImLd-Worker0) hantrodec: close success!
+[   40.222568] (low-power) hantrodec: close success!
+[   44.076786] (unrd) unrd_get_item Pid: 1850, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   46.471095] (kworker/3:1) hantrodec: dec/pp suspend...
+[   46.471144] (kworker/3:1) hantrodec: dec/pp suspend completed
+[   46.471175] (kworker/3:1) DEC0: Power-off latency 17447 ns, start: 46468898169 ns
+[   56.060746] (unrd) unrd_get_item Pid: 1856, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   61.830105] (dcs_server) unrd_set_item Pid: 935, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[   64.618895] (spc_manager) INFO, path: /blackbox, size: 3581.75MB -> 3603.29MB, rate: 43.0859MB/min
+[   67.196815] (sys_time_record)  Thu Nov 12 03:03:35 GMT 2026 GMT+3
+[   67.199976] (ImLd-Worker0) DEC0: Power-on latency 21614 ns, start: 67197697124 ns
+[   67.199996] (ImLd-Worker0) hantrodec: dec/pp resume...
+[   67.200067] (ImLd-Worker0) hantrodec: dec/pp resume completed
+[   67.200074] (ImLd-Worker0) hantrodec: open success!
+[   67.200852] (ImLd-Worker0) hantrodec: open success!
+[   67.200899] (ImLd-Worker0) hantrodec: close success!
+[   67.201373] (ImLd-Worker0) hantrodec: open success!
+[   67.201400] (ImLd-Worker0) hantrodec: close success!
+[   68.052440] (unrd) unrd_get_item Pid: 1863, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   70.210509] (low-power) hantrodec: close success!
+[   76.459865] (kworker/3:1) hantrodec: dec/pp suspend...
+[   76.459895] (kworker/3:1) hantrodec: dec/pp suspend completed
+[   76.459915] (kworker/3:1) DEC0: Power-off latency 12500 ns, start: 76457646601 ns
+[   80.042193] (unrd) unrd_get_item Pid: 1869, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   92.040246] (unrd) unrd_get_item Pid: 1875, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[   94.650414] (spc_manager) INFO, path: /blackbox, size: 3603.29MB -> 3530.01MB, rate: -146.5625MB/min
+[   97.193172] (ImLd-Worker0) DEC0: Power-on latency 22396 ns, start: 97190890088 ns
+[   97.193202] (ImLd-Worker0) hantrodec: dec/pp resume...
+[   97.199340] (ImLd-Worker0) hantrodec: dec/pp resume completed
+[   97.199366] (ImLd-Worker0) hantrodec: open success!
+[   97.203323] (ImLd-Worker0) hantrodec: open success!
+[   97.203396] (ImLd-Worker0) hantrodec: close success!
+[   97.204080] (ImLd-Worker0) hantrodec: open success!
+[   97.204112] (ImLd-Worker0) hantrodec: close success!
+[  100.204955] (low-power) hantrodec: close success!
+[  104.032233] (unrd) unrd_get_item Pid: 1881, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  106.453658] (kworker/3:1) hantrodec: dec/pp suspend...
+[  106.453750] (kworker/3:1) hantrodec: dec/pp suspend completed
+[  106.453773] (kworker/3:1) DEC0: Power-off latency 12760 ns, start: 106451502847 ns
+[  116.017079] (unrd) unrd_get_item Pid: 1887, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  123.849068] (dcs_server) unrd_set_item Pid: 935, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[  124.675629] (spc_manager) INFO, path: /blackbox, size: 3530.01MB -> 3556.84MB, rate: 53.6562MB/min
+[  127.246929] (ImLd-Worker0) DEC0: Power-on latency 22135 ns, start: 127244648677 ns
+[  127.246951] (ImLd-Worker0) hantrodec: dec/pp resume...
+[  127.247241] (ImLd-Worker0) hantrodec: dec/pp resume completed
+[  127.247255] (ImLd-Worker0) hantrodec: open success!
+[  127.247725] (ImLd-Worker0) hantrodec: open success!
+[  127.247747] (ImLd-Worker0) hantrodec: close success!
+[  127.248080] (ImLd-Worker0) hantrodec: open success!
+[  127.248097] (ImLd-Worker0) hantrodec: close success!
+[  127.601836] (sys_time_record)  Thu Nov 12 03:04:36 GMT 2026 GMT+3
+[  128.000281] (unrd) unrd_get_item Pid: 1894, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  130.257724] (low-power) hantrodec: close success!
+[  136.507740] (kworker/3:1) hantrodec: dec/pp suspend...
+[  136.507768] (kworker/3:1) hantrodec: dec/pp suspend completed
+[  136.507788] (kworker/3:1) DEC0: Power-off latency 11980 ns, start: 136505519769 ns
+[  139.980078] (unrd) unrd_get_item Pid: 1900, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  151.955279] (unrd) unrd_get_item Pid: 1906, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  154.699162] (spc_manager) INFO, path: /blackbox, size: 3556.84MB -> 3583.73MB, rate: 53.7734MB/min
+[  157.245747] (ImLd-Worker0) DEC0: Power-on latency 21354 ns, start: 157243468204 ns
+[  157.245770] (ImLd-Worker0) hantrodec: dec/pp resume...
+[  157.245842] (ImLd-Worker0) hantrodec: dec/pp resume completed
+[  157.245851] (ImLd-Worker0) hantrodec: open success!
+[  157.246302] (ImLd-Worker0) hantrodec: open success!
+[  157.246326] (ImLd-Worker0) hantrodec: close success!
+[  157.246711] (ImLd-Worker0) hantrodec: open success!
+[  157.246729] (ImLd-Worker0) hantrodec: close success!
+[  160.252597] (low-power) hantrodec: close success!
+[  163.943504] (unrd) unrd_get_item Pid: 1912, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  166.500609] (kworker/3:1) hantrodec: dec/pp suspend...
+[  166.500677] (kworker/3:1) hantrodec: dec/pp suspend completed
+[  166.500717] (kworker/3:1) DEC0: Power-off latency 22395 ns, start: 166498432786 ns
+[  175.923832] (unrd) unrd_get_item Pid: 1918, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  184.720359] (spc_manager) INFO, path: /blackbox, size: 3583.73MB -> 3510.48MB, rate: -146.5000MB/min
+[  185.866082] (dcs_server) unrd_set_item Pid: 935, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[  187.187568] (ImLd-Worker0) DEC0: Power-on latency 21615 ns, start: 187185289553 ns
+[  187.187591] (ImLd-Worker0) hantrodec: dec/pp resume...
+[  187.187662] (ImLd-Worker0) hantrodec: dec/pp resume completed
+[  187.187669] (ImLd-Worker0) hantrodec: open success!
+[  187.190751] (ImLd-Worker0) hantrodec: open success!
+[  187.190789] (ImLd-Worker0) hantrodec: close success!
+[  187.191126] (ImLd-Worker0) hantrodec: open success!
+[  187.191149] (ImLd-Worker0) hantrodec: close success!
+[  187.928348] (unrd) unrd_get_item Pid: 1925, Opt: Read, Size: 41, Partition: /dev/block/by-name/env 
+[  188.009599] (sys_time_record)  Thu Nov 12 03:05:36 GMT 2026 GMT+3
+[  190.201305] (low-power) hantrodec: close success!
+[  196.444936] (kworker/3:1) hantrodec: dec/pp suspend...
+[  196.444966] (kworker/3:1) hantrodec: dec/pp suspend completed
+[  196.444987] (kworker/3:1) DEC0: Power-off latency 13021 ns, start: 196442717937 ns
+[  198.693087] (logd.auditd) type=1305 audit(0.899:4): op=set audit_rate_limit=5 old=0 auid=4294967295 ses=4294967295 subj=u:r:logd:s0 res=1
+[  198.693144] (logd.auditd) type=1400 audit(1794441947.329:5): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/wlm_shm_sync" dev="devtmpfs" ino=5941 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=sock_file permissive=0
+[  198.694445] (logd.auditd) type=1400 audit(1794441947.329:5): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/wlm_shm_sync" dev="devtmpfs" ino=5941 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=sock_file permissive=0
+[  198.694492] (logd.auditd) type=1400 audit(1794441947.329:6): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/event-log-tags" dev="devtmpfs" ino=1282 scontext=u:r:dji_services:s0 tcontext=u:object_r:runtime_event_log_tags_file:s0 tclass=file permissive=0
+[  198.694650] (logd.auditd) type=1400 audit(1794441947.329:6): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/event-log-tags" dev="devtmpfs" ino=1282 scontext=u:r:dji_services:s0 tcontext=u:object_r:runtime_event_log_tags_file:s0 tclass=file permissive=0
+[  198.694675] (logd.auditd) type=1400 audit(1794441947.329:7): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/fd" dev="devtmpfs" ino=1278 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=lnk_file permissive=0
+[  198.694800] (logd.auditd) type=1400 audit(1794441947.329:7): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/fd" dev="devtmpfs" ino=1278 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=lnk_file permissive=0
+[  198.694823] (logd.auditd) type=1400 audit(1794441947.329:8): avc: denied { getattr } for pid=2015 comm="ls" path="/dev/camfreq" dev="devtmpfs" ino=2420 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=lnk_file permissive=0
+[  199.924749] (unrd) unrd_get_item Pid: 2045, Opt: Read, Size: 41, Partition: /dev/block/by-name/env
