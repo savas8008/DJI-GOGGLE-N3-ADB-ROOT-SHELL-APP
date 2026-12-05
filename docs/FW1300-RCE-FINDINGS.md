@@ -274,3 +274,79 @@ not a network or firmware-level cause.
 confirmed root cause for the `ECONNREFUSED` yet. The `netstat` test
 above is the next concrete step before any further code change to
 `push_file()`/`enable_adb()`.
+
+## 8. Resolution: ADB enabled, by bypassing `push_file()` entirely
+
+The `netstat`/`nc`-bind investigation in section 7 never reached a root
+cause. Direct evidence on this device (fw0900, after downgrade):
+
+- `nc -l -p <port>` placed in the background with full redirection
+  (`</dev/null >file 2>/dev/null &`) - exactly what `push_file()` sends -
+  never appears in `netstat -tlnp` afterward, with or without `setsid`,
+  with or without an extra `sleep 1` before checking.
+- The same `nc -l -p <port>` run in the **foreground** (no backgrounding,
+  under `timeout`) does bind and block for its full duration - so `nc`
+  and this busybox build are not broken in general.
+- `dmesg | grep -i avc` found no SELinux denial for the bind attempt, but
+  the kernel ring buffer is dominated by the `avcenc_km` hardware codec
+  driver's own boot-time logging (its name contains "avc", a false-positive
+  trap for a naive grep) and may simply have wrapped past the relevant
+  entry. `/sys/fs/selinux/enforce` reads `Enforcing`. SELinux remains the
+  leading suspect for the background-bind failure specifically, but this
+  was never confirmed with an actual denial line - treat it as unresolved,
+  not as a proven cause.
+
+What actually mattered: `app/n3ctl.py`'s `enable_adb()` depends on
+`push_file()` to get `usb_adb.sh` onto the device before running it. That
+dependency is unnecessary - `usb_adb.sh`'s logic is a plain POSIX shell
+sequence with no file-transfer requirement of its own, and the upstream
+repo already has it word-for-word at
+`perma-root-exp/device/usb_adb.sh` ("Proven on N3 0900"). Typing that
+script's commands directly into the existing interactive root shell
+(`exploit/root_shell.py`, no file push, no second `nc` listener) worked
+immediately:
+
+```
+mkdir -p /data/dji
+setprop service.adb.root 1
+setprop service.adb.tcp.port 5555
+/system/bin/adb kill-server 2>/dev/null
+for p in $(ps -A | grep -E ' adb$' | tr -s ' ' | cut -d' ' -f2); do kill -9 "$p" 2>/dev/null; done
+sleep 1
+setprop sys.usb.config none
+sleep 2
+setprop sys.usb.config rndis,mass_storage,bulk,acm,adb
+i=0; ok=0
+while [ "$i" -lt 25 ]; do
+  sleep 1
+  st=$(getprop init.svc.adbd)
+  us=$(getprop sys.usb.state)
+  if [ "$st" = "running" ] && [ "$us" = "rndis,mass_storage,bulk,acm,adb" ] && [ -e /dev/usb-ffs/adb/ep2 ]; then ok=1; break; fi
+  i=$((i+1))
+done
+echo "RESULT adbd=$st usb_state=$us ok=$ok waited=${i}s"
+```
+
+Result, confirmed in the app's own UI: **ADB: Online** ("adbd enumerated
+over USB"), Root Shell uid 0 reachable, "Enable ADB" checked in the setup
+checklist. This matches `docs/ADB-ROOT.md`'s "breakthrough" exactly
+(`adbd --root_seclabel=u:r:su:s0`, root in the `su` domain over USB adb).
+
+**Why this matters beyond this one device:** `docs/DEVICE-WIDE-ROOT.md`
+flagged that earlier success as possibly **build-specific**, since the
+static SELinux policy reading says `dji_services` should not be able to
+set `sys.usb.config` (`system_radio_prop`) at all, and recommended
+re-testing on each unit rather than relying on it. This session is a
+**second, independent device** (this fork's owner's own N3, fw0900 after
+downgrade) where the same direct `setprop` sequence worked - evidence
+this is not a one-off fluke of the original author's specific unit, at
+least across these two devices.
+
+**Practical conclusion:** `push_file()`'s `nc`-bind failure is a real,
+still-unexplained bug, but it is not on the critical path for enabling
+ADB. The fix that matters is procedural, not a code patch (yet): run
+`perma-root-exp/device/usb_adb.sh`'s commands directly through the
+interactive root shell instead of going through `enable_adb()`'s
+`push_file()` step. Whether `app/n3ctl.py`'s `enable_adb()` should be
+rewritten to do this directly (typing the commands through `run_root()`
+instead of pushing a file) is a follow-up, not done in this session.
