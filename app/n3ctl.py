@@ -672,6 +672,33 @@ def push_file(local: str, remote: str, log=_noop, port: int = RCV_PORT) -> bool:
     return True
 
 
+def write_script(local: str, remote: str, log=_noop) -> None:
+    """Write a small text file to the device through the existing root-shell
+    connection (a quoted heredoc), with no second nc listener involved.
+
+    push_file()'s nc receiver (setsid busybox nc -l -p PORT ... &) has been
+    observed to never bind its port on this device - confirmed with netstat,
+    both immediately and after an extra second's wait, with and without
+    setsid (docs/FW1300-RCE-FINDINGS.md section 7-8). The root cause was
+    never pinned down (SELinux is the leading suspect, but no avc denial
+    was actually captured), so push_file() is left as-is for large/binary
+    transfers; this is only for the short ASCII shell scripts enable_adb()
+    and restore_stock() need, where a plain heredoc through the already-open
+    root shell works and needs no extra port at all.
+    """
+    if not is_root():
+        raise RuntimeError("root shell is not running")
+    with open(local, "r", encoding="utf-8") as f:
+        content = f.read()
+    delim = "N3SCRIPT_%d" % time.time_ns()
+    run_root(
+        "cat > %s << '%s'\n%s\n%s" % (remote, delim, content, delim),
+        timeout=8,
+        retries=2,
+    )
+    log("Wrote %s (%d bytes)." % (os.path.basename(remote), len(content)))
+
+
 def stop_root(log=_noop) -> bool:
     """Kill the temporary root shell and its respawn wrapper."""
     if not is_root():
@@ -736,7 +763,7 @@ def enable_adb(log=_noop) -> dict:
     """Switch USB to the adb composition and wait for a root adb shell."""
     if not is_root() and not start_root(log=log):
         raise RuntimeError("root shell is not available")
-    push_file(os.path.join(TOOLS, "usb_adb.sh"), "/data/local/tmp/usb_adb.sh", log=log)
+    write_script(os.path.join(TOOLS, "usb_adb.sh"), "/data/local/tmp/usb_adb.sh", log=log)
     log("Switching USB to rndis,mass_storage,bulk,acm,adb (link will drop)...")
     try:
         run_root(
@@ -771,7 +798,7 @@ def restore_stock(log=_noop) -> bool:
     """Switch USB back to the stock non-adb composition and stop adbd."""
     if not is_root() and not start_root(log=log):
         raise RuntimeError("root shell is not available")
-    push_file(os.path.join(TOOLS, "stock_usb.sh"), "/data/local/tmp/stock_usb.sh", log=log)
+    write_script(os.path.join(TOOLS, "stock_usb.sh"), "/data/local/tmp/stock_usb.sh", log=log)
     log("Restoring stock USB (rndis,mass_storage,bulk,acm)...")
     try:
         run_root(
