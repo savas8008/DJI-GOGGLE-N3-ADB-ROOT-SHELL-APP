@@ -1,0 +1,7 @@
+Linux localhost 5.4.123-rt59-g9f5c230d0af7-ab29024 #4 SMP PREEMPT_RT Wed Mar 25 12:27:08 CST 2026 aarch64
+Linux version 5.4.123-rt59-g9f5c230d0af7-ab29024 (jenkins@android-6and9-ci-18.04-slim-img-release-w99v2) (real-aarch64-linux-android-gcc (GCC) 4.9.x 20150123 (prerelease), GNU ld (binutils-2.27-41d8fcb) 2.27.0.20170315) #4 SMP PREEMPT_RT Wed Mar 25 12:27:08 CST 2026
+e3t_zv300
+Android NATIVE on E3T zv300
+e3t_zv300-userdebug 9 PD1A.180720.031 29024 test-keys
+e3t
+e3t

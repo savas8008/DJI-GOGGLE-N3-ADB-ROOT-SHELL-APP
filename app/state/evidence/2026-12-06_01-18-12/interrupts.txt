@@ -1,0 +1,110 @@
+CPU0       CPU1       CPU2       CPU3       
+  2:     126576     144553     114081     260468     GICv3  30 Level     arch_timer
+  3:          0          0          0          0     GICv3  73 Level     timer0_0
+  4:          0          0          0          0     GICv3 512 Level     acpu_noc
+  5:          0          0          0          0     GICv3 333 Level     codec_noc
+  6:          0          0          0          0     GICv3 389 Level     dsp_noc
+  7:          0          0          0          0     GICv3 282 Level     vo_noc
+  8:          0          0          0          0     GICv3  72 Level     hsp_noc
+  9:          0          0          0          0     GICv3 159 Level     peri_noc
+ 10:          0          0          0          0     GICv3 377 Level     ms_noc
+ 11:       5097          0          0          0     GICv3  69 Level     dwc3
+ 12:      55810          0          0          0     GICv3  70 Level     xhci-hcd:usb1
+ 13:      37194          0          0          0     GICv3  68 Level     mmc0
+ 14:        867          0          0          0     GICv3  71 Level     mmc1
+ 16:          0          0          0          0     GICv3 161 Level     dw_axi_dmac_chan0
+ 17:          0          0          0          0     GICv3 162 Level     dw_axi_dmac_chan1
+ 18:      38980          0          0          0     GICv3 163 Level     dw_axi_dmac_chan2
+ 19:      38980          0          0          0     GICv3 164 Level     dw_axi_dmac_chan3
+ 20:          0          0          0          0     GICv3 165 Level     dw_axi_dmac_chan4
+ 21:          0          0          0          0     GICv3 166 Level     dw_axi_dmac_chan5
+ 22:          0          0          0          0     GICv3 167 Level     dw_axi_dmac_chan6
+ 23:          0          0          0          0     GICv3 168 Level     dw_axi_dmac_chan7
+ 25:          0          0          0          0     GICv3 171 Level     dw_axi_dmac_chan0
+ 26:          0          0          0          0     GICv3 172 Level     dw_axi_dmac_chan1
+ 27:        106          0          0          0     GICv3 173 Level     dw_axi_dmac_chan2
+ 28:          0          0          0          0     GICv3 174 Level     dw_axi_dmac_chan3
+ 29:          0          0          0          0     GICv3 175 Level     dw_axi_dmac_chan4
+ 30:          0          0          0          0     GICv3 176 Level     dw_axi_dmac_chan5
+ 31:          0          0          0          0     GICv3 177 Level     dw_axi_dmac_chan6
+ 32:          0          0          0          0     GICv3 178 Level     dw_axi_dmac_chan7
+ 33:          0          0          0          0     GICv3 514 Level     ff211000.illegal_address_monitor
+ 34:          0          0          0          0     GICv3 131 Level     ff211000.illegal_address_monitor
+ 35:          0          0          0          0     GICv3 132 Level     ff211000.illegal_address_monitor
+ 36:          0          0          0          0     GICv3 374 Level     f5f0c000.illegal_ddr_monitor
+ 37:        384          0          0          0     GICv3 376 Level     ddr_trace
+ 38:          0          0          0          0     GICv3  46 Level     f802b000.spi
+ 39:          0          0          0          0     GICv3 109 Level     spi-dw-slave
+ 40:          4          0          0          0     GICv3  32 Level     f8031000.i2c0
+ 41:          6          0          0          0     GICv3  39 Level     f8059000.i2c7
+ 42:        120          0          0          0     GICv3  43 Level     f805d000.i2c11
+ 43:          2          0          0          0     GICv3  44 Level     f805e000.i2c12
+ 46:          0          0          0          0     GICv3  23 Level     arm-pmu
+ 48:          0          0          0          0     GICv3  78 Level     timer0_5
+ 49:        579          0          0          0     GICv3  51 Level     f804c000.pwm0
+ 50:          0          0          0          0     GICv3  52 Level     f804c000.pwm0
+ 51:          0          0          0          0     GICv3  53 Level     f804c000.pwm0
+ 52:          0          0          0          0     GICv3  54 Level     f804c000.pwm0
+ 53:          0          0          0          0     GICv3  55 Level     f804c000.pwm0
+ 54:          0          0          0          0     GICv3  56 Level     f804c000.pwm0
+ 55:          0          0          0          0     GICv3  57 Level     f804c000.pwm0
+ 56:          0          0          0          0     GICv3  58 Level     f804c000.pwm0
+ 58:          0          0          0          0     GICv3  61 Level     ttyS4
+ 59:       4922          0          0          0     GICv3  64 Level     ttyS1
+ 60:          0          0          0          0     GICv3 120 Level     f5e46000.m0_i2c0
+ 61:          0          0          0          0     GICv3 271 Level     f3304000.vi_i2c0
+ 62:          0          0          0          0     GICv3 158 Level     ccree
+ 63:      43604          0          0          0     GICv3 110 Level     f8046000.omc
+ 64:          0          0          0          0     GICv3 297 Level     video-tx
+ 65:          0          0          0          0     GICv3 296 Level     dsi_host0_dsi_irq
+ 66:          0          0          0          0     GICv3 235 Level     rfe_pipe
+ 67:      11694          0          0          0     GICv3 292 Level     f34c0000.c2d
+ 68:          0          0          0          0     GICv3 347 Level     hjpgenc_0
+ 69:          8          0          0          0     GICv3 345 Level     hantrodec
+ 70:      11685          0          0          0     GICv3 342 Level     h264enc
+ 71:          0          0          0          0     GICv3 344 Level     codec-h265e-core0
+ 72:          0          0          0          0     GICv3 343 Level     codec-h265e-core1
+ 73:          0          0          0          0     GICv3 349 Level     r2t
+ 74:          0          0          0          0     GICv3 348 Level     cmd_dma
+ 75:          0          0          0          0     GICv3 196 Edge      gimbal_irq
+ 76:          0          0          0          0     GICv3 369 Level     f5f00000.tzasc
+ 77:          0          0          0          0     GICv3 378 Level     f5f00000.tzasc
+ 78:          0          0          0          0     GICv3 367 Level     f5f00000.tzasc
+ 79:          0          0          0          0     GICv3 366 Level     f5f00000.tzasc
+ 80:          0          0          0          0     GICv3 371 Level     f5f00000.tzasc
+ 81:          0          0          0          0     GICv3 370 Level     f5f00000.tzasc
+ 82:          0          0          0          0     GICv3 368 Level     f5f00000.tzasc
+ 86:         49          0          0          0     GICv3 188 Level     scmi_ipcm
+ 90:          0          0          0          0  gpio-dwapb0-2   2 Edge      f9304000.dwsd0 cd
+115:          0          0          0          0  gpio-dwapb0-27  27 Edge      back_key
+116:          0          0          0          0  gpio-dwapb0-28  28 Edge      5d_key
+219:          0          0          0          0     GICv3 237 Level     raw_pipe
+220:          0          0          0          0     GICv3 239 Level     yuv_pipe
+221:      47695          0          0          0     GICv3 289 Level     vop0_bld
+222:          0          0          0          0     GICv3 290 Level     vop1_bld
+223:          0          0          0          0     GICv3 293 Level     pyramid_gen
+224:          0          0          0          0     GICv3 294 Level     pyrd_recon_v2
+225:          0          0          0          0     GICv3 317 Level     gdc2_eagle
+226:          0          0          0          0     GICv3 313 Level     mctf2_eagle
+227:          0          0          0          0     GICv3 314 Level     vtx
+228:          0          0          0          0     GICv3 252 Level     vbus_control
+229:          0          0          0          0     GICv3 253 Level     idi2vbus0
+230:          0          0          0          0     GICv3 254 Level     idi2vbus1
+231:          0          0          0          0     GICv3 255 Level     idi2vbus2
+232:          0          0          0          0     GICv3 256 Level     csi_host0
+233:          0          0          0          0     GICv3 257 Level     csi_host1
+234:          0          0          0          0     GICv3 258 Level     csi_host2
+235:          0          0          0          0     GICv3 259 Level     mipi
+236:          0          0          0          0     GICv3 260 Level     combo0
+237:          0          0          0          0     GICv3 261 Level     combo1
+238:          0          0          0          0     GICv3 251 Level     senc_shutter
+239:          0          0          0          0     GICv3 280 Level     senc_sensor_vsync
+240:      40622          0          0          0     GICv3 186 Level     icc interrtupt
+IPI0:    149441     225355     214639     163777       Rescheduling interrupts
+IPI1:        48         51         41         53       Function call interrupts
+IPI2:         0          0          0          0       CPU stop interrupts
+IPI3:         0          0          0          0       CPU stop (for crash dump) interrupts
+IPI4:         0          0          0          0       Timer broadcast interrupts
+IPI5:         0          0          0          0       IRQ work interrupts
+IPI6:         0          0          0          0       CPU wake-up interrupts
+Err:          0

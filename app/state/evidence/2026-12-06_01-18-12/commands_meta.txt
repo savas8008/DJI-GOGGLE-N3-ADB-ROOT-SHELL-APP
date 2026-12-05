@@ -1,0 +1,5 @@
+-rw-r--r-- 1 root root 16484 2008-12-31 19:00 /system/etc/commands.json
+   {  \n                   "   c   a   m   e   r   a   "   :  \n
+                   [  \n                                   {   "
+   c   m   d   i   d   "   :   "   0   x   1   E   "   ,       "
+   r   e   q   "   :   "   n   o   t   _   i   m   p   l   "   ,
