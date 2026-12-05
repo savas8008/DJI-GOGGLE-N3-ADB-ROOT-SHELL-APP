@@ -6,7 +6,8 @@ __pycache__/
 venv/
 
 # Runtime state / captures
-app/state/
+app/state/*
+!app/state/evidence/
 debug/
 shots/
 *.apng
