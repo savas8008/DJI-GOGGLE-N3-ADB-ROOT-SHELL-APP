@@ -89,7 +89,7 @@ def _ps(cmd: str, timeout: float = 8.0):
     try:
         r = subprocess.run(
             ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", cmd],
-            capture_output=True, text=True, timeout=timeout)
+            capture_output=True, text=True, errors="replace", timeout=timeout)
         return (r.stdout or "").strip(), (r.stderr or "").strip()
     except Exception as exc:  # noqa: BLE001
         return "", str(exc)
@@ -263,6 +263,23 @@ def _n3_usb_devices():
             devs.append({"class": cls.strip(), "name": name.strip(),
                          "id": iid.strip()})
     return devs
+
+
+def _n3_usb_devices_settled(tries: int = 3, delay: float = 1.0):
+    """_n3_usb_devices(), retried briefly.
+
+    Right after "ipconfig /renew" on the DJI adapter (ensure_goggles_link),
+    Windows' PnP state can be mid-transition for a moment and
+    Get-PnpDevice -PresentOnly misses a device that is really still there.
+    A single empty read is not trusted; only an empty read repeated across
+    `tries` attempts, `delay` seconds apart, is treated as "really gone".
+    """
+    for i in range(tries):
+        devs = _n3_usb_devices()
+        if devs or i == tries - 1:
+            return devs
+        time.sleep(delay)
+    return []
 
 
 def _local_ipv4():
@@ -545,7 +562,7 @@ def start_root(log=_noop) -> bool:
         log("Root shell is already running on %s:%d." % (HOST, PORT))
         return True
     if not _EXPLICIT_HOST:
-        if not _n3_usb_devices():
+        if not _n3_usb_devices_settled():
             log("No DJI N3 on USB (VID 2CA3). Connect it directly with a "
                 "data-capable cable and power it on.")
             return False
@@ -610,9 +627,21 @@ def push_file(local: str, remote: str, log=_noop, port: int = RCV_PORT) -> bool:
         raise RuntimeError("root shell is not running")
     size = os.path.getsize(local)
     log("Pushing %s (%d bytes)..." % (os.path.basename(local), size))
+    # Same busybox/toybox fallback spawn_shell.py's SHELL_CMD already uses:
+    # /system/xbin/busybox is 0900-only; later firmware may only have
+    # /system/bin/busybox or toybox, and a missing binary here silently
+    # does nothing (stderr suppressed), leaving the receiver port closed
+    # with no error until the connect attempt below refuses.
     run_root(
-        "(setsid /system/xbin/busybox nc -l -p %d > %s 2>/dev/null </dev/null &); echo started"
-        % (port, remote),
+        "FOUND=; "
+        "for b in /system/xbin/busybox /system/bin/busybox; do "
+        "[ -x \"$b\" ] && (setsid \"$b\" nc -l -p %d > %s 2>/dev/null </dev/null &) "
+        "&& FOUND=1 && break; "
+        "done; "
+        "[ -z \"$FOUND\" ] && [ -x /system/bin/toybox ] && "
+        "(setsid /system/bin/toybox nc -l -p %d > %s 2>/dev/null </dev/null &); "
+        "echo started"
+        % (port, remote, port, remote),
         timeout=5,
         retries=2,
     )
@@ -641,6 +670,33 @@ def push_file(local: str, remote: str, log=_noop, port: int = RCV_PORT) -> bool:
         raise RuntimeError("SHA-256 mismatch on %s (%s != %s)" % (remote, got, h.hexdigest()))
     log("Verified %s (sha256 %s...)." % (remote, got[:12]))
     return True
+
+
+def write_script(local: str, remote: str, log=_noop) -> None:
+    """Write a small text file to the device through the existing root-shell
+    connection (a quoted heredoc), with no second nc listener involved.
+
+    push_file()'s nc receiver (setsid busybox nc -l -p PORT ... &) has been
+    observed to never bind its port on this device - confirmed with netstat,
+    both immediately and after an extra second's wait, with and without
+    setsid (docs/FW1300-RCE-FINDINGS.md section 7-8). The root cause was
+    never pinned down (SELinux is the leading suspect, but no avc denial
+    was actually captured), so push_file() is left as-is for large/binary
+    transfers; this is only for the short ASCII shell scripts enable_adb()
+    and restore_stock() need, where a plain heredoc through the already-open
+    root shell works and needs no extra port at all.
+    """
+    if not is_root():
+        raise RuntimeError("root shell is not running")
+    with open(local, "r", encoding="utf-8") as f:
+        content = f.read()
+    delim = "N3SCRIPT_%d" % time.time_ns()
+    run_root(
+        "cat > %s << '%s'\n%s\n%s" % (remote, delim, content, delim),
+        timeout=8,
+        retries=2,
+    )
+    log("Wrote %s (%d bytes)." % (os.path.basename(remote), len(content)))
 
 
 def stop_root(log=_noop) -> bool:
@@ -707,7 +763,7 @@ def enable_adb(log=_noop) -> dict:
     """Switch USB to the adb composition and wait for a root adb shell."""
     if not is_root() and not start_root(log=log):
         raise RuntimeError("root shell is not available")
-    push_file(os.path.join(TOOLS, "usb_adb.sh"), "/data/local/tmp/usb_adb.sh", log=log)
+    write_script(os.path.join(TOOLS, "usb_adb.sh"), "/data/local/tmp/usb_adb.sh", log=log)
     log("Switching USB to rndis,mass_storage,bulk,acm,adb (link will drop)...")
     try:
         run_root(
@@ -742,7 +798,7 @@ def restore_stock(log=_noop) -> bool:
     """Switch USB back to the stock non-adb composition and stop adbd."""
     if not is_root() and not start_root(log=log):
         raise RuntimeError("root shell is not available")
-    push_file(os.path.join(TOOLS, "stock_usb.sh"), "/data/local/tmp/stock_usb.sh", log=log)
+    write_script(os.path.join(TOOLS, "stock_usb.sh"), "/data/local/tmp/stock_usb.sh", log=log)
     log("Restoring stock USB (rndis,mass_storage,bulk,acm)...")
     try:
         run_root(
