@@ -109,7 +109,13 @@ Teardown'da S2 RF yongası ve E3T bileşenleri görülüyor. Ancak S2 ile Sparro
 
 ### Aşama 1 — Cihazdan salt-okunur doğrulama
 
-Önce gözlükte aşağıdaki komutları çalıştırıp çıktıları dosyaya kaydet:
+**Script hazır:** `app/tools/probe_n3_video_in_phase1.py`. Aşağıdaki komutların
+tamamını `probe_n3_video.py` ile aynı kalıpta (önce `probe_n3_radio.py`'nin
+kanıt klasörünü kullanarak) çalıştırıp `video_in_phase1__*.txt` adıyla kaydeder.
+Henüz gerçek cihazda çalıştırılmadı; çıktı geldiğinde bu bölümün ve 2.2/4/7.
+bölümlerinin güncellenmesi gerekir.
+
+Elle çalıştırmak istenirse, script'in çalıştırdığı komutlar şunlardır:
 
 ```sh
 echo "=== DRIVER ==="
