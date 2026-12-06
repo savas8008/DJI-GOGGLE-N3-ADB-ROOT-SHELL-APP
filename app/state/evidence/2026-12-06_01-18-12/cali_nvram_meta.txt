@@ -1,0 +1,16 @@
+== /cali/sdr/nvram/amt.bin
+-rw------- 1 root root 428128 1970-01-01 03:05 /cali/sdr/nvram/amt.bin
+== /cali/sdr/nvram/amt_bak.bin
+-rw------- 1 root root 428128 1970-01-01 03:00 /cali/sdr/nvram/amt_bak.bin
+== /cali/sdr/nvram/cp_nvram.bin
+-rw------- 2 root root 1120 2026-11-12 03:11 /cali/sdr/nvram/cp_nvram.bin
+== /cali/sdr/nvram/cp_nvram_bak.bin
+-rw------- 1 root root 1120 1970-01-01 03:00 /cali/sdr/nvram/cp_nvram_bak.bin
+== /cali/sdr/nvram/rf_nvram.bin
+-rw------- 1 root root 10336 2025-01-08 23:18 /cali/sdr/nvram/rf_nvram.bin
+== /cali/sdr/nvram/rf_nvram_bak.bin
+-rw------- 1 root root 10336 1970-01-01 03:00 /cali/sdr/nvram/rf_nvram_bak.bin
+== /cali/sdr/nvram/share_info.bin
+-rw------- 1 root root 80 2026-11-12 03:11 /cali/sdr/nvram/share_info.bin
+== /cali/sdr/nvram/share_info_bak.bin
+-rw------- 1 root root 80 1970-01-01 03:00 /cali/sdr/nvram/share_info_bak.bin
