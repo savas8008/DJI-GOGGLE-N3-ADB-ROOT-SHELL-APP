@@ -1,0 +1,2 @@
+[net.bt.name]: [Android]
+[ro.wifi.channels]: []

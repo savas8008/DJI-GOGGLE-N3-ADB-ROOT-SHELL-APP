@@ -1,0 +1,200 @@
+usbpri_host_init_special
+usbpri_host_deinit
+usbpri_host_send
+usbpri_host_recv
+duss_hal_bulk_write
+duss_hal_bulk_read
+usbpri_host_libusb_init
+usbpri_host_open_device
+usbpri_host_recv_multich_init
+usbpri_host_claim_interface
+usbpri_host_close_device
+usbpri_host_libusb_deinit
+usbpri_host_send_multich
+duss_hal_uart_write
+duss_hal_uart_read
+socket
+duss_log_dump_backtrace
+duss_bb_record_raw
+uevent_open_socket
+duss_osal_msgq_send
+duss_osal_msgq_create
+duss_osal_msgq_destroy
+duss_osal_msgq_receive
+sdrs_bulk_channel_active
+sdrs_bulkmt_channel_read no memory
+sdrs_ttyacm_channel_active
+sdrs_dump_channel_parse
+sa_sdrs_log_entry_task
+sdrs_log_task_create
+sys power pin -> exist:%u group:%u port:%u index:%u level:%u
+PM:[%s]@(%d)cmd names are the same, cmd name: %s!
+pa_get_cmd
+PM:pm cmds array was null
+BULKMT_V2, ctx null
+sdrs_uart_channel_deactive
+Update socket client fd %d at port %d
+sdrs_blackbox_channel_extend_parse
+sdrs_log_file_list_updatelist
+%s invlaid msg_id:%d
+Dump file index: %d
+enter sdrs_dls_channel_read which not implement
+enter sdrs_dls_channel_comp which not implement
+sdr ready to peer
+[multi_type]:>>>>>>>>>> %s step 1:sa_copy_fw_to_pigeon_default <<<<<<<<<<
+[multi_type]:unsupport drone_type: %d
+[multi_type]:sa_convert_sdr_id_2_drone_type invalid drone_type:%d
+reboot_host
+Can't find reboot host domain!
+PM:cmdset:0x%x cmdid:0x%x to host:(0x%x 0x%x) need ack without recv buf!
+sdrs_log_dev_task_entry
+   sdr_log      PARSE:bad device name lenght %d
+duss_hal_bulk_write() error: %d
+sdr log - usbpri2_close failed:%d
+sdrs_bulkmt_channel_read, malloc fail
+Blackbox latest file is invlaid (%d:%d:%d)!
+SDRS Log remove %s FAILED!
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump_v0.c
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_log.c
+sa_relay_bulk_channel_create
+uevent_msgq
+country code not support
+PM:type %d not support
+sdrs set reuseaddr failed %s
+sa_relay_plug_proc shutdown pigeon
+/dev/kmsg
+hardware/dji/service/sdrs_agent/src/sa_country_code.c
+sdr_log parse  SUCCESS, pid=0x%x, vid=0x%x, in=%d, ep_in=0x%x, ep_out = 0x%x 
+sdrs_bulk_single_channel_deactive
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_bulk_v2.c
+BULKMT_V2, enter bulkmt channel(%d) active, dev_id:%d
+port
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_blackbox.c
+sa_sdrs_log_tool_task
+sdrs_dls_channel_active
+stream bulk channel creat success.
+<3>enter dji_sdrs_agent main()
+[autotest] msg_len: %u error, seq %u 
+hardware/dji/service/sdrs_agent/src/sa_pair.c
+[multi_type]:%s: current type 0x%x peer_host=%p seq_num=%d
+[multi_type]:%s is no in the support list!
+hardware/dji/service/sdrs_agent/src/sa_param.c
+SA_read32_cmdline failed
+PM:add remote cfg ret: %d, name: %s, hash:%u(0x%x), host:0x%x
+sdrs_log_create_channel_list
+Can't find sdrs_log domain!
+dump_v0
+SDRS log buf locker create failed: %d
+SDRS Log Open bulk, ep_in: 0x%02x, ep_out: 0x%02x, vid: 0x%04x,              pid: 0x%04x, interface: 0x%02x
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_bulk_single.c
+sdrs_bulk_v2_channel_parse
+BULKMT, active bulk channel success
+bulkmt_get_usb_dev_id err
+sdrs_log_extra_sd_vold_client_cb
+sdrs_log_store_get_latest
+sdrs_log_delete_oldest_file
+sa_relay_unplug_proc reset pigeon
+hardware/dji/service/sdrs_agent/src/sa_nvram.c
+[multi_type]:err_code_f2_cnt(%d) is continuous report
+pigeon_current_type
+[multi_type]:update push %d%% to 0x%x, sdr_id=0x%04x, upgrade_state=%d
+sa_convert_drone_type_2_sdr_id
+PM:[%s]@(%d)>>>> time(ns): %d,pbd: %d,item: %d,cmd: %d
+bulk
+socket
+%s bulk private_v2 open SUCCESS, pid=0x%x, vid=0x%x, in=%d, ep_in=%d, ep_out_%d
+sdrs_bulk_v2_channel_deactive
+BULKMT_V2, physical USB device number: %d
+sdrs log socket monitor task create failed: %d
+sdrs bind failed %s
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_log_extra.c
+sdrs_log_extra_parse_channel_emmc
+sdrs_log_extra_channel_parse
+sdrs_log_extra_cleanup_folder
+sdrs_dump_channel_active
+dump channel:%s, file name:%s index uncorrect:send index:%d write index:%d
+Dump: File info %s format incorrect!
+sdrs log init task create failed: %d
+sdrs_log_tool_task_entry
+enter sdrs_dls_channel_destroy
+sdrs_dls_channel_read
+relay bulk send data len %d.
+dji.sdrs_agent_service_startup %d
+[multi_type]:recv switch cmd(0x0676) from 0x%02x %02x,seq_num=%u
+pm_dump_ack_data
+sdrs_log_dev_buf_write
+sdrs_bulk_single_channel_active
+sdr log - did not write enough data, write data size:%d/%d
+bulk_mt_locker_%02d
+bulkmt_deinit
+sdrs_bulkmt_v2_channel_parse
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump_v1.c
+sdrs_log_init
+sdrs_agent_service
+sdrs_agent heartbeat, seq: %d
+sa_uevent uevent_open_socket() failed, waiting...
+Get the %s:port: %d
+[multi_type]:err_code_f2_cnt(%d) is not continuous report, cnt %d
+sa_copy_fw_to_pigeon_default
+Get the fem power pin:port: %d
+PM:param and cmd both NULL!
+api_ask_table_or_excute_cmd
+PM:PRL:Send subscribe index(%d) host_id(0x%x)
+sdr_log  duss_hal_bulk_read() ok, interface=%d, size =  %d
+BULKMT, %s create fail
+sdrs_bulkmt_channel_write
+BULKMT, enter bulkmt channel active
+BULKMT_V2, usbmc multich glb init success
+sdrs_uart_channel_active
+sdrs_socket_channel_create
+SDRS socket port %d read error, close client %d
+Open latest file %s FAILED!
+sdrs_log_file_list_insert_newest
+sdrs dump channel recv file name:%s size:%d handle res:%d
+sdrs_dump_v0_channel_write
+sdrs_log_init successfully
+sa_relay_shutdown_pigeon
+sa_event_autotest
+%s: group %d, port %d, index %d
+check_cmd_items
+add_remote_host
+sdr_log Parse %s channel configuration ok
+bulkmt_v2
+sdrs_bulk_v2_channel_read ERR_PARAM  bulk_v2 = 0x%p, buf = 0x%p , len=%d 
+sdrs_bulkmt_channel_active
+sdrs_log_extra_parse_channel_general_dir
+sdrs_dump_store_open_next_file
+sdrs_dump_file_list_init
+Dump file name: %s
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dls.c
+dji.sdrs_agent_service_startup
+dji_mb_ctrl -S test -R diag -g 9 -t 0 -s 6 -c 0x2f -1 0x01
+hardware/dji/service/sdrs_agent/src/sa_multi_type.c
+sdr_host_id
+sa_get_pigeon_current_type
+BULKMT_V2, bulk get dev id fail
+socket_init
+sdrs_log_emmc_partition_vold_client_cb
+sdrs_blackbox_channel_parse
+enter sdrs_dls_channel_parse
+sdrs bb channel write fail res= %d ,cnt= %d
+sa_relay_shutdown_pigeon failed, result:%d rsp_code:%d
+usb bulk xfer read data len: %d, pkt len: 
+Start sdrs_agent event thread!
+[multi_type]:get sdr version fail
+[multi_type]:recv switch cmd(0x0681) from 0x%02x %02x,seq_num=%u
+SA read cmdline patten %s %s
+SDRS log buf malloc failed
+%s bulk single open SUCCESS, pid=0x%x, vid=0x%x, in=%d, ep_in=%d, ep_out_%d
+sdr_log parse  SUCCESS, is_host=%d, pid=0x%x, vid=0x%x, in=%d, ep_in=0x%x, ep_out = 0x%x 
+sdrs_bulkmt_v2_channel_write no memory
+BULKMT_V2, unregister recv channel:%d ,ret:%d
+sdrs socket received, lenght %d
+SDRS LOG socket listen at port %d fd: %d
+sdrs open socket failed %s
+sdrs_log_extra_channel_active
+sdrs_log_extra_open_channel_general_dir
+extra_log sdrs_log_extra_open_channel_emmc fail.
+sdrs_dls_channel_create
+sdrs initialize duss bb failed
+[autotest] opcode: %u error, seq %u

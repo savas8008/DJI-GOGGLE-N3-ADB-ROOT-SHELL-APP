@@ -1,0 +1,93 @@
+[    0.000000] (swapper) [kernel init]: Kernel command line: earlycon=uart8250,mmio32,0xf8020000 no_console_suspend console=secS0 921600 user_debug=255 audit=1 mp_state=production  androidboot.hardware=e3t splashboot=zv900 coherent_pool=0x100000 kmemleak=off crashkernel=12M maxcpus=4 security=selinux androidboot.selinux=enforcing audit=1 androidboot.veritymode=enforcing chip_sn=060918393959534150 board_sn=8EJXMC70A101BJ     production_sn=8HAXN170A156VT       androidboot.slot_suffix=2 androidboot.android_dt_dir=/proc/device-tree/firmware_b/android/ androidboot.hw_version=02.02.01.00 ptn_panic=0x0002000000,0x0001000000 ptn_media=0x01c9400000,0x0008bfb000 androidboot.mode=normal fc_sn_addr=F2801000 androidboot.active=00010000 androidboot.verity=1 androidboot.secure_debug=0 wifi_key=b02338a6 quiet @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[    0.073592] (kworker/u8:1) target_mmc_prepare: Cannot get phy-dl1-cfg
+[    0.159529] (swapper/0) sdhci-dji-emmc f9300000.dwmmc0: no io standard defined
+[    0.168250] (swapper/0) start mmc host:mmc0, caps:0x438f074f, caps2:0x402a4020, flags:0x0,max_busy_timeout:0x5368709, max_req_size_in_bytes:1048576
+[    0.168264] (swapper/0) mmc0: SDHCI controller on f9300000.dwmmc0 [f9300000.dwmmc0] using ADMA, flags:0x4c083, quirks:0x80000, quirks2:0x20000088,caps:0x246cc899, caps1:0x8000077, max_clk:200000000, timeout_clk:25000
+[    0.168834] (kworker/1:1) mmc0: mmc_rescan_try_freq: trying to init card at 400000 Hz
+[    0.169037] (kworker/1:1) mmc0: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 16
+[    0.170851] (kworker/1:1) mmc0: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 15
+[    0.176346] (kworker/1:1) mmc0: mmc_send_cxd_native: CMD2 arg 00000000, flags 00000007, err 0, resp 15010038 47544634 52068495 c042ca00, print_cnt: 16
+[    0.177238] (kworker/1:1) mmc0: mmc_send_cxd_native: CMD9 arg 00010000, flags 00000007, err 0, resp d0270132 0f5903ff f6dbffef 8e404000, print_cnt: 15
+[    0.177246] (kworker/1:1) mmc manfid: 0x15
+[    0.177571] (kworker/1:1) mmc0: _mmc_select_card: CMD7 arg 00010000, flags 00000015, err 0, resp 00000700 00000000 00000000 00000000, print_cnt: 16
+[    0.188302] (kworker/1:1) read ext_csd: mmc lifetime 1 1
+[    0.192839] (kworker/1:1) mmc0, the cid is 0x15 
+[    0.195565] (kworker/1:1) sdhci-dji-emmc f9300000.dwmmc0: mmc0: hardware tuning result: 111
+[    0.195641] (kworker/1:1) mmc0: new HS200 MMC card at address 0001, erase_shift:10, pref_erase:8192
+[    0.197455] (kworker/1:1) sdhci-dji-emmc f9300000.dwmmc0: mmc0: Save tuning result success
+[    0.277402] (kworker/u8:0) mmc0: calculated max. discard sectors 9160704 for timeout 5368709 ms
+[    0.277420] (kworker/u8:0) mmcblk0: mmc0:0001 8GTF4R 7.28 GiB 
+[    0.277787] (kworker/u8:0) mmc0: calculated max. discard sectors 9160704 for timeout 5368709 ms
+[    0.277809] (kworker/u8:0) mmcblk0boot0: mmc0:0001 8GTF4R partition 1 4.00 MiB
+[    0.278166] (kworker/u8:0) mmc0: calculated max. discard sectors 9160704 for timeout 5368709 ms
+[    0.278187] (kworker/u8:0) mmcblk0boot1: mmc0:0001 8GTF4R partition 2 4.00 MiB
+[    0.278420] (kworker/u8:0) mmcblk0rpmb: mmc0:0001 8GTF4R partition 3 512 KiB, chardev (243:0)
+[    0.280766] (kworker/u8:2) start mmc host:mmc1, caps:0x439f060f, caps2:0x804a44a0, flags:0x0,max_busy_timeout:0x21474836, max_req_size_in_bytes:1048576
+[    0.280932] (kworker/u8:2) mmc1: SDHCI controller on f9304000.dwsd0 [f9304000.dwsd0] using ADMA, flags:0x4c083, quirks:0x80000, quirks2:0x8,caps:0x2769c899, caps1:0x8000077, max_clk:200000000, timeout_clk:25000
+[    0.280979] (kworker/1:2) mmc1: mmc_rescan_try_freq: trying to init card at 400000 Hz
+[    0.284164] (kworker/u8:0)  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20 p21 p22 p23 p24
+[    0.311826] (kworker/1:2) mmc1: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 14
+[    0.313431] (kworker/1:2) mmc1: mmc_send_if_cond: CMD8 arg 000001aa, flags 000002f5, err 0, resp 000001aa 00000000 00000000 00000000, print_cnt: 16
+[    0.314081] (kworker/1:2) mmc1: mmc_send_app_op_cond: CMD41, ocr: 00000000, err:0, i: 100, print_cnt: 16
+[    0.314087] (kworker/1:2) mmc1: mmc_send_app_op_cond: CMD41 arg 40000000, flags 000000e1, err 0, resp 00ff8000 00000000 00000000 00000000, print_cnt: 16
+[    0.314271] (kworker/1:2) mmc1: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 13
+[    0.315867] (kworker/1:2) mmc1: mmc_send_if_cond: CMD8 arg 000001aa, flags 000002f5, err 0, resp 000001aa 00000000 00000000 00000000, print_cnt: 15
+[    0.360648] (init) init: boot_device_type emmc
+[    0.361503] (init) init: wait for '/dev/block/mmcblk0p14' took 0ms
+[    0.361530] (init) init: wait for '/dev/block/mmcblk0p16' took 0ms
+[    0.368873] (kworker/u8:3) djidssI dji_bt_bind\x09[241]:bt probe success
+[    0.368882] (kworker/u8:3) dji_display dji_display.0: bound f3481c00.bt (ops dji_bt_component_ops)
+[    0.377461] (init) EXT4-fs (mmcblk0p16): mounted filesystem with ordered data mode. Opts: (null)
+[    0.377557] (init) init: [libfs_mgr]__mount(source=/dev/block/mmcblk0p16,target=/vendor,type=ext4)=0: Success
+[    0.382882] (irq/13-mmc0) random: fast init done
+[    0.389986] (init) EXT4-fs (mmcblk0p22): mounted filesystem with ordered data mode. Opts: discard,data=ordered,nodelalloc
+[    0.406276] (init) EXT4-fs (mmcblk0p21): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+[    0.409874] (init) EXT4-fs (mmcblk0p5): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+[    0.413373] (init) EXT4-fs (mmcblk0p20): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+[    0.420209] (init) EXT4-fs (mmcblk0p4): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+[    0.427102] (init) EXT4-fs (mmcblk0p23): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+[    0.500201] (kworker/1:2) mmc1: mmc_send_app_op_cond: CMD41, ocr: 41200000, err:0, i: 87, print_cnt: 15
+[    0.500209] (kworker/1:2) mmc1: mmc_send_app_op_cond: CMD41 arg 41200000, flags 000000e1, err 0, resp c1ff8000 00000000 00000000 00000000, print_cnt: 15
+[    0.500548] (kworker/1:2) mmc1: mmc_set_uhs_voltage: CMD11 arg 00000000, flags 00000015, err 0, resp 00000320 00000000 00000000 00000000, print_cnt: 16
+[    0.517233] (kworker/1:2) mmc1: mmc_send_cxd_native: CMD2 arg 00000000, flags 00000007, err 0, resp 03534453 45333247 80938408 08017800, print_cnt: 14
+[    0.517591] (kworker/1:2) mmc1: mmc_send_relative_addr: CMD3 arg 00000000, flags 00000075, err 0, resp aaaa0500 00000000 00000000 00000000, print_cnt: 16
+[    0.518150] (kworker/1:2) mmc1: mmc_send_cxd_native: CMD9 arg aaaa0000, flags 00000007, err 0, resp 400e0032 5b590000 edc87f80 0a404000, print_cnt: 13
+[    0.518489] (kworker/1:2) mmc1: _mmc_select_card: CMD7 arg aaaa0000, flags 00000015, err 0, resp 00000700 00000000 00000000 00000000, print_cnt: 15
+[    0.519482] (kworker/1:2) mmc1: mmc_app_send_scr: CMD51 arg 00000000, flags 000000b5, err 0, resp 00000920 00000000 00000000 00000000, print_cnt: 16
+[    0.519489] (kworker/1:2) mmc1: mmc_app_send_scr: data blksz 8, blocks 1, flags 00000200, bytes transferred 8, data error 0
+[    0.521815] (kworker/1:2) mmc1: mmc_app_sd_status: CMD13 arg 00000000, flags 000001b5, err 0, resp 00000920 00000000 00000000 00000000, print_cnt: 16
+[    0.521822] (kworker/1:2) mmc1: mmc_app_sd_status: data blksz 64, blocks 1, flags 00000200, bytes transferred 64, data error 0
+[    0.524143] (kworker/1:2) mmc1: mmc_sd_switch: CMD6 mode: 0, group: 0, value: 0, print_cnt: 32
+[    0.524150] (kworker/1:2) mmc1: mmc_sd_switch: CMD6 arg 00fffff0, flags 000000b5, err 0, resp 00000900 00000000 00000000 00000000, print_cnt: 32
+[    0.524155] (kworker/1:2) mmc1: mmc_sd_switch: data blksz 64, blocks 1, flags 00000200, bytes transferred 64, data error 0
+[    0.524829] (kworker/1:2) mmc1: mmc_app_set_bus_width: CMD6 arg 00000002, flags 00000015, err 0, resp 00000920 00000000 00000000 00000000, print_cnt: 16
+[    0.527769] (kworker/1:2) mmc1: mmc_sd_switch: CMD6 mode: 1, group: 0, value: 3, print_cnt: 31
+[    0.527774] (kworker/1:2) mmc1: mmc_sd_switch: CMD6 arg 80fffff3, flags 000000b5, err 0, resp 00000900 00000000 00000000 00000000, print_cnt: 31
+[    0.527779] (kworker/1:2) mmc1: mmc_sd_switch: data blksz 64, blocks 1, flags 00000200, bytes transferred 64, data error 0
+[    0.532965] (kworker/1:2) sdhci-dji f9304000.dwsd0: mmc1: hardware tuning result: 61
+[    0.532986] (kworker/1:2) mmc1: new ultra high speed SDR104 SDHC card at address aaaa, erase_shift:13, pref_erase:8192
+[    0.533886] (kworker/u8:3) mmc1: calculated max. discard sectors 2665349120 for timeout 21474836 ms
+[    0.533905] (kworker/u8:3) mmcblk1: mmc1:aaaa SE32G 29.7 GiB 
+[    0.585976] (kworker/u8:3)  mmcblk1: p1
+[    1.486689] (vold) exFAT-fs (mmcblk0p24): trying to mount
+[    1.495105] (vold) exFAT-fs (mmcblk0p24): begin load bitmap, map_clu:2, map_size:140
+[    1.495320] (vold) exFAT-fs (mmcblk0p24): Load bitmap costs 0 ms
+[    1.495331] (vold) exFAT-fs (mmcblk0p24): total cluster:1112, used_clusters:773
+[    1.496709] (vold) exFAT-fs (mmcblk0p24): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:256, root_dir_cluster:4
+[    1.669396] (mount) EXT4-fs (mmcblk0p16): re-mounted. Opts: 
+[    1.750757] (dji_sdrs_agent) EXT4-fs (mmcblk0p16): re-mounted. Opts: (null)
+[    2.244589] (init_part) init_part: E1E x_mmc is not ready.
+[    2.821272] (Binder:311_2) exFAT-fs (mmcblk1p1): trying to mount
+[    2.831139] (Binder:311_2) exFAT-fs (mmcblk1p1): begin load bitmap, map_clu:2, map_size:30436
+[    2.832246] (Binder:311_2) exFAT-fs (mmcblk1p1): Load bitmap costs 0 ms
+[    2.832617] (Binder:311_2) exFAT-fs (mmcblk1p1): total cluster:243480, used_clusters:42048
+[    2.833040] (Binder:311_2) exFAT-fs (mmcblk1p1): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:2048, root_dir_cluster:4
+[    8.913530] (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=321 t->comm=trace_mmc.sh t->tgid=1729
+[   11.213084] (Binder:311_2) exFAT-fs (mmcblk1p1): trying to unmount
+[   11.213115] (Binder:311_2) exFAT-fs (mmcblk1p1): unmount success
+[  115.275131] (logd.auditd) type=1400 audit(1794474694.349:6): avc: denied { search } for pid=2161 comm="find" name="mmc0" dev="debugfs" ino=25 scontext=u:r:dji_services:s0 tcontext=u:object_r:debugfs_mmc:s0 tclass=dir permissive=0
+[  117.358674] (logd.auditd) type=1400 audit(1794474694.349:13): avc: denied { search } for pid=2161 comm="find" name="mmc0" dev="debugfs" ino=25 scontext=u:r:dji_services:s0 tcontext=u:object_r:debugfs_mmc:s0 tclass=dir permissive=0 duplicate messages suppressed
+[  134.813891] (logd.auditd) type=1400 audit(1794474713.889:21): avc: denied { search } for pid=2906 comm="find" name="mmc0" dev="debugfs" ino=25 scontext=u:r:dji_services:s0 tcontext=u:object_r:debugfs_mmc:s0 tclass=dir permissive=0
+[  136.130351] (logd.auditd) type=1400 audit(1794474713.889:25): avc: denied { search } for pid=2906 comm="find" name="mmc0" dev="debugfs" ino=25 scontext=u:r:dji_services:s0 tcontext=u:object_r:debugfs_mmc:s0 tclass=dir permissive=0 duplicate messages suppressed
+[  136.301472] (logd.auditd) type=1400 audit(1794474715.369:32): avc: denied { search } for pid=2937 comm="find" name="mmc0" dev="debugfs" ino=25 scontext=u:r:dji_services:s0 tcontext=u:object_r:debugfs_mmc:s0 tclass=dir permissive=0
+[  141.710995] (logd.auditd) type=1400 audit(1794474715.369:35): avc: denied { search } for pid=2937 comm="find" name="mmc0" dev="debugfs" ino=25 scontext=u:r:dji_services:s0 tcontext=u:object_r:debugfs_mmc:s0 tclass=dir permissive=0 duplicate messages suppressed

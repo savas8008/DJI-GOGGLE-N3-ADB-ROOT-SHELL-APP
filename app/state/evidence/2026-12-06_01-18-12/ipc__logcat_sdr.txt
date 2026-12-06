@@ -1,0 +1,200 @@
+11-12 12:12:47.199   886  1037 I DUSS73  : wl_mgr: power_ctrl: wlm_modem_onoff_control(2379): recved modem onoff control, msg_ver 0, link_type 0, cmd_type 1, control_type 0, from 0x0e04
+11-12 12:12:47.199   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35154 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.201   886  1044 E DUSS73  : libwlm: failed to get master sync_time, is_sync_master 0
+11-12 12:12:47.205   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35155 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.209   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35156 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.213   876  1509 I DUSS86  : detect[0]need skip 0 0
+11-12 12:12:47.219   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35157 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.219   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35158 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.225   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35159 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.229   874   952 E DUSS48  : LGC, the oldest_log:/blackbox/flyctrl/FLY-0605-01.DAT of mod:flyctrl is deleted.
+11-12 12:12:47.229   874   946 E DUSS48  : LGC, not find the element to delete
+11-12 12:12:47.229   874   946 E DUSS48  : LGC, delete element filename: /blackbox/flyctrl/FLY-0605-01.DAT error.
+11-12 12:12:47.235   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35160 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.239   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35161 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.245   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35162 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.250   874   888 E DUSS42  : Timeout: 0x1d02_event_handle, time 100000 us for 852 time
+11-12 12:12:47.250   874   888 E DUSS42  : [LINK_DEBUG-EVENT_HANDLE-MONITOR] Handle event timeout in monitor. Detail: seq_id=36864 message=0x00190031 with attr=0x00000040 from machine=0x0000 host=0x0a00 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.251   878  1601 I DUSS4A  : EW-PLATFORM: value_5d: 1745
+11-12 12:12:47.255   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35163 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.259   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35164 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.265   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35165 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.268   876  1539 I DUSS05  : set pwm 3 duty, set highlevel_ns: 20000
+11-12 12:12:47.271   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35166 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.273   876  1539 I DUSS5A  : fan capture cnt[0:25]: period[4929160], cycle[2464360], duty[49], target[50], rps[101], rpm[6060]
+11-12 12:12:47.274   878  1500 I DUSS70  : [app_utils] checkGlassLocalUSBCurrentRole() line 294: IntegratedBatteryManager: otg_state_str peripheral, state CONFIGURED
+11-12 12:12:47.279   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35167 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.279   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35168 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.285   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35169 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.294   876  1551 E DUSS5A  : ktop ktop_entry 752
+11-12 12:12:47.295   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35170 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.299   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35171 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.303   924  1229 E DUSS6F  : gfsk_agent: link_mgr: gfsk_link_mgr_query_peer_rc_info
+11-12 12:12:47.305   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35172 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.309   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35173 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.319   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35174 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.319   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35175 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.325   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35176 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.329   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35177 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.329   882  1244 W DUSS26  : DISPSRVW: last 2000ms plane7 get 120 frame 60.00fps
+11-12 12:12:47.331   878  1564 I DUSS70  : [app_utils] DisableVerticalTimer() line 233: GimbalManager: disable vertical timer: uav disconnected
+11-12 12:12:47.339   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35178 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.339   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35179 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.345   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35180 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.350   874   888 E DUSS42  : Timeout: 0x1d02_event_handle, time 100000 us for 853 time
+11-12 12:12:47.350   874   888 E DUSS42  : [LINK_DEBUG-EVENT_HANDLE-MONITOR] Handle event timeout in monitor. Detail: seq_id=36864 message=0x00190031 with attr=0x00000040 from machine=0x0000 host=0x0a00 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.351   882   998 E DUSS85  : [MediaRecorderServer] Get /mnt/media_rw/emulated/1.mov duration 3
+11-12 12:12:47.352   882   998 I DUSS85  : [MediaRecorderServer] File list: 0.mov
+11-12 12:12:47.355   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35181 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.359   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35182 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.359   876  1370 E DUSS5A  : sys_event_get_date: resp time to host :0x1902, 2026-11-12-12:12:47, GMT 3, result:0
+11-12 12:12:47.365   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35183 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.371   886  1055 E DUSS73  : wl_mgr: lk_state: wlm_link_state_manage_task(460): failed to get target dev, ret 7, wlm_link_state_manage_task
+11-12 12:12:47.380   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35184 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.380   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35185 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.380   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35186 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.386   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35187 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.398   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35188 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.399   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35189 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.405   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35190 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.409   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35191 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.415   876  1370 E DUSS5A  : plat_usb_otg_event_callback enter, peer_host is: 0x1902
+11-12 12:12:47.416   878  1434 I DUSS70  : [app_utils] handleCmdReq() line 81: Push DUSS_MB_CMD_BATTERY_GET_STATIC_INFO begin
+11-12 12:12:47.416   878  1434 I DUSS70  : [app_utils] handleGetBatteryInfoCb() line 71: IntegratedBatteryManager: get battery dynamic info: voltage[7092mv], percent[61], temp[230]
+11-12 12:12:47.416   878  1434 E DUSS70  : [app_utils] checkBatteryStability() line 113: IntegratedBatteryManager: max-min = 0.000000, BatteryVoltageStatus = 14
+11-12 12:12:47.416   878  1434 I DUSS70  : [app_utils] updateBatteryUsageInfo() line 92: IntegratedBatteryManager: update battery usage info: voltage[7.092000V], percent[61], auth_type[1],charge_state[1]
+11-12 12:12:47.416   878  1434 I DUSS70  : [app_utils] getCurrentGlassType() line 487: ProductManager: current glass type is 4
+11-12 12:12:47.416   878  1434 I DUSS70  : [app_utils] pushBatteryInfo() line 241: IntegratedBatteryManager: push battery info to ew, voltage[7.092000V], percent[61], auth_type[1], tmp_warning[0], battery_status[1],charge_state[2]
+11-12 12:12:47.416   876  1370 E DUSS5A  : plat_usb_otg_event_callback enter, peer_host is: 0x1902
+11-12 12:12:47.416   876  1638 I DUSS5A  : peer_host:0x1902 (UI: 0x1c00, M7: 0x1902)
+11-12 12:12:47.416   876  1638 I DUSS5A  : new msg form  M7 or test
+11-12 12:12:47.416   876  1638 E DUSS5A  : otg_mode:0x02 from M7
+11-12 12:12:47.416   876  1638 I DUSS5A  : peer_host:0x1902 (UI: 0x1c00, M7: 0x1902)
+11-12 12:12:47.416   876  1638 I DUSS5A  : new msg form  M7 or test
+11-12 12:12:47.416   876  1638 E DUSS5A  : otg_mode:0x02 from M7
+11-12 12:12:47.419   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35192 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.419   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35193 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.419   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35194 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.419   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35195 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.425   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35196 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.429   924  1247 E DUSS6F  : gfsk_agent: dev_mgr: rf/rssi1/2[2,127,127]recv/pkt[0,120]f-m/freq/area/tx-area[14,2410,1,1]rc-sta[0]confl/sdr-t[0,0]miss[[72,40,40],[68,0,0],[66,40,40],[60,0,0],[58,0,0],[10,40,40],[0,0,0],[0,0,0]].fm/area[14,1]rc[,0,0][0]
+11-12 12:12:47.431   878  1601 I DUSS4A  : EW-PLATFORM: value_5d: 1743
+11-12 12:12:47.435   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35197 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.439   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35198 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.440   307   698 E DUSS6C  : sdr_log  duss_hal_bulk_read() ok, interface=7, size =  4034
+11-12 12:12:47.445   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35199 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.449   878  1617 I DUSS4A  : trace: "DuOSD::GlassBatteryIndicator.onHandleVoltageEvent 1: voltage ", 7.092000, ", lowVoltageCounter ", 0, ", lowVoltageHitCondition ", 5, ", lowVoltageThreshold ", 6.280000, ", low battery strategy ", set:0x00000003
+11-12 12:12:47.449   878  1617 I DUSS4A  : trace: "currentChargeStatus: ", 2, "batteryPercent: ", 61
+11-12 12:12:47.450   874   888 E DUSS42  : Timeout: 0x1d02_event_handle, time 100000 us for 854 time
+11-12 12:12:47.450   874   888 E DUSS42  : [LINK_DEBUG-EVENT_HANDLE-MONITOR] Handle event timeout in monitor. Detail: seq_id=36864 message=0x00190031 with attr=0x00000040 from machine=0x0000 host=0x0a00 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.455   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35200 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.459   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35201 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.465   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35202 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.469   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35203 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.475   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35204 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.479   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35205 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.485   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35206 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.449   878  1617 I DUSS4A  : trace: "currentChargeStatus: ", 2, "batteryPercent: ", 61
+11-12 12:12:47.491   878  1601 I DUSS4A  : EW-PLATFORM: value_5d: 1741
+11-12 12:12:47.496   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35207 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.499   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35208 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.499   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35209 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.509   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35210 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.516   876   876 E DUSS5A  : MONITOR: cpu general loading: 85.294%
+11-12 12:12:47.517   876   876 I DUSS5A  : INFO: *******sys_status:0x00*******
+11-12 12:12:47.519   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35211 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.520   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35212 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.523   882   998 E DUSS85  : [MediaRecorderServer] Get /mnt/media_rw/emulated/0.mov duration 3
+11-12 12:12:47.524   882   998 I DUSS85  : [MediaRecorderServer] Url: playlist:/mnt/media_rw/emulated:0.mov;1.mov;2.mov;3.mov;4.mov;5.mov;6.mov;7.mov;8.mov;9.mov;
+11-12 12:12:47.524   882   998 I DUSS85  : [MediaRecorderServer] Get record filepath = playlist:/mnt/media_rw/emulated:0.mov;1.mov;2.mov;3.mov;4.mov;5.mov;6.mov;7.mov;8.mov;9.mov;
+11-12 12:12:47.525   878  1459 I DUSS85  : [MediaRecorderClient] record server get param succeed
+11-12 12:12:47.525   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35213 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.535   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35214 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.539   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35215 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.545   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35216 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.549   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35217 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.551   878  1412 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 6 not found
+11-12 12:12:47.551   878  1412 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 7 not found
+11-12 12:12:47.551   878  1412 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 8 not found
+11-12 12:12:47.551   878  1412 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 9 not found
+11-12 12:12:47.551   874   888 E DUSS42  : Timeout: 0x1d02_event_handle, time 100000 us for 855 time
+11-12 12:12:47.551   874   888 E DUSS42  : [LINK_DEBUG-EVENT_HANDLE-MONITOR] Handle event timeout in monitor. Detail: seq_id=36864 message=0x00190031 with attr=0x00000040 from machine=0x0000 host=0x0a00 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.559   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35218 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.559   876  1370 E DUSS5A  : sys_event_get_date: resp time to host :0x1902, 2026-11-12-12:12:47, GMT 3, result:0
+11-12 12:12:47.559   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35219 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.569   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35220 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.571   886  1055 E DUSS73  : wl_mgr: lk_state: wlm_link_state_manage_task(460): failed to get target dev, ret 7, wlm_link_state_manage_task
+11-12 12:12:47.575   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35221 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.579   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35222 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.579   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35223 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.584   882  1121 I DUSS43  : Warning! ack timeout is less than monitor interval.
+11-12 12:12:47.585   882  1121 E DUSS43  : Warning! ack timeout is less than monitor interval.
+11-12 12:12:47.585   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35224 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.585   882  1121 I DUSS85  : Report errcode 0 result 0
+11-12 12:12:47.591   878  1610 I DUSS5D  : gs_notification_ui_propose_item() line 2914: gs_notification_ui_propose_item code 12 event 1
+11-12 12:12:47.591   878  1610 F DUSS70  : [app_utils] nc_add() line 287: nc_add update life item 1/2, 8, c, 0
+11-12 12:12:47.592   878  1617 I DUSS4A  : trace: "Device Post: set UIProposedItem_DeviceNotificationCenter"
+11-12 12:12:47.595   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35225 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.596   878  1417 F DUSS70  : [app_utils] utilSendEventSync() line 288: succeed to send v1 cmd sync, peer_host 0x0e00, msg_id 0x6002f, seq_id 261, msg_len 1, resp_len 2, resp_buf[0] 0
+11-12 12:12:47.596   878  1417 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 6 not found
+11-12 12:12:47.596   878  1417 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 7 not found
+11-12 12:12:47.596   878  1417 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 8 not found
+11-12 12:12:47.596   878  1417 F DUSS70  : [app_utils] nc_remove() line 348: nc_remove item c, 9 not found
+11-12 12:12:47.596   878  1417 I DUSS70  : [app_utils] doLinkCheck() line 171: DevNotify: disconnect with 801 more than 5 seconds, reconnect
+11-12 12:12:47.599   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35226 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.605   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35227 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.615   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35228 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.619   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35229 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.626   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35230 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.629   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35231 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.639   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35232 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.639   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35233 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.645   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35234 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.651   874   888 E DUSS42  : Timeout: 0x1d02_event_handle, time 100000 us for 856 time
+11-12 12:12:47.651   874   888 E DUSS42  : [LINK_DEBUG-EVENT_HANDLE-MONITOR] Handle event timeout in monitor. Detail: seq_id=36864 message=0x00190031 with attr=0x00000040 from machine=0x0000 host=0x0a00 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.655   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35235 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.659   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35236 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.662   876   974 E DUSS42  : Timeout: 0x1c01_ch_13_router, time 50000 us for 1 time
+11-12 12:12:47.662   876   974 E DUSS42  : [LINK_DEBUG-MB_FORWARD-MONITOR] Send message timeout. Detail: seq_id=297 message=0x00000082 with attr=0x00001040 from machine=0x0000 host=0x1c05 to machine=0x0000 host=0x0a01 
+11-12 12:12:47.665   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35237 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.672   878  1601 I DUSS4A  : EW-PLATFORM: value_5d: 1736
+11-12 12:12:47.675   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35238 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.680   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35239 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.683   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35240 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.685   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35241 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.687   878  1434 F DUSS70  : [app_utils] handleSDRRole() line 1428: HdvtManager: msg_len 2, seq_id 7602, peer_host 0x0e00, msg_id 0x90043, msg_buf[0] 2
+11-12 12:12:47.695   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35242 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.700   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35243 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.701  1062  1062 E DUSS43  : [LINK_DEBUG-EVENT_SEND-WAIT_LIST] Timeout to wait ack. Detail: seq_id=89 message=0x00000000 with attr=0x00001040 from machine=0x0900 host=0x0500 to machine=0x0000 host=0x1c00 
+11-12 12:12:47.701  1062  1062 E DUSS7F  : send ping msg failed, this_host:500,target:1c00! result -1002
+11-12 12:12:47.701   886  1044 E DUSS73  : libwlm: failed to get master sync_time, is_sync_master 0
+11-12 12:12:47.705   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35244 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.719   876   974 E DUSS42  : Timeout: 0x1c01_ch_13_router, time 50000 us for 2 time
+11-12 12:12:47.719   876   974 E DUSS42  : [LINK_DEBUG-MB_FORWARD-MONITOR] Send message timeout. Detail: seq_id=297 message=0x00000082 with attr=0x00001040 from machine=0x0000 host=0x1c05 to machine=0x0000 host=0x0a01 
+11-12 12:12:47.719   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35245 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.719   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35246 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.719   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35247 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.719  1062  1062 I DUSS7F  : get_battery_info_from_agent success
+11-12 12:12:47.719  1062  1062 I DUSS7F  : 1,10,real_soc:61,bat_on_charge:2,full_capacity:2,batery_circle_time:0,current:0,temperature:230,bat_in_pos:0,authen_state:1,len:43
+11-12 12:12:47.720  1062  1062 I DUSS7F  : cur_vol:7100,soc_warning:0,present_state:0,has_soc_low:0,temperature:230,capacity:61,bat_charge:2,pg_state:0,battery_type:1,closed_reason:0
+11-12 12:12:47.741   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35248 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.742   878  1601 I DUSS4A  : EW-PLATFORM: value_5d: 1731
+11-12 12:12:47.742   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35249 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.742   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35250 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.742   876  1299 I DUSS46  : Iap2_UsbDeviceTransport_IsConnect() line 195: Iap2 isConnect: False
+11-12 12:12:47.753   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35251 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.753   874   888 E DUSS42  : Timeout: 0x1d02_event_handle, time 100000 us for 857 time
+11-12 12:12:47.753   874   888 E DUSS42  : [LINK_DEBUG-EVENT_HANDLE-MONITOR] Handle event timeout in monitor. Detail: seq_id=36864 message=0x00190031 with attr=0x00000040 from machine=0x0000 host=0x0a00 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.762   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35252 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.762   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35253 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.762   876  1370 E DUSS5A  : sys_event_get_date: resp time to host :0x1902, 2026-11-12-12:12:47, GMT 3, result:0
+11-12 12:12:47.762   876  1343 E DUSS46  : usbpri2_slave_send() line 2219: usbpri2 error: send data fail, -1/110. len: 77, timeout: 150, in04
+11-12 12:12:47.762   876  1343 F DUSS45  : linux_bulk_write as device,0,0,0,0,4 faild, send timeout
+11-12 12:12:47.762   876  1343 E DUSS42  : Stopped with overtime 103541us (188680523us - 188576982us)! Timeout 50000us
+11-12 12:12:47.762   876  1343 F DUSS41  : [LINK_DEBUG-MB_FORWARD-N/A] Router error -1002 on host 1c01. Detail: seq_id=297 message=0x00000082 with attr=0x00001040 from machine=0x0000 host=0x1c05 to machine=0x0000 host=0x0a01 
+11-12 12:12:47.765   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35254 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.769   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35255 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.771   886  1055 E DUSS73  : wl_mgr: lk_state: wlm_link_state_manage_task(460): failed to get target dev, ret 7, wlm_link_state_manage_task
+11-12 12:12:47.775   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35256 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.779   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35257 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02 
+11-12 12:12:47.785   874   956 E DUSS43  : [LINK_DEBUG-EVENT_RECV-EVENT_DISPATCH] Deal with request error -1001. Detail: seq_id=35258 message=0x000300d7 with attr=0x00000000 from machine=0x0000 host=0x1902 to machine=0x0900 host=0x1d02

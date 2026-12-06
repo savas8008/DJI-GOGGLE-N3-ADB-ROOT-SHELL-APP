@@ -1,0 +1,5 @@
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 12:13 mmc0 -> ../../devices/platform/soc/f0000000.ahb/f9300000.dwmmc0/mmc_host/mmc0
+lrwxrwxrwx 1 root root 0 2026-11-12 12:13 mmc1 -> ../../devices/platform/soc/f0000000.ahb/f9304000.dwsd0/mmc_host/mmc1
+/sys/class/mmc_host/mmc0
+/sys/class/mmc_host/mmc1

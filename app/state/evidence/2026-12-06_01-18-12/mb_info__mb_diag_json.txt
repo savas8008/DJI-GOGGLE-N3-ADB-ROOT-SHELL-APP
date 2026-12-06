@@ -1,0 +1,31 @@
+2:    "mb_diagnosis": {
+3-        "active": 1,
+4-        "soc": "E3T",
+5-        "buf_number": 256,
+6-        "timebase": "monotonic",
+7-        "log_channel": "diag_recorder",
+8-        "filter_mode": "none",
+9-        "filter_list": []
+10-    },
+11-      "log": {
+12-          "default_level": "error",
+13-          "default_channel": "android_log",
+14-          "default_mask": "enable_all",
+15-          "default_format": [
+16-              "basic"
+17-          ],
+18-          "default_module": [
+19-              "unknow",
+20-              "osal",
+21-              "mb",
+22-              "tm",
+23-              "event",
+24-              "sketch",
+25-              "hal",
+26-              "wl"
+27-          ]
+28-      },
+29-      "blackbox": {
+30-          "active"            : 0,
+31-          "base_dir"          : "/blackbox/misc",
+32-          "prefix"            : "",

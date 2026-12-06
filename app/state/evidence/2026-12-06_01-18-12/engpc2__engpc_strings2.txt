@@ -1,0 +1,152 @@
+__open_2
+is_data_dir_ready
+opendir
+readdir
+pthread_attr_init
+pthread_create
+__read_chk
+__write_chk
+isatty
+pthread_mutex_lock
+pthread_mutex_unlock
+read
+write
+__readlink_chk
+dlopen
+fopen
+uevent_open_socket
+usb_getConf
+usb_getMaxSpeedPath
+usb_getStatePath
+usb_vser_enable
+/vendor/etc/engpc/dev
+load thread manager...
+set host dev diag port
+COM_CP_DIAG
+can not find host dev diag port.
+set host dev wcn at port
+COM_WCN_AT
+can not find host wcn at port.
+modem log dest: %s
+wcn log dest: %s
+COM_DIAG
+%s: times:%d, failed to open tty dev:  %s, fd = %d
+wait_for_modem_alive
+%s: times:%d, succ open tty dev:  %s, fd = %d
+can't find port: COM_DIAG
+PORT_UNKNOWN
+DATA_DIAG
+DATA_WCN_DIAG
+DATA_WCN_AT
+thread: %s fail!
+runInThread
+invalid port: %s
+name = %s, src = %s, dst = %s, dataType = %s, ap_process = %d
+%s: add dest port
+Open %s error...%s
+COM_AT
+ portType is PORT_LOOP
+ portType is PORT_INTERFACE
+ portType is PORT_UNKNOWN
+%s alread opened, return m_fd = %d, m_nClient = %d
+open: %s
+open fail! error = %s, sleep 1s, then retry!
+open %s fail,  error = %s
+open succ: m_fd = %d, portType = %s
+reopen
+invalid  fd! please open first.
+read select...m_fd = %d, m_pipeMonitor = %d
+read notify...
+read...
+read fail: %s
+reopen succ
+reopen %s fail: %s
+===> read ap_process = %d
+this frame is half, continue read ...
+write select...m_fd = %d
+write w_cnt = %d
+write fail: %s
+write_to_host_diag fail: g_lpModMgr = NULL or s_lpModMgr->m_lpHostDiagPort = NULL
+process
+processDiag
+%s: Dymic CMD=%s modules_list->callback.type=%d, modules_list->callback.subtype=%d, finded
+%s eng_diag_func return %d, continue find next callback func
+%s: Dymic eng_diag_func == NULL
+%s: Dymic next_data_callback
+processAT
+%s: eng_at_dymic_hdlr return ENG_DIAG_RET_UNSUPPORT, continue
+unable to open %s: %s
+%s readsize:%d lnk_path:%s 
+ERROR! Fail to readlink!
+%s dlopen fail! %s 
+%s is not allow to read!
+internalRegCallBack
+process:
+pre_write
+post_write
+activeOtherChnlDstPort: dev:%s, port: %s
+chnl thread: %s
+read
+open src fail: %s, error = %s
+open dst fail: %s, error = %s
+read fail, break
+process: need ap process: %d
+DYMIC_RET_NO_RESPONSE_TO_PC: continue to read next req
+DYMIC_RET_DEAL_SUCCESS: write to src port
+pre write return !0, continue
+post write return !0, continue
+write fail, continue
+write...: portType = %s
+androidboot.mode=autotest
+autotest
+androidboot.mode=factorytest
+factorytest
+%s MODEMLOG=%d
+%s WCNLOG=%d
+%s: iDiagSwitch = %d
+notify slogmodem to disable agdsp log fail!
+modem log already to pc!
+notify slogmodem to enable agdsp log fail!
+modem log already to t card!
+modem log already to no log!
+DISABLE_LOG WCN
+wcn log already to pc!
+ENABLE_LOG WCN
+wcn log already to t card!
+wcn log already no log!
+AT+DIAGOPEN
+AT+DIAGCLOSE
+eng_soc thread start error
+open %s failed: %s
+eng_socket_rw_thread
+%s  socket_read_buf = %d %d %d
+eng_timesync thread start
+modemd
+%s: read error[%s], can't read time info
+%s: modemd socket disconnect
+%s: Modem Reset, notice pc tool Error[%s]
+%s: Modem Reset, notice pc tool success
+%s: read %d bytes, can't read time info
+P-ARM Modem Assert
+TD Modem Assert
+Modem Assert
+Modem Reset
+Modem Alive
+Modem Blocked
+%s: eng_diag_write2pc ret=%d !
+poll slogmodem fail
+err response from slogmodem
+notice_slogmodem: client connect...
+slogmodem
+notice_slogmodem: client connect succ!! fd = %d
+can't connect to slogmodem server, ERROR:%s
+set slogmodem socket to O_NONBLOCK error
+FLUSH command write error, len=%d, ERROR:%s
+%s process return %d: %s
+%s write return %d
+    portName = %s 
+    portType = %s 
+    portPath = %s 
+    srcPortName = %s 
+    dstPortName = %s 
+    ap_process = %s

@@ -1,0 +1,5 @@
+371:                      "event": ["none", "start_factory", "stop_factory", "normal_charger", "start_charger",
+379:                          {"name": "factory",         "event": ["start_factory"],                       "in": {"action": "P3", "lpc_client": ["0x1C07", "0"]}}
+628:              "perf_test": {
+685:          "dji_amt": {
+1637:      "amt_service": {

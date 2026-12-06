@@ -1,0 +1,399 @@
+===== /system/bin/dji_sdrs_agent
+duss_log_dump_backtrace
+sdrs_dump_channel_parse
+Dump file index: %d
+Blackbox latest file is invlaid (%d:%d:%d)!
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump_v0.c
+[autotest] msg_len: %u error, seq %u 
+dump_v0
+sdrs_log_store_get_latest
+sdrs_dump_channel_active
+dump channel:%s, file name:%s index uncorrect:send index:%d write index:%d
+Dump: File info %s format incorrect!
+pm_dump_ack_data
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump_v1.c
+Open latest file %s FAILED!
+sdrs dump channel recv file name:%s size:%d handle res:%d
+sdrs_dump_v0_channel_write
+sa_event_autotest
+sdrs_dump_store_open_next_file
+sdrs_dump_file_list_init
+Dump file name: %s
+dji_mb_ctrl -S test -R diag -g 9 -t 0 -s 6 -c 0x2f -1 0x01
+[autotest] opcode: %u error, seq %u 
+sdrs_log_store_updata_latest
+Blackbox latest file BROKEN! %d
+latest
+sdrs_dump_v1_channel_write
+sdrs_dump_channel_handle_file_notify
+sdrs_dump_v0_channel_parse
+Dump: Can't found file info ending char!
+[autotest] subcmd: %u, seq %u
+PM:[%s]@(%d)dump-%d:[%x,%x,%x,%x,%x,%x,%x,%x,%x][%d]
+sdrs_dump_delete_oldest_file
+Dump: File info format incorrect!
+[autotest]: Wrong sub_cmd 0x%02x!
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump.c
+sdrs_dump_channel_handle_msg
+dump channel:%s file name:%s write size:%d config single file size:%d
+sdrs_dump_v0_channel_create
+sdrs_dump_v1_channel_create
+Dump: output channel is null!
+[autotest] set disable_heartbeat %d
+dump
+sdrs_dump_channel_write
+sdrs dump channel handle write data fail:%d, total index:%d cur index:%d
+sdrs_dump_file_list_remove
+dump channel:%s, file name:%s index:%d but recv byte:%d
+sdrs_dump_file_list_updatelist
+sdrs_dump_channel_handle_file_data
+PM:dump-%d:[%x,%x,%x,%x,%x,%x,%x,%x,%x][%d]
+Dump %s/%s Done!
+[autotest] sa_heartbeat_handle is null
+dump channel:%s file name:%s recv len:%d write len:%d
+dump channel:%s, file name:%s send index:%d recv size:%d
+Dump: Cant't find output channel!
+dump channel:%s file name:%s transfer abnormal, expect len:%d recv len:%d
+sdrs_dump_file_list_insert
+Dump FSM: %s->%s
+Dump file length: %d
+sdrs_dump_v1_channel_parse
+dump_v1
+sdrs dump channel total len:%d recv len:%d handle len:%d
+sdrs dump channel recv file:%s end
+)Iqy
+===== /system/bin/dji_sys
+_ZN7android7perfmgr11HintManager8DumpToFdEi
+_ZN7android7BBinder4dumpEiRKNS_6VectorINS_8String16EEE
+duss_dump_set_enable
+dn_dev_all_info_dump
+pthread_cond_broadcast
+duss_log_dump_backtrace
+dump_data
+test_hal_storage -c '0 volume detach_pc'
+test_agent
+SYS_DIAG: UAV is during fly, don't support fly
+SYS_DIAG: begin ag801_avionics_diag_test
+SYS_DIAG: %s: sow_motor_ctrl failed:%d, esc_id:%d, action:%d
+test.applv.enable
+pn_dev_info_dump_device_info
+PN: dev_info is NULL, cannot dump
+ac103_rtc_test_timer_thread
+IDS: IDS test success
+SYS_DIAG: %s: duss_event_send_sync faild: %d
+/tmp/latest_flight_system_path
+sys_diag_subscribe_fly_status
+SYS_DIAG: dev_id invalid:%08x, correct dev_id:%08x
+ag801_avionics_diag_test
+sys_payload_negotiate_dump_buf
+scc_gss_master_controller_test_task_start
+file %s not exit, not enable kpanic event track test.
+sys_wait_diag_task_entry
+SYS_DIAG: push diag progress result:%d, seq_no:%d type:%d id:%d status:%d progress:%d reson:%d
+SYS_DIAG: ag801_esc_diag_test, estimated_cost_s:%d
+ag801_matrial_motor_diag_test
+sys_adsb_test_mode_request
+[temp TEST_CMD]fan_status_push bits[5:4] are set to %d, peer host 0x%x
+SYS_DIAG: %s: duss_osal_event_set failed:%d
+sys_event_diag_execute_req
+ag801_enter_diag_mode
+ag801_link_diag_test
+SYS_DIAG: run %s, result failed
+SYS_DIAG: end ag801_avionics_diag_test
+TEST ONLY: send ack to app failed!
+/data/sysmode/ac103_rtc_test
+reboot,test
+IDS: run testcase %d failed with 0x%x
+diag_mutex
+SYS_DIAG: duss_osal_event_create failed! result %d
+/system/bin/test_v1_pmic_link.sh
+pn_dev_info_dump_data_info
+Event broadcast listening init failed: %d
+v1_cb_event_broadcast
+Receive event broadcast: cmd: %d
+SYS_DIAG: sys diag center already init
+SYS_DIAG: %s: get sys info failed!
+pm_dump_ack_data
+PAYLOAD: Test new channel fail %d
+SYS_DIAG: task create error: %d
+sys_diag_progress_timer
+SYS_DIAG: %s: duss_osal_task_join failed:%d
+SYS_DIAG: diag alive last alive msg is %llu us ago
+SYS_DIAG: %s: exit_diag_mode failed:%d
+SYS_DIAG: %s: type is invalid:%d
+SYS_DIAG: %s: diag status:%d is bussy
+SYS_DIAG: %s: duss_event_send_sync failed:%d
+SYS_DIAG: %s: spray_motor_ctrl failed:%d, motor_type:%d, action:%d
+ag801_pump_motor_diag_test
+test.applv.func.on
+sys_diag
+PN: Test new channel fail %d
+ac205_dump_mac_addr
+event_broadcast_listening_init
+IDS: project testcase num = 0x%x
+IDS: run testcase, test_id = 0x%x, desc = %s
+IDS: testcase %d failed with 0x%x
+SYS_DIAG: duss_osal_mutex_create create failed
+sys_diag_execute
+SYS_DIAG: register command: set: 0x%02x id: 0x%02x, result: %d
+SYS_DIAG: %s: diag type:%d id:%d is invalid
+SYS_DIAG: %s: sys_diag_terminate failed:%d
+SYS_DIAG: end ag801_nozzle_motor_diag_test
+SYS_DIAG: send ping msg success,this_host:%x,target:%x
+SYS_DIAG: begin wait deliver stop
+	-t: test mode
+send_ids_test_result_to_server
+SYS_DIAG: duss_ps_msg_async_receive %s failed %d
+SYS_DIAG: %s: run cap_type:%d cap_id:%d failed: %d
+SYS_DIAG: func:%s, get event client failed!
+SYS_DIAG: diag center mode is already diag
+sys_event_diag_terminate_req
+ag801_throw_motor_diag_test
+%s: data_info is NULL, cannot dump
+test_temp bit is set, stop here
+ac103_start_rtc_test_timer
+dds_agent_send_to_test
+SYS_DIAG: get stop fly status
+SYS_DIAG: %s: cap_type is invalid:%d
+sys_diag_event_start
+SYS_DIAG: diag center mode is already default
+hardware/dji/service/system/fault_diag/sys_diag_platform_v1_ag801.c
+SYS_DIAG: begin wait matrial stop
+sys_diag_get_cap_elem
+SYS_DIAG: %s: send faild:%d, peer_host:%04x
+SYS_DIAG: %s: sow_motor_ctrl failed:%d, motor_type:%d, action:%d
+rm -r /blackbox/system/coredump/*
+test_timer random_cnt: %d, result: %d, do simulate key
+SYS_DIAG: start sys_diag_alive_timer fail %d
+SYS_DIAG: begin ag801_esc_diag_test
+SYS_DIAG: begin ag801_deliver_motor_diag_test
+IDS: No testcase config for project
+run_testcase
+SYS_DIAG: subscriber fs/osd_motor_blade success
+diag_msgq
+sys_diag_alive_timer_callback
+SYS_DIAG: diag center mode is running diag, don't support exit
+sys_diag_disable_fly
+PM:[%s]@(%d)dump-%d:[%x,%x,%x,%x,%x,%x,%x,%x,%x][%d]
+temp: Test_fan bit is set, just return here
+SYS_DIAG: sys_diag_event_start fail %d
+sys_diag_blade_dds_callback
+SYS_DIAG: recv diag_mode_switch_req msg, protocol_version:%d product_line:%d product_type:%d product_id:%d mode_cmd:%d
+SYS_DIAG: %s: sys_push_diag_info failed:%d
+SYS_DIAG: begin ag801_pump_motor_diag_test
+TEST ONLY: send ack to app success!
+ac203_dump_mac_addr
+===== /system/bin/dji_amt
+[AudioFacotyTest]:cmd [speaker]not support factory sub class %d
+[AudioFacotyTest]:cmd [speaker] StopCmd: call duss_event_resp_ok done
+[AudioFacotyTest]: write data len %d FAIL
+[AudioFacotyTest]:cmd [CALIB]%s failed, ret %d
+[AudioFacotyTest]:cmd [speaker]cmdstr %s
+sys_amt_audio_factory_test
+[AudioFacotyTest]:cmd [speaker]not support category %d
+[AudioFacotyTest]: data_type=%d; channels=%d, freq_bin_num=%d 
+[AudioFacotyTest]:cmd [speaker]not support item %d
+[AudioFacotyTest]:INVALID data len, channels=%d; freq_bin_num=%d, param_len=%d
+[AudioFacotyTest]:cmd [speaker] type=%d; bin_name=%d, operate=%d, iodev_name=%d,file_name=%d, file_type=%d, sample_freq=%d, sample_bits=%d, channel=%d volume=%d
+/data/dji/log/amt_test
+[AudioFacotyTest]:cmd [speaker]buffer 0x%2x %2x %2x %2x %4x
+[AudioFacotyTest]:cmd [speaker]stop test_audio 
+/system/bin/test_audio_calibrate.sh %d
+[AudioFacotyTest]: write data len %d success
+[AudioFacotyTest]:cmd [speaker]invalid parm len %d
+[AudioFacotyTest]:cmd [speaker] Play: call duss_event_resp_ok done
+set_test_result.sh %s %d PASS
+[AudioFacotyTest]:cmd [CALIB]cmdstr %s
+set_test_result.sh %s %d FAIL
+dump_data_to_encrypt_log
+AMT Get log cmdid %d still testing, resp errcode [0x%x]!
+[AudioFacotyTest]:Unable to open file '/factory_data/init.cali'
+/system/bin/test_audio_factory.sh %d %d %d %d %d %d %d %d %d &
+[AudioFacotyTest]:cmd [speaker] len=%d; parm[0]=0x%x;[1]=0x%x;[2]=0x%x;[3]=0x%x;[4]=0x%x;[5]=0x%x;[6]=0x%x;
+[AudioFacotyTest]:cmd [speaker]%s failed, ret %d
+prepare_factory_test.sh
+test_pmic_power_good.sh
+test_proximity_sensor.sh
+test_ddr_dfs.sh
+test_emmc.sh
+test_pmic_i2c.sh
+test_cpld_i2c.sh
+test_cpld_spi.sh
+test_iris6_i2c.sh
+test_sd_card.sh
+test_mfi_i2c.sh
+test_ddr_ntc.sh
+test_lcd_ntc.sh
+test_hw_version.sh
+test_aw99703_bl_ic.sh
+test_charger_good.sh
+test_wifi.sh
+test_gps_link.sh
+test_panel_hw_pipe.sh
+test_mp_stage.sh
+test_sdrlog_e3t_uart5_link.sh
+test_reset_s2_link.sh
+test_sparrow2_link.sh
+test_sparrow2_tsync.sh
+test_sparrow2_hw_ver.sh
+test_rf.sh
+test_rgb_leds.sh
+test_buzzer.sh
+test_rtc_good.sh
+test_bat_info.sh
+test_usb_link_e3t_s2.sh
+test_keys.sh
+test_led_status.sh
+test_usb_otg.sh
+test_fc_status.sh
+test_temp_change.sh
+test_fan.sh
+test_fan_capture.sh
+test_fan_link.sh
+test_camera_link.sh
+test_read_hw_ver.sh
+test_enable_pps.sh
+===== /system/bin/dji_engpc
+set host dev diag port
+COM_CP_DIAG
+can not find host dev diag port.
+COM_DIAG
+can't find port: COM_DIAG
+DATA_DIAG
+DATA_WCN_DIAG
+write_to_host_diag fail: g_lpModMgr = NULL or s_lpModMgr->m_lpHostDiagPort = NULL
+processDiag
+%s eng_diag_func return %d, continue find next callback func
+%s: Dymic eng_diag_func == NULL
+%s: eng_at_dymic_hdlr return ENG_DIAG_RET_UNSUPPORT, continue
+androidboot.mode=autotest
+autotest
+androidboot.mode=factorytest
+factorytest
+%s: iDiagSwitch = %d
+AT+DIAGOPEN
+AT+DIAGCLOSE
+%s: eng_diag_write2pc ret=%d !
+===== /system/bin/dji_mb_ctrl
+test
+===== /system/bin/dji_wlm
+wlm_share_info_dump
+lc_dump_liveview_status
+wl_mgr: agt_mgr: %s(%d): failed to resp bw_inject test, ret %d, %s
+hardware/dji/service/wl_manager/modules/agt_mgr/wlm_agt_mgr_test.c
+wl_mgr: msg_consumer: %s(%d): failed to dump recv msg stat, ret %d, %s
+wlm_dev_mid_msg_dump
+wlm_dev_route_dump
+wl_mgr: mid_test_tool: %s(%d): test is ongoing, ignore trig requst!!!
+wl_mgr: mid_test_tool: %s(%d): set WLM_V3_AUTO_TEST_ROUTE_TEST_EVENT event failed:%d
+wlm_et_cb_dump_fly_ctrl_osd
+dbg.wlm_osd_dump
+dbg.wlm_dump_filter
+wl_mgr: test_wlm: %s(%d): pc_sta: pwr_dtx %u, pwr_dl_tm_master %u, pwr_dl_tm_slave %u, pwr_tpc %u, s2_sta %u, sdr_power_level %u, lte_power_level %u, wifi_power_level %u, gfsk_power_level %u
+wl_mgr: test_wlm: %s(%d): ability_nego: case_id %u, comm_uav_result %u, comm_rc_result %u, comm_glass_result %u special_uav_result %u, special_rc_result %u, special_glass_result %u.
+wl_mgr: test_wlm: %s(%d): failed to resp ssfn query, ret %d
+wlm_hybird_loading_test
+wl_mgr: test_wlm: %s(%d): start msg flood task, %s
+hardware/dji/service/wl_manager/modules/test_tool/wlm_other_test.c
+wl_mgr: other_test: %s(%d): liveview_venc_cfg: %s
+wl_mgr: other_test: %s(%d): failed to parse object: channel/wlm_data_type, json_temp %p
+wl_mgr: other_test: %s(%d): uav_test_monitor, test case %d, sub_case %d, stage %d, timeout %d, peroid %d, sdr_tput %d kbps
+wl_mgr: other_test: %s(%d): liveview test, gnd task exit.
+wl_mgr: other_test: %s(%d): liveview test, send test mode to uav, mode %d 
+wlm_test_download_data_send_task
+wl_mgr: other_test: %s(%d): now data_len %d, send_package_num %d
+wlm_config_uav_test_download
+wl_mgr: other_test: dmb %s(%d): dmb timer timeout %u
+wl_mgr: other_test: dmb %s(%d): failed to modify dynamic command, ret %d
+wlm_dmb_test_task
+wl_mgr: other_test: dmb %s(%d): task finished, dmb->task_stop %u
+wl_mgr: other_test: %s(%d): null pointer exception, ctx %p, test_req %p, trig_event %p
+wl_mgr: other_test: %s(%d): failed to stop gnd local in test iframe, ret %d
+wl_mgr: other_test: %s(%d): iframe_test, not recv uav start ack, test abort
+wl_mgr: ability_nego: test %s(%d): unsupport test type %u, %s
+	trace dump beacon info:  setprop dbg.wlm_dump_beacon_msg 1
+	trace osd dump:          setprop dbg.wlm_osd_dump 1
+	trace dump_filter_msg:   setprop dbg.wlm_dump_filter 1
+	trace test_air_send:     setprop dbg.wlm_air_msg_send 1
+enable_test
+wl_mgr: agt_mgr_test: %s(%d): --------------------------------end------------------------------------
+wl_mgr: mid_test_tool: %s(%d): recv v3 auto test req: type :%d, event:%p, msg_head:%p, msg_buf:%p, msg_len:%d
+wl_mgr: mid_test_tool: %s(%d): dev[%u]:sn=%24s, mid[%s:%u], has_wlm:%d
+wl_mgr: rm_ctrl: %s(%d): failed to parse support_test_mode, use default!
+wlm_rm_dump_scene_cfg
+wl_mgr: test_wlm: %s(%d): invalid test sub cmd set, %u, %s
+wl_mgr: test_wlm: %s(%d): failed to get agt mgr, ret %d
+wl_mgr: test_wlm: %s(%d): wlm_agt_mgr_test_force_lte failed : %d, %s
+wl_mgr: other_test: %s(%d): download data start
+wl_mgr: other_test: %s(%d): wlm test service mode switch to %d
+wl_mgr: other_test: %s(%d): failed to parse object: service %s pretender, json_item %p
+hardware/dji/service/wl_manager/modules/test_tool/wlm_test_rmc.c
+wl_mgr: multi_liveview_test: %s(%d): null pointer exception, arg %p, %s
+wl_mgr: other_test: %s(%d): failed to send test cmd for download test, %d
+wl_mgr: other_test: dmb %s(%d): invalid operation %u
+wl_mgr: other_test: dmb %s(%d): failed to set wakeup event, ret %d
+wlm_test_iframe_uav_ack
+wl_mgr: other_test: %s(%d): iframe_test, send iframe result [%d][%d][%d] to 0x%04X, test_case_id %d
+wlm_ic_sdr_link_test_recv
+wl_mgr: mid_test_tool: %s(%d): query v3 auto test[%d] result, return test_status:%u, dev_num:%u
+wl_mgr: power_ctrl_test: %s(%d): fix_param: fly_status %u, camera_status %u, temp_sta %u, system_power_status %u, wifi_video_status %u, playback_status %u, glass_wl_status %u, factory_status %u, usb_status %u, upgrade_status %u, wireless_status %u, activation_status %u, log_export_status %u
+wlm_test_callback_ack
+wl_mgr: test_wlm: %s(%d): invalid param, %s
+wl_mgr: test_wlm: %s(%d): failed to josn test task, ret %d, %s
+wl_mgr: other_test: %s(%d): wlm test uav sdr in normal mode
+wl_mgr: other_test: %s(%d): liveview test, not recv uav start ack, test abort
+wlm_test_liveview_multi_gnd_stop
+wl_mgr: other_test: dmb %s(%d): cmd_set %#x, cmd_id %#x, timeout_ms %u
+wl_mgr: other_test: dmb %s(%d): state %s -> %s
+wl_mgr: other_test: dmb %s(%d): attrib %u, loss_rate %u, total_cnt %u, loss_cnt %u, recv_cnt %u, total_byte %u, throughput_rate %u
+wlm_dmb_recv_stop_test
+wlm_test_iframe_uav_task
+wl_mgr: other_test: %s(%d): iframe_test, send test mode to uav, mode %d, test_host_id 0x%04X
+wlm_ability_nego_dump
+wlm_agt_rpt_basic_info_dump
+wlm_data_fwd_dump
+wlm_mid_change_msg_dump
+wl_mgr: mid_test_tool: %s(%d): null pointer exception, %s
+wl_mgr: mid_test_tool: %s(%d): echo test ack recved, total %d from dev[%s:%u]-cid:%u
+wl_mgr: mid_test_tool: %s(%d): echo test ack recved from dev[%s:%u]-cid:%u, cid not equal:%u
+wlm_dev_mgr_dump
+wl_mgr: dev_mgr: %s(%d): failed to dump msg_stat, ret %d
+wlm_test_SYSMODE_SCENE
+wlm_test_send_exceed_v1_len
+wl_mgr: test_wlm: %s(%d): failed to start detect_wireless_msg_bw test, ret %d, %s
+wl_mgr: other_test: %s(%d): failed to trigger test link switch
+wl_mgr: other_test: %s(%d): test start, test_operation %u, case %d, cnt %d, interval %d
+wl_mgr: other_test: %s(%d): wlm test switch gnd normal subscriber server
+wl_mgr: other_test: %s(%d): wlm test switch uav simcard slot choiced internal slot
+wl_mgr: other_test: %s(%d): failed to stop test_iframe_feedback, ret %d
+wl_mgr: other_test: %s(%d): failed to parse other_test download, ret %d, %s
+wl_mgr: other_test: %s(%d): test service: %s, pretender %#x
+wlm_uav_test_monitor
+wl_mgr: other_test: %s(%d): calloc libwlm obj failed, %s
+wl_mgr: other_test: %s(%d): liveview test, start
+wlm_test_liveview_data_recv_task
+wlm_test_liveview_multi_gnd
+wlm_test_liveview_multi_gnd_rslt_push
+wl_mgr: multi_liveview_test: %s(%d): null pointer exception. %p, %s
+wl_mgr: other_test: dmb %s(%d): invalid type %u
+wl_mgr: other_test: %s(%d): send test case_id %d, type %d to 0x%04X, %d, [%d][%d][%d], reserve %d,%d,%d, host_id 0x%04X
+wl_mgr: other_test: %s(%d): iframe_test start done, gnd_wait_peer_ack_task exit, test_result %d
+factory_in_test
+wl_mgr: ability_nego: test %s(%d): null pointer exception, %p %p, %s
+wl_mgr: agt_mgr_test: %s(%d): bw_rate_ouput %u-%u-%u, total_moment_kbps %u, %u
+wl_mgr: mid_test_tool: %s(%d): unsupport cmd_type:%d
+wl_mgr: power_ctrl_test: %s(%d): failed to exec func test, input_seq %u, test_type %u, %s
+wl_mgr: test_wlm: %s(%d): failed to handle WLM_HYBIRD_LOADING_TEST cmd, ret %d, %s
+wlm_fmsg_test_callback_ack
+wl_mgr: test_wlm: %s(%d): recv msg_flood param update, %s
+wl_mgr: other_test: %s(%d): pq_test_gnd forward test result to 0x%X
+wl_mgr: other_test: %s(%d): start_cmd: %s
+wl_mgr: other_test: %s(%d): wlm send switch dongle simcard slot cmd to target 0x%x, result %d
+wl_mgr: multi_liveview_test: %s(%d): calloc libwlm obj failed, %s
+wl_mgr: multi_liveview_test: %s(%d): start test monitor, delay %d ms
+wl_mgr: multi_liveview_test: %s(%d): multi_liveview test, data_type %u, count %u, result %u, gnd task exit
+wl_mgr: other_test: %s(%d): wlm_send_data fail!, %d, %d, %s
+wl_mgr: other_test: %s(%d): wlm test init test data failed, %d
+wl_mgr: other_test: dmb %s(%d): invalid test case_id %u
+wl_mgr: other_test: dmb %s(%d): failed to set trig finish event, ret %d
+wl_mgr: other_test: %s(%d): null pointer exception, ctx %p, test_rsp %p

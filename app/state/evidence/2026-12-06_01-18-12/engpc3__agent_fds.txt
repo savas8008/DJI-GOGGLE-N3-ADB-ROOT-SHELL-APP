@@ -1,0 +1,31 @@
+PID=960
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 2 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 3 -> socket:[9108]
+--- maps ---
+57b71c7000-57b71ca000 r--p 00000000 fe:00 790                            /system/bin/dji_agent
+57b71ca000-57b71d1000 r-xp 00002000 fe:00 790                            /system/bin/dji_agent
+57b71d1000-57b71d2000 r--p 00008000 fe:00 790                            /system/bin/dji_agent
+57b71d2000-57b71d3000 rw-p 00008000 fe:00 790                            /system/bin/dji_agent
+7f64e10000-7f64e16000 r--p 00000000 fe:00 1436                           /system/lib64/libamt_util.so
+7f64e16000-7f64e23000 r-xp 00005000 fe:00 1436                           /system/lib64/libamt_util.so
+7f64e23000-7f64e25000 r--p 00011000 fe:00 1436                           /system/lib64/libamt_util.so
+7f64e25000-7f64e26000 rw-p 00012000 fe:00 1436                           /system/lib64/libamt_util.so
+7f64e81000-7f64ea0000 r--p 00000000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f64ea0000-7f64edd000 r-xp 0001e000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f64edd000-7f64ee5000 r--p 0005a000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f64ee5000-7f64ee6000 rw-p 00061000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f64f58000-7f64f62000 r--p 00000000 fe:00 1198                           /system/lib64/libusb.so
+7f64f62000-7f64f71000 r-xp 00009000 fe:00 1198                           /system/lib64/libusb.so
+7f64f71000-7f64f73000 r--p 00017000 fe:00 1198                           /system/lib64/libusb.so
+7f64f73000-7f64f74000 rw-p 00018000 fe:00 1198                           /system/lib64/libusb.so
+7f650c1000-7f650c2000 r--p 00000000 fe:00 1422                           /system/lib64/libdji_fw_verify_util.so
+7f650c2000-7f650c4000 r-xp 00000000 fe:00 1422                           /system/lib64/libdji_fw_verify_util.so
+7f650c4000-7f650c5000 r--p 00001000 fe:00 1422                           /system/lib64/libdji_fw_verify_util.so
+7f650c5000-7f650c6000 rw-p 00001000 fe:00 1422                           /system/lib64/libdji_fw_verify_util.so
+7f65d0a000-7f65d0f000 r--p 00000000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7f65d0f000-7f65d15000 r-xp 00004000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7f65d15000-7f65d16000 r--p 00009000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7f65d16000-7f65d17000 rw-p 00009000 fe:00 1418                           /system/lib64/libusbmuxd.so

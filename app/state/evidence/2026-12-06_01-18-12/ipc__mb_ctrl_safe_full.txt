@@ -1,0 +1,37 @@
+#!/system/bin/sh
+
+. aging_test_configure.sh
+
+dji_mb_ctrl_safe () {
+    TIMEOUT=3
+    RUN_TIME=10
+    PID=$BASHPID
+    echo "[$(date)] $PID trying to acquire lock.para:$*" >> $v1_record_file
+
+    (
+        if flock -x 3; then
+            echo "[$(date)] $PID acquired lock.para:$*" >> $v1_record_file
+            # sleep ${RUN_TIME}
+            r=`dji_mb_ctrl $*`
+            status=$?
+            if [ $status -ne 0 ]; then
+                echo "[$(date)] $PID send mb_ctrl fail.$r"  >> $v1_record_file
+            else
+                echo "[$(date)] $PID send mb_ctrl pass.$r"  >> $v1_record_file
+            fi
+            echo "[$(date)] $PID released lock.para:$*"  >> $v1_record_file
+            echo "mb_test:$r"
+            flock -u 3
+            exit $status
+        else
+              echo "[$(date)] $PID Another instance is probably running."
+              exit 1
+        fi
+    ) 3<> $v1_lock_file
+}
+
+if [ -f $v1_lock_file ]; then
+dji_mb_ctrl_safe $*
+else
+dji_mb_ctrl $*
+fi

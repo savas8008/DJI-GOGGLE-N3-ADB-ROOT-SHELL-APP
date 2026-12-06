@@ -1,0 +1,96 @@
+crw------- 1 root   root    10,  99 1970-01-01 03:00 dji_ae
+crw------- 1 root   root    10,  98 1970-01-01 03:00 dji_af
+crw------- 1 root   root    10,  97 1970-01-01 03:00 dji_awb
+crw------- 1 root   root    10,  95 1970-01-01 03:00 dji_blc
+crw------- 1 root   root    10, 122 1970-01-01 03:00 dji_c2d
+crw------- 1 root   root    10,  87 1970-01-01 03:00 dji_disp_consumer
+crw------- 1 root   root    10, 123 1970-01-01 03:00 dji_display
+crw------- 1 root   root    10,  91 1970-01-01 03:00 dji_frog
+crw------- 1 root   root    10,  85 1970-01-01 03:00 dji_gdc_v2
+crw------- 1 root   root    10,  82 1970-01-01 03:00 dji_hardlink_drv
+crw------- 1 root   root    10, 125 1970-01-01 03:00 dji_kevent
+crw------- 1 root   root    10, 126 1970-01-01 03:00 dji_khms
+crw------- 1 root   root    10,  84 1970-01-01 03:00 dji_mctf_v2
+crw------- 1 root   root    10,  94 1970-01-01 03:00 dji_pfr
+crw------- 1 root   root    10,  90 1970-01-01 03:00 dji_pyrd_gen_v2
+crw------- 1 root   root    10,  89 1970-01-01 03:00 dji_pyrd_recon
+crw------- 1 root   root    10,  93 1970-01-01 03:00 dji_rgb_stat
+crw------- 1 root   root    10,  96 1970-01-01 03:00 dji_rltm
+crw------- 1 root   root    10, 121 1970-01-01 03:00 dji_video_in
+crw------- 1 root   root    10,   0 1970-01-01 03:00 dji_vtx
+crw------- 1 root   root    10,  88 1970-01-01 03:00 dji_ycc
+crw------- 1 root   root    10, 124 1970-01-01 03:00 pinctrl-dji
+crw------- 1 root   root    10, 117 1970-01-01 03:00 pps-dji-gpio
+crw------- 1 root   root     4,  64 1970-01-01 03:00 ttyS0
+crw------- 1 root   root     4,  72 1970-01-01 03:00 ttyS0_raw
+crw------- 1 root   root     4,  65 1970-01-01 03:00 ttyS1
+crw------- 1 root   root     4,  73 1970-01-01 03:00 ttyS1_raw
+crw------- 1 root   root     4,  66 1970-01-01 03:00 ttyS2
+crw------- 1 root   root     4,  67 1970-01-01 03:00 ttyS3
+crw-rw---- 1 gps    root     4,  68 1970-01-01 03:00 ttyS4
+crw------- 1 root   root     4,  76 1970-01-01 03:00 ttyS4_raw
+crw------- 1 root   root     4,  69 1970-01-01 03:00 ttyS5
+crw------- 1 root   root     4,  70 1970-01-01 03:00 ttyS6
+crw------- 1 root   root     4,  71 1970-01-01 03:00 ttyS7
+crw------- 1 root   root     4, 128 1970-01-01 03:00 ttySec0
+drwxr-xr-x 8 root   root        160 1970-01-01 03:00 usb-ffs
+--- misc ---
+ 74 hantrodec
+ 75 hx280
+ 76 codec-h264e
+ 77 codec-r2t
+ 78 codec-cdma
+ 79 codec-h265e
+ 80 vc8000ej_pm
+ 81 icc_dev
+ 82 dji_hardlink_drv
+ 83 cam_data_intf
+ 84 dji_mctf_v2
+ 85 dji_gdc_v2
+ 86 cam_uio
+ 87 dji_disp_consumer
+ 88 dji_ycc
+ 89 dji_pyrd_recon
+ 90 dji_pyrd_gen_v2
+ 91 dji_frog
+ 92 mrt_dev
+ 93 dji_rgb_stat
+ 94 dji_pfr
+ 95 dji_blc
+ 96 dji_rltm
+ 97 dji_awb
+ 98 dji_af
+ 99 dji_ae
+100 fg_pm
+101 cpu_dma_latency
+102 vndbinder
+103 hwbinder
+104 binder
+105 log_system
+106 log_radio
+107 log_events
+108 log_main
+109 ashmem
+130 watchdog
+236 device-mapper
+110 perf_trace
+  0 dji_vtx
+111 linesync
+223 uinput
+112 aoa
+113 apple_roleswitch
+114 applecp
+115 noc_qos
+116 tzasc
+117 pps-dji-gpio
+118 peri-timestamp
+119 oct
+120 unrd
+121 dji_video_in
+122 dji_c2d
+123 dji_display
+124 pinctrl-dji
+125 dji_kevent
+126 dji_khms
+127 ion
+242 rfkill

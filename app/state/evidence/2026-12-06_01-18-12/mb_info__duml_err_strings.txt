@@ -1,0 +1,702 @@
+== /system/lib64/libduml_osal.so
+duss_log_gen_head
+duss_log_print
+strerror
+duss_osal_event_create
+duss_osal_event_destroy
+duss_osal_event_wait
+duss_osal_event_set
+duss_osal_event_clear
+duss_osal_int_init
+duss_osal_int_create
+duss_osal_task_create
+duss_osal_int_control
+duss_osal_int_destroy
+duss_osal_task_join
+duss_osal_task_free
+duss_osal_msgq_send
+duss_osal_component_monitor_init
+duss_osal_msgq_create
+duss_osal_task_sleep
+duss_osal_msgq_receive
+duss_osal_component_monitor_deinit
+duss_osal_msgq_destroy
+duss_osal_msgq_get_used_size
+duss_osal_mutex_timeout_callback
+duss_osal_mutex_create_with_monitor
+duss_osal_mutex_destroy_with_monitor
+duss_osal_mutex_monitor_start
+duss_osal_mutex_monitor_stop
+duss_osal_mutex_create
+duss_osal_mutex_destroy
+duss_osal_mutex_lock
+duss_osal_inner_sem_timedwait
+duss_osal_mutex_unlock
+duss_osal_rwlock_create
+duss_osal_rwlock_destroy
+duss_osal_rwlock_wlock
+duss_osal_rwlock_rlock
+duss_osal_rwlock_unlock
+duss_osal_sema_create
+duss_osal_sema_destroy
+== /system/lib64/libduml_util_container.so
+duss_container_alloc
+duss_log_gen_head
+duss_log_print
+duss_hal_mem_get_size
+duss_hal_mem_map
+duss_container_alloc2
+duss_hal_mem_get_flags
+duss_container_free
+duss_hal_mem_unmap
+_duss_container_dump_by_tag
+duss_container_get
+duss_container_set
+duss_container_get_vaddr
+duss_container_get_used_size
+duss_container_get_buf_size
+duss_container_get_mem_handle
+duss_container_get_size
+duss_container_clone
+duss_container_dump
+duss_container_reset
+duss_container_remove
+duss_log_dump_backtrace
+duss_container_copy
+duss_container_tag_from_str
+duss_container_tag_to_str
+duss_container: magic not match 0x%lx/0x%lx
+Assertion Comment: duss_container_copy is not support now
+DUSS_TAG_DISP_FORCE_I_FRAME
+DUSS_TAG_WL_LIVEVIEW_META
+duss_container_get_buf_size
+DUSS_TAG_AI_MULTI_TARGET_INFO
+malloc duss_container failed!
+duss_container_clone
+DUSS_TAG_CAM_APPEND_DATA
+duss_container: tag is not enough, tag_num [%d], tag_total [%d], index[%d] 
+duss_container_alloc
+DUSS_TAG_PCD_RECORD_STATUS
+DUSS_TAG_WL_AR_SEI_INFO
+duss_container: val_size %d need equal to tags[%d].val_length : %d
+duss_container_dump
+== /system/lib64/libduml_fb.so
+duss_log_gen_head
+duss_log_print
+duss_hal_attach_ion_mem
+duss_hal_device_open
+duss_hal_device_start
+duss_hal_device_close
+duss_hal_detach_ion_mem
+duss_hal_device_stop
+duss_hal_mem_alloc
+duss_hal_mem_map
+duss_hal_mem_free
+duss_hal_mem_unmap
+duss_hal_mem_get_size
+duss_hal_mem_get_phys_addr
+DUSS_DISP_RES_4096X2160p_50HZ_256_135
+DUSS_DISP_RES_1920X800_24HZ
+DUSS_DISP_RES_2048X1080_48HZ
+DUSS_PIXFMT_YUV8_SP420_YUV_TILE128x02
+DUSS_PIXFMT_YUV10_P444_YUV_TILE64x02
+DUSS_PIXFMT_YUV16_SP422_YUV_TILE64x02
+DUSS_DISP_PORT_LVDS
+DUSS_PANEL_BOE_69P0
+DUSS_PANEL_BOE_VX049FHP
+DUSS_DISP_RES_3840X2160p_24HZ_16_9
+DUSS_DISP_RES_2048X1080_60HZ
+DUSS_PIXFMT_YUV8_444_YVU
+DUSS_PIXFMT_YUV8_444_YUV_PACK
+DUSS_PIXFMT_YUV8_P444_YUV_TILE64x02
+DUSS_PIXFMT_YUV10_SP420_YUV_TILE64x02
+DUSS_DISP_PLANE_GRAP0
+DUSS_DISP_PLANE_GRAP1
+DUSS_DISP_RES_640X480_60HZ_4_3
+DUSS_DISP_RES_1920X1080_24HZ_16_9
+DUSS_DISP_RES_640X360_60HZ
+DUSS_DISP_RES_1920X800_29_97HZ
+DUSS_DISP_RES_4096X2160_48HZ
+FBE: %s	[%d]: duss_hal_mem_free failed
+DUSS_PIXFMT_YUV8_444_YVU_PACK
+DUSS_PIXFMT_YUV16_SP420_YUV_TILE64x02
+DUSS_DISP_PLANE_VIDEO0
+== /system/lib64/libduml_dsocket.so
+duss_util_send_fd
+duss_osal_get_boot_time
+duss_osal_task_create
+duss_log_gen_head
+duss_log_print
+strerror
+duss_util_recieve_fd
+duss_util_send_fd
+select timeout, listen_fd=%d
+Error in delayed connection() - %s
+Error selecting - %s
+Error connecting - %s
+Timeout in select() - Cancelling!
+Error in getsockopt() - %s
+duss_util_recieve_fd
+== /system/lib64/libduml_databuffer.so
+duss_log_gen_head
+duss_log_print
+duss_osal_mutex_create
+duss_osal_event_create
+duss_osal_mutex_destroy
+duss_osal_event_set
+duss_osal_event_destroy
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_osal_get_boot_time
+duss_osal_event_wait
+duss_osal_task_create
+duss_osal_task_join
+duss_osal_task_free
+duss_osal_task_sleep
+_ZN10DataSender14setOSDKChannelEP17duss_wl_channel_t
+duss_util_crc16_calc
+_ZN14WLDataReceiverC2EP10DataBufferP22duss_wl_channel_conf_tjh
+duss_wl_create_channel
+duss_wl_destroy_channel
+duss_wl_recv
+_ZN14WLDataReceiverC1EP10DataBufferP22duss_wl_channel_conf_tjh
+_ZN12WLDataSenderC2EP22duss_wl_channel_conf_tP17duss_wl_channel_tP10DataBufferjh
+duss_wl_send
+_ZN12WLDataSender14setOSDKChannelEP17duss_wl_channel_t
+_ZN12WLDataSenderC1EP22duss_wl_channel_conf_tP17duss_wl_channel_tP10DataBufferjh
+strerror
+udt_getlasterror_desc
+udt_getlasterror_code
+_ZN14MBusDataSenderC2EP14duss_mb_clientP10DataBufferjh
+duss_mb_router_forward_directly
+_ZN14MBusDataSenderC1EP14duss_mb_clientP10DataBufferjh
+_ZN15duss_downloader9dl_createEP17__downloader_chnlS1_20receiver_data_type_ttiif
+_ZN16LIBWLMDataSenderC1EP18__duss_libwlm_chnlP14__libwlm_obj_tP10DataBufferjh
+_ZN15duss_downloader10dl_destroyEPv
+_ZN15duss_downloader8dl_startEPv
+_ZN15duss_downloader7dl_stopEPv
+_ZN15duss_downloader23dl_set_sender_bandwidthEPvf
+_ZN15duss_downloader24dl_get_databuffer_statusEPvP19__downloader_status
+_ZN15duss_downloader11dl_set_osdkEPvi
+== /system/lib64/libduml_async_remux.so
+duss_remux_recovery
+duss_log_gen_head
+duss_log_print
+duss_remux_init
+duss_remux_deinit
+duss_mux_packet
+duss_mux_adjust_param
+duss_mux_get_param
+duss_remux_register_callback
+duss_mux_exit_from_loop
+duss_demux_init
+duss_demux_refine
+duss_demux_deinit
+duss_demux_packet
+duss_demux_seek
+duss_demux_probe_file_info
+common_dusslog_record_input_config
+duss_hal_mem_map
+duss_osal_mutex_create
+duss_osal_mutex_destroy
+duss_osal_sema_destroy
+duss_osal_sema_create
+duss_osal_get_monotonic_time
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_osal_sema_post
+duss_osal_sema_wait
+ffmpeg_pixfmt_duss2av
+ffmpeg_match_duss_format
+duss_log_dump_backtrace
+strerror
+libtiff_register_error_log_callback
+TIFFSetErrorHandler
+duss_log_initialize
+TIFFErrorExt
+_TIFFerrorHandler
+TIFFSetErrorHandlerExt
+_TIFFerrorHandlerExt
+TIFFError
+codec_buffer_queue_enqueue_timeout
+== /system/lib64/libduml_mux_databuffer.so
+duss_log_gen_head
+duss_log_print
+duss_osal_mutex_create
+duss_osal_event_create
+duss_osal_mutex_destroy
+duss_osal_event_set
+duss_osal_event_destroy
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_osal_get_boot_time
+duss_osal_event_wait
+duss_osal_task_create
+duss_osal_task_join
+duss_osal_task_free
+this=%p, timeout
+Error: this=%p, free_size=%d, need %u, should not happen
+Error: this=%p, not valid state or param
+this=%p, timeout2, wait_time_us=%u, time_interval=%u, begin_time=%llu, cur_time=%llu
+Error: this=%p, not working
+this=%p, timeout1
+DataBuffer Error: this=%p, not valid buffer
+Error: this=%p, read_size=%d, need %u, should not happen
+== /system/lib64/libduml_orte.so
+perror
+ORTEDomainCreate: Error creating socket(s).
+ORTEDomainCreate: Error creating buffer(s).
+== /system/lib64/libduml_dev_hb.so
+duss_log_gen_head
+duss_log_print
+duss_osal_get_boot_time
+duss_event_resp_data
+duss_load_file
+duss_osal_timer_create
+duss_event_send
+duss_osal_timer_destroy
+device monitor is not found
+parse timeout_ms of list failed
+heartbeat send to %d error: %d
+timeout_ms
+device heartbeat is not found
+device monitor timer create error: %d
+device heartbeat timer create error: %d
+== /system/lib64/libduml_ffremux.so
+duss_log_gen_head
+duss_log_print
+duss_remux_init
+duss_mux_header
+duss_remux_frame
+duss_mux_frame_grouped
+duss_mux_frame
+duss_log_dump_backtrace
+duss_demux_frame
+duss_remux_seek
+duss_remux_release_file_info
+duss_remux_get_file_info
+duss_remux_deinit
+duss_remux_recovery
+error input parameter: size: %d, p:%p
+error input sample rate is not included: %d
+error openning aac_adtstoasc bitstream filter
+Error muxing packet: ret: %d
+duss_mux_frame
+Error filtering packet
+duss_demux_frame
+error number of input(%d) and output(%d)
+Error write frame: %d
+error opening the file: %s
+duss_remux_seek
+error input file
+Output file format error: %d
+error openning hevc_mp4toannexb bitstream filter
+duss_remux_init
+000 get duss pix_fmt: %d, ffmpeg pix_fmt:%d, bit_depth_luma:%d, chroma_format_idc:%d, bdpt:%d
+Error occurred when writing header to output file: %d
+duss_remux_get_file_info
+duss_remux_frame
+duss_remux_deinit
+duss_mux_header
+duss remux init err
+DUSS:	
+error input argument
+error openning h264_mp4toannexb bitstream filter
+duss_remux_recovery
+== /system/lib64/libduml_dn.so
+duss_event_send_sync
+duss_log_gen_head
+duss_log_print
+duss_osal_event_create
+duss_osal_event_destroy
+duss_osal_task_create
+duss_osal_event_wait
+duss_osal_event_set
+HOST: Info query msg send failed! error: %d
+HOST: event set error %d
+HOST: device type %d parse error %d
+HOST: event create error %d
+HOST: task create error %d
+HOST: size is error, exp %d--actual %d
+HOST: dn_device_link_destroy error %d
+HOST: Device subscribe msg send failed! error: %d
+HOST: Device regsit msg send failed! error: %d
+== /system/lib64/libduml_frwk_v1_struct.so
+compare_event_route_client_cfg
+compare_duss_event
+duss_log_gen_head
+duss_log_print
+compare_mb_route_item_attrib
+compare_route_item
+compare_route_table
+== /system/lib64/libduml_rpc.so
+duss_hal_device_open
+duss_log_gen_head
+duss_log_print
+duss_hal_device_close
+duss_hal_icc_receive
+duss_osal_mutex_lock
+duss_osal_sema_post
+duss_osal_mutex_unlock
+duss_hal_icc_send
+duss_osal_sema_wait
+duss_osal_sema_create
+duss_osal_task_create
+duss_osal_task_join
+duss_osal_task_free
+duss_osal_sema_destroy
+duss_osal_mutex_create
+duss_osal_mutex_destroy
+wait buflist %p timeout, node_cnt %u, timeout_us=%u
+duss_hal_icc_send attrib=%hx, param0=0x%lu, param1=0x%lu
+(wait_ack_mutex) error: %d
+write_icc buf_addr=%#lx, len=%#x, attrib=%hx, timeout=%d, result=%d
+buflist_create() error: %d
+internal error! reset buffer failed ack_buf=%p, cmd_id=%#hx, len=%u, priority=%#hhx!
+send to buflist error %d, received_len=%u
+wait sema=%d seq_id=%d, attr=%#hx, cmd_id=%d, result=%d, timeout_us=%u
+duss_osal_sema_create() error: %d
+rx task create error: %d
+duss_osal_task_create for share_buf_proc_task failed, result %d
+== /system/lib64/libduml_payload.so
+duss_log_gen_head
+duss_log_print
+data_base->chnl_types allocate NO_MEM error
+channels allocate NO_MEM error
+dn_dev_info_destroy_data_desc error %d
+data_descs allocate NO_MEM error
+Did not found the chnl_obj by usb_static %d chnl_id %d
+== /system/lib64/libduml_bb_struct.so
+duss_sketch_initialize
+duss_log_control
+duss_log_gen_head
+duss_log_print
+duss_bb_deinitialize
+check_duss_bb_output_type
+duss_bb_cb
+duss_sketch_initialize successfully!
+duss_bb_deinitialize result: %d
+duss_sketch_initialize failed 0x%x
+duss_sketch_initialize start...
+== /system/lib64/libduml_frwk.so
+IsTimeOut
+duss_log_gen_head
+duss_log_print
+Iap2_Timer_IsTimeout
+Hub_Error_Check
+duss_load_file
+duss_osal_get_master_sync_time
+usbmuxd_recv_timeout
+perror
+duss_um_server_create
+duss_osal_task_create
+strerror
+duss_um_server_destory
+duss_osal_task_join
+duss_osal_task_free
+duss_um_trace_init
+duss_osal_mutex_create
+duss_osal_mutex_destroy
+duss_um_trace_deinit
+duss_um_trace
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_osal_get_boot_time
+duss_ps_parse_can_socket_item
+duss_ps_parse_host_id_item
+duss_cds_can_socket_channel_recv
+duss_hal_can_socket_read
+duss_cds_detect_recv
+duss_hal_can_socket_write
+duss_osal_msgq_send
+duss_cds_msg_select
+duss_channel_init
+duss_init_can_socket_create
+duss_hal_device_open
+duss_cds_init
+duss_osal_task_sleep
+duss_osal_msgq_create
+duss_osal_msgq_get_used_size
+duss_mb_pack_message_v1
+duss_osal_msgq_receive
+== /system/lib64/libduml_vcodec.so
+duss_hal_ienc_encfrm
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_hal_ienc_encrstfrm
+duss_hal_idec_parse
+duss_hal_idec_decfrm
+duss_hal_venc_set_ratectrl
+duss_hal_venc_get_ratectrl
+duss_hal_venc_encfrm
+duss_hal_venc_get_info
+duss_hal_venc_set_info
+duss_hal_vdec_decstrm
+duss_hal_vdec_reset
+duss_hal_vdec_flush
+duss_hal_vdec_get_info
+duss_osal_mutex_create
+duss_osal_sema_create
+duss_log_gen_head
+duss_log_print
+duss_log_dump_backtrace
+duss_osal_mutex_destroy
+duss_osal_sema_destroy
+duss_osal_sema_post
+duss_osal_sema_wait
+codec_buffer_queue_enqueue_timeout
+codec_buffer_queue_dequeue_timeout
+codec_buffer_queue_filter_dequeue_timeout
+duss_osal_task_create
+duss_osal_task_free
+duss_osal_task_set_priority
+duss_osal_task_join
+duss_osal_event_create
+duss_osal_event_set
+duss_osal_event_destroy
+duss_osal_event_wait
+duss_hal_attach_verislcon_ienc
+duss_hal_core_register_device
+duss_hal_mem_get_phys_addr
+duss_hal_mem_map
+duss_osal_get_exec_obj_id
+== /system/lib64/libduml_media.so
+av_strerror
+duss_osal_task_create
+duss_osal_task_join
+duss_osal_task_free
+get_duss_pixel_format
+duss_osal_mutex_create
+duss_osal_mutex_destroy
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_remux_init
+duss_remux_deinit
+duss_mux_frame
+pcm_get_error
+duss_osal_get_boot_time
+duss_osal_task_sleep
+Error audio input %p, %p
+Error decoding audio frame (%s)
+%s:%d, Error occurred when opening output file: %s
+Error allocating an audio buffer
+Error encoding audio frame: %s
+Error while writing frame: %s
+Error while writing audio frame: %s
+Error while converting
+Error while writing video frame: %s
+Error encoding frame: %s
+%s:%d, !!! duss_remux_init return %d
+Error allocating an audio buffer
+Error allocating an audio frame
+Error video input %p, %p
+TinyAlsaOutput timeout to send data
+Error allocating an audio frame
+%s: error: %d
+Error encoding video frame: %s
+Error decoding video frame (%s)
+== /system/lib64/libduml_util.so
+duss_log_gen_head
+duss_log_print
+duss_bb_buf_channel_create
+strerror
+duss_bb_buf_channel_destroy
+duss_bb_buf_channel_write
+duss_bb_buf_channel_flush
+duss_bb_buf_channel_no_write_flush
+duss_bb_buf_channel_no_write_flush_callback_details
+duss_bb_buf_channel_state_get
+duss_bb_buf_channel_state_free
+duss_bb_buf_channel_reset
+duss_bb_record_create
+duss_bb_record_destroy
+duss_bb_record_write
+duss_load_file
+duss_log_copy_backtrace
+duss_log_dump_backtrace
+duss_log_initialize
+duss_log_server_initialize
+duss_log_server_recv
+duss_log_control
+duss_log_print_syslog
+duss_log_clear_create_dir
+duss_log_clear_flag_set
+duss_log_clear_flag_delete
+duss_log_clear_sh_run
+duss_log_clear_result_parse
+duss_log_clear_result_delete
+cJSON_GetErrorPtr
+duss_util_crc8_calc
+duss_util_crc8_append
+duss_util_crc8_verify
+duss_util_crc16_calc
+duss_util_crc16_append
+duss_util_crc16_verify
+duss_util_crc16_ccitt_calc
+duss_util_crc16_xmodem_calc
+duss_access_file
+duss_get_file_size
+== /system/lib64/libduml_fastrtps.so
+_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv
+duss_ps_trace_set
+duss_log_control
+duss_ps_wait_ip_ready
+duss_ps_construct
+duss_log_gen_head
+duss_log_print
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEP9duss_ps_tEENS_22__unordered_map_hasherIS7_SA_NS_4hashIS7_EELb1EEENS_21__unordered_map_equalIS7_SA_NS_8equal_toIS7_EELb1EEENS5_ISA_EEE4findIS7_EENS_15__hash_iteratorIPNS_11__hash_nodeISA_PvEEEERKT_
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEP9duss_ps_tEENS_22__unordered_map_hasherIS7_SA_NS_4hashIS7_EELb1EEENS_21__unordered_map_equalIS7_SA_NS_8equal_toIS7_EELb1EEENS5_ISA_EEE6rehashEm
+duss_ps_publisher_create
+_ZTV19Duss_PS_PubListener
+duss_ps_publisher_create_with_device_info
+duss_ps_publisher_create_async
+duss_ps_subscriber_create
+_ZTV19Duss_PS_SubListener
+duss_ps_subscriber_create_async
+duss_ps_query_matched_subscriber
+duss_ps_query_matched_publisher
+duss_ps_periodic_publish
+duss_ps_publish
+duss_ps_subscribe
+_ZNSt3__120__throw_system_errorEiPKc
+duss_ps_async_subscribe
+duss_ps_msg_send
+duss_ps_msg_period_send
+duss_ps_msg_receive
+duss_ps_msg_async_receive
+duss_ps_stop_subscribe
+duss_ps_restart_subscribe
+duss_ps_publisher_destroy
+_ZNSt3__14listIP17Duss_PS_PublisherNS_9allocatorIS2_EEE6removeERKS2_
+duss_ps_subscriber_destroy
+_ZNSt3__14listIP18Duss_PS_SubscriberNS_9allocatorIS2_EEE6removeERKS2_
+duss_ps_destroy
+_ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEP9duss_ps_tEENS_22__unordered_map_hasherIS7_SA_NS_4hashIS7_EELb1EEENS_21__unordered_map_equalIS7_SA_NS_8equal_toIS7_EELb1EEENS5_ISA_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeISA_PvEEEE
+duss_ps_set_host_id
+duss_ps_multiple_msg_async_receive
+duss_ps_set_device_info
+duss_ps_multiple_devices_async_receive
+duss_ps_query_topic_list
+== /system/lib64/libduml_shineIO.so
+duss_log_gen_head
+duss_log_print
+strerror
+shine_queue_wqe_timeout
+duss_log_control
+[ERROR] : No Memory for wq
+[ERROR] : %s Get USB shmem failure
+[ERROR] : Fill plate failure, ret = %d
+[ERROR] : close dir %s failure => %s
+[ERROR] :reset DJI partition fail, because DJI partition abnormal
+[ERROR] : set read lock failure
+[ERROR] : disk attr checksum failure
+[ERROR] : read super block failure ret=%d, => %s
+[ERROR] : shine_io_writev_wud has a problem with entering the parameter
+[ERROR] : No Memory for wqe watcher
+[ERROR] : %s failed to get unencrypted sdcard realpath, dev_path: %s, dev_name: %s, sys_name: %s
+[ERROR] : %s-> open %s failure => %s
+[ERROR] : ipcshm unlock invalid
+[ERROR] : open engine failure
+[ERROR] : %s input parameters illegal, len: %u
+[ERROR] : %s failed to read disk attr, cust_partition_path: %s, ret: %d
+[ERROR] : %s failed to delete oldest sdcard health info file, ret: %d, type: %d, dev_path: %s
+[ERROR] : %s get shmem failure
+[ERROR] : Create Reap thread failure
+[ERROR] : %s failed to make dev_health_info_full_name, ret: %d, errno: %s
+[ERROR] : %s failed to read %s, ret: %d, cid_buf: %s, errno: %s
+[ERROR] : %s failed to find dev in %s, ret:%d, dev_path: %s
+[ERROR] : %s input parameter illegal, dev_name or full_name is NULL
+[ERROR] : disk and fs size check failure
+[ERROR] : epoll wait failure=>%s
+[ERROR] : shine_io_writev_wud, iovecs[%d].iov_base is NULL
+[ERROR] : %s %d invalid param
+[LOG] : sqe_timeout is %dms, reap_timeout is %dms
+[ERROR] : %s find that sdcard health info files is too many, record_attr_cnt: %u, d_name: %s
+[ERROR] : %s input parameters illegal, type: %d
+[ERROR] : No match %s in /dev/block
+[ERROR] : invalid args
+[ERROR] : %s failed to get sdcard health info path, ret:%d, type: %d
+[ERROR] : Get sn failure => ret=%d
+[ERROR] : disk Checksum failure
+== /system/lib64/libduml_hal.so
+duss_hal_2d_create_instance
+duss_hal_2d_destroy_instance
+duss_hal_2d_draw
+duss_hal_2d_push
+duss_hal_2d_register_pop_handler
+duss_hal_2d_flush_register
+duss_hal_2d_user_setting
+duss_hal_2d_set_scaler_coef
+duss_hal_2d_push_cmd_batch_sync
+duss_hal_acc_get_attrib
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_hal_acc_get_raw_data
+duss_hal_acc_empty_data
+duss_hal_backlight_open
+duss_hal_backlight_close
+duss_hal_backlight_set_bright
+duss_hal_backlight_power_ctrl
+duss_hal_backlight_get_status
+duss_hal_backlight_config
+duss_hal_baro_get_raw_data
+duss_hal_baro_get_digital_temp
+duss_hal_baro_get_digital_pressure
+duss_hal_baro_empty_data
+duss_hal_cam_pop
+duss_hal_cam_push
+duss_hal_cam_flush
+duss_hal_cam_control
+duss_hal_can_read
+duss_hal_can_write
+duss_hal_can_write_then_read
+duss_hal_can_socket_read
+duss_hal_can_socket_write
+duss_hal_can_socket_write_then_read
+duss_hal_can_socket_add_filter
+duss_hal_can_socket_remove_filter
+duss_hal_csa_calc
+duss_hal_csa_calc_n
+duss_hal_csa_crc16_append
+duss_hal_csa_crc16_verify
+== /system/lib64/libduml_audio.so
+duss_osal_mutex_create
+duss_log_gen_head
+duss_log_print
+duss_osal_mutex_lock
+duss_osal_mutex_unlock
+duss_osal_mutex_destroy
+duss_osal_rwlock_create
+duss_osal_sema_create
+duss_osal_rwlock_destroy
+duss_osal_sema_post
+duss_osal_rwlock_wlock
+duss_osal_rwlock_unlock
+duss_osal_sema_destroy
+duss_osal_task_join
+duss_osal_task_free
+duss_osal_task_create
+duss_osal_rwlock_rlock
+duss_osal_sema_wait
+duss_hal_attach_audio
+duss_hal_core_register_device
+duss_hal_detach_audio
+duss_hal_core_unregister_device
+duss_access_file
+duss_load_file
+pcm_get_error
+duss_hal_device_open
+duss_hal_device_close
+duss_hal_device_start
+duss_hal_mem_alloc
+duss_hal_mem_unmap
+duss_hal_mem_free
+duss_hal_mem_share
+duss_hal_mem_map
+duss_hal_mem_sync
+duss_hal_mem_get_phys_addr
+duss_osal_timer_create
+duss_osal_sema_query
+duss_osal_timer_destroy
+duss_hal_device_stop
+duss_hal_icc_send

@@ -1,0 +1,18 @@
+MA Channel
+03
+total 0
+-rw-r--r-- 1 root root 4096 2026-11-12 12:12 authorized
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 bAlternateSetting
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 bInterfaceClass
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 bInterfaceNumber
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 bInterfaceProtocol
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 bInterfaceSubClass
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 bNumEndpoints
+drwxr-xr-x 3 root root    0 2026-11-12 12:12 ep_04
+drwxr-xr-x 3 root root    0 2026-11-12 12:12 ep_84
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 interface
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 modalias
+drwxr-xr-x 2 root root    0 2026-11-12 12:12 power
+lrwxrwxrwx 1 root root    0 2026-11-12 12:12 subsystem -> ../../../../../../../../../bus/usb
+-r--r--r-- 1 root root 4096 2026-11-12 12:12 supports_autosuspend
+-rw-r--r-- 1 root root 4096 2026-11-12 12:12 uevent

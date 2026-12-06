@@ -1,0 +1,16 @@
+/data/dji/cfg:
+total 0
+-rw------- 1 root root 0 1970-01-01 03:00 debug_log
+-rw------- 1 root root 0 1970-01-01 03:00 media_created
+-rw------- 1 root root 0 2026-11-12 12:09 top.cfg
+
+/factory_data:
+total 60
+-rw------- 1 root root    15 1970-01-01 03:00 board_id.txt
+drwx------ 2 root root  4096 1970-01-01 03:00 camera
+-rw------- 1 root root  2479 2025-01-08 21:23 device.p12
+-rw------- 1 root root    15 1970-01-01 03:07 device_id.txt
+-rw------- 1 root root     0 2025-06-22 02:37 ham_cfg_support
+drwx------ 2 root root 16384 1970-01-01 03:00 lost+found
+-rw-rw-rw- 1 root root     0 2025-01-08 21:22 usb_otg_success
+8EJXMC70A101BJ

@@ -1,0 +1,59 @@
+74 hantrodec
+ 75 hx280
+ 76 codec-h264e
+ 77 codec-r2t
+ 78 codec-cdma
+ 79 codec-h265e
+ 80 vc8000ej_pm
+ 81 icc_dev
+ 82 dji_hardlink_drv
+ 83 cam_data_intf
+ 84 dji_mctf_v2
+ 85 dji_gdc_v2
+ 86 cam_uio
+ 87 dji_disp_consumer
+ 88 dji_ycc
+ 89 dji_pyrd_recon
+ 90 dji_pyrd_gen_v2
+ 91 dji_frog
+ 92 mrt_dev
+ 93 dji_rgb_stat
+ 94 dji_pfr
+ 95 dji_blc
+ 96 dji_rltm
+ 97 dji_awb
+ 98 dji_af
+ 99 dji_ae
+100 fg_pm
+101 cpu_dma_latency
+102 vndbinder
+103 hwbinder
+104 binder
+105 log_system
+106 log_radio
+107 log_events
+108 log_main
+109 ashmem
+130 watchdog
+236 device-mapper
+110 perf_trace
+  0 dji_vtx
+111 linesync
+223 uinput
+112 aoa
+113 apple_roleswitch
+114 applecp
+115 noc_qos
+116 tzasc
+117 pps-dji-gpio
+118 peri-timestamp
+119 oct
+120 unrd
+121 dji_video_in
+122 dji_c2d
+123 dji_display
+124 pinctrl-dji
+125 dji_kevent
+126 dji_khms
+127 ion
+242 rfkill

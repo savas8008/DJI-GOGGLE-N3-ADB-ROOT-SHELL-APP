@@ -1,0 +1,39 @@
+"sdr_enable":             1,
+        "sdr_agent_host_id":      "0x0e00",
+        "sdrs_agent_host_id":     "0x0e04",
+            "sdr"  : {"enable" : 1, "host_id": "0x0e00"},
+            "subscribe":    ["sdr", "lte", "rmc"]
+            "support_dual_chnl_video": {"A": 1, "M": 0, "P": 1, "G": 0},
+            "video_4d_slice_hdr":      {"A": 0, "M": 0, "P": 0, "G": 1},
+            "video_5d_slice_hdr":      {"A": 0, "M": 0, "P": 0, "G": 1},
+            "video_6d_slice_hdr":      {"A": 1, "M": 0, "P": 0, "G": 1},
+            "video_6d_hdr_with_ssfn":  {"A": 1, "M": 0, "P": 0, "G": 1},
+            "video_whole_frame":       {"A": 0, "M": 0, "P": 0, "G": 1},
+            "link_mode_follow":        {"A": 1, "M": 0, "P": 1, "G": 0},
+        "sdr_enable":           1,
+                    "sdr":     [1, 1, 5, 5, 5, 5],
+                    "sdr":     [-1, -1],
+                    "sdr":     [-1, -1],
+                    "sdr":     [1, 0, 1],
+                    "sdr":     [0],
+                    "sdr":     [0],
+                    "sdr":     [5],
+                    "sdr":     [0],
+                    "sdr":     [5],
+        "sdr_threshold_kbps":       4000,
+        "sdr_rpt_tunnel_map":       [0, 1, 2],
+            "SDR": {
+            "SDR": {
+            "skip_set_sdr": 1
+                "1": {"scene": "SDR_ONLY",
+                "3": {"scene": "HYBRID_LTE_SDR",
+        "multipack_sdr_enable":      0,
+        "aggregate_sdr_enable":      1,
+            "hybrid_type_lte_sdr": true,
+            "hybrid_type_sdr_wifi": false,
+                        "link_sdr": {
+                            "mode_sdr_only": {
+                            "mode_sdr_only": {
+                            "mode_sdr_only": {
+                            "mode_sdr_only": {
+                            "mode_sdr_only": {

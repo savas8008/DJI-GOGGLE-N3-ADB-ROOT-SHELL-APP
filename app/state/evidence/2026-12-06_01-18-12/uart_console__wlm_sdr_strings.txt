@@ -1,0 +1,67 @@
+== /system/lib64/libwlm_liveview.so
+libliveview_param_dump
+libliveview_param_dump
+== /system/lib64/libwlm.so
+duss_log_dump_backtrace
+wlm_share_info_dump
+libwlm: INTERFACE: libwlm link special param deactive failured, ret %d,in %s.
+libwlm: INTERFACE: libwlm init malloc fail, module_id:%#x.
+libwlm: INTERFACE: libwlm_init data_type:%s is router, create channel!
+libwlm: INTERFACE: data type:%s didn't enable ,in %s.
+libwlm: INTERFACE: libwlm json parse failured, ret %d, module_id:%#x.
+libwlm: INTERFACE: libwlm didn't initial,in %s.
+libwlm: INTERFACE: %s, invalid param wldata = %p, info = %p
+libwlm: INTERFACE: libwlm channel fusion destory success+++++++++++.
+libwlm: INTERFACE: %s destroy latency mutex for data type %d failed, result = %d
+libwlm: INTERFACE: check param fail,ret %d,data type %d,in %s.
+libwlm: INTERFACE: libwlm channel fusion destroy failured, ret %d,in %s.
+libwlm: INTERFACE: libwlm link special param active failured, ret %d,in %s.
+libwlm: INTERFACE: data type:%s send failured, ret %d.
+libwlm: INTERFACE: libwlm init share info fail,ret %d, module_id:%#x.
+libwlm: INTERFACE: libwlm parse share info config fail,ret %d, module_id:%#x.
+libwlm: INTERFACE: bad data type id:%d, which the max is %d,in %s.
+libwlm: INTERFACE: %s[data_type=%d] recv invalid data, it should be 6d header, but magic is 0x%02x
+libwlm: INTERFACE: libwlm deinit share info fail,ret %d %d,in %s.
+libwlm: INTERFACE: data type:%s get param failured, ret %d.
+libwlm: INTERFACE: libwlm alloc inner_send_buffer fail
+libwlm: INTERFACE: %s[data_type=%d] latency info[avg:%dms, max:%dms, min:%dms], total_count=%d
+libwlm: INTERFACE: %s create latency mutex for data type %d failed, result = %d
+libwlm: INTERFACE: +++++++++++++++libwlm init start, Built %s %s, module_id:%#x.+++++++++++++++
+libwlm: INTERFACE: check param fail,ret %d %d,in %s.
+libwlm: CHANNEL_BULK:          PARSE:bad interface number %d
+libwlm: INTERFACE: libwlm alloc inner_recv_buffer fail
+libwlm: INTERFACE: data type:%s get param,param in NULL.
+libwlm: INTERFACE: +++++++++++++++libwlm init success, module_id:%#x.+++++++++++++++
+libwlm: INTERFACE: libwlm_deinit data_type:%s is router, destory channel!
+libwlm: INTERFACE: +++++++++++++++libwlm deinitial success.+++++++++++++++
+libwlm: LV_LTE_SDR_RECV_V2: data_type[%d] 6d header dump: frm_idx:%u pkt_len:%u frm_end:%u slice_idx:%u pkt_enable:%u slice_end:%u is_last:%u pkt_idx:%u
+libwlm: INTERFACE: libwlm link channel active success+++++++++++.
+libwlm: INTERFACE: +++++++++++++++destory channel success, data type: %s+++++++++++++++
+libwlm: INTERFACE: data_type:%s didn't enable ,in %s.
+libwlm: INTERFACE: libwlm channel_param: %p
+libwlm: INTERFACE: libwlm link special param deactive success+++++++++++.
+libwlm: INTERFACE: data_type:%s channel recv failured, ret %d.
+libwlm: INTERFACE: module_id is zero,in %s.
+libwlm: INTERFACE: libwlm link channel active failured, ret %d,in %s.
+libwlm: INTERFACE: libwlm special param channel active success+++++++++++.
+libwlm: INTERFACE: libwlm channel fusion init failured, ret %d,in %s.
+libwlm: INTERFACE: +++++++++++++++create channel success, data type: %s+++++++++++++++
+libwlm: INTERFACE: private_data is NULL,in %s.
+interface
+libwlm: CHANNEL_UDSV2: %s:send policy broadcast is not support now
+libwlm: INTERFACE: libwlm link channel destory success+++++++++++.
+broadcast
+libwlm: INTERFACE: libwlm init fail,obj is NULL, module_id:%#x.
+libwlm: INTERFACE: libwlm chnl report destory success+++++++++++.
+libwlm: INTERFACE: libwlm share info deinit success.+++++++++++++++
+libwlm: INTERFACE: libwlm link channel deactive failured, ret %d,in %s.
+libwlm: CHANNEL_USBV2:          PARSE:bad interface number %d
+wlm_share_info_dump
+libwlm: INTERFACE: libwlm module deinit success.+++++++++++++++
+libwlm: INTERFACE: obj is NULL,in %s.
+libwlm: INTERFACE: libwlm_deinit libwlm_channel_destroy fail,ret %d
+libwlm: INTERFACE: libwlm fusion init success+++++++++++.
+libwlm: INTERFACE: libwlm chnl report destory failured, ret %d,in %s.
+== /system/lib64/libwlm_log.so
+duss_bb_record_raw
+strftime

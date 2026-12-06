@@ -1,0 +1,19 @@
+total 0
+drwxr-xr-x 2 root root 0 1970-01-01 03:00 ffs.adb
+drwxr-xr-x 2 root root 0 1970-01-01 03:00 ffs.bulk
+drwxr-xr-x 2 root root 0 1970-01-01 03:00 ffs.bulk1
+drwxr-xr-x 2 root root 0 1970-01-01 03:00 ffs.bulk4
+drwxr-xr-x 2 root root 0 1970-01-01 03:00 ffs.bulk5
+drwxr-xr-x 2 root root 0 1970-01-01 03:00 ffs.bulk6
+drwxr-xr-x 3 root root 0 1970-01-01 03:00 mass_storage.0
+drwxr-xr-x 3 root root 0 1970-01-01 03:00 rndis.0
+--- strings ---
+/config/usb_gadget/g1/functions/ffs.adb/
+/config/usb_gadget/g1/functions/ffs.bulk/
+/config/usb_gadget/g1/functions/ffs.bulk1/
+/config/usb_gadget/g1/functions/ffs.bulk4/
+/config/usb_gadget/g1/functions/ffs.bulk5/
+/config/usb_gadget/g1/functions/ffs.bulk6/
+/config/usb_gadget/g1/functions/mass_storage.0/
+/config/usb_gadget/g1/functions/rndis.0/
+--- pc svc json ---

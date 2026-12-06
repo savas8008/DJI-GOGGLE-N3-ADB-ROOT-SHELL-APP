@@ -1,0 +1,7 @@
+[mount.factory_data]: [1]
+[persist.sys.boot.reason]: [reboot,sysmode]
+[persist.sys.usb.config]: [adb]
+[ro.boot.mode]: [normal]
+[sys.usb.config]: [rndis,mass_storage,bulk,acm]
+--- cmdline ---
+earlycon=uart8250,mmio32,0xf8020000 no_console_suspend console=secS0 921600 user_debug=255 audit=1 mp_state=production  androidboot.hardware=e3t splashboot=zv900 coherent_pool=0x100000 kmemleak=off crashkernel=12M maxcpus=4 security=selinux androidboot.selinux=enforcing audit=1 androidboot.veritymode=enforcing chip_sn=060918393959534150 board_sn=8EJXMC70A101BJ     production_sn=8HAXN170A156VT       androidboot.slot_suffix=2 androidboot.android_dt_dir=/proc/device-tree/firmware_b/android/ androidboot.hw_version=02.02.01.00 ptn_panic=0x0002000000,0x0001000000 ptn_media=0x01c9400000,0x0008bfb000 androidboot.mode=normal fc_sn_addr=F2801000 androidboot.active=00010000 androidboot.verity=1 androidboot.secure_debug=0 wifi_key=b02338a6 quiet @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@

@@ -1,0 +1,70 @@
+[AudioFacotyTest]:cmd [speaker]not support factory sub class %d
+[AudioFacotyTest]:cmd [speaker] StopCmd: call duss_event_resp_ok done
+[AudioFacotyTest]: write data len %d FAIL
+[AudioFacotyTest]:cmd [CALIB]%s failed, ret %d
+[AudioFacotyTest]:cmd [speaker]cmdstr %s
+sys_amt_audio_factory_test
+[AudioFacotyTest]:cmd [speaker]not support category %d
+[AudioFacotyTest]: data_type=%d; channels=%d, freq_bin_num=%d 
+[AudioFacotyTest]:cmd [speaker]not support item %d
+[AudioFacotyTest]:INVALID data len, channels=%d; freq_bin_num=%d, param_len=%d
+[AudioFacotyTest]:cmd [speaker] type=%d; bin_name=%d, operate=%d, iodev_name=%d,file_name=%d, file_type=%d, sample_freq=%d, sample_bits=%d, channel=%d volume=%d
+/data/dji/log/amt_test
+[AudioFacotyTest]:cmd [speaker]buffer 0x%2x %2x %2x %2x %4x
+[AudioFacotyTest]:cmd [speaker]stop test_audio 
+/system/bin/test_audio_calibrate.sh %d
+[AudioFacotyTest]: write data len %d success
+[AudioFacotyTest]:cmd [speaker]invalid parm len %d
+[AudioFacotyTest]:cmd [speaker] Play: call duss_event_resp_ok done
+set_test_result.sh %s %d PASS
+[AudioFacotyTest]:cmd [CALIB]cmdstr %s
+set_test_result.sh %s %d FAIL
+dump_data_to_encrypt_log
+AMT Get log cmdid %d still testing, resp errcode [0x%x]!
+[AudioFacotyTest]:Unable to open file '/factory_data/init.cali'
+[speaker]invalid parm channel %d
+/system/bin/test_audio_factory.sh %d %d %d %d %d %d %d %d %d &
+[AudioFacotyTest]:cmd [speaker] len=%d; parm[0]=0x%x;[1]=0x%x;[2]=0x%x;[3]=0x%x;[4]=0x%x;[5]=0x%x;[6]=0x%x;
+[AudioFacotyTest]:cmd [speaker]%s failed, ret %d
+prepare_factory_test.sh
+test_pmic_power_good.sh
+test_proximity_sensor.sh
+test_ddr_dfs.sh
+test_emmc.sh
+test_pmic_i2c.sh
+test_cpld_i2c.sh
+test_cpld_spi.sh
+test_iris6_i2c.sh
+test_sd_card.sh
+test_mfi_i2c.sh
+test_ddr_ntc.sh
+test_lcd_ntc.sh
+test_hw_version.sh
+test_aw99703_bl_ic.sh
+test_charger_good.sh
+test_wifi.sh
+test_gps_link.sh
+test_panel_hw_pipe.sh
+test_mp_stage.sh
+test_sdrlog_e3t_uart5_link.sh
+test_reset_s2_link.sh
+test_sparrow2_link.sh
+test_sparrow2_tsync.sh
+test_sparrow2_hw_ver.sh
+test_rf.sh
+test_rgb_leds.sh
+test_buzzer.sh
+test_rtc_good.sh
+test_bat_info.sh
+test_usb_link_e3t_s2.sh
+test_keys.sh
+test_led_status.sh
+test_usb_otg.sh
+test_fc_status.sh
+test_temp_change.sh
+test_fan.sh
+test_fan_capture.sh
+test_fan_link.sh
+test_camera_link.sh
+test_read_hw_ver.sh
+test_enable_pps.sh

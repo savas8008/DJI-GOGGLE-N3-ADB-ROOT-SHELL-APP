@@ -1,0 +1,4 @@
+/proc/sys/kernel/kptr_restrict=0
+/proc/sys/kernel/dmesg_restrict=0
+/proc/sys/kernel/perf_event_paranoid=2
+/proc/sys/kernel/yama/ptrace_scope=

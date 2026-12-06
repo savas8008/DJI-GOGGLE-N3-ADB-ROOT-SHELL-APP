@@ -1,0 +1,40 @@
+PID=307
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:11 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 10 -> /sys/devices/platform/soc/f8100000.apb/f8036000.gpio0/gpiochip0/gpio/gpio0/value
+lrwx------ 1 root root 64 2026-11-12 12:11 11 -> /data/dji_sdrs_agent_pm_data.txt
+lrwx------ 1 root root 64 2026-11-12 12:11 12 -> /data/dji_sdrs_agent_pm_hash.txt
+lrwx------ 1 root root 64 2026-11-12 12:11 13 -> /data/dji_sdrs_agent_pm_recovery.txt
+lrwx------ 1 root root 64 2026-11-12 12:11 14 -> socket:[3698]
+lrwx------ 1 root root 64 2026-11-12 12:11 15 -> /dev/ttyS1
+lrwx------ 1 root root 64 2026-11-12 12:11 16 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 17 -> socket:[3012]
+lrwx------ 1 root root 64 2026-11-12 12:11 18 -> anon_inode:[eventfd]
+lr-x------ 1 root root 64 2026-11-12 12:11 19 -> pipe:[3013]
+lrwx------ 1 root root 64 2026-11-12 12:11 2 -> /dev/null
+l-wx------ 1 root root 64 2026-11-12 12:11 20 -> pipe:[3013]
+lr-x------ 1 root root 64 2026-11-12 12:11 21 -> pipe:[8268]
+l-wx------ 1 root root 64 2026-11-12 12:11 22 -> pipe:[8268]
+lrwx------ 1 root root 64 2026-11-12 12:11 23 -> anon_inode:[eventfd]
+lr-x------ 1 root root 64 2026-11-12 12:11 24 -> /dev/input/event0
+l-wx------ 1 root root 64 2026-11-12 12:11 25 -> /blackbox/flight0660/sdrs/SDRUART-0660-01.log
+lrwx------ 1 root root 64 2026-11-12 12:11 26 -> /dev/bus/usb/002/002
+lrwx------ 1 root root 64 2026-11-12 12:11 27 -> socket:[12310]
+l-wx------ 1 root root 64 2026-11-12 12:11 28 -> /blackbox/flight0660/sdrs/S2Whole-0660-02.log
+lrwx------ 1 root root 64 2026-11-12 12:11 3 -> socket:[566]
+lrwx------ 1 root root 64 2026-11-12 12:11 4 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 5 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:11 6 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 7 -> socket:[1977]
+lrwx------ 1 root root 64 2026-11-12 12:11 8 -> /sys/devices/platform/soc/f8100000.apb/f8036000.gpio0/gpiochip0/gpio/gpio0/direction
+lrwx------ 1 root root 64 2026-11-12 12:11 9 -> /sys/devices/platform/soc/f8100000.apb/f8036000.gpio0/gpiochip0/gpio/gpio0/edge
+--- maps ---
+5623cad000-5623cc7000 r--p 00000000 fe:00 1053                           /system/bin/dji_sdrs_agent
+5623cc7000-5623d05000 r-xp 00019000 fe:00 1053                           /system/bin/dji_sdrs_agent
+5623d05000-5623d07000 r--p 00056000 fe:00 1053                           /system/bin/dji_sdrs_agent
+5623d07000-5623d0c000 rw-p 00057000 fe:00 1053                           /system/bin/dji_sdrs_agent
+7f1a996000-7f1a9b5000 r--p 00000000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f1a9b5000-7f1a9f2000 r-xp 0001e000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f1a9f2000-7f1a9fa000 r--p 0005a000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7f1a9fa000-7f1a9fb000 rw-p 00061000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so

@@ -1,0 +1,70 @@
+[    0.654466] (init) init: Parsing file /system/etc/init/dji_amt.rc...
+[    0.660072] (init) init: Parsing file /system/etc/init/dji_system.rc...
+[    0.884643] (start_dji_syste) [BOOTUP]: Init to start_dji_system. 
+[    0.950592] (start_dji_syste) bootmode: 0
+[    1.084909] (start_dji_syste) INIT, start to create folders
+[    1.511356] (start_dji_syste) INIT, driver deferred probe
+[    1.657826] (start_dji_syste) icc1.4[icc_dev_proc_write,598]<inf> got cmd:send 3.0\x0a
+[    1.657844] (start_dji_syste) icc1.4[icc_dev_proc_write,619]<inf> send interrupt to 3.0
+[    1.657849] (start_dji_syste) icc1.4[icc_light_chnl_send,2035]<inf> cpu_type 3, cpu_id 0
+[    1.658513] (start_dji_syste) icc1.4[icc_light_chnl_send_sync,1305]<inf> finish light channel sync.
+[    1.658658] (start_dji_syste) icc1.4[icc_dev_proc_write,598]<inf> got cmd:log info\x0a
+[    1.658669] (start_dji_syste) icc1.4[icc_dev_proc_write,652]<inf> set log level to info
+[    1.659553] (start_dji_syste) bootmode: 0, insmod all module
+[    1.659894] (start_dji_syste) Loading codec RPM drivers...
+[    1.712843] (start_dji_syste) Loading codec drivers...
+[    2.645891] (start_dji_syste) update '/blackbox/info/poweron_count': '658' -> '659'
+[    2.715638] (start_dji_syste) update 'persist.sys.boot_index': '682' -> '683'
+[    2.715767] (start_dji_syste) update '/blackbox/info/boot_index': '682' -> '683'
+[    2.716839] (start_dji_syste) INIT, start to run daemons and services
+[    2.917780] (fastboot) flash:modem-sparrow-amt:OKAY [  0.090s]
+[    3.455277] (start_dji_syste) bootmode: 0, start all service
+[    5.025255] (start_dji_syste) INIT, start to run debug tools
+[    5.617493] (dji_sys) mfi read i2c send_retry 4 error -121, reg=0
+[    5.627305] (dji_sys) apple roleswitch open
+[    5.627902] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.627936] (dji_sys) usb_aoa: probe of 2-1:1.1 failed with error -1
+[    5.628762] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.628797] (dji_sys) usb_aoa: probe of 2-1:1.2 failed with error -1
+[    5.628972] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.628989] (dji_sys) usb_aoa: probe of 2-1:1.4 failed with error -1
+[    5.629120] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.629135] (dji_sys) usb_aoa: probe of 2-1:1.5 failed with error -1
+[    5.629248] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.629260] (dji_sys) usb_aoa: probe of 2-1:1.6 failed with error -1
+[    5.629406] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.629942] (dji_sys) usb_aoa: probe of 2-1:1.8 failed with error -1
+[    5.630130] (dji_sys) usbcore: registered new interface driver apple_roleswitch
+[    5.630279] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.630296] (dji_sys) usb_aoa: probe of 2-1:1.9 failed with error -1
+[    5.630418] (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.630432] (dji_sys) usb_aoa: probe of 2-1:1.10 failed with error -1
+[    5.630450] (dji_sys) apple roleswitch start ok
+[    5.631299] (dji_sys) usbcore: registered new interface driver usb_aoa
+[    5.631311] (dji_sys) aoa_ioctl: aoa start ok
+[    5.757909] (dji_sys) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+[    5.757942] (dji_sys) icc1.4[icc_dev_chnl_open,1137]<inf> alloc 1024 bytes shm 0xfffc6850 of heap0
+[    5.757949] (dji_sys) icc1.4[split_chnl_name,56]<inf> channel name ap0-mcu0-1, port 0 !
+[    5.757987] (dji_sys) icc1.4[icc_chnl_open,1181]<inf> channel ap0-mcu0-1.0, channel config fffc0170(phy), queue head 0xffffffc012bf0420(vir)/fffc1420(phy)!
+[    5.758001] (dji_sys) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    5.758007] (dji_sys) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+[    5.758042] (dji_sys) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+[    5.758054] (dji_sys) icc1.4[split_chnl_name,56]<inf> channel name mcu0-ap0-1, port 0 !
+[    5.758073] (dji_sys) icc1.4[icc_chnl_open,1181]<inf> channel mcu0-ap0-1.0, channel config fffc0198(phy), queue head 0xffffffc012bf2a30(vir)/fffc1a30(phy)!
+[    5.758313] (dji_sys) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    5.758324] (dji_sys) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+[    6.057892] (dji_sys) do_settimeofday64: ts: 1794471146 ts_delta: 0 
+[    7.899983] (init) init: Received control message 'start' for 'sys_perf_log' from ppid: 321 (/system/bin/sh /system/bin/start_dji_system.sh)
+[    7.900002] (init) init: Received control message 'start' for 'sys_perf_log' from pgid: 321 (/system/bin/sh /system/bin/start_dji_system.sh)
+[    8.423657] (start_dji_syste) startup_counter:0x2ab
+[    8.619410] (start_dji_syste) set prefetch = 0
+[    8.619497] (start_dji_syste) set para value success: value=0
+[    8.619710] (start_dji_syste) Modify cpuectlr module loaded
+[    8.913530] (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=321 t->comm=trace_mmc.sh t->tgid=1729
+[    8.996497] (start_dji_syste) sys_perf cgroup: set limit 10000 us/ 100000 us
+[    9.058569] (start_dji_syste) sys_perf cgroup: get pid of sys_perf_log service success, pid=1720
+[    9.058884] (start_dji_syste) sys_perf cgroup: add 1720 to /dev/cpuctl/sys_perf/cgroup.procs
+[   10.250577] (dji_sys) pps_open: 876:876
+[   10.250589] (dji_sys) pps dev open refcnt(0x1)
+[   14.261928] (start_dji_syste) [BOOTUP]: start_dji_system end. 
+[   14.264568] (init) init: Service 'start_dji_system' (pid 321) exited with status 0

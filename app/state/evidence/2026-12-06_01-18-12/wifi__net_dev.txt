@@ -1,0 +1,4 @@
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+rndis0:  181566    2531    0   42    0     0          0         0   697062    2267    0    0    0     0       0          0
+    lo: 1976054    7032    0    0    0     0          0         0  1976054    7032    0    0    0     0       0          0

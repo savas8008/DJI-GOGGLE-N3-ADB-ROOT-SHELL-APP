@@ -1,0 +1,35 @@
+"sdrs_agent":{
+                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "S2Whole",   "file_num_limit":99, "file_max_size": 100, "space_limit": 1910, "cache_size": 1024, "burst_size": 16}},
+                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "SDRUART", "file_num_limit":99, "file_max_size": 5, "space_limit": 50, "cache_size": 0, "burst_size": 0}},
+                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "APDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "CPDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "L1CDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                       "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "DSPDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+      "dji_sdrs_agent": {
+          "dji_sdrs_agent":{
+                  "base_dir"          : "/blackbox/dji_sdrs_agent",
+      "sdrs_agent_service": {
+              "sdrs_agent": {
+                    "brload": "/vendor/modem_firmware/sparrow2/bootarea.img",
+                        {"gpt": "modem-pub_key",         "image": "/vendor/modem_firmware/sparrow2/bootarea.img", "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-scp",     "image": "/vendor/modem_firmware/sparrow2/scp.img",      "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-info",    "image": "/cali/sdr/nvram/share_info.bin",               "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-amt",     "image": "/cali/sdr/nvram/amt.bin",                      "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-pwr",     "image": "/vendor/modem_firmware/sparrow2/pwr.bin",      "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-cpnvram", "image": "/cali/sdr/nvram/cp_nvram.bin",                 "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-rfnvram", "image": "/cali/sdr/nvram/rf_nvram.bin",                 "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-ipc",     "image": "/vendor/modem_firmware/sparrow2/ipc.bin",      "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-dsp",     "image": "/vendor/modem_firmware/sparrow2/dsp.img",      "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-l1c",     "image": "/vendor/modem_firmware/sparrow2/l1c.img",      "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-cp",      "image": "/vendor/modem_firmware/sparrow2/cp.img",       "timeout_ms": 2000},
+                        {"gpt": "modem-sparrow-ap",      "image": "/vendor/modem_firmware/sparrow2/ap.img",       "timeout_ms": 2000}
+                "cp_nvram":   {"vendor": "/vendor/modem_firmware/sparrow2/cp_nvram.bin", "original": "/cali/sdr/nvram/cp_nvram.bin",
+                "rf_nvram":   {"vendor": "/vendor/modem_firmware/sparrow2/rf_nvram.bin", "original": "/cali/sdr/nvram/rf_nvram.bin",
+                "amt":        {"vendor": "/vendor/modem_firmware/sparrow2/amt.bin", "original": "/cali/sdr/nvram/amt.bin",
+                "pwr":        {"vendor": "/vendor/modem_firmware/sparrow2/pwr.bin", "original": "/cali/sdr/nvram/pwr.bin",
+                "share_info": {"vendor": "/vendor/modem_firmware/sparrow2/share_info.bin", "original": "/cali/sdr/nvram/share_info.bin",
+                    "multi_default": "/vendor/modem_firmware/sparrow2/",    "nvram_default": "/cali/sdr/nvram/",
+                    "multi_firware": "/vendor/modem_firmware/sparrow2/",    "nvram_firmware": "/cali/sdr/nvram/"
+            "sdrs_log": {
+                    "modem_da_log": {"status": 1, "channel": "bulk_single", "buf_size": 524288, "output": ["da_log_store"],
+                    "da_log_out": {"status": 0, "channel": "socket", "buf_size": 524288, "output": ["modem_da_log"],

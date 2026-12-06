@@ -1,0 +1,11 @@
+/sys/bus/usb/devices/2-1:1.0 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.1 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.10 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.2 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.3 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.4 class=ff sub=43 proto=01 eps=02 driver=usbfs
+/sys/bus/usb/devices/2-1:1.5 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.6 class=ff sub=43 proto=01 eps=02 driver=
+/sys/bus/usb/devices/2-1:1.7 class=ff sub=43 proto=01 eps=02 driver=usbfs
+/sys/bus/usb/devices/2-1:1.8 class=ff sub=43 proto=01 eps=02 driver=usbfs
+/sys/bus/usb/devices/2-1:1.9 class=ff sub=43 proto=01 eps=02 driver=usbfs

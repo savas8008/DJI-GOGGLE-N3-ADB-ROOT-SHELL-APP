@@ -1,0 +1,4 @@
+test #%d fail
+test #%d succeed
+Not found the CMD
+usage: amt_test_cmd rpmb_rw <iter_num>

@@ -1,0 +1,5 @@
+libOmxPerfDemuxer.so
+libOmxVideo3DSplitter.so
+libWorkModeWifiBroadcast.so
+libperf_trace.so
+libperfmgr.so

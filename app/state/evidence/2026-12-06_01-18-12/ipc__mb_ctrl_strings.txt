@@ -1,0 +1,10 @@
+Send message, from machine %#x host %04x, to machine %#x host %04x, msg_id: %08x, attrib: %08x, len: %d, seq_id: %d, data:
+Cmd: 
+Choose Cmd [99 to quit]: 
+	%s [-h] [-i] [-b batchfile] [-J json_file] [-S service_in_json] [-R role_in_service][-m target_machine] [-g target_type] [-t target_idx] [-q seq_id][-s cmd_set] [-c cmd_id] [-a attrib] [-r save_ack] [-0][-1 u8_value] [-2 u16_value] [-3 u32_value] [-4 u32_value][-5 u64_value] [-6 u64_value] [-7 u64_value] [-8 u64_value][long_hex_data] [-o timeout]
+send_one_msg
+Not support yet
+lock_client with mach_id: 0, host_id: %#x fail!
+CmdSet: 
+Choose CmdSet [99 to quit]: 
+test

@@ -1,0 +1,39 @@
+PID=969
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:11 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 2 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 3 -> socket:[9087]
+lrwx------ 1 root root 64 2026-11-12 12:11 4 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 5 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:11 6 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 7 -> socket:[9088]
+--- maps ---
+6133b9a000-6133ba1000 r--p 00000000 fe:00 1028                           /system/bin/dji_amt
+6133ba1000-6133bad000 r-xp 00006000 fe:00 1028                           /system/bin/dji_amt
+6133bad000-6133bae000 r--p 00011000 fe:00 1028                           /system/bin/dji_amt
+6133bae000-6133bb3000 rw-p 00011000 fe:00 1028                           /system/bin/dji_amt
+71b45ab000-71b45b0000 r--p 00000000 fe:00 1418                           /system/lib64/libusbmuxd.so
+71b45b0000-71b45b6000 r-xp 00004000 fe:00 1418                           /system/lib64/libusbmuxd.so
+71b45b6000-71b45b7000 r--p 00009000 fe:00 1418                           /system/lib64/libusbmuxd.so
+71b45b7000-71b45b8000 rw-p 00009000 fe:00 1418                           /system/lib64/libusbmuxd.so
+71b4655000-71b465f000 r--p 00000000 fe:00 1198                           /system/lib64/libusb.so
+71b465f000-71b466e000 r-xp 00009000 fe:00 1198                           /system/lib64/libusb.so
+71b466e000-71b4670000 r--p 00017000 fe:00 1198                           /system/lib64/libusb.so
+71b4670000-71b4671000 rw-p 00018000 fe:00 1198                           /system/lib64/libusb.so
+71b4742000-71b4761000 r--p 00000000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+71b4761000-71b479e000 r-xp 0001e000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+71b479e000-71b47a6000 r--p 0005a000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+71b47a6000-71b47a7000 rw-p 00061000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+71b4e47000-71b4e67000 r--p 00000000 fe:00 1345                           /system/lib64/libdji_secure.so
+71b4e67000-71b4eb1000 r-xp 0001f000 fe:00 1345                           /system/lib64/libdji_secure.so
+71b4eb1000-71b4eb3000 r--p 00068000 fe:00 1345                           /system/lib64/libdji_secure.so
+71b4eb3000-71b4eb5000 rw-p 00069000 fe:00 1345                           /system/lib64/libdji_secure.so
+71b5ac2000-71b5ac8000 r--p 00000000 fe:00 1436                           /system/lib64/libamt_util.so
+71b5ac8000-71b5ad5000 r-xp 00005000 fe:00 1436                           /system/lib64/libamt_util.so
+71b5ad5000-71b5ad7000 r--p 00011000 fe:00 1436                           /system/lib64/libamt_util.so
+71b5ad7000-71b5ad8000 rw-p 00012000 fe:00 1436                           /system/lib64/libamt_util.so
+71b5d19000-71b5d78000 r--p 00000000 fe:00 1316                           /system/lib64/libcrypto.so
+71b5d78000-71b5e25000 r-xp 0005e000 fe:00 1316                           /system/lib64/libcrypto.so
+71b5e25000-71b5e36000 r--p 0010a000 fe:00 1316                           /system/lib64/libcrypto.so
+71b5e36000-71b5e38000 rw-p 0011a000 fe:00 1316                           /system/lib64/libcrypto.so

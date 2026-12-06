@@ -1,0 +1,120 @@
+amt_get_nonce
+amt_get_sn_from_cmdline
+duss_event_destroy_client
+duss_event_create_client
+duss_event_start_client
+duss_hms_create_client
+duss_hms_start_client
+duss_hms_destroy_client
+libusb.so
+libamt_util.so
+AMT whitelist param_ckeck failed, param len %d is too long.
+hardware/dji/service/amt/src/sys_amt_entry.c
+sys_amt_auth_event_start
+AMT Request data length change to %d.
+sys_amt_file_recv_req_proc
+AMT Get file recv req invalid: filelen %llu, filetype %d, fntype %d, filename %s.
+AMT Get file recv req: filelen %llu, filetype %d, fntype %d, filename %s.
+[AudioFacotyTest]:cmd [speaker]not support factory sub class %d
+amt_get_sn_from_cmdline
+AMT script has finished(res = 0x%02x).
+amt_hms_client_start
+[AMT-SHA1] %s calloc %d bytes failed
+[AudioFacotyTest]:cmd [speaker] StopCmd: call duss_event_resp_ok done
+amt get log req
+[AudioFacotyTest]: write data len %d FAIL
+[AudioFacotyTest]:cmd [CALIB]%s failed, ret %d
+AMT task_ctx->loglen = %d, nloglen = %d
+AMT pclose fp error [%d].
+[AMT]wait dji_sec get debug state timeout
+[AMT HMS] HMS client set subscriber host:0x%0x failed:%d
+[AMT-SHA1] slot:%d real_new_sha1 mismatch
+sys_amt_task_start
+[AudioFacotyTest]:cmd [speaker]cmdstr %s
+AMT the specified thread did not exists or already quit
+[AMT HMS] Start HMS client fail! %d
+[AMT-SHA1] slot:%d cacu real_new_sha1 failed
+AMT create thread failed!
+sys_amt_audio_factory_test
+AMT task whitelist check fail: cmdlen too long for req->cmd %s.
+AMT Received parameters with too large size!
+duss_event_start_client() error: %d
+AMT the specified thread is alive
+AMT the specified thread is alive
+factory_debug: enter into sys_amt_factory_mode_handle
+[AMT] 	%s
+[AudioFacotyTest]:cmd [speaker]not support category %d
+sys_amt_task_generate_auth_msg
+[AMT]get debug state:0x%x
+sys_amt_all_event_start
+AMT Get prameters with too large size!
+sys_amt_file_send_proc
+[AudioFacotyTest]: data_type=%d; channels=%d, freq_bin_num=%d 
+AMT waitting for script to finish...
+AMT s_sketch_initialize fail: %d
+[AMT HMS] host:0x%0x subscriber HMS, cmd:%d
+AMT case %s error
+amt_task_destroy
+AMT crc32 value error, input crc32 0x%08x, receive files crc32 0x%08x
+AMT Receive file successfully
+[AMT]get debug state failed, ret:0x%x
+AMT Get a command with too large size!
+[AMT]wait dji_sec get debug state
+Start HMS client.
+sys_amt_task_stop
+[AudioFacotyTest]:cmd [speaker]not support item %d
+[AudioFacotyTest]:INVALID data len, channels=%d; freq_bin_num=%d, param_len=%d
+AMT
+[AMT HMS] duss_event_send failed:%d
+AMT_E3T_ZV300_WHITELIST_CONFIG
+0x24: AMT Receive too large fragments[%d] of size [%d]!
+[AudioFacotyTest]:cmd [speaker] type=%d; bin_name=%d, operate=%d, iodev_name=%d,file_name=%d, file_type=%d, sample_freq=%d, sample_bits=%d, channel=%d volume=%d
+sys_amt_set_serial_number
+/data/dji/log/amt_test
+[AMT-SHA1] slot:%d origin_new_sha1 string len err:%s
+AMT get invalid cmdid %d from framwork.
+AMT Get otp file recv req: filelen %llu, filetype %d, fntype %d, filename %s, crc32 0x%08x.
+[AudioFacotyTest]:cmd [speaker]buffer 0x%2x %2x %2x %2x %4x
+[AudioFacotyTest]:cmd [speaker]stop test_audio 
+[AMT onetime verify] message received, host [0x%x], subcmd [0x%x]
+AMT file recv whitelist check fail: filetype %d, filename %s.
+/system/bin/test_audio_calibrate.sh %d
+AMT task whitelist check success: req->cmd %s, req->param %s.
+AMT file recv req existing: filelen %llu, filetype %d, fntype %d, filename %s.
+[AudioFacotyTest]: write data len %d success
+sys_amt_task_check_securedebug_auth
+AMT whitelist param_ckeck failed, param is %s
+AMT The task is ongoing 
+ AMT do duss_sketch_initialize (%d) ...
+dji.sec.amt.init.sync
+[AMT-SHA1] slot:%d origin_zero_sha1 string len err:%s
+AMT task whitelist check fail: req->cmd %s, req->param %s.
+AMT the specified thread did not exists or already quit
+amt_service
+AMT Get otp file recv req, but malloc error, maybe your filesize is too big
+AMT file is already in receiving. file %d.
+0x24: AMT Receive index is bigger than total_index, %d vs %d, seq = %d.
+AMT chmod error 
+[AudioFacotyTest]:cmd [speaker]invalid parm len %d
+[AudioFacotyTest]:cmd [speaker] Play: call duss_event_resp_ok done
+set_test_result.sh %s %d PASS
+amt_hms_client_init
+[AMT HMS] Create amt's HMS client failed:%d
+[AudioFacotyTest]:cmd [CALIB]cmdstr %s
+AMT message received, host=%x
+AMT file recv whitelist check success: filetype %d, filename %s.
+[AMT HMS] The param passed into function is invalid 
+AMT malloc space fail
+AMT duss_osal_timer_create() error: %d
+sys_amt_factory_mode_handle
+[AMT-SHA1] slot:%d real_zero_sha1 mismatch
+sys_amt_get_serial_number
+AMT(System) Service, version, built %s %s
+[AMT-SHA1] slot:%d cacu real_zero_sha1 failed
+amt start req
+task_idx 0x%x amt_task_ctx address 0x%x 
+AMT Get file recv req invalid msg (len %d)from fwk!
+AMT cmd output: %s
+set_test_result.sh %s %d FAIL
+[AMT-SHA1] unrd_open failed
+[AMT-SHA1] unrd_get_length %s failed

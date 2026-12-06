@@ -1,0 +1,8 @@
+--- any factory/debug logs ---
+/data/dji/time_syscounter
+/data/dji/wireless_country_code
+/data/dji/time_record
+/data/dji/cfg/debug_log
+/data/dji/cfg/top.cfg
+/data/dji/cfg/media_created
+/data/dji/xtables.lock

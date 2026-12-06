@@ -1,0 +1,220 @@
+__stack_chk_fail
+duss_log_dump_backtrace
+duss_bb_channel_open
+duss_bb_channel_close
+duss_bb_channel_flush
+libwlm_channel_create
+libwlm_channel_destroy
+libwlm_channel_recv
+cJSON_Parse
+duss_event_callback_skip_ack
+device_heartbeat_ack
+usbpri_channel_exist
+sdrs_bulk_channel_active
+sdrs_bulkmt_channel_read no memory
+sdrs_ttyacm_channel_active
+sdrs_dump_channel_parse
+sa_relay_create_channel
+interface pm_send_ack was NULL
+pm_save_param
+PM:Can't get channels.
+PM:[%s]@(%d)PM channels[%d]:out of range.
+pm_get_remote_item_by_hash
+Show channel id: %d
+sdrs_uart_channel_deactive
+sdrs_blackbox_channel_extend_parse
+Dump file index: %d
+enter sdrs_dls_channel_read which not implement
+enter sdrs_dls_channel_comp which not implement
+PM:failed:channel has been created!
+PM:[%s]@(%d)Channel has been enabled,ch_id:%d!
+PM:cmdset:0x%x cmdid:0x%x to host:(0x%x 0x%x) need ack without recv buf!
+PM_OPT_RWS
+pm_cfg_task
+pm_register_remote_param_on_dcs
+Show channel buffer size: %d
+   sdr_log      PARSE:bad device name lenght %d
+sdrs_bulkmt_channel_read, malloc fail
+Too much extra channels, ignore
+Blackbox latest file is invlaid (%d:%d:%d)!
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump_v0.c
+sa_relay_bulk_channel_create
+PM:failed:channel does not exist!
+do_item_recovery_backup
+PM:[%s]@(%d)pm_parse_pb_config success, file_name:%s!!!
+pm_parse_param_item
+PM_OPT_RWSR
+pm_parse_block_from_section
+PM:pm parse block from section kmem failed!
+pm_register_remote_item_on_local
+Parse usb_cfg, get %s: %d
+Parse usb_dev_monitor, get %s: %04x
+%s-[%d]: PM_EVENT_DERTY_RECOVERY, offset: %d, size: %d!
+PM:[%s]@(%d)pm_add_pb_buffer failed, name: %s!
+PM:[%s]@(%d)failed:channel does not exist!
+can't send, p_user_pack was NULL
+link send ack failed, ret: %d
+link_ack
+PM:Parse json file fail, please check your .json file!...
+PM:request fix send ack result failed, freq: %d, retcode: %u
+Deactive TX task for chnl %s FAILED!
+sdr_log parse  SUCCESS, pid=0x%x, vid=0x%x, in=%d, ep_in=0x%x, ep_out = 0x%x 
+sdrs_bulk_single_channel_deactive
+BULKMT_V2, enter bulkmt channel(%d) active, dev_id:%d
+active
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_blackbox.c
+sdrs_dls_channel_active
+Relay Channel[%s] DISCONNECTED
+stream bulk channel creat success.
+[autotest] msg_len: %u error, seq %u 
+Parse image_cfg, get %s: %s
+Parse image_cfg, get %s: %d
+pm_notify
+PM:[%s]@(%d)failed:channel has been created!
+sdrs_log_create_channel_list
+dump_v0
+sdrs_bulk_v2_channel_parse
+BULKMT, active bulk channel success
+sdrs_log_store_get_latest
+Parse %s channel configuration fail
+Create channel %s FAILED! %d
+sdrs_bulk_v2_channel_deactive
+sdrs_log_extra_parse_channel_emmc
+sdrs_log_extra_channel_parse
+sdrs_dump_channel_active
+dump channel:%s, file name:%s index uncorrect:send index:%d write index:%d
+Dump: File info %s format incorrect!
+enter sdrs_dls_channel_destroy
+sdrs_dls_channel_read
+sa_relay_dev_active
+sa_relay_dev_deactive failed: %d
+Parse json file fail, please check your .json file!...
+add_pbd_callback fail[pb_name:%s], ret:%d!
+PM:[%s]@(%d)failed:channel is none-accessible!
+PM:[%s]@(%d)pm rebooting sync check active
+pm_dump_ack_data
+sdrs_bulk_single_channel_active
+sdrs_bulkmt_v2_channel_parse
+hardware/dji/service/sdrs_agent/./sdrs_log/src/sdrs_dev_dump_v1.c
+pm_save_param_blocks_func
+sdrs_bulkmt_channel_write
+BULKMT, enter bulkmt channel active
+sdrs_uart_channel_active
+sdrs_socket_channel_create
+Open latest file %s FAILED!
+sdrs dump channel recv file name:%s size:%d handle res:%d
+sdrs_dump_v0_channel_write
+sa_event_autotest
+sa_parse_boot_image_config
+sa_parse_usb_dev_mon_config
+PM:failed:channel is not enabled!
+check_pm_sync_flags
+sdr_log Parse %s channel configuration ok
+sdrs_bulk_v2_channel_read ERR_PARAM  bulk_v2 = 0x%p, buf = 0x%p , len=%d 
+sdrs_bulkmt_channel_active
+Parse extra channel id: %d fail
+extra_log open channel: %s fail
+sdrs_log_extra_parse_channel_general_dir
+extra_log channel start %s fail %d
+Total log size @ channel %s FULL, delete oldest!
+sdrs_dump_store_open_next_file
+channel name:%s cur index:%d total index:%d
+sdrs_dump_file_list_init
+Dump file name: %s
+Create SA RELAY task for channel %s
+dji_mb_ctrl -S test -R diag -g 9 -t 0 -s 6 -c 0x2f -1 0x01
+[multi_type]:send ack fail: %d
+PM:%s:check recovery backup failed,ret:%d!
+_pm_hash.txt
+PM:pm_connect_to_dcs(0x%x) failed, ret = %d
+channel
+sdrs_blackbox_channel_parse
+enter sdrs_dls_channel_parse
+sdrs bb channel write fail res= %d ,cnt= %d
+PM:failed:no channel can be used!
+pm_save_param_block
+PM:pm rebooting sync check active
+sdr_log parse  SUCCESS, is_host=%d, pid=0x%x, vid=0x%x, in=%d, ep_in=0x%x, ep_out = 0x%x 
+sdrs_bulkmt_v2_channel_write no memory
+BULKMT_V2, unregister recv channel:%d ,ret:%d
+sdrs_log_extra_channel_active
+sdrs_log_extra_open_channel_general_dir
+extra_log sdrs_log_extra_open_channel_emmc fail.
+sdrs_dls_channel_create
+sa_relay_active_chnl
+Active log chnl: %s success
+[autotest] opcode: %u error, seq %u 
+pm_add_pb_buffer
+PM:failed:channel cannot be accessed by hash!
+PM:[%s]@(%d)ack_handler timeout or no support, cmdset:0x%x cmdid:0x%x seq:%u from (0x%x 0x%x)
+blackbox
+sdrs_log_store_updata_latest
+Blackbox latest file BROKEN! %d
+sdrs_dls_channel_parse
+sa_relay_dev_deactive
+relay libwlm_channel_destroy liveview failed ret %d
+init_pm_config
+PM:parse_param_item fail[idx:%d]!
+sdrs_bulk_single_channel_write
+BULKMT, all bulk multi-channels have been closed
+sdrs_ttyacm_channel_parse
+latest
+sdrs_log_extra_channel_write
+extra_log Parse extra channel %s fail
+sdrs_dump_v1_channel_write
+mount.blackbox
+Parse usb dev monitor info fail: %d
+Modem Image Version Back!!!!!
+sa_send_ping_packet
+PM:error when add the subscriber to the channel
+PM:Channel has been enabled,ch_id:%d!
+PM:[%s]@(%d)do_item_recovery_backup ret: %d name %s
+channels
+PM:[%s]@(%d)pm_create_config_info success! role_name(%s)
+pm_parse_channel
+PM:ack_handler timeout or no support, cmdset:0x%x cmdid:0x%x seq:%u from (0x%x 0x%x)
+pm_parse_pb_config
+sdrs_log_active_chnl
+   sdr_log      PARSE:can't get %s
+sdrs_bulkmt_v2_channel_read
+usbmc_multich_recv no active channel, try to reactive
+extra_log Vold client callback invalid param
+sdrs_log_extra_open_channel_emmc
+sdrs_dump_channel_handle_file_notify
+sdrs_dump_v0_channel_parse
+Dump: Can't found file info ending char!
+leave sdrs_dls_channel_create
+sdrs bb channel close failed
+[autotest] subcmd: %u, seq %u
+sa_parse_event
+heartbeat monitor parse configuration fail: %d
+PM:[%s]@(%d)Can't get channels.
+PM:pm_create_config_info fail! ret=0x%x
+public_ack_handler
+PM:parse_param_block fail[idx:%d]!
+PM:[%s]@(%d)dump-%d:[%x,%x,%x,%x,%x,%x,%x,%x,%x][%d]
+Deactive RX task for chnl %s FAILED!
+sdrs_socket_channel_read
+sdrs_dump_delete_oldest_file
+Dump: File info format incorrect!
+sa_relay_create_channel failed: %d
+Parse boot image configuration fail: %d
+backup
+PM:pm parse cap mcu json success, file_name:%s!!!
+duss_send_pack
+PM:pm_register_remote_param_on_dcs DONE
+pm_connect_to_dcs
+sdrs_bulk_v2_channel_destroy
+BULKMT_V2, all bulk multi-channels have been closed
+sdrs bb channel open fail
+sa_relay_dev_active failed:%d
+sa_relay_bulk_channel_destroy
+stream bulk channel destroy success.
+[autotest]: Wrong sub_cmd 0x%02x!
+pm_create_channel
+PM:[%s]@(%d)failed:channel cannot be accessed by hash!
+link_execute_ack_handler
+PM:[%s]@(%d)pm parse cap mcu json success, file_name:%s!!!
+sdrs_bulk_single_channel_read ERR_NO_RSRC deactive
+reactive bulkmt, result: %d
+BULKMT_V2, active bulk channel:%d done

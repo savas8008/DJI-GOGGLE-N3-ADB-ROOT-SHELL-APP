@@ -1,0 +1,220 @@
+strftime
+_ZN7android7perfmgr11HintManager11GetFromJSONERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+_ZN7android7perfmgr16NodeLooperThread4StopEv
+_ZNSt3__16__treeINS_12__value_typeIiPN7android7perfmgr11ActionsInfoEEENS_19__map_value_compareIiS6_NS_4lessIiEELb1EEENS_9allocatorIS6_EEE7destroyEPNS_11__tree_nodeIS6_PvEE
+_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIN7android7perfmgr10NodeActionENS5_ISB_EEEEEENS_19__map_value_compareIS7_SE_NS_4lessIS7_EELb1EEENS5_ISE_EEE7destroyEPNS_11__tree_nodeISE_PvEE
+_ZN7android7perfmgr11HintManager6DoHintERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+_ZNSt3__16__treeINS_12__value_typeIiPN7android7perfmgr11ActionsInfoEEENS_19__map_value_compareIiS6_NS_4lessIiEELb1EEENS_9allocatorIS6_EEE12__find_equalIiEERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS6_PNS_11__tree_nodeIS6_SG_EElEERPNS_15__tree_end_nodeISI_EESJ_RKT_
+_ZN7android7perfmgr11HintManager8DumpToFdEi
+_ZN7android7perfmgr11HintManager7EndHintERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+_ZN7android7IBinder19queryLocalInterfaceERKNS_8String16E
+_ZNK7android7BBinder22getInterfaceDescriptorEv
+_ZN7android7BBinder4dumpEiRKNS_6VectorINS_8String16EEE
+_ZN7android10IInterface8asBinderERKNS_2spIS0_EE
+_ZN7android11BnInterfaceINS_15ISysModeManagerEE10onAsBinderEv
+_ZNK7android15ISysModeManager22getInterfaceDescriptorEv
+_ZN7android10IInterfaceD1Ev
+_ZN7android10IInterfaceD0Ev
+_ZTv0_n24_N7android10IInterfaceD1Ev
+_ZTv0_n24_N7android10IInterfaceD0Ev
+duss_dump_set_enable
+dn_dev_all_info_dump
+sysmode_set_system_power_interface_mode
+pthread_cond_broadcast
+duss_log_dump_backtrace
+amt_get_derive_adsb_key
+dump_data
+dji_aes_ccm_setkey
+libperfmgr.so
+libamt_util.so
+test_hal_storage -c '0 volume detach_pc'
+gpio-keys-%s
+test_agent
+SYS_DIAG: begin ag801_avionics_diag_test
+ads-b dji_aes_ccm_setkey fail, result is %x
+wlm_sdr
+perf_mode
+test.applv.enable
+interface pm_send_ack was NULL
+[%s] Perf Request for %s(%d) from process(%s/0x%04x) started @ %s
+updatePerformanceConfiguration
+const VALUE &android::KeyedVector<PERF_MODULE, android::PerfManagerService::perfRequestVector *>::valueFor(const KEY &) const [KEY = PERF_MODULE, VALUE = android::PerfManagerService::perfRequestVector *]
+MONITOR: memory general usage: %.2f%% overflow
+pn_dev_info_dump_device_info
+PN: dev_info is NULL, cannot dump
+ac103_rtc_test_timer_thread
+sys_payload_ep810: sys_payload_ep810_get_config: count=%hhu if_interface=%s
+IDS: IDS test success
+ads-b derive_key_by_uuid fail, result is %d
+all perf clients reply ack, post perf_client_event
+%s: there is already other system request with higher level performance %d %d
+sys_check_mode_factory
+/tmp/latest_flight_system_path
+read boottime file overflow!
+sys_hdvt_sdr_revert_role
+get_battery_key
+ag801_avionics_diag_test
+send sys_event_0430_gimbal_calibartion_status_push_req_cb to 1c00 failed 
+ads-b sys_adsb_set_key_request, msg_length is %d value is: 
+getMaxPerfCapability
+busybox grep factory fail
+read bootddrfirstbootcount file overflow!
+sys_payload_negotiate_dump_buf
+scc_gss_master_controller_test_task_start
+rm -rf %s
+file %s not exit, not enable kpanic event track test.
+SYS_DIAG: ag801_esc_diag_test, estimated_cost_s:%d
+ag801_matrial_motor_diag_test
+sys_adsb_test_mode_request
+PerformanceManagerService
+getPerfCapability
+factory out mode
+sys_report_factory_state
+/sys/devices/platform/gpio-keys/report_status
+USBEVENT: network interface: %s, subsystem:%s, net_type: %d, action: %d
+[temp TEST_CMD]fan_status_push bits[5:4] are set to %d, peer host 0x%x
+temp event track size(%d) overflow, drop it
+open usb bulk to PC failed:%d
+set key %d[%d] success
+sys_payload_ep300: upgrade status subscriber, role=%s interface=%s
+ag801_link_diag_test
+SYS_DIAG: end ag801_avionics_diag_test
+is_perf_mgr
+start sysmode performance service failed
+read bootcount file overflow!
+DEVICE: find key %s failed
+/bulk/payload2
+ROUTE: bulk %x %x %s route retval: %d
+TEST ONLY: send ack to app failed!
+set key %d[%d] failed
+/data/sysmode/ac103_rtc_test
+reboot,test
+rndis,mass_storage,bulk,acm
+IDS: run testcase %d failed with 0x%x
+/system/bin/test_v1_pmic_link.sh
+hg212_oled_detect_key_dev_init
+doRequestServiceCPUPerformance
+sys_check_mode_factory_out
+send bootddrfirstbootcount:%s
+sys_check_bulk_device_by_modalias
+pn_dev_info_dump_data_info
+bulk
+duss_osal_task_create(key_input_run_task) erro: %d
+Event broadcast listening init failed: %d
+v1_cb_event_broadcast
+Receive event broadcast: cmd: %d
+AGENT: set_new_topic_key sub_data get old data failed
+send sys_event_0408_gimbal_calibartion_rsp_cb to 0200 failed 
+sysmode init perf_mgr failed
+bat_key_wake_bt
+wlm_highspeed_sdr
+stop_calibrate
+%s: perf_act error
+pm_dump_ack_data
+requestPerfCapability
+cat /data/dji/amt/state
+busybox grep factory results: %s
+[recorder_parse] lv:%d, bulk channel recv timeout alarm, host:0x%04x, bulk_name:%s, time:%d
+hardware/dji/service/system/common/sys_sdr_revert.c
+DEVICE: %s set interface ip fail %d time left
+DEVICE: network interface: %s action move
+PN: payload data channel is bulk.
+PAYLOAD: Test new channel fail %d
+ac103 mcu bulk uevent failed:%d %s
+ag801_pump_motor_diag_test
+[OLED-DETECT] key init fail result %d
+update_perf: level: %d, capa: %d
+sysmode_perf_dfs_timer
+test.applv.func.on
+[recorder_parse] lv:%d, bulk channel parse alarm, host:0x%04x, time:%d
+PN: Test new channel fail %d
+into calibration state
+battery_key_input_run_task_init
+ac205_dump_mac_addr
+event_broadcast_listening_init
+IDS: project testcase num = 0x%x
+IDS: run testcase, test_id = 0x%x, desc = %s
+IDS: testcase %d failed with 0x%x
+SYS_DIAG: end ag801_nozzle_motor_diag_test
+ads-b adsb_set_antenna_ack fail, result is %d
+stop_sdr
+%s: performance do hintName=[%s]
+	-t: test mode
+sys_route_control_ttybulk_host_channel
+open usb bulk to PC success
+/sys/devices/platform/soc/soc:E1000_RFVDD_1V8_2/state
+rndis,empty_storage,bulk,adb
+sys_payload_ep810: ep810_payload_config_net_callback role=%s interface=%s
+send_ids_test_result_to_server
+[OLED-DETECT] oled detect key dev init fail!!
+wait_perf_client_done
+%s: still have system performance request, do not need to update performnace configuration
+sys_payload_ep810: upgrade status subscriber, role=%s interface=%s
+ads-b amt_get_derive_adsb_key is fail, result is %d
+ag801_throw_motor_diag_test
+'set key' operation is not allowed, when mp_state is engineer.
+adsb_set_ecpd_key_ack
+adsb_set_encryption_key_request
+perf_booting_timer
+busybox grep boot.mode=factory_out fail
+sys_check_net_interface
+rm -rf /blackbox/system/crash_log/*
+%s: data_info is NULL, cannot dump
+test_temp bit is set, stop here
+battery_key_input_run
+ac103_start_rtc_test_timer
+sys_payload_ep300: get_config count=%hhu if_interface=%s
+dds_agent_send_to_test
+AGENT: set_new_topic_key sub_data malloc failed
+send sys_event_0430_gimbal_calibartion_status_push_req_cb to 0200 failed 
+ads-b adsb_set_antenna_request fail, result is %d
+perf_boot_delay
+%s: performance end hintName=[%s]
+bootddrfirstbootcount
+ROUTE: bulk slave %s route retval: %d
+revert local sdr failed, result = 0x%x
+scc_gss_idle_state_recv_factory_event
+rndis,mass_storage,bulk,adb
+sys_payload_ep300: ep300_e2_payload_config_net_callback role=%s interface=%s
+derive_key_by_uuid
+AGENT: set_new_topic_key [%s], ret:[%d]
+ads-b adsb_set_antenna_ack
+/data/sysmode_factory
+perf_client_event
+sdr state timer
+[ZV300] SDR state changed : %d 
+add PerformanceManagerService Service retry, status=%d, count=%d
+add PerformanceManagerService Service failed, status=%d
+mkdir -p /blackbox/system/crash_log/sdrs
+USBEVENT: Invalid uevent action:%p interface:%p
+rm -r /blackbox/system/coredump/*
+%s: failed to alloc mem for storage paramters
+test_timer random_cnt: %d, result: %d, do simulate key
+ac103 mcu bulk uevent open failed
+set_new_topic_key
+SYS_DIAG: begin ag801_esc_diag_test
+SYS_DIAG: begin ag801_deliver_motor_diag_test
+client_mgr_handle: %d, lpc_num: %d, perf_num: %d, curr_perf: %d, target_perf: %d, scene: %s
+PerfManagerService
+uinput_key_send_event
+ac103 mcu bulk uevent modalias:%s
+sys_payload_ep810: chnl_info: i=%hhu chnl_id=%u chnl_type=%hhu(0=IP;1=FTP;2=BULK)
+2720X1530P_RAW14
+IDS: No testcase config for project
+run_testcase
+send sys_event_0408_gimbal_calibartion_req_cb to 0400 failed 
+ads-b adsb_set_ecpd_key_ack fail, result is %d
+PM:[%s]@(%d)dump-%d:[%x,%x,%x,%x,%x,%x,%x,%x,%x][%d]
+start_perf_booting_timer create failed: %d
+sys_hdvt_set_sdr_role_mode
+temp: Test_fan bit is set, just return here
+/sys/devices/platform/soc/soc:E1000_RFVDD_1V8_1/state
+rndis,mass_storage,bulk,acm,adb
+ac103 event track size(%d) overflow
+SYS_DIAG: begin ag801_pump_motor_diag_test
+start_factory
+%s: performance init module=%d, hintName=%s, capability=%d
+PerformanceManagerService has already been started
+%s: Performance Module %d is currently not supported
+%s: key not found
+dji_sdrs_agent

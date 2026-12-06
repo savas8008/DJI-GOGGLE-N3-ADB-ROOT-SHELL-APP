@@ -1,0 +1,31 @@
+2526-                    },
+2527-                    "l1c_crash_store": {"status": 0, "channel": "dls", "buf_size": 2097152, "output": []
+2528-                    },
+2529-                    "dsp_crash_store": {"status": 0, "channel": "dls", "buf_size": 2097152, "output": []
+2530-                    },
+2531:                    "sdr_dump": {"status": 0, "channel": "bulk_single", "buf_size": 524288, "output": ["dump_store"],
+2532-                        "bulk_single":{"dev":"/bulk/s2_sdrdump", "reconnect":false, "host": true, "recv":true, "vid":"2CA3","pid":"1020","interface":6,"ep_in":"87","ep_out":"07"}
+2533-                    }
+2534-                }
+2535-            },
+2536-            "heartbeat": {"t_v1": 1, "N_v1_max":20, "N_reset_max": 100, "rec_type": 14, "rec_index": 1}
+2537-          }
+2538-      },
+2539-      "lte_service": {
+2540-          "mb_route_table": {
+2541-              "lte": {
+2542-                  "host": "vt_gnd", "index": 6,
+2543-                  "20": {"status": 1, "target": "mobile",  "index": 0, "channel": "local", "distance": 0, "protocol": "logic",
+2544-                         "local": {"direct_host": "glass", "index": 1}},
+2545-                  "36": {"status": 1, "target": "flight",  "index": 6, "channel": "wl", "distance": 0, "protocol": "v1",
+2546-                         "wl": {"interface": "iwlan0", "local_port": 0, "remote_address": "0.0.0.0", "remote_port": 0, "server": false, "protocol": "lte", "lte_type": 1, "service_module_id": "0x0e06"}},
+2547-                  "81": {"status": 1, "target": "ve_air",  "index": 1, "channel": "wl", "distance": 0, "protocol": "v1",
+2548-                         "wl": {"interface": "iwlan0", "local_port": 0, "remote_address": "0.0.0.0", "remote_port": 0, "server": false, "protocol": "lte", "lte_type": 1, "service_module_id": "0x0e06"}},
+2549-                  "86": {"status": 0, "target": "ve_air",  "index": 6, "channel": "local", "distance": 0, "protocol": "logic","route_control": {"wl_mode": 0},
+2550-                         "local": {"direct_host": "glass", "index": 1}},
+2551-                  "86": {"status": 0, "target": "ve_air",  "index": 6, "channel": "wl", "distance": 0, "protocol": "v1", "route_control": {"wl_mode": 1},
+2552-                         "wl": {"interface": "iwlan0", "local_port": 0, "remote_address": "0.0.0.0", "remote_port": 0, "server": false, "protocol": "lte", "lte_type": 1, "service_module_id": "0x0e06"}},
+2553-                  "86": {"status": 0, "target": "ve_air",  "index": 6, "channel": "local", "distance": 0, "protocol": "logic","route_control": {"wl_mode": 2},
+2554-                         "local": {"direct_host": "wifi_gnd", "index": 0}},
+2555-                  "86": {"status": 0, "target": "ve_air",  "index": 6, "channel": "local", "distance": 0, "protocol": "logic","route_control": {"wl_mode": 3},
+2556-                         "local": {"direct_host": "vt_gnd", "index": 7}},

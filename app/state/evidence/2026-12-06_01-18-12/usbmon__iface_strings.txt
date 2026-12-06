@@ -1,0 +1,32 @@
+/sys/bus/usb/devices/2-1:1.0 num=00
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.1 num=01
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.10 num=0a
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.2 num=02
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.3 num=03
+ iface=MA Channel
+
+/sys/bus/usb/devices/2-1:1.4 num=04
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.5 num=05
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.6 num=06
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.7 num=07
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.8 num=08
+ iface=HS/SS-Data Channel
+
+/sys/bus/usb/devices/2-1:1.9 num=09
+ iface=HS/SS-Data Channel

@@ -1,0 +1,2 @@
+0 /data/local/tmp/usbmon_c5.txt
+--- endpoints/lengths ---

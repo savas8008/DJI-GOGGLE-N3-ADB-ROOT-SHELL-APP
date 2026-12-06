@@ -1,0 +1,11 @@
+upgrade_get_state_from_cmdline
+pclose
+report status:  %d:%d
+0x7:received cmd to request enter upgrade mode 4
+agent_event_report_status
+pclose fp error
+0xa:UPGRADE Send upgrade results %d to pc ....
+0xa:UPGRADE: Send ok to pc .... msg_id %d peer_host %d
+0x7:received cmd to request enter upgrade mode, peer_id=0x%x, this_host=0x%x
+0x7:received cmd to request enter upgrade mode 5
+1PC)

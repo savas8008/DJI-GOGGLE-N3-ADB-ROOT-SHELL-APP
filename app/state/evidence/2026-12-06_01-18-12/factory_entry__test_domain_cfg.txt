@@ -1,0 +1,36 @@
+919-          "upgrade_test":{
+920-              "log": {
+921-                  "default_level": "info",
+922-                  "default_channel": "android_log",
+923-                  "default_mask": "enable_all",
+924-                  "default_format": [
+925-                      "basic"
+926-                  ]
+927-              },
+928-              "blackbox": {
+929-                  "active"            : 0,
+930-                  "base_dir"          : "/blackbox/dji_system",
+931-                  "prefix"            : "",
+932-                  "demuxed"           : 0,
+933-                  "file_num_limit"    : 100,
+934-                  "file_max_size_m"   : 2,
+935-                  "space_limit_m"     : 16,
+936-                  "cache_size_m"      : 1,
+937-                  "output_port"       : 8906
+938-              },
+939-              "configuration":{
+940-                  "upgrade_info_path": "/cache/upgrade_test/",
+941-                  "test_result_path": "/blackbox/system/",
+942-                  "test_result_file": "upgrade_test_result.log",
+943-                  "default_config": {
+944:                      "client_domain": "test",
+945-                      "client_role": "diag",
+946-                      "upcenter_domain": "upgrade_service",
+947-                      "upcenter_role": "sec_upgrade"
+948-                  }
+949-              }
+950-          },
+951-          "dji_lte": {
+952-              "log": {
+953-                  "default_level": "info",
+954-                  "default_channel": "android_log",

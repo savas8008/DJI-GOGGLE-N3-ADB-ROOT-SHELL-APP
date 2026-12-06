@@ -1,0 +1,35 @@
+[init.svc.setup_usb]: [stopped]
+[init.svc.usb_bulk_raw]: [running]
+[init.svc.usb_bulk_raw_01]: [running]
+[init.svc.usb_bulk_raw_04]: [running]
+[init.svc.usb_bulk_raw_05]: [running]
+[init.svc.usb_bulk_raw_06]: [running]
+[mount.factory_data]: [1]
+[persist.sys.usb.config]: [adb]
+[ro.boottime.setup_usb]: [1946761458]
+[ro.boottime.usb_bulk_raw]: [883507551]
+[ro.boottime.usb_bulk_raw_01]: [889031249]
+[ro.boottime.usb_bulk_raw_04]: [884880989]
+[ro.boottime.usb_bulk_raw_05]: [886194791]
+[ro.boottime.usb_bulk_raw_06]: [887558072]
+[ro.serialno]: []
+[sys.usb.config]: [rndis,mass_storage,bulk,acm]
+[sys.usb.controller]: [f9100000.usb]
+[sys.usb.state]: [rndis,mass_storage,bulk,acm]
+[usb.init]: [1]
+--- configfs ---
+total 0
+-rw-r--r--  1 root root 4096 1970-01-01 03:00 UDC
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 bDeviceClass
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 bDeviceProtocol
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 bDeviceSubClass
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 bMaxPacketSize0
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 bcdDevice
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 bcdUSB
+drwxr-xr-x  3 root root    0 1970-01-01 03:00 configs
+-rw-r--r--  1 root root 4096 2026-11-12 12:12 driver_match_existing_only
+drwxr-xr-x 10 root root    0 1970-01-01 03:00 functions
+-rw-r--r--  1 root root 4096 1970-01-01 03:00 idProduct
+-rw-r--r--  1 root root 4096 1970-01-01 03:00 idVendor
+drwxr-xr-x  2 root root    0 2026-11-12 12:11 os_desc
+drwxr-xr-x  3 root root    0 1970-01-01 03:00 strings

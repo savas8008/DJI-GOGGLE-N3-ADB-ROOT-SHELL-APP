@@ -1,0 +1,31 @@
+[dji.amt_service]: [1]
+[dji.sec.amt.init.sync]: [1]
+[init.svc.dji_amt]: [running]
+[mount.factory_data]: [1]
+[ro.boottime.dji_amt]: [4172927603]
+--- tty ---
+crw------- 1 root root 4,  64 1970-01-01 03:00 /dev/ttyS0
+crw------- 1 root root 4,  72 1970-01-01 03:00 /dev/ttyS0_raw
+crw------- 1 root root 4,  65 1970-01-01 03:00 /dev/ttyS1
+crw------- 1 root root 4,  73 1970-01-01 03:00 /dev/ttyS1_raw
+crw------- 1 root root 4,  66 1970-01-01 03:00 /dev/ttyS2
+crw------- 1 root root 4,  67 1970-01-01 03:00 /dev/ttyS3
+crw-rw---- 1 gps  root 4,  68 1970-01-01 03:00 /dev/ttyS4
+crw------- 1 root root 4,  76 1970-01-01 03:00 /dev/ttyS4_raw
+crw------- 1 root root 4,  69 1970-01-01 03:00 /dev/ttyS5
+crw------- 1 root root 4,  70 1970-01-01 03:00 /dev/ttyS6
+crw------- 1 root root 4,  71 1970-01-01 03:00 /dev/ttyS7
+crw------- 1 root root 4, 128 1970-01-01 03:00 /dev/ttySec0
+--- drivers ---
+/dev/tty             /dev/tty        5       0 system:/dev/tty
+/dev/console         /dev/console    5       1 system:console
+/dev/ptmx            /dev/ptmx       5       2 system
+/dev/vc/0            /dev/vc/0       4       0 system:vtmaster
+g_serial             /dev/ttyGS    244 0-3 serial
+usbserial            /dev/ttyUSB   188 0-511 serial
+acm                  /dev/ttyACM   166 0-255 serial
+serial               /dev/ttyS       4 64-71 serial
+pty_slave            /dev/pts      136 0-1048575 pty:slave
+pty_master           /dev/ptm      128 0-1048575 pty:master
+tty_sec              /dev/ttySec     4     128 console
+unknown              /dev/tty        4 1-63 console

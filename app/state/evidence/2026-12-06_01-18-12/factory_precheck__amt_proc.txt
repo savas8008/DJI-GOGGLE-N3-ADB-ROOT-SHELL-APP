@@ -1,0 +1,4 @@
+PID=969
+/system/bin/dji_amt 
+--- threads ---
+8

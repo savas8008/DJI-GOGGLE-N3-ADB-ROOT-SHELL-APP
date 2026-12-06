@@ -1,0 +1,32 @@
+[    0.000000] (swapper/0) clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1c570327e, max_idle_ns: 881590404752 ns
+[    0.266208] (swapper/0) cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    0.266399] (swapper/0) usbserial: USB Serial support registered for GSM modem (1-port)
+[    0.492479] (kworker/1:1) hardlink_drv soc:cam_loader:hardlink_drv: bound f3800000.mctf2 (ops mctf_component_ops)
+[    0.492498] (kworker/1:1) hardlink_drv soc:cam_loader:hardlink_drv: bound f3820000.vtx (ops vtx_component_ops)
+[    0.492509] (kworker/1:1) hardlink_drv soc:cam_loader:hardlink_drv: bound f3840000.gdc2 (ops gdc_component_ops)
+[    0.492520] (kworker/1:1) hardlink_drv soc:cam_loader:hardlink_drv: bound soc:cam_loader:e3t_ycc (ops ycc_component_ops)
+[    0.492740] (kworker/1:1) hardlink_mgr_drv[hardlink_bind:1349] LOG_TRACK: hardlink_dev_register success.
+[    0.685034] (init) start dji_sdrs_agent.
+[    0.685202] (init) init: starting service 'dji_sdrs_agent'...
+[    1.462731] (dji_sdrs_agent) enter dji_sdrs_agent main()
+[    1.750757] (dji_sdrs_agent) EXT4-fs (mmcblk0p16): re-mounted. Opts: (null)
+[    1.809820] (dji_sdrs_agent) release P1/S1 reset pin
+[    1.836176] (dji_sdrs_agent) dw-apb-uart f8025000.uart: rx get dma dma1chan2
+[    1.836190] (dji_sdrs_agent) dw-apb-uart f8025000.uart: tx get dma dma1chan3
+[    1.836201] (dji_sdrs_agent) WARNING: there's no temporary state configured for serial port f8025000.uart!!!
+[    1.836256] (dji_sdrs_agent) WARNING: there's no temporary state configured for serial port f8025000.uart!!!
+[    1.868380] (brload) path set:/vendor/modem_firmware/sparrow2/bootarea.img
+[    1.921988] (dji_sdrs_agent) heartbeat monitor parse configuration fail: -1015
+[    2.751115] (fastboot) flash:modem-pub_key:OKAY [  0.009s]
+[    2.827674] (fastboot) flash:modem-sparrow-scp:OKAY [  0.086s]
+[    2.830811] (fastboot) flash:modem-sparrow-info:OKAY [  0.080s]
+[    2.917780] (fastboot) flash:modem-sparrow-amt:OKAY [  0.090s]
+[    2.953938] (fastboot) flash:modem-sparrow-pwr:OKAY [  0.123s]
+[    2.961398] (fastboot) flash:modem-sparrow-cpnvram:OKAY [  0.044s]
+[    2.969842] (fastboot) flash:modem-sparrow-rfnvram:OKAY [  0.016s]
+[    2.977292] (fastboot) flash:modem-sparrow-ipc:OKAY [  0.016s]
+[    3.064529] (fastboot) flash:modem-sparrow-dsp:OKAY [  0.095s]
+[    3.178286] (fastboot) flash:modem-sparrow-l1c:OKAY [  0.201s]
+[    3.279350] (fastboot) flash:modem-sparrow-cp:OKAY [  0.215s]
+[    3.372743] (fastboot) flash:modem-sparrow-ap:OKAY [  0.194s]
+[    3.793574] (kworker/0:2) usb 2-1: Product: C5

@@ -1,0 +1,93 @@
+/dev/tty             /dev/tty        5       0 system:/dev/tty
+/dev/console         /dev/console    5       1 system:console
+/dev/ptmx            /dev/ptmx       5       2 system
+/dev/vc/0            /dev/vc/0       4       0 system:vtmaster
+g_serial             /dev/ttyGS    244 0-3 serial
+usbserial            /dev/ttyUSB   188 0-511 serial
+acm                  /dev/ttyACM   166 0-255 serial
+serial               /dev/ttyS       4 64-71 serial
+pty_slave            /dev/pts      136 0-1048575 pty:slave
+pty_master           /dev/ptm      128 0-1048575 pty:master
+tty_sec              /dev/ttySec     4     128 console
+unknown              /dev/tty        4 1-63 console
+--- acm ---
+--- usb acm ---
+console
+ptmx
+tty
+tty0
+tty1
+tty10
+tty11
+tty12
+tty13
+tty14
+tty15
+tty16
+tty17
+tty18
+tty19
+tty2
+tty20
+tty21
+tty22
+tty23
+tty24
+tty25
+tty26
+tty27
+tty28
+tty29
+tty3
+tty30
+tty31
+tty32
+tty33
+tty34
+tty35
+tty36
+tty37
+tty38
+tty39
+tty4
+tty40
+tty41
+tty42
+tty43
+tty44
+tty45
+tty46
+tty47
+tty48
+tty49
+tty5
+tty50
+tty51
+tty52
+tty53
+tty54
+tty55
+tty56
+tty57
+tty58
+tty59
+tty6
+tty60
+tty61
+tty62
+tty63
+tty7
+tty8
+tty9
+ttyS0
+ttyS0_raw
+ttyS1
+ttyS1_raw
+ttyS2
+ttyS3
+ttyS4
+ttyS4_raw
+ttyS5
+ttyS6
+ttyS7
+ttySec0

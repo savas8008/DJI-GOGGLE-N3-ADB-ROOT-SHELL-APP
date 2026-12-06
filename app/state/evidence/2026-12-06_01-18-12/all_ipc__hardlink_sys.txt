@@ -1,0 +1,11 @@
+/sys/kernel/debug/device_component/soc:cam_loader:hardlink_drv
+/sys/class/misc/dji_hardlink_drv
+/sys/devices/platform/soc/soc:cam_loader/soc:cam_loader:hardlink_drv
+/sys/devices/virtual/misc/dji_hardlink_drv
+/sys/bus/platform/devices/soc:cam_loader:hardlink_drv
+/sys/bus/platform/drivers/hardlink_drv
+/sys/bus/platform/drivers/hardlink_drv/soc:cam_loader:hardlink_drv
+/sys/firmware/devicetree/base/soc/wl_dev/hardlink
+/sys/firmware/devicetree/base/soc/hevc_enc@f3c00000/hardlink
+/sys/firmware/devicetree/base/soc/cam_loader/hardlink_drv
+/sys/firmware/devicetree/base/soc/h264_enc@f3c04000/hardlink

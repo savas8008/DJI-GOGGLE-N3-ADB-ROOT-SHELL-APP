@@ -1,0 +1,2 @@
+FILE=/blackbox/flight0652/sdrs/SDRUART-0652-05.log
+59150 /blackbox/flight0652/sdrs/SDRUART-0652-05.log

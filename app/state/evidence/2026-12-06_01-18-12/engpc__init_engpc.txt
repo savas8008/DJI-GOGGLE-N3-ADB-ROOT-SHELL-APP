@@ -1,0 +1,24 @@
+-rw-r--r-- 1 root root  202 2008-12-31 19:00 dji_agent.rc
+-rw-r--r-- 1 root root  190 2008-12-31 19:00 dji_amt.rc
+service dji_agent /system/bin/dji_agent
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.agent_service=1
+    start dji_agent
+
+on property:dji.agent_service=0
+    stop dji_agent
+service dji_amt /system/bin/dji_amt
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.amt_service=1
+    start dji_amt
+
+on property:dji.amt_service=0
+    stop dji_amt

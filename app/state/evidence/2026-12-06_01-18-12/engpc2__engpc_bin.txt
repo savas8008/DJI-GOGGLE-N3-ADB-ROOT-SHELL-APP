@@ -1,0 +1,47 @@
+-rwxr-xr-x 1 root shell  92920 2008-12-31 19:00 /system/bin/dji_amt
+-rwxr-xr-x 1 root shell 137232 2008-12-31 19:00 /system/bin/dji_engpc
+usb_getConf
+usb_getMaxSpeedPath
+usb_getStatePath
+usb_vser_enable
+libengpc_adapt.so
+/vendor/etc/engpc/dev
+/vendor/etc/engpc/chnl
+set host dev diag port
+COM_CP_DIAG
+can not find host dev diag port.
+set host dev wcn at port
+can not find host wcn at port.
+engpc ctrl
+COM_DIAG
+can't find port: COM_DIAG
+DATA_DIAG
+DATA_WCN_DIAG
+DATA_AGDSP_PCM
+write_to_host_diag fail: g_lpModMgr = NULL or s_lpModMgr->m_lpHostDiagPort = NULL
+processDiag
+%s eng_diag_func return %d, continue find next callback func
+%s apcmd->cmd is not matched!
+%s: Dymic eng_diag_func == NULL
+%s: eng_at_dymic_hdlr return ENG_DIAG_RET_UNSUPPORT, continue
+DYMIC_RET_NO_RESPONSE_TO_PC: continue to read next req
+eng_pcclient: cmdline %s
+CpCtlHandle
+%s: iDiagSwitch = %d
+modem log already to pc!
+wcn log already to pc!
+AT+DIAGOPEN
+AT+DIAGCLOSE
+engpc_soc.l
+%s: Modem Reset, notice pc tool Error[%s]
+%s: Modem Reset, notice pc tool success
+%s: Time sync, notice pc tool Error[%s]
+%s: Time sync, notice pc tool success
+%s: eng_diag_write2pc ret=%d !
+engpc_ctl
+AT+SPENGPCLOGLEVEL
++SPENGPCLOGLEVEL: %d
++SPENGPCLOGLEVEL: invalid param
++SPENGPCLOGLEVEL: unknown at
+ENGPC:
+Srh+pC

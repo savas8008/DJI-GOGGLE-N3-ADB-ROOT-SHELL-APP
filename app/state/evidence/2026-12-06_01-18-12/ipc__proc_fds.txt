@@ -1,0 +1,184 @@
+===== PID 307
+/system/bin/dji_sdrs_agent 
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 10 -> /sys/devices/platform/soc/f8100000.apb/f8036000.gpio0/gpiochip0/gpio/gpio0/value
+lrwx------ 1 root root 64 2026-11-12 12:12 11 -> /data/dji_sdrs_agent_pm_data.txt
+lrwx------ 1 root root 64 2026-11-12 12:12 12 -> /data/dji_sdrs_agent_pm_hash.txt
+lrwx------ 1 root root 64 2026-11-12 12:12 13 -> /data/dji_sdrs_agent_pm_recovery.txt
+lrwx------ 1 root root 64 2026-11-12 12:12 14 -> socket:[3698]
+lrwx------ 1 root root 64 2026-11-12 12:12 15 -> /dev/ttyS1
+lrwx------ 1 root root 64 2026-11-12 12:12 16 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 17 -> socket:[3012]
+lrwx------ 1 root root 64 2026-11-12 12:12 18 -> anon_inode:[eventfd]
+lr-x------ 1 root root 64 2026-11-12 12:12 19 -> pipe:[3013]
+lrwx------ 1 root root 64 2026-11-12 12:12 2 -> /dev/null
+l-wx------ 1 root root 64 2026-11-12 12:12 20 -> pipe:[3013]
+lr-x------ 1 root root 64 2026-11-12 12:12 21 -> pipe:[8268]
+l-wx------ 1 root root 64 2026-11-12 12:12 22 -> pipe:[8268]
+lrwx------ 1 root root 64 2026-11-12 12:12 23 -> anon_inode:[eventfd]
+lr-x------ 1 root root 64 2026-11-12 12:12 24 -> /dev/input/event0
+l-wx------ 1 root root 64 2026-11-12 12:12 25 -> /blackbox/flight0660/sdrs/SDRUART-0660-01.log
+lrwx------ 1 root root 64 2026-11-12 12:12 26 -> /dev/bus/usb/002/002
+lrwx------ 1 root root 64 2026-11-12 12:12 27 -> socket:[12310]
+l-wx------ 1 root root 64 2026-11-12 12:12 28 -> /blackbox/flight0660/sdrs/S2Whole-0660-02.log
+lrwx------ 1 root root 64 2026-11-12 12:12 3 -> socket:[566]
+lrwx------ 1 root root 64 2026-11-12 12:12 4 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 5 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 6 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 7 -> socket:[1977]
+lrwx------ 1 root root 64 2026-11-12 12:12 8 -> /sys/devices/platform/soc/f8100000.apb/f8036000.gpio0/gpiochip0/gpio/gpio0/direction
+lrwx------ 1 root root 64 2026-11-12 12:12 9 -> /sys/devices/platform/soc/f8100000.apb/f8036000.gpio0/gpiochip0/gpio/gpio0/edge
+===== PID 878
+/system/bin/dji_glasses -g -f 
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 10 -> socket:[13098]
+lrwx------ 1 root root 64 2026-11-12 12:12 11 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 12 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 13 -> /dev/binder
+lrwx------ 1 root root 64 2026-11-12 12:12 14 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 15 -> anon_inode:[eventfd]
+l-wx------ 1 root root 64 2026-11-12 12:12 16 -> /dev/cpuset/foreground/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 17 -> /dev/cpuset/background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 18 -> /dev/cpuset/system-background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 19 -> /dev/cpuset/top-app/tasks
+lrwx------ 1 root root 64 2026-11-12 12:12 2 -> /dev/null
+l-wx------ 1 root root 64 2026-11-12 12:12 20 -> /dev/cpuset/restricted/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 21 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm1/enable
+l-wx------ 1 root root 64 2026-11-12 12:12 22 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm1/period
+l-wx------ 1 root root 64 2026-11-12 12:12 23 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm1/duty_cycle
+l-wx------ 1 root root 64 2026-11-12 12:12 24 -> /dev/uinput
+l-wx------ 1 root root 64 2026-11-12 12:12 25 -> /dev/uinput
+lrwx------ 1 root root 64 2026-11-12 12:12 26 -> /data/geo_sense_db.bin
+lrwx------ 1 root root 64 2026-11-12 12:12 27 -> /dev/dji_display
+lrwx------ 1 root root 64 2026-11-12 12:12 28 -> anon_inode:[eventfd]
+l-wx------ 1 root root 64 2026-11-12 12:12 29 -> /dev/uinput
+lrwx------ 1 root root 64 2026-11-12 12:12 3 -> socket:[13700]
+lr-x------ 1 root root 64 2026-11-12 12:12 30 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage5
+lrwx------ 1 root root 64 2026-11-12 12:12 31 -> anon_inode:[eventpoll]
+lr-x------ 1 root root 64 2026-11-12 12:12 32 -> anon_inode:inotify
+lr-x------ 1 root root 64 2026-11-12 12:12 33 -> /dev/input/event0
+lr-x------ 1 root root 64 2026-11-12 12:12 34 -> /dev/ion
+lrwx------ 1 root root 64 2026-11-12 12:12 35 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 36 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 37 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 38 -> /dmabuf:
+l-wx------ 1 root root 64 2026-11-12 12:12 39 -> /tmp/ewplatform-cmd-dji_glasses
+lrwx------ 1 root root 64 2026-11-12 12:12 4 -> /data/us_uav.db
+lr-x------ 1 root root 64 2026-11-12 12:12 40 -> anon_inode:inotify
+lrwx------ 1 root root 64 2026-11-12 12:12 41 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 42 -> /dev/dji_c2d
+lrwx------ 1 root root 64 2026-11-12 12:12 43 -> /dev/dji_c2d
+lrwx------ 1 root root 64 2026-11-12 12:12 44 -> anon_inode:[eventpoll]
+lr-x------ 1 root root 64 2026-11-12 12:12 45 -> /dev/input/event3
+lr-x------ 1 root root 64 2026-11-12 12:12 46 -> /dev/input/event1
+lr-x------ 1 root root 64 2026-11-12 12:12 47 -> /dev/input/event2
+lrwx------ 1 root root 64 2026-11-12 12:12 5 -> /data/us.db
+lrwx------ 1 root root 64 2026-11-12 12:12 6 -> /data/nfz.db
+lrwx------ 1 root root 64 2026-11-12 12:12 7 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 8 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 9 -> anon_inode:[eventpoll]
+===== PID 880
+/system/bin/dji_media_player 
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 2 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 3 -> /dev/binder
+lrwx------ 1 root root 64 2026-11-12 12:12 4 -> socket:[10913]
+l-wx------ 1 root root 64 2026-11-12 12:12 5 -> /dev/cpuset/foreground/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 6 -> /dev/cpuset/background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 7 -> /dev/cpuset/system-background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 8 -> /dev/cpuset/top-app/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 9 -> /dev/cpuset/restricted/tasks
+===== PID 882
+/system/bin/dji_media_server 
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 10 -> socket:[10947]
+lrwx------ 1 root root 64 2026-11-12 12:12 100 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 101 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 102 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 103 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 104 -> /dev/dji_c2d
+lrwx------ 1 root root 64 2026-11-12 12:12 105 -> /dev/dji_c2d
+lrwx------ 1 root root 64 2026-11-12 12:12 106 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 107 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 108 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 109 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 11 -> /dev/binder
+l-wx------ 1 root root 64 2026-11-12 12:12 12 -> /dev/cpuset/foreground/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 13 -> /dev/cpuset/background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:12 14 -> /dev/cpuset/system-background/tasks
+lrwx------ 1 root root 64 2026-11-12 12:12 143 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 144 -> /dev/dji_display
+lrwx------ 1 root root 64 2026-11-12 12:12 145 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 146 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 147 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 148 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 149 -> /dmabuf:
+l-wx------ 1 root root 64 2026-11-12 12:12 15 -> /dev/cpuset/top-app/tasks
+lrwx------ 1 root root 64 2026-11-12 12:12 150 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 151 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 152 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 153 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 154 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 155 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 156 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 157 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 158 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 159 -> /dmabuf:
+l-wx------ 1 root root 64 2026-11-12 12:12 16 -> /dev/cpuset/restricted/tasks
+lrwx------ 1 root root 64 2026-11-12 12:12 160 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 161 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 162 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 163 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 164 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 165 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 166 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 167 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 168 -> /dmabuf:
+lrwx------ 1 root root 64 2026-11-12 12:12 169 -> /dmabuf:
+l-wx------ 1 root root 64 2026-11-12 12:12 17 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm6/duty_cycle
+lrwx------ 1 root root 64 2026-11-12 12:12 170 -> /dev/dji_c2d
+lrwx------ 1 root root 64 2026-11-12 12:12 171 -> /dev/dji_c2d
+===== PID 886
+/system/bin/dji_wlm 
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 10 -> socket:[11889]
+lrwx------ 1 root root 64 2026-11-12 12:12 11 -> socket:[11890]
+lrwx------ 1 root root 64 2026-11-12 12:12 12 -> socket:[12578]
+lrwx------ 1 root root 64 2026-11-12 12:12 13 -> /dev/pps-dji-gpio
+lrwx------ 1 root root 64 2026-11-12 12:12 2 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 3 -> socket:[11877]
+lrwx------ 1 root root 64 2026-11-12 12:12 4 -> socket:[11881]
+lrwx------ 1 root root 64 2026-11-12 12:12 5 -> socket:[11885]
+lrwx------ 1 root root 64 2026-11-12 12:12 6 -> socket:[11886]
+lrwx------ 1 root root 64 2026-11-12 12:12 7 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 8 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 9 -> anon_inode:[eventpoll]
+===== PID 924
+/system/bin/dji_gfsk_agent 
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:12 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 10 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 11 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 12 -> socket:[9142]
+lrwx------ 1 root root 64 2026-11-12 12:12 13 -> socket:[12105]
+lrwx------ 1 root root 64 2026-11-12 12:12 14 -> socket:[12107]
+l-wx------ 1 root root 64 2026-11-12 12:12 15 -> /blackbox/flight0660/gls_gfsk/GFSK-0660-01.log
+lrwx------ 1 root root 64 2026-11-12 12:12 2 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:12 3 -> socket:[8965]
+lrwx------ 1 root root 64 2026-11-12 12:12 4 -> /dev/master_nrf52810_rx
+lrwx------ 1 root root 64 2026-11-12 12:12 5 -> /dev/slave_nrf52810_rx
+lrwx------ 1 root root 64 2026-11-12 12:12 6 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:12 7 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 8 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:12 9 -> anon_inode:[eventpoll]

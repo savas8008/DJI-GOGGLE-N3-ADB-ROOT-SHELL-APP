@@ -1,0 +1,12 @@
+dji_lcdc
+djidrm
+perf_trace_drv
+phy_dji_comp
+rfkill
+snd_soc_dji_dummy_codec
+spi_nrf52810_rx
+spi_slave_nrf52810_rx
+uvcvideo
+video_tx
+videobuf2_common
+videobuf2_v4l2

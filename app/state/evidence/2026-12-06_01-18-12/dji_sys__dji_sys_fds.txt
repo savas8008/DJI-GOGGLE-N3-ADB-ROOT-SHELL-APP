@@ -1,0 +1,132 @@
+PID=876
+total 0
+lrwx------ 1 root root 64 2026-11-12 12:11 0 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 1 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 10 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:11 100 -> /blackbox/system/sys_perf/1/dji_sys_ktop.log
+lrwx------ 1 root root 64 2026-11-12 12:11 101 -> /dev/pps-dji-gpio
+lrwx------ 1 root root 64 2026-11-12 12:11 11 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 12 -> socket:[12246]
+lrwx------ 1 root root 64 2026-11-12 12:11 13 -> socket:[12247]
+lrwx------ 1 root root 64 2026-11-12 12:11 14 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 15 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:11 16 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 17 -> socket:[12248]
+lr-x------ 1 root root 64 2026-11-12 12:11 18 -> /dev/usb-ffs/bulk4/ep1
+l-wx------ 1 root root 64 2026-11-12 12:11 19 -> /dev/usb-ffs/bulk4/ep2
+lrwx------ 1 root root 64 2026-11-12 12:11 2 -> /dev/null
+lrwx------ 1 root root 64 2026-11-12 12:11 20 -> /dev/icc_dev
+lrwx------ 1 root root 64 2026-11-12 12:11 21 -> /dev/icc_dev
+lrwx------ 1 root root 64 2026-11-12 12:11 22 -> socket:[12249]
+lrwx------ 1 root root 64 2026-11-12 12:11 23 -> socket:[12250]
+lr-x------ 1 root root 64 2026-11-12 12:11 24 -> pipe:[12251]
+l-wx------ 1 root root 64 2026-11-12 12:11 25 -> pipe:[12251]
+lr-x------ 1 root root 64 2026-11-12 12:11 26 -> pipe:[12252]
+l-wx------ 1 root root 64 2026-11-12 12:11 27 -> pipe:[12252]
+lrwx------ 1 root root 64 2026-11-12 12:11 28 -> /dev/bus/usb/002/002
+lrwx------ 1 root root 64 2026-11-12 12:11 29 -> socket:[9182]
+lrwx------ 1 root root 64 2026-11-12 12:11 3 -> socket:[12343]
+lrwx------ 1 root root 64 2026-11-12 12:11 30 -> /dev/bus/usb/002/002
+lrwx------ 1 root root 64 2026-11-12 12:11 31 -> /dev/bus/usb/002/002
+lrwx------ 1 root root 64 2026-11-12 12:11 32 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 33 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:11 34 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 35 -> socket:[12253]
+lrwx------ 1 root root 64 2026-11-12 12:11 36 -> /data/sysmode_pm_data.txt
+lrwx------ 1 root root 64 2026-11-12 12:11 37 -> /data/sysmode_pm_hash.txt
+lrwx------ 1 root root 64 2026-11-12 12:11 38 -> /data/sysmode_pm_recovery.txt
+lrwx------ 1 root root 64 2026-11-12 12:11 39 -> /dev/binder
+lrwx------ 1 root root 64 2026-11-12 12:11 4 -> /dev/applecp
+l-wx------ 1 root root 64 2026-11-12 12:11 40 -> /dev/cpuset/foreground/tasks
+l-wx------ 1 root root 64 2026-11-12 12:11 41 -> /dev/cpuset/background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:11 42 -> /dev/cpuset/system-background/tasks
+l-wx------ 1 root root 64 2026-11-12 12:11 43 -> /dev/cpuset/top-app/tasks
+l-wx------ 1 root root 64 2026-11-12 12:11 44 -> /dev/cpuset/restricted/tasks
+lrwx------ 1 root root 64 2026-11-12 12:11 45 -> anon_inode:[eventfd]
+lrwx------ 1 root root 64 2026-11-12 12:11 46 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 2026-11-12 12:11 47 -> socket:[13735]
+lrwx------ 1 root root 64 2026-11-12 12:11 48 -> socket:[13739]
+lrwx------ 1 root root 64 2026-11-12 12:11 49 -> socket:[13746]
+lrwx------ 1 root root 64 2026-11-12 12:11 5 -> /dev/apple_roleswitch
+lrwx------ 1 root root 64 2026-11-12 12:11 50 -> /blackbox/system/event_track/event_track_whitelist_error_msg_log
+lrwx------ 1 root root 64 2026-11-12 12:11 51 -> /tmp/event_track_server_inited_flag
+lrwx------ 1 root root 64 2026-11-12 12:11 52 -> /blackbox/system/event_track/ET_e3t_zv300_000199.json
+lrwx------ 1 root root 64 2026-11-12 12:11 53 -> socket:[13849]
+l-wx------ 1 root root 64 2026-11-12 12:11 54 -> /dev/kmsg
+lrwx------ 1 root root 64 2026-11-12 12:11 55 -> socket:[14379]
+lrwx------ 1 root root 64 2026-11-12 12:11 56 -> socket:[13868]
+lrwx------ 1 root root 64 2026-11-12 12:11 57 -> /sys/power/state
+lrwx------ 1 root root 64 2026-11-12 12:11 58 -> socket:[14382]
+lrwx------ 1 root root 64 2026-11-12 12:11 59 -> /sys/power/wakeup_count
+lrwx------ 1 root root 64 2026-11-12 12:11 6 -> /dev/aoa
+lrwx------ 1 root root 64 2026-11-12 12:11 60 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm3/period
+lrwx------ 1 root root 64 2026-11-12 12:11 61 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm3/duty_cycle
+lrwx------ 1 root root 64 2026-11-12 12:11 62 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm3/polarity
+lrwx------ 1 root root 64 2026-11-12 12:11 63 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm3/enable
+lrwx------ 1 root root 64 2026-11-12 12:11 64 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/start
+lrwx------ 1 root root 64 2026-11-12 12:11 65 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/time_interval
+lr-x------ 1 root root 64 2026-11-12 12:11 66 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage0
+lr-x------ 1 root root 64 2026-11-12 12:11 67 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage1
+lr-x------ 1 root root 64 2026-11-12 12:11 68 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage2
+lr-x------ 1 root root 64 2026-11-12 12:11 69 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage3
+lrwx------ 1 root root 64 2026-11-12 12:11 7 -> anon_inode:[eventpoll]
+lr-x------ 1 root root 64 2026-11-12 12:11 70 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage4
+lr-x------ 1 root root 64 2026-11-12 12:11 71 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage5
+lr-x------ 1 root root 64 2026-11-12 12:11 72 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage6
+lr-x------ 1 root root 64 2026-11-12 12:11 73 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage7
+lr-x------ 1 root root 64 2026-11-12 12:11 74 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage8
+lr-x------ 1 root root 64 2026-11-12 12:11 75 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage9
+lr-x------ 1 root root 64 2026-11-12 12:11 76 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage10
+lr-x------ 1 root root 64 2026-11-12 12:11 77 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/voltage11
+lr-x------ 1 root root 64 2026-11-12 12:11 78 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/temp0
+lr-x------ 1 root root 64 2026-11-12 12:11 79 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/temp1
+lrwx------ 1 root root 64 2026-11-12 12:11 8 -> /dev/oct
+lr-x------ 1 root root 64 2026-11-12 12:11 80 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/temp2
+lr-x------ 1 root root 64 2026-11-12 12:11 81 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/temp3
+lr-x------ 1 root root 64 2026-11-12 12:11 82 -> /sys/devices/platform/soc/f8100000.apb/f8046000.omc/temp4
+lr-x------ 1 root root 64 2026-11-12 12:11 83 -> /dev/dji_kevent
+lrwx------ 1 root root 64 2026-11-12 12:11 84 -> socket:[15637]
+lrwx------ 1 root root 64 2026-11-12 12:11 85 -> socket:[15638]
+lrwx------ 1 root root 64 2026-11-12 12:11 86 -> socket:[15639]
+lrwx------ 1 root root 64 2026-11-12 12:11 87 -> socket:[15640]
+lrwx------ 1 root root 64 2026-11-12 12:11 88 -> socket:[15641]
+lrwx------ 1 root root 64 2026-11-12 12:11 89 -> socket:[15642]
+lrwx------ 1 root root 64 2026-11-12 12:11 9 -> /dev/mem
+lrwx------ 1 root root 64 2026-11-12 12:11 90 -> socket:[15643]
+lrwx------ 1 root root 64 2026-11-12 12:11 91 -> socket:[15644]
+lrwx------ 1 root root 64 2026-11-12 12:11 92 -> socket:[15645]
+lrwx------ 1 root root 64 2026-11-12 12:11 93 -> socket:[15646]
+lrwx------ 1 root root 64 2026-11-12 12:11 94 -> socket:[15647]
+lrwx------ 1 root root 64 2026-11-12 12:11 95 -> /blackbox/system/unicore/log/last_update_log
+lrwx------ 1 root root 64 2026-11-12 12:11 96 -> /dev/ttyS4
+lr-x------ 1 root root 64 2026-11-12 12:11 97 -> /sys/devices/platform/soc/f8100000.apb/f804c000.pwm0/pwm/pwmchip0/pwm0/capture
+lr-x------ 1 root root 64 2026-11-12 12:11 98 -> /dev/dji_khms
+--- maps ---
+6053198000-6053208000 r--p 00000000 fe:00 655                            /system/bin/dji_sys
+6053208000-6053327000 r-xp 0006f000 fe:00 655                            /system/bin/dji_sys
+6053327000-605332d000 r--p 0018d000 fe:00 655                            /system/bin/dji_sys
+605332d000-605333b000 rw-p 00192000 fe:00 655                            /system/bin/dji_sys
+7a4d1a0000-7a4d1ff000 r--p 00000000 fe:00 1316                           /system/lib64/libcrypto.so
+7a4d1ff000-7a4d2ac000 r-xp 0005e000 fe:00 1316                           /system/lib64/libcrypto.so
+7a4d2ac000-7a4d2bd000 r--p 0010a000 fe:00 1316                           /system/lib64/libcrypto.so
+7a4d2bd000-7a4d2bf000 rw-p 0011a000 fe:00 1316                           /system/lib64/libcrypto.so
+7a4dc47000-7a4dc67000 r--p 00000000 fe:00 1345                           /system/lib64/libdji_secure.so
+7a4dc67000-7a4dcb1000 r-xp 0001f000 fe:00 1345                           /system/lib64/libdji_secure.so
+7a4dcb1000-7a4dcb3000 r--p 00068000 fe:00 1345                           /system/lib64/libdji_secure.so
+7a4dcb3000-7a4dcb5000 rw-p 00069000 fe:00 1345                           /system/lib64/libdji_secure.so
+7a4e360000-7a4e366000 r--p 00000000 fe:00 1436                           /system/lib64/libamt_util.so
+7a4e366000-7a4e373000 r-xp 00005000 fe:00 1436                           /system/lib64/libamt_util.so
+7a4e373000-7a4e375000 r--p 00011000 fe:00 1436                           /system/lib64/libamt_util.so
+7a4e375000-7a4e376000 rw-p 00012000 fe:00 1436                           /system/lib64/libamt_util.so
+7a4e603000-7a4e608000 r--p 00000000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7a4e608000-7a4e60e000 r-xp 00004000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7a4e60e000-7a4e60f000 r--p 00009000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7a4e60f000-7a4e610000 rw-p 00009000 fe:00 1418                           /system/lib64/libusbmuxd.so
+7a4e69c000-7a4e6a6000 r--p 00000000 fe:00 1198                           /system/lib64/libusb.so
+7a4e6a6000-7a4e6b5000 r-xp 00009000 fe:00 1198                           /system/lib64/libusb.so
+7a4e6b5000-7a4e6b7000 r--p 00017000 fe:00 1198                           /system/lib64/libusb.so
+7a4e6b7000-7a4e6b8000 rw-p 00018000 fe:00 1198                           /system/lib64/libusb.so
+7a4e890000-7a4e8af000 r--p 00000000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7a4e8af000-7a4e8ec000 r-xp 0001e000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7a4e8ec000-7a4e8f4000 r--p 0005a000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so
+7a4e8f4000-7a4e8f5000 rw-p 00061000 fe:00 1356                           /system/lib64/libdji_crypto_lib.so

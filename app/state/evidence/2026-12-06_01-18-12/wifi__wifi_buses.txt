@@ -1,0 +1,7 @@
+/sys/bus/sdio/devices:
+total 0
+
+/sys/class/net:
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 12:13 lo -> ../../devices/virtual/net/lo
+lrwxrwxrwx 1 root root 0 2026-11-12 12:13 rndis0 -> ../../devices/platform/soc/f0000000.ahb/f9100000.usb/gadget/net/rndis0

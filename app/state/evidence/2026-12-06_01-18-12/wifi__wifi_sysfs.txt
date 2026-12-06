@@ -1,0 +1,12 @@
+/sys/kernel/debug/clk/hsp_noc_sdio_bus_clk
+/sys/kernel/debug/clk/sdio_sdio_clk_src
+/sys/kernel/debug/clk/sdio_sdio_apbs_pclk
+/sys/devices/platform/soc/f0000000.ahb/f9304000.dwsd0/sdio_rw_test
+/sys/devices/platform/soc/f0000000.ahb/f9304000.dwsd0/sdio_reset_test
+/sys/devices/platform/soc/f0000000.ahb/f9300000.dwmmc0/sdio_rw_test
+/sys/devices/platform/soc/f0000000.ahb/f9300000.dwmmc0/sdio_reset_test
+/sys/bus/sdio
+/sys/firmware/devicetree/base/soc/ahb@f0000000/dwsdio@f9308000
+/sys/firmware/devicetree/base/clocks/hsp_clk_gate0/sdio_sdio_clk_src
+/sys/firmware/devicetree/base/clocks/hsp_clk_gate0/sdio_sdio_apbs_pclk
+/sys/firmware/devicetree/base/clocks/hsp_clk_gate0/hsp_noc_sdio_bus_clk

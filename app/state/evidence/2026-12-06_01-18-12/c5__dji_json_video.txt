@@ -1,0 +1,9 @@
+{"name": "/dev/dji_display",         "attach": "duss_hal_attach_disp",         "detach": "duss_hal_detach_disp"      },
+              {"name": "/dev/dji_video_in",        "attach": "duss_hal_attach_video_in",     "detach": "duss_hal_detach_video_in"   },
+          "dji_disp_auto_test": {
+                  "base_dir"          : "/blackbox/dji_disp_auto_test",
+      "media_service": {
+                "disp_vtx_fsm": {
+                "disp_lcdc0_vtx_fsm": {
+      "disp_auto_test_service": {
+               "disp_auto_test": {

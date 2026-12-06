@@ -1,0 +1,9 @@
+[    0.232525] (kworker/u8:0) djivisi video_in_probe\x09[759]:video_in device probe success
+[    0.233332] (kworker/u8:2) djidssI display_consumer_init\x09[1142]:dji_display_consumer driver init
+[    0.272711] (swapper/0) usbcore: registered new interface driver uvcvideo
+[    0.368576] (kworker/u8:3) dji_display dji_display.0: bound f3480000.lcdc (ops dji_lcdc_component_ops)
+[    0.368882] (kworker/u8:3) dji_display dji_display.0: bound f3481c00.bt (ops dji_bt_component_ops)
+[    0.369412] (kworker/u8:3) dji_display dji_display.0: bound f3500000.dsi_host0 (ops dji_dsi_component_ops)
+[    0.479405] (kworker/u8:3) dji_display dji_display.0: bound boe_ek7930 (ops boe_rs035_platform_component_ops)
+[    0.479730] (kworker/u8:3) dji_display dji_display.0: bound boe_rs035 (ops boe_rs035_platform_component_ops)
+[    0.480174] (kworker/u8:3) dji_display dji_display.0: bound soc:display_consumer (ops dji_consumer_component_ops)

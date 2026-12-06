@@ -1,0 +1,107 @@
+/vendor/etc/engpc:
+total 16
+drwxr-xr-x 4 root shell 4096 1970-01-01 03:00 .
+drwxr-xr-x 7 root shell 4096 1970-01-01 03:00 ..
+drwxr-xr-x 2 root shell 4096 1970-01-01 03:00 chnl
+drwxr-xr-x 2 root shell 4096 1970-01-01 03:00 dev
+
+/vendor/etc/engpc/chnl:
+total 24
+drwxr-xr-x 2 root shell 4096 1970-01-01 03:00 .
+drwxr-xr-x 4 root shell 4096 1970-01-01 03:00 ..
+-rw-r--r-- 1 root root   569 1970-01-01 03:00 autotest.conf
+-rw-r--r-- 1 root root   463 1970-01-01 03:00 cali.conf
+-rw-r--r-- 1 root root  1459 1970-01-01 03:00 normal.conf
+-rw-r--r-- 1 root root   601 1970-01-01 03:00 normal_lite.conf
+
+/vendor/etc/engpc/dev:
+total 32
+drwxr-xr-x 2 root shell 4096 1970-01-01 03:00 .
+drwxr-xr-x 4 root shell 4096 1970-01-01 03:00 ..
+-rw-r--r-- 1 root root   345 1970-01-01 03:00 agdsp.conf
+-rw-r--r-- 1 root root   152 1970-01-01 03:00 ap.conf
+-rw-r--r-- 1 root root   291 1970-01-01 03:00 cp.conf
+-rw-r--r-- 1 root root   171 1970-01-01 03:00 pc.conf
+-rw-r--r-- 1 root root   142 1970-01-01 03:00 sensorhub.conf
+-rw-r--r-- 1 root root   231 1970-01-01 03:00 wcn.conf
+--- files ---
+/vendor/etc/engpc/chnl/autotest.conf
+#ACT: 
+#F: full work, src->dst && dst->src
+#S: single work, src->dst
+#ap_process:
+#0: ap do not process
+#1: ap process only with src->dst
+#2: ap process only with dst->src, when ACT is F
+#3: ap process with src->dst && dst->src, when ACT is F
+
+#chnlname					src			name							dst			name							ACT			data								enable				ap_process		reserved		description
+PC-CP-DIAG				PC			COM_CP_DIAG				CP			COM_DIAG					F				DATA_DIAG							1								1						NULL			bbat mode
+PC-AP-DIAG				PC			COM_CP_DIAG				AP			COM_NULL					S				DATA_DIAG							0								1						NULL			ap cali only
+/vendor/etc/engpc/chnl/cali.conf
+#ACT: 
+#F: full work, src->dst && dst->src
+#S: single work, src->dst
+#ap_process:
+#0: ap do not process
+#1: ap process only with src->dst
+#2: ap process only with dst->src, when ACT is F
+#3: ap process with src->dst && dst->src, when ACT is F
+
+#chnlname					src			name							dst			name							ACT			data								enable				ap_process		reserved		description
+PC-AP-DIAG				PC			COM_CP_DIAG				AP			COM_NULL					S				DATA_DIAG							1								1						NULL			ap cali only
+/vendor/etc/engpc/chnl/normal.conf
+#ACT: 
+#F: full work, src->dst && dst->src
+#S: single work, src->dst
+#ap_process:
+#0: ap do not process
+#1: ap process only with src->dst
+#2: ap process only with dst->src, when ACT is F
+#3: ap process with src->dst && dst->src, when ACT is F
+
+#chnlname					src			name							dst			name							ACT			data								enable				ap_process		reserved		description
+PC-CP-DIAG				PC			COM_CP_DIAG				CP			COM_DIAG					F				DATA_DIAG							1								1						NULL			diag to cp, with ap process
+PC-CP-AT					PC			COM_CP_AT					CP			COM_AT						F				DATA_AT								1								1						NULL			at to cp, with ap process
+CP-AP-LOG					CP			COM_LOG						PC			COM_CP_LOG				S				DATA_LOG							1								0						NULL			log to PC, with ap process
+PC-WCN-AT					PC			COM_WCN_AT				WCN			COM_AT						S				DATA_WCN_AT						1								1						NULL			at to wcn, with ap process
+PC-WCN-DIAG				PC			COM_WCN_DIAG			WCN			COM_DIAG					F				DATA_WCN_DIAG					1								1						NULL			at to wcn, with ap process
+PC-AGDSP-LOG			AGDSP		COM_LOG						PC			COM_AGDSP_MIX			S				DATA_AGDSP_LOG				0								1						NULL			log to pc, with ap process
+PC-AGDSP-PCM			AGDSP		COM_PCM						PC			COM_AGDSP_MIX			S				DATA_AGDSP_PCM				0								1						NULL			pcm to pc, with ap process
+PC-AGDSP-MEM			AGDSP		COM_MEM						PC			COM_AGDSP_MIX			S				DATA_AGDSP_MEM				0								1						NULL			mem to pc, with ap process
+PC-CP-PPPD				PC			COM_PPPD_AT				AP			COM_NULL					S				DATA_AT								0								1						NULL			pppd dial
+/vendor/etc/engpc/chnl/normal_lite.conf
+#ACT: 
+#F: full work, src->dst && dst->src
+#S: single work, src->dst
+#ap_process:
+#0: ap do not process
+#1: ap process only with src->dst
+#2: ap process only with dst->src, when ACT is F
+#3: ap process with src->dst && dst->src, when ACT is F
+
+#chnlname					src			name							dst			name							ACT			data								enable				ap_process		reserved		description
+PC-CP-AT					PC			COM_CP_AT					CP			COM_AT						F				DATA_AT								1								1						NULL			usb enum 3 com only, at test
+PC-CP-PPPD				PC			COM_PPPD_AT				AP			COM_NULL					S				DATA_AT								1								1						NULL			usb enum 3 com only, pppd dial
+/vendor/etc/engpc/dev/agdsp.conf
+#bootmode			name					data_type						port_type			port_path								reserved		description
+normal				COM_LOG				DATA_AGDSP_LOG			chr						/dev/audio_dsp_log				NULL			AGDSP_LOG
+normal				COM_PCM				DATA_AGDSP_PCM			chr						/dev/audio_dsp_pcm				NULL			AGDSP_PCM
+normal				COM_MEM				DATA_AGDSP_MEM			chr						/dev/audio_dsp_mem				NULL			AGDSP_MEM
+/vendor/etc/engpc/dev/ap.conf
+#bootmode			name					data_type						port_type			port_path					reserved		description
+normal				COM_NULL			DATA_RAW						loop					NULL							NULL				NULL
+/vendor/etc/engpc/dev/cp.conf
+#bootmode		nam				data_type				port_type			port_path			reserved				description
+normal			COM_DIAG			DATA_DIAG				chr				/dev/sdiag_lte		NULL					CP_DIAG
+normal			COM_AT				DATA_AT				chr				/dev/stty_lte31		NULL					CP_AT
+normal			COM_LOG			DATA_LOG				chr				/dev/slog_lte			NULL					CP_LOG
+/vendor/etc/engpc/dev/pc.conf
+#bootmode			name								data_type							port_type		port_path				reserved		description
+cali					COM_CP_DIAG					DATA_DIAG							vser				/dev/ttyGS0					NULL			SPRD_LTE_DIAG/vendor/etc/engpc/dev/sensorhub.conf
+#bootmode		name			data_type				port_type			port_path		reserved		description
+normal			COM_LOG		DATA_LOG				chr				NULL			NULL			sensor hub log
+/vendor/etc/engpc/dev/wcn.conf
+#bootmode			name			data_type				port_type			port_path		reserved		description
+normal				COM_AT			DATA_WCN_AT				interface			wcnd			NULL			SPRD_WCN_AT
+normal				COM_DIAG		DATA_WCN_DIAG				chr				/dev/slog_wcn0			NULL			SPRD_WCN_DIAG

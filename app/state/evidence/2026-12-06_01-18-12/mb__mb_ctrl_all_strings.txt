@@ -1,0 +1,177 @@
+/system/bin/linker64
+Android
+-|C7
+__libc_init
+memset
+duss_osal_get_boot_time
+srand
+rand
+duss_sketch_get_config_file_name
+optarg
+atoi
+getopt
+strtoull
+strtoul
+__memcpy_chk
+optind
+duss_sketch_initialize
+duss_mb_create_route_table
+duss_mb_get_current_machine_id
+open
+duss_log_gen_head
+duss_log_print
+flock
+ftruncate
+getpid
+gettimeofday
+localtime
+strftime
+__strlen_chk
+__write_chk
+duss_event_create_client
+duss_event_start_client
+duss_mb_destroy_route_table
+printf
+scanf
+puts
+__errno
+__read_chk
+usleep
+strerror
+lseek
+close
+stderr
+fprintf
+exit
+fwrite
+__stack_chk_fail
+stdout
+duss_event_send_sync_v2
+opendir
+closedir
+system
+fopen
+__fwrite_chk
+fclose
+__vsnprintf_chk
+__vsprintf_chk
+libc.so
+LIBC
+LIBC_N
+libduml_util.so
+libduml_hal.so
+libduml_frwk.so
+libduml_osal.so
+libc++.so
+libm.so
+libdl.so
+APS2
+5Sc]_YikaqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqomU[W4qqeqqqqqgq
+[dji_mb_ctrl] read global seq: %d
+[dji_mb_ctrl] update global seq: %d failed!
+Camera Record Start
+lock_client
+Send message, from machine %#x host %04x, to machine %#x host %04x, msg_id: %08x, attrib: %08x, len: %d, seq_id: %d, data:
+open %s fail
+save_resp2file
+mb_crtl run normal done
+flock() failed! error: %s
+Camera Record Stop
+duss_event_start_client() error: %d
+Unable to open file '%s'! error: %s
+[dji_mb_ctrl] lseek seq file (%s) failed! error: %s
+Cmd: 
+  0 - Capture, 1 - Record Start, 2 - Record Stop, 3 - Zoom
+Choose Cmd [99 to quit]: 
+Create Dir %s fail
+mb_ctrl send start
+Usage:
+	%s [-h] [-i] [-b batchfile] [-J json_file] [-S service_in_json] [-R role_in_service][-m target_machine] [-g target_type] [-t target_idx] [-q seq_id][-s cmd_set] [-c cmd_id] [-a attrib] [-r save_ack] [-0][-1 u8_value] [-2 u16_value] [-3 u32_value] [-4 u32_value][-5 u64_value] [-6 u64_value] [-7 u64_value] [-8 u64_value][long_hex_data] [-o timeout]
+[dji_mb_ctrl] ftruncate seq file (%s) failed! error: %s
+hardware/dji/duml/tools/mb_ctrl/mb_ctrl.c
+send_one_msg
+Not support yet
+Illegal arguments
+duss_event_create_client() error: %d
+flock() failed! try_cnt:%d, error: %s
+/data/dji/amt/
+Camera Capture
+[dji_mb_ctrl] fscanf seq file (%s) failed! ret: %d, error: %s, use 0 as seq by default 
+Illegal target_machine %u
+Resp message, len = %d, data:
+lock_client with mach_id: 0, host_id: %#x fail!
+fetch_and_add_global_seq
+Create route table fail! %d
+.%03ld
+[dji_mb_ctrl] Open seq file (%s) failed! error: %s, use 0 as seq by default 
+  %s
+operation fail, error: %d
+CmdSet: 
+  0 - Common, 1 - Special, 2 - Camera
+Choose CmdSet [99 to quit]: 
+Invalid input
+test
+Create Dir %s Success.
+Illegal argument "%c"
+main
+client %x:%04x is locked by (%s), keep waiting for %d us...
+%02x 
+mkdir -p /data/dji/amt/
+duss_log_initialize() error: %d
+before lock_client(%s)
+[dji_mb_ctrl] read invalid global seq: %d, use 0 by default
+Preview zoom in
+local
+%Y-%m-%d %H:%M:%S
+hirb:g:t:S:s:J:R:c:a:q:01:2:3:4:5:6:7:8:o:m:
+/tmp/dji_mb_ctrl_%#x.seq
+pid: %d, acquired at %s
+duss_event_send_sync_v2() error: %d
+/tmp/dji_mb_ctrl_%#x.flock
+after lock_client(%s)
+/data/dji/amt/mb_ctrl_resp
+scanf error
+zixJ	
+T({h
+,i+8
+<`]@
+ThRA
+jkh8)	
+kh8)	
+j(8:
+(C^y
+SA^yh
+.preinit_array
+.init_array
+.fini_array
+.text
+.got
+.note.android.ident
+.got.plt
+.rela.plt
+.bss
+.dynstr
+.eh_frame_hdr
+.gnu.version_r
+.interp
+.rela.dyn
+.gnu.version
+.dynsym
+.gnu.hash
+.eh_frame
+.note.gnu.build-id
+.dynamic
+.shstrtab
+.rodata
+.gnu_debugdata
+7zXZ
+hKD<
+5Rs+0X
+F	(]
+(aBfwq
+"aj"A
+3<Y?
+9<\b
+yl{EWIro
+c`kf
+P(TE

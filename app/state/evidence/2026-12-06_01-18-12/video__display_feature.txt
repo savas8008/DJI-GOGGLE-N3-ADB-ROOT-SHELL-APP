@@ -1,0 +1,55 @@
+VOP 0 - vop_lcdc0:
+	work mode: blending
+	out caps: clip, bkg
+	out  src: offline
+	out port: BT, BT, BT
+	plane 4 - video:
+		fmt bitmap: 0x0000010506600104
+		plane caps: crop, blend, dimming, peaking, zebra, hist, fcolor, proc_area
+		plane  src: offline
+	plane 5 - gfx0:
+		fmt bitmap: 0x0000010506600104
+		plane caps: crop, blend, dimming
+		plane  src: offline
+	plane 6 - gfx1:
+		fmt bitmap: 0x0000010506600104
+		plane caps: crop, blend, dimming
+		plane  src: offline
+	plane 7 - wrb:
+		fmt bitmap: 0x0000000002000034
+		plane caps: 
+		plane  src: offline
+VOP 1 - vop_lcdc1:
+	work mode: blending
+	out caps: bkg
+	out  src: offline
+	out port: BT, BT
+	plane 4 - video:
+		fmt bitmap: 0x0000010506600104
+		plane caps: crop, blend, dimming, peaking, zebra, hist, fcolor, proc_area
+		plane  src: offline
+	plane 5 - gfx0:
+		fmt bitmap: 0x0000010506600104
+		plane caps: crop, blend, dimming
+		plane  src: offline
+
+DISP USERS: 7
+	PID: 103, 882, 882, 882, 882, 1097, 878
+VOP 0 - vop_lcdc0:
+	user pid: 882, 882, 1097, 878
+	out mode: 1920x1080@60, rgb, 8bit, rot[0], cfg[93]
+	out  src: offline, blending
+	out   tg: free-run
+	out port: MIPI-DSI(on:2)
+	plane 4 - video: unused
+	plane 5 -  gfx0: order  2, used by pid 878
+	plane 6 -  gfx1: order  1, used by pid 1097
+	plane 7 -   wrb: order -1, used by pid 882
+VOP 1 - vop_lcdc1:
+	NOT IN USED!
+
+	       CLK         FPS  HAC  HFP  HBP  HSW  VAC  VFP  VBP  VSW  RES TYPE
+VOP 0:	 148500000   60.000000 1920  190   88    2 1080   12   31    2 2022 active[native]
+	 148500000   60.000000 1920  190   88    2 1080   12   31    2 2022 boe_ek7930_re[native]
+VOP 1:	         0    0.000000    0    0    0    0    0    0    0    0    0 unused
+	  62530000   59.916215 1280   64   12   10  720   28   14    2    4 probe-0[native]

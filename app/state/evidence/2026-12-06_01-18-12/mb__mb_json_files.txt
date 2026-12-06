@@ -1,0 +1,6 @@
+/system/etc/init/servicemanager.rc
+/system/etc/init/android.hardware.configstore@1.1-service.rc
+/system/etc/init/tombstoned.rc
+/system/etc/dji_media_service.json
+/vendor/etc/selinux/vendor_hwservice_contexts
+/vendor/etc/selinux/vndservice_contexts

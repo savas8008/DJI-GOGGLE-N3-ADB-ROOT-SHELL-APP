@@ -1,0 +1,58 @@
+cfmakeraw
+strftime
+bootmode = %s
+active mode
+modem log dest: %s
+wait_for_modem_alive
+INTERFACE
+can't find bootmode = %s
+active mode: %s
+ portType is PORT_INTERFACE
+MSG_EXIT
+MSG_UPDATE_FD
+%s: msg = %s
+msg = %s
+%s: msg_head_ptr->type =%d msg_head_ptr->subtype=%d 
+%s: Dymic CMD=%s modules_list->callback.type=%d, modules_list->callback.subtype=%d, finded
+%s: Dymic CMD=%s finded
+%s: Dymic eng_linuxcmd_func == NULL
+%s data cmd is not matched!
+%s apcmd->cmd is not matched!
+m_libInterface is NULL!
+%d:type:%d subtype:%d data_cmd:%d at_cmd:%s
+BLUETOOTH_BQB_INTERFACE
+/proc/cmdline
+eng_pcclient: cmdline %s
+androidboot.mode=cali
+androidboot.mode=autotest
+autotest
+androidboot.mode=factorytest
+factorytest
+%s MODEMLOG=%d
+DISABLE_LOG 5MODE
+notify slogmodem to disable agdsp log fail!
+modem log already to pc!
+ENABLE_LOG 5MODE
+notify slogmodem to enable agdsp log fail!
+modem log already to t card!
+modem log already to no log!
+modemd
+%s: modemd socket disconnect
+%s: Modem Reset, notice pc tool Error[%s]
+%s: Modem Reset, notice pc tool success
+P-ARM Modem Assert
+TD Modem Assert
+Modem Assert
+Modem Reset
+Modem Alive
+Modem Blocked
+poll slogmodem fail
+err response from slogmodem
+notice_slogmodem: client connect...
+slogmodem
+notice_slogmodem: client connect succ!! fd = %d
+can't connect to slogmodem server, ERROR:%s
+set slogmodem socket to O_NONBLOCK error
+%s m_cmd_recv = %d
+cmd: 
+    bootmode = %s

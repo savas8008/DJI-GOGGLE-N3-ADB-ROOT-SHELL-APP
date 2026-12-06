@@ -1,0 +1,45 @@
+set host dev diag port
+COM_CP_DIAG
+can not find host dev diag port.
+modem log dest: %s
+COM_DIAG
+wait_for_modem_alive
+can't find port: COM_DIAG
+DATA_DIAG
+DATA_WCN_DIAG
+write_to_host_diag fail: g_lpModMgr = NULL or s_lpModMgr->m_lpHostDiagPort = NULL
+processDiag
+%s eng_diag_func return %d, continue find next callback func
+%s: Dymic eng_diag_func == NULL
+%s: eng_at_dymic_hdlr return ENG_DIAG_RET_UNSUPPORT, continue
+androidboot.mode=autotest
+autotest
+androidboot.mode=factorytest
+factorytest
+%s MODEMLOG=%d
+%s: iDiagSwitch = %d
+notify slogmodem to disable agdsp log fail!
+modem log already to pc!
+notify slogmodem to enable agdsp log fail!
+modem log already to t card!
+modem log already to no log!
+AT+DIAGOPEN
+AT+DIAGCLOSE
+modemd
+%s: modemd socket disconnect
+%s: Modem Reset, notice pc tool Error[%s]
+%s: Modem Reset, notice pc tool success
+P-ARM Modem Assert
+TD Modem Assert
+Modem Assert
+Modem Reset
+Modem Alive
+Modem Blocked
+%s: eng_diag_write2pc ret=%d !
+poll slogmodem fail
+err response from slogmodem
+notice_slogmodem: client connect...
+slogmodem
+notice_slogmodem: client connect succ!! fd = %d
+can't connect to slogmodem server, ERROR:%s
+set slogmodem socket to O_NONBLOCK error

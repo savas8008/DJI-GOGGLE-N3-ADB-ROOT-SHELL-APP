@@ -1,0 +1,160 @@
+amt_get_nonce
+check_onetime_auth_msg
+sec_debug_state
+dev_info_get_fc_sn_addr_from_cmdline
+amt_get_sn_from_cmdline
+sec_cmd_act_send_onetime_auth
+sec_cmd_verify_onetime_msg
+sys_amt_auth_event_start
+[AudioFacotyTest]:cmd [speaker]not support factory sub class %d
+amt_get_sn_from_cmdline
+factory_debug: last byte non-zero error! it is 0x%x
+factory_debug: get request from PC, cmd is [%s]
+[AudioFacotyTest]:cmd [speaker] StopCmd: call duss_event_resp_ok done
+/factory_data/board_id.txt
+Get %s fail in cmdline
+factory_debug: unknow cmd %02x %02x
+factory_debug: set_ssd_from_factory, begin!
+[AudioFacotyTest]: write data len %d FAIL
+[AudioFacotyTest]:cmd [CALIB]%s failed, ret %d
+Get sn from board_id.txt too long, sn len: %d
+[AudioFacotyTest]:cmd [speaker]cmdstr %s
+sys_amt_audio_factory_test
+CoreBoardActive
+AMT task whitelist check fail: cmdlen too long for req->cmd %s.
+factory_mode_notify_subnode
+/data/dji/cfg/in_factory
+factory_debug: enter into sys_amt_factory_mode_handle
+[AudioFacotyTest]:cmd [speaker]not support category %d
+sys_amt_task_generate_auth_msg
+[AudioFacotyTest]: data_type=%d; channels=%d, freq_bin_num=%d 
+/data/dji/cfg/in_factory_oneshot
+[AMT HMS] host:0x%0x subscriber HMS, cmd:%d
+factory_mode_check
+factory_debug: factory_mode_notify_subnode send 0x%04x failed %d
+factory_debug: set clear_log flag by unified_log_clear API error, ack err:%d!
+[AudioFacotyTest]:cmd [speaker]not support item %d
+[AudioFacotyTest]:INVALID data len, channels=%d; freq_bin_num=%d, param_len=%d
+board_sn=
+/proc/cmdline
+factory_debug: set clear_log flag by unified_log_clear API, result:%d!
+[AudioFacotyTest]:cmd [speaker] type=%d; bin_name=%d, operate=%d, iodev_name=%d,file_name=%d, file_type=%d, sample_freq=%d, sample_bits=%d, channel=%d volume=%d
+/data/dji/log/amt_test
+/data/sysmode_factory
+factory_debug: %s does not exist, i will create
+factory_debug: remove_ssd_from_factory, begin!
+AMT get invalid cmdid %d from framwork.
+[AudioFacotyTest]:cmd [speaker]buffer 0x%2x %2x %2x %2x %4x
+[AudioFacotyTest]:cmd [speaker]stop test_audio 
+[AMT onetime verify] message received, host [0x%x], subcmd [0x%x]
+echo 1 > /data/dji/set_ssd_from_factory
+factory_debug: check clear_log result by %s error, ret:%d, ack err:%d!
+/factory_data/device.p12
+/system/bin/test_audio_calibrate.sh %d
+/factory_data/device_id.txt
+AMT task whitelist check success: req->cmd %s, req->param %s.
+[AudioFacotyTest]: write data len %d success
+sys_amt_task_check_securedebug_auth
+BoardSN
+task_ctx[%d] cmdid 0x%x 
+start_factory
+factory_debug: msg_len %u too small or too large
+/factory_data/camera/
+AMT task whitelist check fail: req->cmd %s, req->param %s.
+factory_debug: factory_mode_notify_subnode notify 0x%04x success, resp[0] = 0x%x
+create_factory_file
+remove_ssd_from_factory
+[AudioFacotyTest]:cmd [speaker]invalid parm len %d
+[AudioFacotyTest]:cmd [speaker] Play: call duss_event_resp_ok done
+set_test_result.sh %s %d PASS
+factory_debug: set_ssd_from_factory, write 0 to file!
+cmdid 0x%x 
+[AudioFacotyTest]:cmd [CALIB]cmdstr %s
+cmdstr %s 
+factory_debug: detected factory mode file %s
+factory_debug: 0x%04x request factory state, result is in factory
+factory_debug: 0x%04x request factory state, result is not in factory
+factory_debug: remove_ssd_from_factory, delete file!
+/factory_data/init.cali
+factory_debug: factory_mode_notify_subnode input size %d too large
+factory_debug: success create %s
+sys_amt_factory_mode_handle
+set_ssd_from_factory
+factory_debug: unknow request, cmd is [%s]
+[SEC comm] subcmd(%d) in security command(0x36) has been received
+fail to find task with cmdid(%d)
+factory_debug: call clear_log!
+AMT cmd output: %s
+set_test_result.sh %s %d FAIL
+factory_debug: detected oneshot factory mode file %s
+AMT get invalid cmd %d from framwork.
+cmd buf
+factory_debug: reset_ssd_from_factory, begin!
+factory_debug: delete %s
+factory_debug: mkdir %s failed, errno=%d
+[AMT]get debug state from cmdline:0x%x
+AMT Get log cmdid %d still testing, resp errcode [0x%x]!
+/factory_data
+[AudioFacotyTest]:Unable to open file '/factory_data/init.cali'
+rm -rf /data/property/persistent_properties
+AMT Get msgid[%u] cmd (len %u)from fwk.
+AMT cmd[%s] => timeout  is invalid(=0).
+Fail to find space in cmdline after %s
+dev_info_get_fc_sn_addr_from_cmdlin failed.
+/system/etc/factory_log_clear_cfg.json
+factory_debug: check clear_log result by %s, ret:%d!
+/system/bin/test_audio_factory.sh %d %d %d %d %d %d %d %d %d &
+echo 0 > /data/dji/set_ssd_from_factory
+reset_ssd_from_factory
+factory_debug: write file %s failed, errno=%d
+start_factory_oneshot
+[AudioFacotyTest]:cmd [speaker] len=%d; parm[0]=0x%x;[1]=0x%x;[2]=0x%x;[3]=0x%x;[4]=0x%x;[5]=0x%x;[6]=0x%x;
+[AudioFacotyTest]:cmd [speaker]%s failed, ret %d
+fail to get fc sn addr from cmdline
+cat /proc/cmdline | busybox grep androidboot.secure_debug=1
+stop_factory
+factory_debug: reset_ssd_from_factory, write 1 to file!
+rm -rf /data/dji/set_ssd_from_factory
+/factory_data/camera/
+prepare_factory_test.sh
+test_pmic_power_good.sh
+test_proximity_sensor.sh
+test_ddr_dfs.sh
+test_emmc.sh
+test_pmic_i2c.sh
+test_cpld_i2c.sh
+test_cpld_spi.sh
+test_iris6_i2c.sh
+test_sd_card.sh
+test_mfi_i2c.sh
+test_ddr_ntc.sh
+test_lcd_ntc.sh
+test_hw_version.sh
+test_aw99703_bl_ic.sh
+test_charger_good.sh
+test_wifi.sh
+test_gps_link.sh
+test_panel_hw_pipe.sh
+test_mp_stage.sh
+test_sdrlog_e3t_uart5_link.sh
+test_reset_s2_link.sh
+test_sparrow2_link.sh
+test_sparrow2_tsync.sh
+test_sparrow2_hw_ver.sh
+test_rf.sh
+test_rgb_leds.sh
+test_buzzer.sh
+test_rtc_good.sh
+test_bat_info.sh
+test_usb_link_e3t_s2.sh
+test_keys.sh
+test_led_status.sh
+test_usb_otg.sh
+test_fc_status.sh
+test_temp_change.sh
+test_fan.sh
+test_fan_capture.sh
+test_fan_link.sh
+test_camera_link.sh
+test_read_hw_ver.sh
+test_enable_pps.sh

@@ -1,0 +1,25 @@
+2026-11-12 12:12:50.418  4054  4054 DUSS70 :load file: /system/etc/dji.json...
+2026-11-12 12:12:50.431  4054  4054 DUSS44 :Updated default_level 2
+2026-11-12 12:12:50.432  4054  4054 DUSS44 :Updated default_channel 2
+2026-11-12 12:12:50.432  4054  4054 DUSS44 :Updated default_format 0x100
+2026-11-12 12:12:50.432  4054  4054 DUSS44 :Can't get default_module, so enable all to default_level
+2026-11-12 12:12:50.432  4054  4054 DUSS44 :Can't find self_lib domain!
+2026-11-12 12:12:50.432  4054  4054 DUSS44 :Use local lib: libduml_hal.so
+2026-11-12 12:12:50.433  4054  4054 DUSS44 :dlsym duss_hal_attach_dji_venc error: undefined symbol: duss_hal_attach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_dji_venc error: undefined symbol: duss_hal_detach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_attach_dji_venc error: undefined symbol: duss_hal_attach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_dji_venc error: undefined symbol: duss_hal_detach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_attach_dji_venc error: undefined symbol: duss_hal_attach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_dji_venc error: undefined symbol: duss_hal_detach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_attach_dji_venc error: undefined symbol: duss_hal_attach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_dji_venc error: undefined symbol: duss_hal_detach_dji_venc
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_attach_vdec error: undefined symbol: duss_hal_attach_vdec
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_vdec error: undefined symbol: duss_hal_detach_vdec
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_attach_vdec error: undefined symbol: duss_hal_attach_vdec
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_vdec error: undefined symbol: duss_hal_detach_vdec
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_attach_vdec error: undefined symbol: duss_hal_attach_vdec
+2026-11-12 12:12:50.434  4054  4054 DUSS44 :dlsym duss_hal_detach_vdec error: undefined symbol: duss_hal_detach_vdec
+2026-11-12 12:12:50.435  4054  4054 DUSS44 :dlsym duss_hal_attach_vdec error: undefined symbol: duss_hal_attach_vdec
+2026-11-12 12:12:50.435  4054  4054 DUSS44 :dlsym duss_hal_detach_vdec error: undefined symbol: duss_hal_detach_vdec
+Create route table fail! -1001
+EXIT=0

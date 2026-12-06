@@ -1,0 +1,4 @@
+{"name": "/dev/dji_video_in",        "attach": "duss_hal_attach_video_in",     "detach": "duss_hal_detach_video_in"   },
+                "disp_vtx_fsm": {
+                "disp_lcdc0_vtx_fsm": {
+                    "sdr_dump": {"status": 0, "channel": "bulk_single", "buf_size": 524288, "output": ["dump_store"],

@@ -1,0 +1,200 @@
+== dji_amt ==
+Android
+__stack_chk_fail
+amt_get_nonce
+dev_info_get_fc_sn_addr_from_cmdline
+amt_get_sn_from_cmdline
+sec_cmd_act_send_onetime_auth
+sec_cmd_verify_onetime_msg
+OBJ_obj2nid
+libusb.so
+libamt_util.so
+ack->actlen 0x%x too long
+AMT whitelist param_ckeck failed, param len %d is too long.
+hardware/dji/service/amt/src/sys_amt_entry.c
+sys_amt_auth_event_start
+AMT Request data length change to %d.
+sys_amt_file_recv_req_proc
+AMT Get file recv req invalid: filelen %llu, filetype %d, fntype %d, filename %s.
+AMT Get file recv req: filelen %llu, filetype %d, fntype %d, filename %s.
+[AudioFacotyTest]:cmd [speaker]not support factory sub class %d
+amt_get_sn_from_cmdline
+AMT script has finished(res = 0x%02x).
+factory_debug: last byte non-zero error! it is 0x%x
+factory_debug: get request from PC, cmd is [%s]
+amt_hms_client_start
+[AMT-SHA1] %s calloc %d bytes failed
+[AudioFacotyTest]:cmd [speaker] StopCmd: call duss_event_resp_ok done
+Get invalid set sn msg (len %d)from fwk!
+/factory_data/board_id.txt
+Get %s fail in cmdline
+factory_debug: unknow cmd %02x %02x
+factory_debug: set_ssd_from_factory, begin!
+amt get log req
+0x24: fragments[%d].length != 0(%d)
+[AudioFacotyTest]:cmd [CALIB]%s failed, ret %d
+Get sn from board_id.txt too long, sn len: %d
+AMT task_ctx->loglen = %d, nloglen = %d
+AMT pclose fp error [%d].
+[AMT]wait dji_sec get debug state timeout
+[AMT HMS] HMS client set subscriber host:0x%0x failed:%d
+[AMT-SHA1] slot:%d real_new_sha1 mismatch
+sys_amt_task_start
+[AudioFacotyTest]:cmd [speaker]cmdstr %s
+/system/bin/unlock_uav_req_eagle3_0.sh 2>&1
+AMT the specified thread did not exists or already quit
+[AMT HMS] Start HMS client fail! %d
+[AMT-SHA1] slot:%d cacu real_new_sha1 failed
+AMT create thread failed!
+sys_amt_audio_factory_test
+AMT task whitelist check fail: cmdlen too long for req->cmd %s.
+AMT Received parameters with too large size!
+factory_mode_notify_subnode
+/data/dji/cfg/in_factory
+AMT the specified thread is alive
+AMT the specified thread is alive
+factory_debug: enter into sys_amt_factory_mode_handle
+[AMT] 	%s
+[AudioFacotyTest]:cmd [speaker]not support category %d
+sys_amt_task_generate_auth_msg
+[AMT]get debug state:0x%x
+sys_amt_all_event_start
+AMT Get prameters with too large size!
+sys_amt_file_send_proc
+[AudioFacotyTest]: data_type=%d; channels=%d, freq_bin_num=%d 
+AMT waitting for script to finish...
+AMT s_sketch_initialize fail: %d
+/data/dji/cfg/in_factory_oneshot
+[AMT HMS] host:0x%0x subscriber HMS, cmd:%d
+AMT case %s error
+amt_task_destroy
+AMT crc32 value error, input crc32 0x%08x, receive files crc32 0x%08x
+AMT Receive file successfully
+[AMT]get debug state failed, ret:0x%x
+factory_mode_check
+AMT Get a command with too large size!
+[AMT]wait dji_sec get debug state
+factory_debug: factory_mode_notify_subnode send 0x%04x failed %d
+factory_debug: set clear_log flag by unified_log_clear API error, ack err:%d!
+sys_amt_task_stop
+[AudioFacotyTest]:cmd [speaker]not support item %d
+[AudioFacotyTest]:INVALID data len, channels=%d; freq_bin_num=%d, param_len=%d
+/proc/cmdline
+factory_debug: set clear_log flag by unified_log_clear API, result:%d!
+[AMT HMS] duss_event_send failed:%d
+AMT_E3T_ZV300_WHITELIST_CONFIG
+0x24: AMT Receive too large fragments[%d] of size [%d]!
+[AudioFacotyTest]:cmd [speaker] type=%d; bin_name=%d, operate=%d, iodev_name=%d,file_name=%d, file_type=%d, sample_freq=%d, sample_bits=%d, channel=%d volume=%d
+sys_amt_set_serial_number
+/data/dji/log/amt_test
+/data/sysmode_factory
+factory_debug: %s does not exist, i will create
+factory_debug: remove_ssd_from_factory, begin!
+[AMT-SHA1] slot:%d origin_new_sha1 string len err:%s
+AMT get invalid cmdid %d from framwork.
+AMT Get otp file recv req: filelen %llu, filetype %d, fntype %d, filename %s, crc32 0x%08x.
+[AudioFacotyTest]:cmd [speaker]buffer 0x%2x %2x %2x %2x %4x
+[AudioFacotyTest]:cmd [speaker]stop test_audio 
+[AMT onetime verify] message received, host [0x%x], subcmd [0x%x]
+AMT file recv whitelist check fail: filetype %d, filename %s.
+echo 1 > /data/dji/set_ssd_from_factory
+factory_debug: check clear_log result by %s error, ret:%d, ack err:%d!
+hms_msg_package_send
+/factory_data/device.p12
+/factory_data/device_id.txt
+Get sn from device_id.txt too long, sn len: %d
+AMT task whitelist check success: req->cmd %s, req->param %s.
+AMT file recv req existing: filelen %llu, filetype %d, fntype %d, filename %s.
+sys_amt_task_check_securedebug_auth
+task_ctx[%d] cmdid 0x%x 
+AMT whitelist param_ckeck failed, param is %s
+AMT The task is ongoing 
+ AMT do duss_sketch_initialize (%d) ...
+dji.sec.amt.init.sync
+start_factory
+factory_debug: msg_len %u too small or too large
+[AMT-SHA1] slot:%d origin_zero_sha1 string len err:%s
+/factory_data/camera/
+AMT task whitelist check fail: req->cmd %s, req->param %s.
+AMT the specified thread did not exists or already quit
+factory_debug: factory_mode_notify_subnode notify 0x%04x success, resp[0] = 0x%x
+create_factory_file
+remove_ssd_from_factory
+amt_service
+AMT Get otp file recv req, but malloc error, maybe your filesize is too big
+AMT file is already in receiving. file %d.
+0x24: AMT Receive index is bigger than total_index, %d vs %d, seq = %d.
+AMT chmod error 
+[AudioFacotyTest]:cmd [speaker]invalid parm len %d
+[AudioFacotyTest]:cmd [speaker] Play: call duss_event_resp_ok done
+tid 0x%x, plog %s 
+/system/bin/unlock_uav_req_pigeon_0.sh 2>&1
+factory_debug: set_ssd_from_factory, write 0 to file!
+amt_hms_client_init
+[AMT HMS] Create amt's HMS client failed:%d
+cmdid 0x%x 
+[AudioFacotyTest]:cmd [CALIB]cmdstr %s
+AMT message received, host=%x
+cmdstr %s 
+AMT file recv whitelist check success: filetype %d, filename %s.
+factory_debug: detected factory mode file %s
+factory_debug: 0x%04x request factory state, result is in factory
+factory_debug: 0x%04x request factory state, result is not in factory
+factory_debug: remove_ssd_from_factory, delete file!
+[AMT HMS] The param passed into function is invalid 
+ack->actlen 0x%x, ack->leftlen 0x%x
+/factory_data/init.cali
+AMT malloc space fail
+AMT duss_osal_timer_create() error: %d
+factory_debug: factory_mode_notify_subnode input size %d too large
+factory_debug: success create %s
+sys_amt_factory_mode_handle
+set_ssd_from_factory
+factory_debug: unknow request, cmd is [%s]
+[SEC comm] subcmd(%d) in security command(0x36) has been received
+[AMT-SHA1] slot:%d real_zero_sha1 mismatch
+sys_amt_get_serial_number
+fail to find task with cmdid(%d)
+AMT(System) Service, version, built %s %s
+factory_debug: call clear_log!
+[AMT-SHA1] slot:%d cacu real_zero_sha1 failed
+amt start req
+== libamt_util ==
+Android
+dji_amt_util_init
+dji_amt_util_set_upgrading_cfg_path
+__stack_chk_fail
+amt_get_uuid
+amt_get_nonce
+amt_util_dump_data
+dji_verify_onetime_active_sign_msg
+amt_get_randombuffer
+amt_get_derive_log_key
+amt_get_derive_adsb_key
+https_client_sign
+dji_keyrepo_update_pack
+dji_keyrepo_read_pack_version
+model_gen_req_msg
+amt_get_sn_from_cmdline
+OBJ_obj2nid
+amt_efuse_bit_rw
+libamt_util.so
+Get %s fail in cmdline
+[GEN VERIFY] invalid payload digest
+[GEN VERIFY] alloc memory for signature failed
+/proc/cmdline
+[GEN VERIFY] request signature failed, signature len = %d, ret = %d
+/factory_data/device.p12
+cat /proc/cmdline | busybox grep mp_state=engineering
+Invoking TA_KEYREPO_UPDATE_PACKAGE
+%s[%d] invalid payload digest.
+model_gen_req_msg
+%s[%d] header magic:0x%x != 0x48444143
+dtcm header magic_num is error:0x%x
+%s[%d] calibration file's cmac is invalid
+amt efuse permission check failed
+Fail to find space in cmdline after %s
+.note.android.ident
+.eh_frame_hdr
+.eh_frame
+.note.gnu.build-id

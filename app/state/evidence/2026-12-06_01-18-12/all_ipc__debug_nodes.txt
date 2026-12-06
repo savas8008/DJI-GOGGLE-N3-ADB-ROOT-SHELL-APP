@@ -1,0 +1,7 @@
+dji_breakpoint
+dji_lcdc_debug
+f9000000.usb
+f9100000.usb
+iio
+usb
+/sys/kernel/debug/device_component/soc:cam_loader:hardlink_drv

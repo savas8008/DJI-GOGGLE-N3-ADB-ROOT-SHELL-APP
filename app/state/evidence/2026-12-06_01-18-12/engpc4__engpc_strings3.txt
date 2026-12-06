@@ -1,0 +1,100 @@
+isatty
+sys_restart_self
+getChargeStopPath
+usb_vser_enable
+__bss_start
+libengpc_adapt.so
+bootmode = %s
+/vendor/etc/engpc/dev
+load chnl manager...
+/vendor/etc/engpc/chnl
+init chnlmgr fail.
+active mode
+set host dev diag port
+COM_CP_DIAG
+can not find host dev diag port.
+set host dev wcn at port
+COM_WCN_AT
+can not find host wcn at port.
+engpc ctrl
+modem log dest: %s
+COM_DIAG
+%s: times:%d, failed to open tty dev:  %s, fd = %d
+wait_for_modem_alive
+%s: times:%d, succ open tty dev:  %s, fd = %d
+can't find port: COM_DIAG
+VSER
+DATA_DIAG
+DATA_WCN_DIAG
+DATA_AGDSP_PCM
+stop..size = %d
+can't find chnl prop.
+chnl name: %s
+can't find bootmode = %s
+COM_AT
+CChnlMgr
+active mode: %s
+ portType is PORT_LOOP
+ portType is PORT_INTERFACE
+ portType is PORT_UNKNOWN
+open succ: m_fd = %d, portType = %s
+write_to_host_diag fail: g_lpModMgr = NULL or s_lpModMgr->m_lpHostDiagPort = NULL
+processDiag
+%s eng_diag_func return %d, continue find next callback func
+%s apcmd->cmd is not matched!
+%s: Dymic eng_diag_func == NULL
+%s: eng_at_dymic_hdlr return ENG_DIAG_RET_UNSUPPORT, continue
+activeOtherChnlDstPort: dev:%s, port: %s
+chnl thread: %s
+DYMIC_RET_NO_RESPONSE_TO_PC: continue to read next req
+write...: portType = %s
+eng_pcclient: cmdline %s
+androidboot.mode=cali
+androidboot.mode=autotest
+autotest
+androidboot.mode=factorytest
+%s MODEMLOG=%d
+CpCtlHandle
+%s: iDiagSwitch = %d
+DISABLE_LOG 5MODE
+notify slogmodem to disable agdsp log fail!
+modem log already to pc!
+ENABLE_LOG 5MODE
+notify slogmodem to enable agdsp log fail!
+modem log already to t card!
+modem log already to no log!
+wcn log already to pc!
+AT+DIAGOPEN
+AT+DIAGCLOSE
+eng_soc thread start error
+engpc_soc.l
+eng_timesync thread start
+modemd
+%s: modemd socket disconnect
+%s: Modem Reset, notice pc tool Error[%s]
+%s: Modem Reset, notice pc tool success
+%s: Time sync, notice pc tool Error[%s]
+%s: Time sync, notice pc tool success
+P-ARM Modem Assert
+TD Modem Assert
+Modem Assert
+Modem Reset
+Modem Alive
+Modem Blocked
+%s: eng_diag_write2pc ret=%d !
+poll slogmodem fail
+err response from slogmodem
+notice_slogmodem: client connect...
+slogmodem
+notice_slogmodem: client connect succ!! fd = %d
+can't connect to slogmodem server, ERROR:%s
+set slogmodem socket to O_NONBLOCK error
+engpc_ctl
+    bootmode = %s 
+    portType = %s 
+AT+SPENGPCLOGLEVEL
++SPENGPCLOGLEVEL: %d
++SPENGPCLOGLEVEL: invalid param
++SPENGPCLOGLEVEL: unknown at
+ENGPC:
+Srh+pC
