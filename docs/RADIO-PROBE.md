@@ -358,6 +358,37 @@ command. The protocol also includes OTP/file writes and secure-debug auth,
 which we will not exercise. So the AMT/PC route is not an IQ path and carries
 real security risk.
 
+## A second on-device target: "pigeon" (separate companion MCU)
+
+`dji.json` lists a DUSS host named **`pigeon`** (`host: 14, index: 1`). The BSP
+aging-test suite (`lib_test_cases.sh`) and a dedicated factory script,
+`test_pigeon_reset.sh` (read 2026-12-06, via `probe_n3_cali_keys.py`), confirm
+this is a **real, separate device**, not just a config label:
+
+```sh
+# test_pigeon_reset.sh
+adb shell "getprop | grep version > /dev/null"   # pigeon answers its own getprop
+echo 0 > /sys/class/gpio/gpio0/value             # toggle pigeon's reset line
+sleep 1
+adb shell "getprop | grep version > /dev/null"   # confirm it came back up
+```
+
+`lib_test_cases.sh` also drives it over `adb -s $pigeon_name shell …` for its
+own aging-test timeout/state, alongside a parallel `$slave_name` target. So
+the goggles host at least one other Android-ish MCU — own `getprop`, own ADB
+serial, own GPIO reset line — distinct from the E3T AP and distinct from
+Sparrow2. Not explored further: no evidence yet that it is RF/video related.
+Flagged here as an architecture fact, not a lead.
+
+### Other factory scripts checked (2026-12-06) — unrelated to radio/video
+
+`test_pair_key.sh` and `test_keys.sh` are physical-button tests (GPIO debug
+level for the pairing button; `getevent` scancodes for ENTER/UP/DOWN/LEFT/
+RIGHT/BACK — "key" means button here, not a crypto key). `test_audio_calibrate.sh`
+is speaker/headphone frequency-response calibration over `dji_mb_ctrl`
+(cmd `0x90`). All three are exactly what their names say — no hidden radio,
+video, or crypto functionality.
+
 ## `dji_engpc` is LTE/WCN engineering, not Sparrow2
 
 `/vendor/etc/engpc/` is a generic Unisoc/Spreadtrum-style engineering bridge:
@@ -408,6 +439,31 @@ confirmed normal: stock UI running (`stock=True, patched=False`), USB config
 
 Reading AP RAM or extracting/using AMT keys would not produce C5 IQ, and
 extracting/bypassing keys is a security bypass we will not do.
+
+### `/cali/sdr/nvram/` directly inspected (2026-12-06) — confirms calibration, not firmware
+
+Read-only `ls -la` / `od -An -tx1` / `wc -c` on the live files (not the
+`/vendor` defaults), via `probe_n3_cali_keys.py`:
+
+```
+/cali/sdr/nvram/amt.bin         428128 B  (== vendor size)
+/cali/sdr/nvram/cp_nvram.bin      1120 B  (== vendor size, nlink=2)
+/cali/sdr/nvram/rf_nvram.bin     10336 B  (== vendor size)
+/cali/sdr/nvram/share_info.bin      80 B  (== vendor size)
++ *_bak.bin siblings
++ nvram_wa020/ (mtime 2026-11-29 — this unit's own recent pairing/cal data)
++ nvram_wa521/ (mtime 1970 default — unused)
+```
+
+`amt.bin`'s first bytes: magic `53 44 52 48` (ASCII `"SDRH"`) repeated at
+offset 0 and 16, then long runs of low-entropy repeated values
+(`14 14 14 14…`, `32 01 32 01…`, `04 04 04 04…`). That is a structured
+table, not encrypted/compressed output (which reads as high-entropy noise).
+This directly confirms, at the byte level, the classification above: RF
+calibration/NVRAM, not a signed firmware image — unlike the `.img`/
+`bootarea.img` files (confirmed encrypted via `strings`, earlier in this
+doc), nothing here looks like Sparrow2 firmware encryption. We did not parse
+the table layout further; this is still not an IQ/sample channel either way.
 
 ## Hidden factory surface: MA Channel / AMT
 
