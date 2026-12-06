@@ -377,8 +377,70 @@ adb shell "getprop | grep version > /dev/null"   # confirm it came back up
 own aging-test timeout/state, alongside a parallel `$slave_name` target. So
 the goggles host at least one other Android-ish MCU — own `getprop`, own ADB
 serial, own GPIO reset line — distinct from the E3T AP and distinct from
-Sparrow2. Not explored further: no evidence yet that it is RF/video related.
-Flagged here as an architecture fact, not a lead.
+Sparrow2. Its only `dji.json` mention is a generic `platform.module_need_time_sync`
+list (alongside an aircraft "wm169" code and "remote_control"), which on its
+own could be shared boilerplate — see the stronger evidence below, which is
+not boilerplate.
+
+### `dji_sdrs_agent` manages pigeon directly (2026-12-06) — revises the above
+
+The *production* SDR/radio agent itself — not a factory test tool — turns out
+to reference pigeon throughout its own source files. From `dji_sdrs_agent`'s
+string table (captured by `probe_n3_everything.py` →
+`ipc__sdr_agent_strings.txt`), spanning `sa_pair.c`, `sa_multi_type.c`, and
+`sa_nvram.c`:
+
+```
+[multi_type]:>>>>>>>>>> %s step 1:sa_copy_fw_to_pigeon_default <<<<<<<<<<
+[multi_type]:unsupport drone_type: %d
+sa_convert_sdr_id_2_drone_type / sa_convert_drone_type_2_sdr_id
+sa_relay_unplug_proc reset pigeon
+sa_relay_shutdown_pigeon
+pigeon_current_type / sa_get_pigeon_current_type
+Get the fem power pin:port: %d
+BULKMT_V2, bulk get dev id fail
+```
+
+And `dji_amt` (`amt_proto__amt_proto.txt`, `memory_amt__amt_strings.txt`) has
+a per-module factory-provisioning naming family that places pigeon alongside
+Sparrow2 itself, plus two codenames not otherwise explored here (`eagle3`,
+and `e1e`/`v1`):
+
+```
+/system/bin/unlock_uav_req_pigeon_0.sh
+/system/bin/unlock_uav_req_eagle3_0.sh
+/system/bin/burn_otp_pigeon_0.sh
+/system/bin/burn_otp_sparrow_0.sh
+/system/bin/burn_otp_e1e_1.sh
+/system/bin/burn_otp_v1_0.sh
+```
+
+None of these six paths appear in `system_bins.txt` (a plain `ls /system/bin`
+captured earlier on this retail unit): they are factory-only provisioning
+scripts the code references defensively, not something installed here. (This
+list is also not exhaustive — it is only the strings that happened to match
+grep patterns written for other probes; a dedicated `burn_otp_|unlock_uav_req_`
+grep would likely surface more.)
+
+**This revises the earlier conclusion.** Pigeon is not just an inert config
+label: the real SDR agent (a) copies firmware to it as "step 1" of a
+multi-type sequence, (b) power-cycles it through a relay, (c) queries a "fem"
+(front-end module) power pin in the same code path, and (d) converts between
+its own `sdr_id` and a `drone_type` — i.e. pigeon's identity/configuration is
+tied to *which aircraft the goggles are paired to*. Factory provisioning
+treats it exactly like Sparrow2: its own OTP-burn script and its own
+UAV-unlock-request script, named with the same `_<codename>_0.sh` pattern
+DJI uses for Sparrow2.
+
+Best-supported reading now: **pigeon is very likely an RF front-end/power
+module** (antenna switch or power amplifier stage) whose firmware/identity
+must match the paired aircraft model — not a camera/sensor module as
+speculated earlier from the MIPI test name alone. This is still inferred
+from strings (function names, format strings, script paths), not from
+exercising the code: we have not triggered the firmware copy, the relay, or
+OTP/unlock on pigeon, and should not — `burn_otp_*` is irreversible,
+`unlock_uav_req_*` touches real aircraft-pairing authentication, and
+power-cycling a live relay on running hardware is not a safe read.
 
 ### Other factory scripts checked (2026-12-06) — unrelated to radio/video
 
