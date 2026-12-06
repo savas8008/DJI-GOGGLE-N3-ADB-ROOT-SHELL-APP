@@ -38,17 +38,31 @@ class H264Sender:
               height: int = 1080, fps: int = 60,
               bitrate: int = 30_000_000, region=None,
               framed: bool = True, cursor: bool = True,
-              codec: str = "h264") -> bool:
+              codec: str = "h264", source=None) -> bool:
+        """Start encoding and sending frames.
+
+        `source`, if given, is a dxcam-compatible frame provider (anything
+        exposing `.start(target_fps=..., video_mode=...)`,
+        `.get_latest_frame()` -> BGRA ndarray or None, and `.stop()`) used
+        instead of a desktop (dxcam) capture -- e.g. capture_source.
+        CaptureCardSource for an analog-capture-card input. `region` and
+        the desktop cursor overlay are ignored when `source` is set.
+        """
         if self.running:
             return True
         try:
             import av
-            import dxcam
+            if source is None:
+                import dxcam
         except Exception as exc:  # noqa: BLE001
             self.last_error = "dxcam/PyAV not installed: %s" % exc
             return False
         try:
-            self._cam = dxcam.create(output_color="BGRA", region=region)
+            if source is not None:
+                self._cam = source
+                cursor = False
+            else:
+                self._cam = dxcam.create(output_color="BGRA", region=region)
             self._cam.start(target_fps=fps, video_mode=True)
             enc_name = "hevc_nvenc" if codec == "h265" else "h264_nvenc"
             codec_ctx = av.CodecContext.create(enc_name, "w")

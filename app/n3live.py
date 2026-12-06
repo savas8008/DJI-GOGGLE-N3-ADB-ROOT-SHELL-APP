@@ -126,7 +126,12 @@ class N3Live:
         }
 
     def start(self, codec="h264", bitrate=30_000_000, cursor=True,
-              auto_display=None):
+              auto_display=None, source_factory=None):
+        """`source_factory`, if given, is a zero-arg callable returning a
+        dxcam-compatible frame source (see capture_source.CaptureCardSource)
+        used instead of desktop capture -- e.g. to feed the hardware tunnel
+        from a USB analog-capture-card input instead of the PC screen.
+        """
         with self._lock:
             if self._sender.running:
                 return {"ok": True, "message": "PC video is already running.",
@@ -183,13 +188,17 @@ class N3Live:
 
                 self._cleanup_triggers()
                 self._arm(codec == "h265", True)
-                self._note("starting NVENC %s sender" % codec.upper())
+                src_label = "capture-card" if source_factory else "NVENC"
+                self._note("starting %s %s sender"
+                           % (src_label, codec.upper()))
                 started = False
                 for _ in range(12):
+                    src = source_factory() if source_factory else None
                     if self._sender.start(
                             "192.168.60.2", 5572, 1920, 1080, 60,
                             self._settings["bitrate"], framed=True,
-                            cursor=self._settings["cursor"], codec=codec):
+                            cursor=self._settings["cursor"], codec=codec,
+                            source=src):
                         started = True
                         break
                     time.sleep(1.0)
