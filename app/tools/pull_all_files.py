@@ -76,8 +76,15 @@ def _denied(path: str) -> bool:
 
 def build_manifest(roots, log):
     """Ask the device (read-only) for every regular file under `roots`,
-    with its size, skipping anything under ALWAYS_DENY_PREFIXES. Returns
-    a list of (path, size_bytes).
+    with its size where available, skipping anything under
+    ALWAYS_DENY_PREFIXES. Returns a list of (path, size_bytes).
+
+    Two separate passes on purpose: Android's `find` is usually toybox or
+    busybox, neither of which reliably supports GNU's `-printf` (it fails
+    silently here since stderr is discarded, which is exactly how this
+    came up: the plain listing pass below is the one thing every `find`
+    build supports, so it's the authoritative file list; sizes are a
+    best-effort second pass and default to 0 if it doesn't work either.
     """
     entries = []
     for root in roots:
@@ -85,32 +92,45 @@ def build_manifest(roots, log):
             log("skip root (virtual fs): %s" % root)
             continue
         log("listing %s ..." % root)
-        # -xdev: don't cross into a different mounted filesystem from this
-        # root (extra guard against wandering into /proc-like mounts
-        # bind-mounted elsewhere). 2>/dev/null drops "Permission denied"
-        # noise; those paths are simply absent from the manifest.
-        cmd = ("find '%s' -xdev -type f -printf '%%s\\t%%p\\n' 2>/dev/null"
-               % root)
         try:
-            out = n3ctl.run_root(cmd, timeout=60, retries=1)
+            out = n3ctl.run_root(
+                "find '%s' -xdev -type f 2>/dev/null" % root,
+                timeout=90, retries=1)
         except Exception as exc:  # noqa: BLE001
             log("  find failed on %s: %s" % (root, exc))
             continue
-        n = 0
-        for line in (out or "").splitlines():
-            if "\t" not in line:
+        paths = [p.strip() for p in (out or "").splitlines()
+                 if p.strip().startswith("/") and not _denied(p.strip())]
+        log("  %d files" % len(paths))
+        if not paths:
+            continue
+
+        sizes = {}
+        try:
+            size_out = n3ctl.run_root(
+                "find '%s' -xdev -type f -exec wc -c {} + 2>/dev/null"
+                % root, timeout=120, retries=1)
+        except Exception as exc:  # noqa: BLE001
+            size_out = ""
+            log("  size pass failed on %s: %s (sizes will default to 0)"
+                % (root, exc))
+        for line in (size_out or "").splitlines():
+            parts = line.strip().split(None, 1)
+            if len(parts) != 2:
                 continue
-            size_s, path = line.split("\t", 1)
-            path = path.strip()
-            if not path.startswith("/") or _denied(path):
+            size_s, path = parts
+            if path == "total":  # GNU wc's summary line for >1 file
                 continue
             try:
-                size = int(size_s)
+                sizes[path] = int(size_s)
             except ValueError:
                 continue
-            entries.append((path, size))
-            n += 1
-        log("  %d files" % n)
+        if paths and not sizes:
+            log("  (size pass returned nothing -- sizes will default to 0;"
+                " resume-skip and per-file timeouts degrade but files are"
+                " still pulled correctly)")
+
+        entries.extend((p, sizes.get(p, 0)) for p in paths)
     return entries
 
 
