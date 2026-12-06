@@ -1,0 +1,580 @@
+Sparrow2 firmware pull + entropy characterization
+Run: 2026-12-06_17-39-28
+Root: /vendor/modem_firmware/sparrow2
+
+/vendor/modem_firmware/sparrow2/amt.bin
+  size:           428128 bytes
+  entropy:        0.021 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006088060053445248210000000050007300880600
+  tail (32B):     0000000000000000000000000000039d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/ap.img
+  size:           330848 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000600c050000009400e000000080010000000a0500600c0500
+  tail (32B):     31c8346a4140e1df5997a85aa7524bd94b9b363258c6f2080785cb43cf73ac04
+
+/vendor/modem_firmware/sparrow2/bootarea.img
+  size:           131072 bytes
+  entropy:        6.290 bits/byte -- mixed entropy -- partially structured (e.g. header + packed payload)
+  printable head: 35.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     600000000b0b4f105d17c1b247ce49b5eb13508a516061054bf139d79df9ba8f
+  tail (32B):     0000000000000000000000000000000000000000000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/cp.img
+  size:           441440 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060bc0600000094000001000080010000e0b9060060bc0600
+  tail (32B):     bbe4332fa8713949871a5691d682b700ecea20d7aa81916a82351e4259d0881a
+
+/vendor/modem_firmware/sparrow2/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/dsp.img
+  size:           245408 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000a0be030000009400e00000008001000040bc0300a0be0300
+  tail (32B):     603f322e3504ec7689afd82543c2a821da2e20f65b55d210339c4a0431948a94
+
+/vendor/modem_firmware/sparrow2/ipc.bin
+  size:           864 bytes
+  entropy:        2.135 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 7.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060030000534452481e0000000000006100030000
+  tail (32B):     0000000000000000000000000000fcf553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/l1c.img
+  size:           620640 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 34.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060780900000094000001000080010000e075090060780900
+  tail (32B):     fe32cc0cef81618e34eb1dd19efcea65ddd6addc5edba9ab43b9dd2ace9a017b
+
+/vendor/modem_firmware/sparrow2/pwr.bin
+  size:           123248 bytes
+  entropy:        2.498 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9c2f7853445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/scp.img
+  size:           46816 bytes
+  entropy:        7.995 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 34.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000e0b6000000009400e00000008001000080b40000e0b60000
+  tail (32B):     6091dfbe4d7c9afaba55efd7ed626bc8d1c5f778a0efecba485fd7390dd6cf0a
+
+/vendor/modem_firmware/sparrow2/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa020/ap.img
+  size:           315264 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 35.0%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000080cf040000009400e00000008001000020cd040080cf0400
+  tail (32B):     4fbab17247c16db654589a14eb3a4f8a3a24fcbb87607682f90483f9a791f714
+
+/vendor/modem_firmware/sparrow2/wa020/cp.img
+  size:           472704 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000803607000000940000010000800100000034070080360700
+  tail (32B):     cd825d9b77b4e8a77acd01820bea1eeea76995628bc2ff849cafdf79d469351c
+
+/vendor/modem_firmware/sparrow2/wa020/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa020/dsp.img
+  size:           254976 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 35.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000000e4030000009400e000000080010000a0e1030000e40300
+  tail (32B):     fb01a10eea4c1646af77ac4031e2e8c8c6597d4a1410f0955f4715de5221434c
+
+/vendor/modem_firmware/sparrow2/wa020/ipc.bin
+  size:           608 bytes
+  entropy:        2.775 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 10.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060020000534452481e0000000000006100020000
+  tail (32B):     2000000002010600000000000000724553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa020/l1c.img
+  size:           628032 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.0%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000040950900000094000001000080010000c092090040950900
+  tail (32B):     5cd1036e1a8a6c5ef34413293aa743723b74f941478d33d4ece1c7ea979b2972
+
+/vendor/modem_firmware/sparrow2/wa020/pwr.bin
+  size:           123248 bytes
+  entropy:        2.509 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.3%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9ccda553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa020/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa020/scp.img
+  size:           46816 bytes
+  entropy:        7.995 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000e0b6000000009400e00000008001000080b40000e0b60000
+  tail (32B):     f919bfa190d5fec449aaeb32123e781f3fae18dfd304c9c7bcafd662870290c3
+
+/vendor/modem_firmware/sparrow2/wa020/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa520/ap.img
+  size:           310816 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.6%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000020be040000009400e000000080010000c0bb040020be0400
+  tail (32B):     ff7beb5b48ed6d39532bd3a9ec65f1c3c89b83860d1571a79afc6bebdad8a0dc
+
+/vendor/modem_firmware/sparrow2/wa520/cp.img
+  size:           427936 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000a087060000009400000100008001000020850600a0870600
+  tail (32B):     8a80d1d2da37fd15f5a116b85b6b79350e60a8edd99df16083ea29d4837975de
+
+/vendor/modem_firmware/sparrow2/wa520/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa520/dsp.img
+  size:           359616 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 35.0%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000c07c050000009400e000000080010000607a0500c07c0500
+  tail (32B):     79b0a0f8803eae5fea04a731395fc81aefa9fd579c41bc9cc61458f825aaeb0b
+
+/vendor/modem_firmware/sparrow2/wa520/ipc.bin
+  size:           864 bytes
+  entropy:        2.135 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 7.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060030000534452481e0000000000006100030000
+  tail (32B):     0000000000000000000000000000fcf553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa520/l1c.img
+  size:           592064 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 37.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000c008090000009400000100008001000040060900c0080900
+  tail (32B):     92f6d34ac0e7fb8d97cef6f5643f92a8d7c7ae0b1f1a0129f2c1319f000ea0ef
+
+/vendor/modem_firmware/sparrow2/wa520/pwr.bin
+  size:           123248 bytes
+  entropy:        2.514 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9cb96a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa520/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa520/scp.img
+  size:           58176 bytes
+  entropy:        7.996 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 37.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000040e3000000009400e000000080010000e0e0000040e30000
+  tail (32B):     007b5bb343b0ed8eb5eecd965f8d4f620fa0c18aa123cd104fec56b901ad1912
+
+/vendor/modem_firmware/sparrow2/wa520/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa521/ap.img
+  size:           310880 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 34.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060be040000009400e00000008001000000bc040060be0400
+  tail (32B):     0f668c50d8785b48381318c3bc860e057bb932fc6c4193cc8c3d018dc66eb7aa
+
+/vendor/modem_firmware/sparrow2/wa521/cp.img
+  size:           428704 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.2%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000a08a060000009400000100008001000020880600a08a0600
+  tail (32B):     c0b07c00cef1871dea013aaf9e8cf59fd0115443bbe4b88e5d2c152c5e6dbe6c
+
+/vendor/modem_firmware/sparrow2/wa521/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa521/dsp.img
+  size:           359616 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000c07c050000009400e000000080010000607a0500c07c0500
+  tail (32B):     64cc82994205447b6e81d6549e54ac4b102552d61262595772fc50abfd29f912
+
+/vendor/modem_firmware/sparrow2/wa521/ipc.bin
+  size:           864 bytes
+  entropy:        2.135 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 7.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060030000534452481e0000000000006100030000
+  tail (32B):     0000000000000000000000000000fcf553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa521/l1c.img
+  size:           591808 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000c007090000009400000100008001000040050900c0070900
+  tail (32B):     c27adfba466f807eabd5e6d845b587945ca53d2fb496c4c5ce62e4d968afe325
+
+/vendor/modem_firmware/sparrow2/wa521/pwr.bin
+  size:           123248 bytes
+  entropy:        2.509 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.3%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9ccda553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa521/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa521/scp.img
+  size:           46816 bytes
+  entropy:        7.995 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000e0b6000000009400e00000008001000080b40000e0b60000
+  tail (32B):     88501dc852df9323de21e54097449a6450173d6fb6151bd855fdf021195a995d
+
+/vendor/modem_firmware/sparrow2/wa521/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa530/ap.img
+  size:           317536 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 35.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060d8040000009400e00000008001000000d6040060d80400
+  tail (32B):     23b3336d72c842c766d132165f6968a2e680eec9db1817416e1a7e56b93629b5
+
+/vendor/modem_firmware/sparrow2/wa530/cp.img
+  size:           513856 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 34.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000040d70700000094000001000080010000c0d4070040d70700
+  tail (32B):     578da3aa22da11cffa6e3789e2fee8dfa52778649edccd6dbed18e814230924c
+
+/vendor/modem_firmware/sparrow2/wa530/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa530/dsp.img
+  size:           255648 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 37.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000a0e6030000009400e00000008001000040e40300a0e60300
+  tail (32B):     d4e4f9d2f8db8404f95e60c6e7960ed22c7b0fe61533fd58e7479bafb0d9f49b
+
+/vendor/modem_firmware/sparrow2/wa530/ipc.bin
+  size:           816 bytes
+  entropy:        2.700 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 10.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000030030000534452481e00000000000061d0020000
+  tail (32B):     00000000000000000000000000004b5853445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa530/l1c.img
+  size:           647104 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 37.2%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000c0df090000009400000100008001000040dd0900c0df0900
+  tail (32B):     d90a7e7c74aaf7c0bd7ed1a710d1a3cf32f4e65ffa806018f2a3eaffb235437a
+
+/vendor/modem_firmware/sparrow2/wa530/pwr.bin
+  size:           123248 bytes
+  entropy:        2.509 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.3%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9ccda553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa530/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/wa530/scp.img
+  size:           46816 bytes
+  entropy:        7.995 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000e0b6000000009400e00000008001000080b40000e0b60000
+  tail (32B):     7609917d16b1204174d90287cdbaebf97034225139f9d84e746393b844278df2
+
+/vendor/modem_firmware/sparrow2/wa530/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_lite/ap.img
+  size:           330848 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000600c050000009400e000000080010000000a0500600c0500
+  tail (32B):     31c8346a4140e1df5997a85aa7524bd94b9b363258c6f2080785cb43cf73ac04
+
+/vendor/modem_firmware/sparrow2/za530_lite/cp.img
+  size:           441440 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060bc0600000094000001000080010000e0b9060060bc0600
+  tail (32B):     bbe4332fa8713949871a5691d682b700ecea20d7aa81916a82351e4259d0881a
+
+/vendor/modem_firmware/sparrow2/za530_lite/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_lite/dsp.img
+  size:           245408 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000a0be030000009400e00000008001000040bc0300a0be0300
+  tail (32B):     603f322e3504ec7689afd82543c2a821da2e20f65b55d210339c4a0431948a94
+
+/vendor/modem_firmware/sparrow2/za530_lite/ipc.bin
+  size:           864 bytes
+  entropy:        2.135 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 7.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060030000534452481e0000000000006100030000
+  tail (32B):     0000000000000000000000000000fcf553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_lite/l1c.img
+  size:           620640 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 34.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060780900000094000001000080010000e075090060780900
+  tail (32B):     fe32cc0cef81618e34eb1dd19efcea65ddd6addc5edba9ab43b9dd2ace9a017b
+
+/vendor/modem_firmware/sparrow2/za530_lite/pwr.bin
+  size:           123248 bytes
+  entropy:        2.498 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9c2f7853445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_lite/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_lite/scp.img
+  size:           46816 bytes
+  entropy:        7.995 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 34.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000e0b6000000009400e00000008001000080b40000e0b60000
+  tail (32B):     6091dfbe4d7c9afaba55efd7ed626bc8d1c5f778a0efecba485fd7390dd6cf0a
+
+/vendor/modem_firmware/sparrow2/za530_lite/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_pro/ap.img
+  size:           330848 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 35.5%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000600c050000009400e000000080010000000a0500600c0500
+  tail (32B):     1e24944ffcb3d86f26dbeabfc547638e1f07f3894e1a56de7431ec5ab7f1cfe7
+
+/vendor/modem_firmware/sparrow2/za530_pro/cp.img
+  size:           441440 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 35.2%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060bc0600000094000001000080010000e0b9060060bc0600
+  tail (32B):     4cdcf592b4cc4f9d576b114c0acc3c3a88ef0c3d8105ab8d4584881eeb0b5074
+
+/vendor/modem_firmware/sparrow2/za530_pro/cp_nvram.bin
+  size:           1120 bytes
+  entropy:        0.424 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 2.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060040000534452481d0000000008006100040000
+  tail (32B):     00000000000000000000000000008f0a53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_pro/dsp.img
+  size:           245408 bytes
+  entropy:        7.999 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000a0be030000009400e00000008001000040bc0300a0be0300
+  tail (32B):     8a6271c04ee7124f56fb3312d6d028b16aeb00c819bff7821974839d0c508ce7
+
+/vendor/modem_firmware/sparrow2/za530_pro/ipc.bin
+  size:           864 bytes
+  entropy:        2.135 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 7.4%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000060030000534452481e0000000000006100030000
+  tail (32B):     0000000000000000000000000000fcf553445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_pro/l1c.img
+  size:           620640 bytes
+  entropy:        8.000 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.8%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a480200000060780900000094000001000080010000e075090060780900
+  tail (32B):     ac68cb7c8cf5586ec7a1aa0228f2e68f8591bda0e69e0062b555327fd5b19ca9
+
+/vendor/modem_firmware/sparrow2/za530_pro/pwr.bin
+  size:           123248 bytes
+  entropy:        2.498 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 59.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe0000000000000070e1010053445248220000000000007300e00100
+  tail (32B):     9c9c9c9c9c9c9c9c9c9c9c9c9c9c2f7853445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_pro/rf_nvram.bin
+  size:           10336 bytes
+  entropy:        1.507 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 5.9%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000006028000053445248200000000028007300280000
+  tail (32B):     0000000000000000000000000000788d53445248000000000000000000000000
+
+/vendor/modem_firmware/sparrow2/za530_pro/scp.img
+  size:           46816 bytes
+  entropy:        7.995 bits/byte -- HIGH entropy -- consistent with encrypted or compressed data
+  printable head: 36.1%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     494d2a4802000000e0b6000000009400e00000008001000080b40000e0b60000
+  tail (32B):     a8e8b99a96cf054a96573f5ad693248f187ac32aefc6eb9f0cef9dbfc504286d
+
+/vendor/modem_firmware/sparrow2/za530_pro/share_info.bin
+  size:           80 bytes
+  entropy:        2.183 bits/byte -- LOW entropy -- likely plaintext/structured data, worth reading directly
+  printable head: 23.7%
+  magic:          unrecognized / likely proprietary or encrypted
+  head (32B):     53445248fe000000000000005000000053445248060000000000000020000000
+  tail (32B):     000000000000000000000000000081ba53445248000000000000000000000000
+

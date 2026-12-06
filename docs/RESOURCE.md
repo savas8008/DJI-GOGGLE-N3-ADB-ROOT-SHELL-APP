@@ -112,8 +112,62 @@ Teardown'da S2 RF yongası ve E3T bileşenleri görülüyor. Ancak S2 ile Sparro
 **Script hazır:** `app/tools/probe_n3_video_in_phase1.py`. Aşağıdaki komutların
 tamamını `probe_n3_video.py` ile aynı kalıpta (önce `probe_n3_radio.py`'nin
 kanıt klasörünü kullanarak) çalıştırıp `video_in_phase1__*.txt` adıyla kaydeder.
-Henüz gerçek cihazda çalıştırılmadı; çıktı geldiğinde bu bölümün ve 2.2/4/7.
-bölümlerinin güncellenmesi gerekir.
+
+**Çalıştırıldı:** `app/state/evidence/2026-12-06_14-01-19/video_in_phase1__*.txt`
+(gerçek N3 gözlük üzerinde; aynı evidence klasöründeki `proc_misc.txt`,
+`media_cfg_hits.txt`, `media_service_json.txt`, `video_in_sysfs.txt` ve
+`dmesg_video.txt` de bu koşuda toplandı). Bulgular:
+
+- **driver_dir / driver_link**: `/sys/bus/platform/drivers/dji_video_in/` yalnızca
+  `dji_video_in.0`'a bağlanıyor; driver symlink boş döndü (okuma yetkisi/izni
+  nedeniyle olabilir, ek doğrulama gerekir).
+- **device_uevent / device_modalias**: `DRIVER=dji_video_in`,
+  `MODALIAS=platform:dji_video_in` — standart bir platform-driver kaydı,
+  özel bir modalias/compatible ismi yok.
+- **devicetree_compatible**: `*video*` içeren device-tree düğümlerinde
+  `dji_video_in` için **doğrudan bir `compatible` dizesi bulunamadı**. Bulunanlar
+  `video_tx@f3501000: dji,video-tx` ve `video_tx_vop_adapter` — bunlar ayrı bir
+  çıkış (TX) bloğu, `dji_video_in` ile aynı düğüm değil. Yani `dji_video_in.0`
+  device-tree'den değil, muhtemelen bir sürücünün (`dji_display`/
+  `display_consumer`) kendi init'inde programatik olarak kaydettiği bir
+  platform device. Açık soru 1'e **kısmi, negatif** yanıt: device-tree kaynağı
+  yok görünüyor.
+- **open_fds_dji_video_in**: boş — probe anında hiçbir process `/dev/dji_video_in`'i
+  açık tutmuyordu. `dji_media_service.json`'da `hdmi_dp_in`/`uvc_only`'nin
+  `supportable: false` olmasıyla tutarlı: aygıtı açacak mod zaten kapalı.
+  Açık soru 2 **henüz yanıtsız** (modu tetiklemeden fd görülemez).
+- **proc_modules_video_in**: boş — `/proc/modules` içinde eşleşme yok;
+  `kernel_modules.txt`'nin de tek satır olmasıyla tutarlı: sürücü muhtemelen
+  built-in (vmlinux'a gömülü), yüklenebilir modül değil. Açık soru 3'e
+  **kısmi** yanıt.
+- **duss_hal_attach_symbol_hits**: `/system/lib*`, `/system/bin`,
+  `/vendor/lib*`, `/vendor/bin` üzerinde `grep -arl` ile sembol adı arandı,
+  **hiçbir dosya eşleşmedi**. Bu, sembolün var olmadığı anlamına gelmez:
+  üretim binary/.so'ları genelde strip edilmiş olur ve `grep` düz metin
+  arıyor, sembol tablosunu değil. `dji.json`'daki (DUSS cihaz tablosu,
+  `app/state/evidence/2026-12-06_14-01-19/dji_json.txt:230`) aynı isim zaten
+  kaynak: `{"name": "/dev/dji_video_in", "attach": "duss_hal_attach_video_in",
+  "detach": "duss_hal_detach_video_in"}`. Bu isimlendirme DJI'ın HAL cihaz
+  tablosundan geliyor, tahmin değil — ama hangi `.so`'nun bu sembolü implement
+  ettiği hâlâ bulunamadı. Açık soru 5 **yanıtsız**; Aşama 2'ye bakın.
+- **related_dji_devices**: bu koşuda `/dev/dji_vtx` **yoktu**
+  (`No such file or directory`), yalnızca `/dev/dji_disp_consumer` ve
+  `/dev/dji_display` vardı. Bölüm 2.2'deki `/dev/dji_vtx` kaydı farklı bir
+  koşudan (`2026-12-06_01-18-12`) geliyor ve o koşuda ayrıca 24 adet
+  `v4l-subdev*`/`video1`-`video20` (`soc:cam_loader/f3000000.e3t-camera`)
+  görülmüştü — bu, tam bir kamera ISP pipeline'ı olup muhtemelen **gözlük
+  değil, aynı E3T SoC'u paylaşan bir hava/kamera birimine ait bir koşu**.
+  `2026-12-06_14-01-19` koşusunda `/sys/class/video4linux` boştu, yani bu
+  koşu gerçek N3 gözlükte yapıldı. **Önemli düzeltme:** Bölüm 2.2 ve 2.3'teki
+  `/dev/video1-20` ve `/dev/dji_vtx` bulguları gözlükle aynı cihaza ait
+  olmayabilir; bu iki evidence klasörü karıştırılmamalı.
+
+**Sonuç:** Phase 1 açık soruların hiçbirini kesin kapatmadı; çoğuna kısmi/negatif
+kanıt ekledi. Analog CVBS/PAL/NTSC hipotezi hâlâ **ne doğrulandı ne çürütüldü**.
+Bir sonraki adım ioctl denemesi değil, **Aşama 2/3**: gerçek binary'leri çekip
+(stripped de olsa path/string literal'leri ve `.dynsym`'i incelemek, sembol adı
+`grep`'i değil) hangi servisin `dji_media_service.json`'daki `hdmi_dp_in` modunu
+`supportable: true` yapınca aygıtı açacağını bulmak.
 
 Elle çalıştırmak istenirse, script'in çalıştırdığı komutlar şunlardır:
 
@@ -204,14 +258,24 @@ Herhangi bir yazma/ayar denemesi ancak arayüz belgelenmiş, geri dönüş yönt
 | `dji_video_in` aygıtı mevcut | Doğrulandı |
 | DJI özel karakter/misc aygıtı | Doğrulandı |
 | Kernel probe başarılı | Doğrulandı |
-| DJI HAL attach/detach tanımı | Doğrulandı |
-| `/dev/video1–20` ile aynı arayüz | Hayır; ayrı aygıtlar |
+| DJI HAL attach/detach tanımı | Doğrulandı (`dji.json` HAL cihaz tablosu) |
+| Device-tree `compatible` kaydı | Yok (Aşama 1, 2026-12-06_14-01-19) |
+| Aygıtı açık tutan süreç | Yok/boş (mod zaten kapalı; henüz tetiklenmedi) |
+| Yüklenebilir modül mü | Hayır gibi görünüyor (built-in, Aşama 1) |
+| `hdmi_dp_in`/`uvc_only` modu | Yapılandırmada kapalı (`supportable: false`) |
+| `/dev/video1–20` ile aynı arayüz | Hayır; ayrı aygıtlar (farklı evidence koşusu, bkz. Aşama 1 notu) |
 | S2 bulk uçları mevcut | Yapılandırmada doğrulandı |
 | Canlı IQ/FFT/ADC API'si | Bulunamadı / doğrulanmadı |
 | Analog CVBS/PAL/NTSC girişi | Bilinmiyor |
 | `dji_video_in` kaynağı S2 RF zinciri | Bilinmiyor |
+| `duss_hal_attach_video_in`'i implemente eden binary | Bulunamadı (stripped binary'lerde `grep` sembol adını göremez) |
 
-**Öncelikli sonraki adım:** Aşama 1'deki salt-okunur komutların gerçek cihaz çıktısını alıp driver/device-tree/process bağlantısını belirlemek. Bu sonuçlar gelmeden ioctl, RF komutu veya firmware değişikliği aşamasına geçilmemeli.
+**Öncelikli sonraki adım:** Aşama 2/3 — gerçek `/vendor`/`/system` binary ve
+`.so` dosyalarını (öncelikle `dji_glasses`/`libew_gls.so`, `dji_media_server`,
+`libmedia_*.so`) çekip path-literal ve `.dynsym` taraması yapmak; hangi
+servisin `hdmi_dp_in`'i `true` yapınca `/dev/dji_video_in`'i açtığını
+bulmak. Bu sonuçlar gelmeden ioctl, RF komutu veya firmware değişikliği
+aşamasına geçilmemeli.
 
 ---
 Bu belge mevcut repo kanıtlarının ve araştırma notlarının özetidir. "Bilinmiyor" olarak işaretlenen noktalar doğrulanmış sonuç gibi sunulmamalıdır.
