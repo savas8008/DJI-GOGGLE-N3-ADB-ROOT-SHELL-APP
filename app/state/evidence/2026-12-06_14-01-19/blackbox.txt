@@ -1,0 +1,39 @@
+total 88
+drw-------  2 root root 4096 1970-01-01 03:00 codec
+drw-------  2 root root 4096 1970-01-01 03:00 codec_debug_hub
+drwx------  8 root root 4096 2026-12-05 20:52 flight0652
+drwx------  5 root root 4096 1970-01-01 03:00 flight0653
+drwx------  7 root root 4096 1970-01-01 03:00 flight0654
+drwx------  7 root root 4096 1970-01-01 03:00 flight0655
+drwx------  5 root root 4096 1970-01-01 03:00 flight0656
+drwx------  7 root root 4096 1970-01-01 03:00 flight0657
+drwx------  5 root root 4096 1970-01-01 03:00 flight0658
+drwx------  7 root root 4096 1970-01-01 03:00 flight0659
+drwx------  7 root root 4096 1970-01-01 03:00 flight0660
+drwx------  5 root root 4096 1970-01-01 03:00 flight0661
+-rw-------  1 root root    3 1970-01-01 03:00 flight_latest
+-rw-------  1 root root    3 2026-11-12 11:11 flight_oldest
+drwx------  2 root root 4096 2025-01-12 19:30 flight_record
+drwx------  2 root root 4096 2026-11-29 13:07 flyctrl
+drwx------  2 root root 4096 2026-12-03 12:01 info
+drwxrwx-wx 14 root log  4096 2026-11-12 12:14 system
+drwx------  2 root root 4096 1970-01-01 03:00 tags
+drwxr-xr-x  5 root root 4096 1970-01-01 03:00 upgrade
+drw-------  2 root root 4096 1970-01-01 03:00 wl
+drwx------  2 root root 4096 1970-01-01 03:00 wlm_persistent
+/blackbox/flight0654/sdrs
+/blackbox/flight0654/sdrs/SDRUART-0654-02.log
+/blackbox/flight0654/sdrs/SDRUART-0654-01.log
+/blackbox/flight0659/sdrs
+/blackbox/flight0659/sdrs/SDRUART-0659-01.log
+/blackbox/flight0655/sdrs
+/blackbox/flight0655/sdrs/SDRUART-0655-01.log
+/blackbox/flight0657/sdrs
+/blackbox/flight0657/sdrs/SDRUART-0657-01.log
+/blackbox/system/crash_log/sdrs
+/blackbox/flight0652/sdrs
+/blackbox/flight0652/sdrs/SDRUART-0652-05.log
+/blackbox/flight0652/sdrs/SDRUART-0652-04.log
+/blackbox/flight0652/sdrs/SDRUART-0652-03.log
+/blackbox/flight0660/sdrs
+/blackbox/flight0660/sdrs/SDRUART-0660-01.log

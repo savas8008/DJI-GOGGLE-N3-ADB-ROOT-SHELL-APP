@@ -1,0 +1,17 @@
+/sys/kernel/debug/device_component/dji_display.0
+/sys/class/misc/dji_disp_consumer
+/sys/class/misc/dji_video_in
+/sys/class/misc/dji_display
+/sys/devices/platform/soc/soc:display_consumer/misc/dji_disp_consumer
+/sys/devices/platform/dji_display.0
+/sys/devices/platform/dji_display.0/misc/dji_display
+/sys/devices/platform/dji_video_in.0
+/sys/devices/platform/dji_video_in.0/misc/dji_video_in
+/sys/bus/platform/devices/dji_display.0
+/sys/bus/platform/devices/dji_video_in.0
+/sys/bus/platform/drivers/dji_video_in
+/sys/bus/platform/drivers/dji_video_in/dji_video_in.0
+/sys/bus/platform/drivers/dji_display
+/sys/bus/platform/drivers/dji_display/dji_display.0
+/sys/bus/platform/drivers/dji_display_consumer
+/sys/firmware/devicetree/base/soc/dji_display_component

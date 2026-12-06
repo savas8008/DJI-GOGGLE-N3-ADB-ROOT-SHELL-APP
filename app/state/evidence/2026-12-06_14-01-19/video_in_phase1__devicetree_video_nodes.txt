@@ -1,0 +1,4 @@
+/sys/firmware/devicetree/base/soc/lcdc@f3480000/vop_lcdc0/planes/video
+/sys/firmware/devicetree/base/soc/video_tx@f3501000
+/sys/firmware/devicetree/base/soc/video_tx_vop_adapter
+/sys/firmware/devicetree/base/clocks/vi_clk_gate1/vi_senc_top_senc_clk_video

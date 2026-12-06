@@ -1,0 +1,134 @@
+[    0.000000] (swapper) CPU features: detected: GIC system register CPU interface
+[    0.128217] (swapper/0) usbcore: registered new interface driver usbfs
+[    0.128263] (swapper/0) usbcore: registered new interface driver hub
+[    0.128378] (swapper/0) mc: Linux media interface: v0.10
+[    0.128418] (swapper/0) videodev: Linux video capture interface: v2.00
+[    0.177372] (swapper/0) hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.182602] (swapper/0) djidssI dji_dsc_init\x09[887]:dji_dsc mod init, ret 0!
+[    0.185310] (kworker/u8:1) djidssI tc358775_init\x09[1004]:tc358775 mod init, ret 0
+[    0.185315] (kworker/u8:1) djidssI display_consumer_init\x09[1142]:dji_display_consumer driver init
+[    0.185597] (kworker/u8:1) djidssI dji_consumer_bind\x09[1038]:display consumer probe begin...
+[    0.185623] (kworker/u8:1) djidssI dji_logo_init_logo_config\x09[663]:not get panel_id, set default:27
+[    0.185630] (kworker/u8:1) djidssI dji_logo_init_logo_config\x09[725]:init logo config success, res: 0, w: 1920, h: 1080, fmt: 0
+[    0.185636] (kworker/u8:1) djidssI dji_logo_init_logo_control\x09[760]:update phase_num: 1
+[    0.185640] (kworker/u8:1) djidssI dji_logo_init_logo_control\x09[768]:update end_sig: 0x30
+[    0.185647] (kworker/u8:1) djidssI dji_logo_init_logo_control\x09[889]:load_info_num: 0, mask: 16, name: /logo, fb_type: 2
+[    0.185655] (kworker/u8:1) djidssI disp_dev_reset\x09[3093]:display device reset successs
+[    0.185937] (kworker/u8:1) djidssI dji_consumer_bind\x09[1071]:display consumer probe success
+[    0.185945] (boot_logo) djidssI logo_kthread_main\x09[1289]:start...
+[    0.185948] (kworker/u8:1) dji_display dji_display.0: bound soc:display_consumer (ops dji_consumer_component_ops)
+[    0.185952] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.185970] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.185974] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    0.202503] (swapper/0) usbcore: registered new interface driver cdc_ether
+[    0.202538] (swapper/0) usbcore: registered new interface driver cdc_eem
+[    0.202565] (swapper/0) usbcore: registered new interface driver net1080
+[    0.202596] (swapper/0) usbcore: registered new interface driver rndis_host
+[    0.202622] (swapper/0) usbcore: registered new interface driver cdc_subset
+[    0.202663] (swapper/0) usbcore: registered new interface driver cdc_ncm
+[    0.202703] (swapper/0) usbcore: registered new interface driver qmi_wwan_f
+[    0.202737] (swapper/0) usbcore: registered new interface driver qmi_wwan_q
+[    0.202764] (swapper/0) usbcore: registered new interface driver qmi_wwan
+[    0.207299] (swapper/0) usbcore: registered new interface driver cdc_acm
+[    0.207305] (swapper/0) cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    0.207345] (swapper/0) usbcore: registered new interface driver cdc_wdm
+[    0.207386] (swapper/0) usbcore: registered new interface driver usb-storage
+[    0.207456] (swapper/0) usbcore: registered new interface driver option
+[    0.207476] (swapper/0) usbserial: USB Serial support registered for GSM modem (1-port)
+[    0.211751] (swapper/0) usbcore: registered new interface driver uvcvideo
+[    0.215027] (swapper/0) sdhci: Secure Digital Host Controller Interface driver
+[    0.216298] (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:1600000000 uv:0 uvmin:0 uvmax:0 latency:0
+[    0.216375] (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:2400000000 uv:0 uvmin:0 uvmax:0 latency:0
+[    0.216387] (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:3200000000 uv:0 uvmin:0 uvmax:0 latency:0
+[    0.216396] (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:3733000000 uv:0 uvmin:0 uvmax:0 latency:0
+[    0.217526] (swapper/0) usbcore: registered new interface driver usbhid
+[    0.301789] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.301796] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.301800] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    0.421799] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.421813] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.421816] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    0.471277] (kworker/2:1) mmc1: new ultra high speed SDR104 SDHC card at address aaaa, erase_shift:13, pref_erase:8192
+[    0.541799] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.541808] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.541812] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    0.661806] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.661822] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.661826] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    0.781832] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.781848] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.781852] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    0.901903] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    0.901921] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    0.901925] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.021842] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.021857] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.021862] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.141878] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.141896] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.141899] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.261962] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.261978] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.261982] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.381829] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.381843] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.381847] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.501846] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.501861] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.501865] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.621846] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.621865] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.621869] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.741845] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.741858] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.741863] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.861825] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.861842] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.861846] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.997479] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.997492] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.997496] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.111836] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.111853] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.111858] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.231849] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.231865] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.231869] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.351859] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.351877] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.351880] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.471805] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.471822] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.471826] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.591836] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.591853] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.591857] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.591861] (boot_logo) djidssE logo_kthread_main\x09[1305]:vop init fail.
+[    3.500672] (dji_sys) usbcore: registered new interface driver usb_aoa
+[    3.500813] (dji_sys) usbcore: registered new interface driver apple_roleswitch
+[    4.393797] (sys_perf_monito) sys_perf_monitor parse product.conf fail, use common.conf
+[    4.407020] (sys_perf_monito) sys_perf logpath /blackbox/system/sys_perf
+[    4.407501] (sys_perf_monito) /system/bin/light_perf not exist, so disable light_perf
+[    4.407552] (sys_perf_monito) enter ktop_enable_store, set val 0
+[    4.501830] (sys_perf_monito) enable ktop tracing
+[    4.501857] (sys_perf_monito) ktop: interval set to 500 ms
+[    4.501876] (sys_perf_monito) Kevent log path(/blackbox/system/sys_perf/2/kevent.log) set successful
+[    4.501879] (sys_perf_monito) ktop: set log directory to : /blackbox/system/sys_perf/2/
+[    4.501886] (sys_perf_monito) ktop: set log path to : /blackbox/system/sys_perf/2/ktop.log
+[    4.501892] (sys_perf_monito) ktop: set info path to : /blackbox/system/sys_perf/2/ktop_info.log
+[    4.501898] (sys_perf_monito) ktop: log_size_mb set to 10
+[    4.501906] (sys_perf_monito) enter ktop_enable_store, set val 1
+[    4.502228] (sys_perf_monito) icc1.4[icc_dev_proc_write,598]<inf> got cmd:monitor path /blackbox/system/sys_perf/2
+[    4.502321] (sys_perf_monito) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 1
+[    4.502330] (sys_perf_monito) icc1.4[icc_mon_filp_create,534]<inf> creating icc_mon filp!
+[    4.502338] (sys_perf_monito) icc1.4[icc_mon_filp_create,549]<inf> filp file name : /blackbox/system/sys_perf/2/icc-config1.0
+[    4.502677] (sys_perf_monito) icc1.4[icc_mon_start,921]<inf> start monitoring icc!!
+[    4.602315] (ktop) ktop: open log: /blackbox/system/sys_perf/2/ktop.log.0
+[    4.602504] (ktop) ktop: open info: /blackbox/system/sys_perf/2/ktop_info.log.0
+[    5.203427] (start_dji_syste) sys_perf cgroup: set limit 10000 us/ 100000 us
+[    5.244564] (start_dji_syste) sys_perf cgroup: get pid of sys_perf_log service success, pid=973
+[    5.244858] (start_dji_syste) sys_perf cgroup: add 973 to /dev/cpuctl/sys_perf/cgroup.procs
+[   18.816340] (NodeLooperThrea) scmi-perf scmi_dev.3: ddr dfs notify need time: 14us
+[   18.816355] (NodeLooperThrea) scmi-perf scmi_dev.3: ddr freq will adjust from 3733000000 Hz to 1600000000 Hz
+[   18.817079] (NodeLooperThrea) scmi-perf scmi_dev.3: Success to adjust ddr freq from 3733000000 Hz to 1600000000 Hz, consume 697us
+[   18.817225] (NodeLooperThrea) scmi-perf scmi_dev.3: ddr dfs whole process consume 914us

@@ -1,0 +1,6 @@
+/sys/kernel/debug/iio
+/sys/devices/system/clockevents/broadcast
+/sys/devices/virtual/net/lo/broadcast
+/sys/bus/iio
+/sys/bus/platform/drivers/palmas-gpadc
+/sys/bus/clockevents/devices/broadcast

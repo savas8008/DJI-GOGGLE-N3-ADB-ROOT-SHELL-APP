@@ -1,0 +1,3 @@
+/system/etc/dji_media_service.json:        "uvc_only": {
+/system/etc/dji_media_service.json:        "simulator": {
+/system/etc/media_file2.json:        "image": [".jpg", ".JPG", ".jpeg", ".JPEG", ".dng", ".DNG"],

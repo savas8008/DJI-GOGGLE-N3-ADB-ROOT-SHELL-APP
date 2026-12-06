@@ -1,0 +1,41 @@
+00000000-3b9fffff : System RAM
+  00080000-00eaffff : Kernel code
+  00eb0000-00f3ffff : reserved
+  00f40000-01cf4fff : Kernel data
+  01e00000-029fffff : Crash kernel
+  040c0000-040e8fff : reserved
+  04400000-04e8efff : reserved
+  1e800000-1edfffff : reserved
+  1efff000-1fdfffff : reserved
+  1fe0f000-1fe8ffff : reserved
+  1fe90000-1fedbfff : reserved
+  1fede000-1fedefff : reserved
+  1fedf000-1fee2fff : reserved
+  1fee3000-3b9fffff : reserved
+f0586000-f0586fff : ff211000.illegal_address_monitor illegal_address_monitor@ff211000
+f5e45000-f5e45fff : pinctrl-single
+f5e46000-f5e46fff : f5e46000.m0_i2c0 m0_i2c0@f5e46000
+f5f0c000-f5f0cfff : f5f0c000.illegal_ddr_monitor illegal_ddr_monitor@f5f0c000
+f8000000-f8000fff : ff211000.illegal_address_monitor illegal_address_monitor@ff211000
+f8020000-f802001f : serial
+f8036000-f8036fff : f8036000.gpio0 gpio0@f8036000
+f8037000-f8037fff : f8037000.gpio1 gpio1@f8037000
+f8038000-f8038fff : f8038000.gpio2 gpio2@f8038000
+f8039000-f8039fff : f8039000.gpio3 gpio3@f8039000
+f8041000-f8041fff : f8041000.hw_lock_nsec hw_lock_nsec@F8041000
+f8046000-f8046fff : f8046000.omc omc@f8046000
+f804f000-f804ffff : f804f000.wd wd@f804f000
+f8059000-f8059fff : f8059000.i2c7 i2c7@f8059000
+f8112000-f8112fff : f8112000.nsec_ipcm nsec_ipcm@f8112000
+f8114000-f8114fff : f8114000.oct_3_84M oct_3_84M@f8114000
+f8116000-f8116fff : f8116000.peri_timestamp peri_timestamp@f8116000
+f811a000-f811afff : f811a000.dx_cc44p dx_cc44p@f811a000
+f9100000-f9107fff : usb@f9100000
+  f9100000-f9107fff : xhci-hcd.0.auto usb@f9100000
+f910c100-f910ffff : f9100000.usb usb@f9100000
+f9300000-f9303fff : f9300000.dwmmc0 sdhci_base
+f9304000-f9307fff : f9304000.dwsd0 sdhci_base
+f9311000-f9311fff : f9311000.usbphy usbphy@f9311000
+f9313000-f9313fff : f9300000.dwmmc0 apb_base
+f9314000-f9314fff : f9304000.dwsd0 apb_base
+ff211000-ff211fff : ff211000.illegal_address_monitor illegal_address_monitor@ff211000

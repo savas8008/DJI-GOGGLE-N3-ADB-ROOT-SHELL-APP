@@ -1,0 +1,151 @@
+total 0
+drwx--x--x 2 root   root       1420 1970-01-01 03:00 __properties__
+crw------- 1 root   root    10, 112 1970-01-01 03:00 aoa
+crw------- 1 root   root    10, 113 1970-01-01 03:00 apple_roleswitch
+crw------- 1 root   root    10, 114 1970-01-01 03:00 applecp
+crw-rw-rw- 1 root   root    10, 109 1970-01-01 03:00 ashmem
+crw-rw-rw- 1 root   root    10, 104 1970-01-01 03:00 binder
+drwxr-xr-x 6 root   root        720 1970-01-01 03:00 block
+drw------- 2 root   root          0 1970-01-01 03:00 cg2_bpf
+drwx--x--x 2 system system       60 1970-01-01 03:00 cgroup_info
+crw------- 1 root   root     5,   1 1970-01-01 03:00 console
+crw------- 1 root   root    10, 101 1970-01-01 03:00 cpu_dma_latency
+drwxr-xr-x 4 system system        0 2026-11-12 12:14 cpuctl
+dr-xr-xr-x 7 system system        0 1970-01-01 03:00 cpuset
+crw------- 1 root   root    10, 236 1970-01-01 03:00 device-mapper
+crw------- 1 root   root    10, 120 1970-01-01 03:00 dji_c2d
+crw------- 1 root   root    10, 121 1970-01-01 03:00 dji_disp_consumer
+crw------- 1 root   root    10, 123 1970-01-01 03:00 dji_display
+crw------- 1 root   root    10, 125 1970-01-01 03:00 dji_kevent
+crw------- 1 root   root    10, 126 1970-01-01 03:00 dji_khms
+crw------- 1 root   root    10, 122 1970-01-01 03:00 dji_video_in
+crw------- 1 root   root    10, 100 1970-01-01 03:00 fg_pm
+crw------- 1 root   root   241,   1 1970-01-01 03:00 fmem
+drwxrwx--- 2 root   system       40 1970-01-01 03:00 fscklogs
+crw-rw-rw- 1 root   root     1,   7 1970-01-01 03:00 full
+crw------- 1 root   root   254,   0 1970-01-01 03:00 gpiochip0
+crw------- 1 root   root   254,   1 1970-01-01 03:00 gpiochip1
+crw------- 1 root   root   254,   2 1970-01-01 03:00 gpiochip2
+crw------- 1 root   root   254,   3 1970-01-01 03:00 gpiochip3
+crw-rw-rw- 1 root   root    10, 103 1970-01-01 03:00 hwbinder
+crw------- 1 root   root    89,  15 1970-01-01 03:00 i2c-15
+crw------- 1 root   root    89,   7 1970-01-01 03:00 i2c-7
+crw------- 1 root   root    10,  99 1970-01-01 03:00 icc_dev
+crw-rw-rw- 1 root   root    10, 127 1970-01-01 03:00 ion
+crw-r--r-- 1 root   root     1,  11 1970-01-01 03:00 kmsg
+crw--w--w- 1 root   root     1,  11 1970-01-01 03:00 kmsg_debug
+crw------- 1 root   root    10, 111 1970-01-01 03:00 linesync
+crw------- 1 root   root    10, 107 1970-01-01 03:00 log_events
+crw------- 1 root   root    10, 108 1970-01-01 03:00 log_main
+crw------- 1 root   root    10, 106 1970-01-01 03:00 log_radio
+crw------- 1 root   root    10, 105 1970-01-01 03:00 log_system
+drwxr-xr-x 2 root   root         60 1970-01-01 03:00 mapper
+crw------- 1 root   root     1,   1 1970-01-01 03:00 mem
+drwx------ 4 root   system        0 1970-01-01 03:00 memcg
+crw------- 1 root   root   243,   0 1970-01-01 03:00 mmcblk0rpmb
+crw------- 1 root   root    10, 115 1970-01-01 03:00 noc_qos
+crw-rw-rw- 1 root   root     1,   3 1970-01-01 03:00 null
+crw------- 1 root   root    10, 118 1970-01-01 03:00 oct
+crw------- 1 root   root    10, 110 1970-01-01 03:00 perf_trace
+crw------- 1 root   root    10, 117 1970-01-01 03:00 peri-timestamp
+crw------- 1 root   root    10, 124 1970-01-01 03:00 pinctrl-dji
+crw-rw-rw- 1 root   root     5,   2 1970-01-01 03:00 ptmx
+drwxr-xr-x 2 root   root          0 1970-01-01 03:00 pts
+crw-rw-rw- 1 root   root     1,   8 1970-01-01 03:00 random
+crw------- 1 root   root    10, 242 1970-01-01 03:00 rfkill
+drwxr-xr-x 2 root   root         60 1970-01-01 03:00 snd
+drwxr-xr-x 2 root   root        280 1970-01-01 03:00 socket
+crwsrwsrwt 1 root   root   246,   0 1970-01-01 03:00 sysak
+crw------- 1 root   root   248,   0 1970-01-01 03:00 tee0
+crw------- 1 root   root   248,  16 1970-01-01 03:00 teepriv0
+crw-rw-rw- 1 root   root     5,   0 1970-01-01 03:00 tty
+crw------- 1 root   root     4,   0 1970-01-01 03:00 tty0
+crw------- 1 root   root     4,   1 1970-01-01 03:00 tty1
+crw------- 1 root   root     4,  10 1970-01-01 03:00 tty10
+crw------- 1 root   root     4,  11 1970-01-01 03:00 tty11
+crw------- 1 root   root     4,  12 1970-01-01 03:00 tty12
+crw------- 1 root   root     4,  13 1970-01-01 03:00 tty13
+crw------- 1 root   root     4,  14 1970-01-01 03:00 tty14
+crw------- 1 root   root     4,  15 1970-01-01 03:00 tty15
+crw------- 1 root   root     4,  16 1970-01-01 03:00 tty16
+crw------- 1 root   root     4,  17 1970-01-01 03:00 tty17
+crw------- 1 root   root     4,  18 1970-01-01 03:00 tty18
+crw------- 1 root   root     4,  19 1970-01-01 03:00 tty19
+crw------- 1 root   root     4,   2 1970-01-01 03:00 tty2
+crw------- 1 root   root     4,  20 1970-01-01 03:00 tty20
+crw------- 1 root   root     4,  21 1970-01-01 03:00 tty21
+crw------- 1 root   root     4,  22 1970-01-01 03:00 tty22
+crw------- 1 root   root     4,  23 1970-01-01 03:00 tty23
+crw------- 1 root   root     4,  24 1970-01-01 03:00 tty24
+crw------- 1 root   root     4,  25 1970-01-01 03:00 tty25
+crw------- 1 root   root     4,  26 1970-01-01 03:00 tty26
+crw------- 1 root   root     4,  27 1970-01-01 03:00 tty27
+crw------- 1 root   root     4,  28 1970-01-01 03:00 tty28
+crw------- 1 root   root     4,  29 1970-01-01 03:00 tty29
+crw------- 1 root   root     4,   3 1970-01-01 03:00 tty3
+crw------- 1 root   root     4,  30 1970-01-01 03:00 tty30
+crw------- 1 root   root     4,  31 1970-01-01 03:00 tty31
+crw------- 1 root   root     4,  32 1970-01-01 03:00 tty32
+crw------- 1 root   root     4,  33 1970-01-01 03:00 tty33
+crw------- 1 root   root     4,  34 1970-01-01 03:00 tty34
+crw------- 1 root   root     4,  35 1970-01-01 03:00 tty35
+crw------- 1 root   root     4,  36 1970-01-01 03:00 tty36
+crw------- 1 root   root     4,  37 1970-01-01 03:00 tty37
+crw------- 1 root   root     4,  38 1970-01-01 03:00 tty38
+crw------- 1 root   root     4,  39 1970-01-01 03:00 tty39
+crw------- 1 root   root     4,   4 1970-01-01 03:00 tty4
+crw------- 1 root   root     4,  40 1970-01-01 03:00 tty40
+crw------- 1 root   root     4,  41 1970-01-01 03:00 tty41
+crw------- 1 root   root     4,  42 1970-01-01 03:00 tty42
+crw------- 1 root   root     4,  43 1970-01-01 03:00 tty43
+crw------- 1 root   root     4,  44 1970-01-01 03:00 tty44
+crw------- 1 root   root     4,  45 1970-01-01 03:00 tty45
+crw------- 1 root   root     4,  46 1970-01-01 03:00 tty46
+crw------- 1 root   root     4,  47 1970-01-01 03:00 tty47
+crw------- 1 root   root     4,  48 1970-01-01 03:00 tty48
+crw------- 1 root   root     4,  49 1970-01-01 03:00 tty49
+crw------- 1 root   root     4,   5 1970-01-01 03:00 tty5
+crw------- 1 root   root     4,  50 1970-01-01 03:00 tty50
+crw------- 1 root   root     4,  51 1970-01-01 03:00 tty51
+crw------- 1 root   root     4,  52 1970-01-01 03:00 tty52
+crw------- 1 root   root     4,  53 1970-01-01 03:00 tty53
+crw------- 1 root   root     4,  54 1970-01-01 03:00 tty54
+crw------- 1 root   root     4,  55 1970-01-01 03:00 tty55
+crw------- 1 root   root     4,  56 1970-01-01 03:00 tty56
+crw------- 1 root   root     4,  57 1970-01-01 03:00 tty57
+crw------- 1 root   root     4,  58 1970-01-01 03:00 tty58
+crw------- 1 root   root     4,  59 1970-01-01 03:00 tty59
+crw------- 1 root   root     4,   6 1970-01-01 03:00 tty6
+crw------- 1 root   root     4,  60 1970-01-01 03:00 tty60
+crw------- 1 root   root     4,  61 1970-01-01 03:00 tty61
+crw------- 1 root   root     4,  62 1970-01-01 03:00 tty62
+crw------- 1 root   root     4,  63 1970-01-01 03:00 tty63
+crw------- 1 root   root     4,   7 1970-01-01 03:00 tty7
+crw------- 1 root   root     4,   8 1970-01-01 03:00 tty8
+crw------- 1 root   root     4,   9 1970-01-01 03:00 tty9
+crw------- 1 root   root     4,  64 1970-01-01 03:00 ttyS0
+crw------- 1 root   root     4,  72 1970-01-01 03:00 ttyS0_raw
+crw------- 1 root   root     4,  65 1970-01-01 03:00 ttyS1
+crw------- 1 root   root     4,  66 1970-01-01 03:00 ttyS2
+crw------- 1 root   root     4,  67 1970-01-01 03:00 ttyS3
+crw-rw---- 1 gps    root     4,  68 1970-01-01 03:00 ttyS4
+crw------- 1 root   root     4,  69 1970-01-01 03:00 ttyS5
+crw------- 1 root   root     4,  70 1970-01-01 03:00 ttyS6
+crw------- 1 root   root     4,  71 1970-01-01 03:00 ttyS7
+crw------- 1 root   root     4, 128 1970-01-01 03:00 ttySec0
+crw------- 1 root   root    10, 116 1970-01-01 03:00 tzasc
+crw------- 1 root   root   242,   0 1970-01-01 03:00 tzlog
+crw------- 1 root   root    10, 223 1970-01-01 03:00 uinput
+crw------- 1 root   root    10, 119 1970-01-01 03:00 unrd
+crw-rw-rw- 1 root   root     1,   9 1970-01-01 03:00 urandom
+drwxr-xr-x 8 root   root        160 1970-01-01 03:00 usb-ffs
+crw------- 1 root   root     7,   0 1970-01-01 03:00 vcs
+crw------- 1 root   root     7,   1 1970-01-01 03:00 vcs1
+crw------- 1 root   root     7, 128 1970-01-01 03:00 vcsa
+crw------- 1 root   root     7, 129 1970-01-01 03:00 vcsa1
+crw------- 1 root   root     7,  64 1970-01-01 03:00 vcsu
+crw------- 1 root   root     7,  65 1970-01-01 03:00 vcsu1
+crw-rw-rw- 1 root   root    10, 102 1970-01-01 03:00 vndbinder
+crw------- 1 root   root    10, 130 1970-01-01 03:00 watchdog
+crw------- 1 root   root   247,   0 1970-01-01 03:00 watchdog0
+crw-rw-rw- 1 root   root     1,   5 1970-01-01 03:00 zero

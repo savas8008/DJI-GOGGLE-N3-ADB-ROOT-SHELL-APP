@@ -1,0 +1,4 @@
+root           581     1   10188   3272 prb_iter_wait_next  0 S dji_kmsg
+root           655     1  113680  19632 hrtimer_nanosleep   0 S dji_config_store
+root           657     1   91544  24088 hrtimer_nanosleep   0 S dji_blackbox
+root           659     1  271352  25252 hrtimer_nanosleep   0 S dji_sys

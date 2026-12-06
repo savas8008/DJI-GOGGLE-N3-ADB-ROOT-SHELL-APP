@@ -1,0 +1,3 @@
+/sys/bus/i2c/devices/7-0010 of:NmfiT(null)Cmfi mfi
+/sys/bus/i2c/devices/i2c-15  Synopsys DesignWare I2C adapter
+/sys/bus/i2c/devices/i2c-7  Synopsys DesignWare I2C adapter

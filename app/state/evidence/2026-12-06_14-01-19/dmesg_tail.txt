@@ -1,0 +1,350 @@
+[    1.388210] (vold) exFAT-fs (mmcblk0p24): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:256, root_dir_cluster:4
+[    1.419875] (start_dji_syste) INIT, driver deferred probe
+[    1.438722] (sh) disk_io_behavior_store io_behavior: 2048
+[    1.440600] (cat) Running do_deferred_initcalls()
+[    1.501846] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.501861] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.501865] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.531771] (blkid) task: 239    Binder:239_2    prio=98, policy=2, nr_cpus_allowed=1 migrate_disable=1 is delay 15859635(ns) too long, need push rq->curr task:423    blkid           prio=98, policy=2, nr_cpus_allowed=4 migrate_disable=0 to other cpu!
+[    1.541489] (insmod) icc_chnl: loading out-of-tree module taints kernel.
+[    1.549203] (insmod) icc1.4[icc_dev_parse_dt,2130]<inf> 5 interrupts are mapping, domain 0xffffff801e411200!
+[    1.549229] (insmod) icc1.4[icc_dev_probe,2246]<inf> sram base phys 0xfffc0000, ioremap 0xffffffc012a80000!, size 0x1f000
+[    1.549243] (insmod) icc1.4[icc_dev_probe,2256]<inf> dram base phys 0x3bc00000, ioremap 0xffffffc014000000!, size 0x200000
+[    1.549253] (insmod) icc1.4[icc_dev_probe,2262]<inf> ipcm io base phys 0xf8112000, ioremap 0xffffffc0121e2000!
+[    1.549261] (insmod) icc1.4[icc_dev_probe,2270]<inf> ion addr location phys 0xfffeff40, ioremap 0xffffffc0121e7f40!
+[    1.549273] (insmod) icc1.4[icc_chnl_store_cfg,405]<inf> init system/chnl config start, system config 0xffffffc012a80000!
+[    1.549566] (insmod) icc1.4[icc_chnl_store_cfg,534]<inf> 28 configs(phy_chnl_num) and 40 virt channels found!
+[    1.549572] (insmod) icc1.4[icc_chnl_store_cfg,590]<inf> dbg region chnl num: 6 in sram, 34 in ddr.
+[    1.549577] (insmod) icc1.4[icc_chnl_store_cfg,596]<inf> init system/chnl config done, driver version 1.4!
+[    1.549584] (insmod) icc1.4[icc_chnl_store_cfg,598]<inf> ICC_SHMEM_BASE phys: 0xfffc0000, size 0x1f000
+[    1.549588] (insmod) icc1.4[icc_chnl_store_cfg,600]<inf> MCU_SBUF_BASE phys: 0xfffcac00, size 0x14400
+[    1.549588] (insmod) icc1.4[icc_chnl_load_cfg,622]<inf> icc instance 0xffffff801a652c00!
+[    1.549595] (insmod) icc1.4[icc_chnl_load_cfg,709]<inf> system_config_virt 0xffffffc012a80000!
+[    1.549598] (insmod) icc1.4[icc_chnl_load_cfg,710]<inf> configs num 0x1c!
+[    1.549601] (insmod) icc1.4[icc_chnl_load_cfg,711]<inf> config reset 0x10!
+[    1.549698] (insmod) icc1.4[icc_irq_request,345]<inf> request irq for id 186, vint 177
+[    1.549705] (insmod) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    1.549708] (insmod) icc1.4[icc_chnl_init,997]<inf> icc chnl init finished.
+[    1.549713] (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180326
+[    1.549717] (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180327
+[    1.549721] (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180328
+[    1.549724] (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180329
+[    1.549727] (insmod) icc1.4[icc_get_buffer_handle,828]<inf> system config 0xffffffc012a80000, buffer count:10
+[    1.549732] (insmod) icc1.4[icc_buffer_alloc,16]<inf> attr(0) get mem(2) fffc6400/1800
+[    1.549737] (insmod) icc1.4[icc_dev_heap_init,2156]<inf> sram base phys 0xfffc0000, ioremap 0xffffffc012a80000!, size 0x1f000
+[    1.549741] (insmod) icc1.4[icc_dev_heap_init,2158]<inf> buffer base phys 0xfffc6400, ioremap 0xffffffc012a86400!, size 0x1800
+[    1.549746] (insmod) icc1.4[icc_buffer_alloc,16]<inf> attr(1) get mem(3) 3bc80000/af000
+[    1.550202] (insmod) icc1.4[get_subsys_hb_addr,149]<inf> dsp heartbeat base phys is 0xfffef000, virt is 0xffffffc012289000
+[    1.550213] (insmod) icc1.4[get_subsys_hb_addr,154]<inf> mcu heartbeat phys is 0xfffeff4c, virt is 0xffffffc01228ff4c
+[    1.550739] (insmod) icc1.4[get_subsys_hb_addr,164]<wrn> failed to find 'dji,rtos' compatible
+[    1.550745] (insmod) icc1.4[icc_subsys_heartbeat_monitor,196]<wrn> failed to get subsys heartbeat addr, ret:-8000.
+[    1.550868] (insmod) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 0
+[    1.552099] (insmod) icc1.4[icc_dev_init_debugmon,1061]<inf> icc debugfs total chnl num is 40
+[    1.552392] (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.552674] (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.554684] (start_dji_syste) icc1.4[icc_dev_proc_write,598]<inf> got cmd:send 3.0\x0a
+[    1.554701] (start_dji_syste) icc1.4[icc_dev_proc_write,619]<inf> send interrupt to 3.0
+[    1.554707] (start_dji_syste) icc1.4[icc_light_chnl_send,2035]<inf> cpu_type 3, cpu_id 0
+[    1.555311] (kworker/0:1) icc1.4[icc_light_event_process,951]<err> !!!icc version mismatch(local:36, peer:33),please check!!!
+[    1.555319] (kworker/0:1) icc1.4[icc_light_event_process,956]<inf> receive subsystem handshake interrupt.
+[    1.555338] (start_dji_syste) icc1.4[icc_light_chnl_send_sync,1305]<inf> finish light channel sync.
+[    1.555479] (start_dji_syste) icc1.4[icc_dev_proc_write,598]<inf> got cmd:log info\x0a
+[    1.555490] (start_dji_syste) icc1.4[icc_dev_proc_write,652]<inf> set log level to info
+[    1.555599] (start_dji_syste) charger bootmode, do not insmod module
+[    1.621846] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.621865] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.621869] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.626676] (kworker/1:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.627010] (kworker/1:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.628038] (cat) DSPSUB: Power-on latency 23177 ns, start: 1626258593 ns
+[    1.628051] (cat) DSPSUB_OTHER: Power-on latency 521 ns, start: 1626299218 ns
+[    1.628539] (kworker/1:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.628855] (kworker/1:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.629083] (kworker/1:2) DSPSUB_OTHER: Power-off latency 1042 ns, start: 1627327603 ns
+[    1.629109] (kworker/1:2) DSPSUB: Power-off latency 14323 ns, start: 1627342968 ns
+[    1.630649] (kworker/1:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.630966] (kworker/1:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.660483] (cat) Freeing unused kernel memory: 576K
+[    1.661980] (start_dji_syste) update '/blackbox/info/poweron_count': '659' -> '660'
+[    1.740461] (start_dji_syste) update 'persist.sys.boot_index': '683' -> '684'
+[    1.740584] (start_dji_syste) update '/blackbox/info/boot_index': '683' -> '684'
+[    1.740726] (start_dji_syste) INIT, start to run daemons and services
+[    1.741845] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.741858] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.741863] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.846151] (logd.reader) logd: logdr: UID=0 GID=0 PID=587 b tail=0 logMask=19 pid=0 start=0ns timeout=0ns
+[    1.861825] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.861842] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.861846] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    1.867364] (logd.reader) logd: logdr: UID=0 GID=0 PID=593 b tail=0 logMask=19 pid=0 start=0ns timeout=0ns
+[    1.901244] (setup_usb.sh) start setup_usb
+[    1.901452] (setup_usb.sh) setting serial number
+[    1.932089] (init) commit_creds:init disable coredump.
+[    1.932119] (init) commit_creds:init disable coredump.
+[    1.966089] (coredump_monito) coredump:info: get arg coredump path:/blackbox/system/coredump
+[    1.966160] (coredump_monito) coredump:info: limit file num: 5
+[    1.966169] (coredump_monito) coredump:info: limit file size: 52428800
+[    1.966203] (coredump_monito) coredump:info: set coredump monitor nice value to 5
+[    1.974743] (coredump_monito) coredump:error: open latest_flight path: /tmp/latest_flight failed: No such file or directory
+[    1.974759] (coredump_monito) coredump:info: get latest_flight from path: /tmp/latest_flight failed
+[    1.981584] (logd.reader) logd: logdr: UID=0 GID=0 PID=602 b tail=0 logMask=19 pid=0 start=0ns timeout=0ns
+[    1.987257] (dji_crashdump.s) magic is zero 
+[    1.997479] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    1.997492] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    1.997496] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.097043] (setup_usb.sh) enable usb g1, mpstate: 0, sec_debug: 0, 0
+[    2.105046] (init_part) init_part: E1E x_mmc is not ready.
+[    2.106193] (dji_crashdump.s) kexec load kernel2
+[    2.111836] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.111853] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.111858] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.231849] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.231865] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.231869] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.236122] (setup_usb.sh) enable usb g1 without adb
+[    2.330658] (init) udc f9100000.usb: registering UDC driver [g1]
+[    2.333933] (init) rndis0: HOST MAC de:2f:b9:41:2a:57
+[    2.334173] (init) rndis0: MAC fa:b6:fc:4a:4c:1f
+[    2.334513] (file-storage) fsg clear stop_command
+[    2.351859] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.351877] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.351880] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.471805] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.471822] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.471826] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.591836] (boot_logo) djidssI disp_vop_init\x09[410]:vop init, vop id: 0, instance_id: 0xabcdef
+[    2.591853] (boot_logo) djidssE display_get_vop_info\x09[158]:unsupported vop id: 0
+[    2.591857] (boot_logo) djidssE disp_vop_init\x09[414]:vop 0: get info failed
+[    2.591861] (boot_logo) djidssE logo_kthread_main\x09[1305]:vop init fail.
+[    2.693995] (start_dji_syste) charger bootmode, do not start service
+[    2.704228] (Binder:239_2) exFAT-fs (mmcblk1p1): trying to mount
+[    2.713776] (Binder:239_2) exFAT-fs (mmcblk1p1): begin load bitmap, map_clu:2, map_size:30436
+[    2.714819] (Binder:239_2) exFAT-fs (mmcblk1p1): Load bitmap costs 0 ms
+[    2.715118] (Binder:239_2) exFAT-fs (mmcblk1p1): total cluster:243480, used_clusters:42048
+[    2.715449] (Binder:239_2) exFAT-fs (mmcblk1p1): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:2048, root_dir_cluster:4
+[    2.900844] (start_dji_syste) charger bootmode, pull down fg_gpio(imu/cps/uart)
+[    2.901069] (start_dji_syste) INIT, start to run debug tools
+[    2.918169] (unrd) unrd_set_item Pid: 683, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+[    2.942382] (unrd) unrd_set_item Pid: 684, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+[    2.959947] (unrd) unrd_set_item Pid: 685, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+[    3.001685] (boot_control) unrd_set_item Pid: 687, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+[    3.038221] (dji_crashdump.s) magic is zero 
+[    3.076949] (dji_blackbox) blackbox service startup time: 3075090 us
+[    3.123989] (dji_crashdump.s) kexec load kernel2
+[    3.187997] (dji_blackbox) get boot_index from '/blackbox/info/boot_index': 684 
+[    3.284556] (dji_blackbox) icc1.4[icc_dev_vdev_create,140]<inf> 1st icc virtual device opens icc driver
+[    3.284570] (dji_blackbox) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+[    3.284650] (dji_blackbox) icc1.4[icc_dev_chnl_open,1137]<inf> alloc 1024 bytes shm 0xfffc6440 of heap0
+[    3.284658] (dji_blackbox) icc1.4[split_chnl_name,56]<inf> channel name ap0-mcu0-2, port 0 !
+[    3.284688] (dji_blackbox) icc1.4[icc_chnl_open,1181]<inf> channel ap0-mcu0-2.0, channel config fffc01c0(phy), queue head 0xffffffc01225f040(vir)/fffc2040(phy)!
+[    3.284701] (dji_blackbox) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    3.284707] (dji_blackbox) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+[    3.284743] (dji_blackbox) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+[    3.284755] (dji_blackbox) icc1.4[split_chnl_name,56]<inf> channel name mcu0-ap0-2, port 0 !
+[    3.284768] (dji_blackbox) icc1.4[icc_chnl_open,1181]<inf> channel mcu0-ap0-2.0, channel config fffc01e8(phy), queue head 0xffffffc012261650(vir)/fffc2650(phy)!
+[    3.284776] (dji_blackbox) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    3.284780] (dji_blackbox) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+[    3.483388] (unrd) unrd_get_item Pid: 785, Opt: Read, Size: 2, Partition: /dev/block/by-name/env 
+[    3.492382] (dji_sys) mfi read i2c send_retry 4 error -121, reg=0
+[    3.499911] (dji_sys) apple roleswitch open
+[    3.500672] (dji_sys) usbcore: registered new interface driver usb_aoa
+[    3.500683] (dji_sys) aoa_ioctl: aoa start ok
+[    3.500813] (dji_sys) usbcore: registered new interface driver apple_roleswitch
+[    3.500930] (dji_sys) apple roleswitch start ok
+[    3.517005] (busybox) do_settimeofday64: ts: 1794474848 ts_delta: 1794474845 
+[    3.568864] (dji_sys) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+[    3.568896] (dji_sys) icc1.4[icc_dev_chnl_open,1137]<inf> alloc 1024 bytes shm 0xfffc6850 of heap0
+[    3.568903] (dji_sys) icc1.4[split_chnl_name,56]<inf> channel name ap0-mcu0-1, port 0 !
+[    3.568934] (dji_sys) icc1.4[icc_chnl_open,1181]<inf> channel ap0-mcu0-1.0, channel config fffc0170(phy), queue head 0xffffffc012278420(vir)/fffc1420(phy)!
+[    3.568948] (dji_sys) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    3.568954] (dji_sys) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+[    3.568983] (dji_sys) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+[    3.568995] (dji_sys) icc1.4[split_chnl_name,56]<inf> channel name mcu0-ap0-1, port 0 !
+[    3.569014] (dji_sys) icc1.4[icc_chnl_open,1181]<inf> channel mcu0-ap0-1.0, channel config fffc0198(phy), queue head 0xffffffc01227aa30(vir)/fffc1a30(phy)!
+[    3.569022] (dji_sys) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+[    3.569026] (dji_sys) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+[    3.594033] (unrd) unrd_get_item Pid: 839, Opt: Read, Size: 2509, Partition: /dev/block/by-name/env 
+[    3.601795] (ksoftirqd/2) icc1.4[icc_heartbeat_do_timer,124]<inf> subsys status changed, heartbeat value:old(0x0) now(0x30000)
+[    3.644540] (unrd) ioctl 80287587 7e91228060 returned -22
+[    3.658289] (unrd) ioctl 80287587 7725028060 returned -22
+[    3.672316] (unrd) ioctl 80287587 7150a28060 returned -22
+[    3.686997] (unrd) ioctl 80287587 7342628060 returned -22
+[    3.697204] (sysmode_sm_thre) scene change: (init)->(charger)
+[    3.734916] (dji_sys) do_settimeofday64: ts: 1794474848 ts_delta: 0 
+[    3.738963] (sys_time_record)  Thu Nov 12 12:14:08 GMT 2026 GMT+3
+[    3.791467] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 2568, Partition: /dev/block/by-name/cali_raw1 
+[    3.811598] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 1288, Partition: /dev/block/by-name/cali_raw1 
+[    3.831708] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+[    3.851641] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+[    3.871618] (sh) user change otg state, state is idle, action is 0
+[    3.871636] (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 0
+[    3.871661] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+[    3.880295] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+[    3.880466] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 2568, Partition: /dev/block/by-name/cali_raw1 
+[    3.880563] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 1288, Partition: /dev/block/by-name/cali_raw1 
+[    3.880646] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+[    3.880708] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+[    3.894521] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+[    3.911571] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+[    3.931586] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+[    3.951617] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+[    3.971600] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 3848, Partition: /dev/block/by-name/cali_raw1 
+[    3.991583] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 1032, Partition: /dev/block/by-name/cali_raw1 
+[    4.011576] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+[    4.031579] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 2056, Partition: /dev/block/by-name/cali_raw1 
+[    4.051636] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 6152, Partition: /dev/block/by-name/cali_raw1 
+[    4.071712] (event_task) unrd_get_item Pid: 723, Opt: Read, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[    4.096711] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+[    4.096943] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[    4.097069] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 1032, Partition: /dev/block/by-name/cali_raw1 
+[    4.097156] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 3848, Partition: /dev/block/by-name/cali_raw1 
+[    4.097249] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+[    4.097323] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+[    4.097425] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+[    4.097511] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 2056, Partition: /dev/block/by-name/cali_raw1 
+[    4.097602] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 6152, Partition: /dev/block/by-name/cali_raw1 
+[    4.097663] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+[    4.207504] (unrd) unrd_set_item Pid: 955, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+[    4.264015] (unrd) ioctl 80287587 7709828060 returned -22
+[    4.327260] (dji_cpu_pll_fre) acpu_pll check: The product is e3t_zv300, acpu_pll is 1200000000HZ.
+[    4.346338] (sh) user change otg state, state is idle, action is 1
+[    4.346358] (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 1
+[    4.346365] (sh) typec-dji-otg f910c000.typecotg: change from state idle to peripheral
+[    4.346370] (sh) typec-dji-otg f910c000.typecotg: gadget on
+[    4.393797] (sys_perf_monito) sys_perf_monitor parse product.conf fail, use common.conf
+[    4.407020] (sys_perf_monito) sys_perf logpath /blackbox/system/sys_perf
+[    4.407501] (sys_perf_monito) /system/bin/light_perf not exist, so disable light_perf
+[    4.407552] (sys_perf_monito) enter ktop_enable_store, set val 0
+[    4.411828] (sh) dwc3 f9100000.usb: dwc3_core_on
+[    4.411842] (sh) dji_composite_phy f9311000.usbphy: control phy power: 1
+[    4.411863] (sh) USBSUB0: Power-on latency 6771 ns, start: 4410102862 ns
+[    4.411874] (sh) dji_composite_phy f9311000.usbphy: comp_phy_runtime_resume
+[    4.411883] (sh) dwc3 f9100000.usb: dwc3_clk_enable
+[    4.411900] (sh) dji_composite_phy f9311000.usbphy: comp_phy_init
+[    4.472728] (unrd) ioctl 80287587 7179428060 returned -22
+[    4.501830] (sys_perf_monito) enable ktop tracing
+[    4.501857] (sys_perf_monito) ktop: interval set to 500 ms
+[    4.501876] (sys_perf_monito) Kevent log path(/blackbox/system/sys_perf/2/kevent.log) set successful
+[    4.501879] (sys_perf_monito) ktop: set log directory to : /blackbox/system/sys_perf/2/
+[    4.501886] (sys_perf_monito) ktop: set log path to : /blackbox/system/sys_perf/2/ktop.log
+[    4.501892] (sys_perf_monito) ktop: set info path to : /blackbox/system/sys_perf/2/ktop_info.log
+[    4.501898] (sys_perf_monito) ktop: log_size_mb set to 10
+[    4.501906] (sys_perf_monito) enter ktop_enable_store, set val 1
+[    4.502228] (sys_perf_monito) icc1.4[icc_dev_proc_write,598]<inf> got cmd:monitor path /blackbox/system/sys_perf/2
+[    4.502321] (sys_perf_monito) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 1
+[    4.502330] (sys_perf_monito) icc1.4[icc_mon_filp_create,534]<inf> creating icc_mon filp!
+[    4.502338] (sys_perf_monito) icc1.4[icc_mon_filp_create,549]<inf> filp file name : /blackbox/system/sys_perf/2/icc-config1.0
+[    4.502677] (sys_perf_monito) icc1.4[icc_mon_start,921]<inf> start monitoring icc!!
+[    4.601874] (ktop) ktop is running now, KTOP_API_VERSION:1.8
+[    4.602315] (ktop) ktop: open log: /blackbox/system/sys_perf/2/ktop.log.0
+[    4.602504] (ktop) ktop: open info: /blackbox/system/sys_perf/2/ktop_info.log.0
+[    4.603143] (ktop) => total tasks 377
+[    4.603171] (ktop) => write2 group_i 0, tasks 377
+[    4.724213] (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONNECTED
+[    4.787335] (unrd) unrd_get_item Pid: 993, Opt: Read, Size: 4, Partition: /dev/block/by-name/env 
+[    4.788563] (start_dji_syste) startup_counter:0x2ac
+[    4.847535] (irq/11-dwc3) configfs-gadget gadget: high-speed config #1: c
+[    4.847719] (irq/11-dwc3) send_signal sig=10 current->comm=irq/11-dwc3 current->tgid=979 t->comm=file-storage t->tgid=650
+[    4.847819] (file-storage) FSG_STATE_CONFIG_CHANGE, new_fsg = (____ptrval____)
+[    4.848114] (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONFIGURED
+[    4.921942] (Binder:239_2) exFAT-fs (mmcblk1p1): trying to unmount
+[    4.921971] (Binder:239_2) exFAT-fs (mmcblk1p1): unmount success
+[    4.925951] (unrd) unrd_get_item Pid: 1008, Opt: Read, Size: 4, Partition: /dev/block/by-name/env 
+[    4.936277] (sh) fsg_lun_opts_file_store: lun_id: 0
+[    4.936351] (sh) fsg_store_file: suc, count = 24
+[    4.950998] (cat) ===================================================================\x0a                      Fastboot Timestamp Summary\x0a    - LK Stat\x0a\x09*** no record here ***\x0a\x09*** Reason: lk timestamp NOT ready ***\x0a    - Kernel Stat\x0a\x09+ start_kernel            :   1.113138  [ 1113 ms ]\x0a\x09+ time_init_end           :   1.224052  [  110 ms ]\x0a\x09+ start_of_do_initcalls   :   1.288177  [   64 ms ]\x0a\x09+ end_of_do_initcalls     :   1.453602  [  165 ms ]\x0a\x09+ End_of_kernel_init      :   1.473327  [   19 ms ]\x0a===================================================================
+[    4.953299] (start_dji_syste) set prefetch = 0
+[    4.953371] (start_dji_syste) set para value success: value=0
+[    4.953376] (start_dji_syste) Modify cpuectlr module loaded
+[    4.953594] (my_thread) Modify cpuectlr enter
+[    4.953690] (my_thread) Modify cpuectlr enter
+[    4.953776] (my_thread) Modify cpuectlr enter
+[    4.953828] (my_thread) Modify cpuectlr enter
+[    4.969890] (start_upgrade_t) try to reload the upgrade test
+[    5.133852] (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=245 t->comm=trace_mmc.sh t->tgid=984
+[    5.203427] (start_dji_syste) sys_perf cgroup: set limit 10000 us/ 100000 us
+[    5.244564] (start_dji_syste) sys_perf cgroup: get pid of sys_perf_log service success, pid=973
+[    5.244858] (start_dji_syste) sys_perf cgroup: add 973 to /dev/cpuctl/sys_perf/cgroup.procs
+[    5.354667] (insmod) snd_usb_audio: Unknown symbol snd_usbmidi_suspend (err -2)
+[    5.354696] (insmod) snd_usb_audio: Unknown symbol __snd_usbmidi_create (err -2)
+[    5.354714] (insmod) snd_usb_audio: Unknown symbol snd_hwdep_new (err -2)
+[    5.354783] (insmod) snd_usb_audio: Unknown symbol snd_usbmidi_resume (err -2)
+[    5.354835] (insmod) snd_usb_audio: Unknown symbol snd_usbmidi_disconnect (err -2)
+[    5.362045] (kexception) Kevent: Get flight is 661
+[   10.426927] (start_dji_syste) [BOOTUP]: start_dji_system end. 
+[   10.429038] (init) init: Service 'start_dji_system' (pid 245) exited with status 0
+[   10.721822] (kworker/1:2) clk: Disabling unused clocks
+[   10.722037] (kworker/1:2) VISUB: Power-on latency 32813 ns, start: 10720249996 ns
+[   10.722048] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 521 ns, start: 10720296090 ns
+[   10.722079] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 1042 ns, start: 10720326038 ns
+[   10.722110] (kworker/1:2) VISUB: Power-off latency 26823 ns, start: 10720332288 ns
+[   10.722139] (kworker/1:2) VISUB: Power-on latency 20052 ns, start: 10720367705 ns
+[   10.722144] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 261 ns, start: 10720391923 ns
+[   10.722158] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720405986 ns
+[   10.722187] (kworker/1:2) VISUB: Power-off latency 24740 ns, start: 10720410673 ns
+[   10.722214] (kworker/1:2) VISUB: Power-on latency 20052 ns, start: 10720442705 ns
+[   10.722218] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720466663 ns
+[   10.722232] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720480205 ns
+[   10.722261] (kworker/1:2) VISUB: Power-off latency 24739 ns, start: 10720484632 ns
+[   10.722288] (kworker/1:2) VISUB: Power-on latency 20052 ns, start: 10720516142 ns
+[   10.722292] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720540100 ns
+[   10.722305] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720553382 ns
+[   10.722334] (kworker/1:2) VISUB: Power-off latency 25000 ns, start: 10720557548 ns
+[   10.722361] (kworker/1:2) VISUB: Power-on latency 20052 ns, start: 10720589319 ns
+[   10.722365] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 261 ns, start: 10720613277 ns
+[   10.722378] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720626298 ns
+[   10.722407] (kworker/1:2) VISUB: Power-off latency 25000 ns, start: 10720630205 ns
+[   10.722433] (kworker/1:2) VISUB: Power-on latency 19792 ns, start: 10720661715 ns
+[   10.722437] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720685413 ns
+[   10.722450] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720698434 ns
+[   10.722479] (kworker/1:2) VISUB: Power-off latency 25000 ns, start: 10720702600 ns
+[   10.722506] (kworker/1:2) VISUB: Power-on latency 19792 ns, start: 10720734371 ns
+[   10.722510] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 261 ns, start: 10720758069 ns
+[   10.722523] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720771090 ns
+[   10.722551] (kworker/1:2) VISUB: Power-off latency 24739 ns, start: 10720775257 ns
+[   10.722578] (kworker/1:2) VISUB: Power-on latency 19791 ns, start: 10720806507 ns
+[   10.722582] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720830205 ns
+[   10.722595] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720842965 ns
+[   10.722623] (kworker/1:2) VISUB: Power-off latency 25000 ns, start: 10720847132 ns
+[   10.722650] (kworker/1:2) VISUB: Power-on latency 19792 ns, start: 10720878642 ns
+[   10.722654] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720902080 ns
+[   10.722666] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720914840 ns
+[   10.722695] (kworker/1:2) VISUB: Power-off latency 25000 ns, start: 10720918746 ns
+[   10.722721] (kworker/1:2) VISUB: Power-on latency 19531 ns, start: 10720950257 ns
+[   10.722725] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720973694 ns
+[   10.722738] (kworker/1:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720986455 ns
+[   10.722766] (kworker/1:2) VISUB: Power-off latency 24739 ns, start: 10720990361 ns
+[   18.751963] (swapper/3) NOHZ: local_softirq_pending 02
+[   18.751991] (swapper/3) NOHZ: local_softirq_pending 02
+[   18.752186] (NodeLooperThrea) CPU3: shutdown
+[   18.753226] (NodeLooperThrea) psci: CPU3 killed (polled 0 ms)
+[   18.811960] (swapper/2) NOHZ: local_softirq_pending 02
+[   18.811984] (swapper/2) NOHZ: local_softirq_pending 02
+[   18.812170] (NodeLooperThrea) CPU2: shutdown
+[   18.813205] (NodeLooperThrea) psci: CPU2 killed (polled 0 ms)
+[   18.815676] (NodeLooperThrea) [dji_clk_pll] target_rate: 600000000, rate: 600000000, M: 125, N: 2, P1: 4, P2: 1, F: 0
+[   18.815890] (NodeLooperThrea) [dji_clk_pll_v3] write PLLCFG0 30207D
+[   18.815896] (NodeLooperThrea) [dji_clk_pll_v3] clk_pll_v3_rate_config acpu_pll rate 1200000000->600000000
+[   18.816340] (NodeLooperThrea) scmi-perf scmi_dev.3: ddr dfs notify need time: 14us
+[   18.816355] (NodeLooperThrea) scmi-perf scmi_dev.3: ddr freq will adjust from 3733000000 Hz to 1600000000 Hz
+[   18.817079] (NodeLooperThrea) scmi-perf scmi_dev.3: Success to adjust ddr freq from 3733000000 Hz to 1600000000 Hz, consume 697us
+[   18.817225] (NodeLooperThrea) scmi-perf scmi_dev.3: ddr dfs whole process consume 914us
+[   18.821859] (ksoftirqd/0) CPU0: update max cpu_capacity 1024
+[   28.998357] (irq/12-mmc0) random: crng init done
+[   28.998377] (irq/12-mmc0) random: 7 urandom warning(s) missed due to ratelimiting
+[   30.561883] (kworker/1:2) efuse-power: disabling
+[   30.561905] (kworker/1:2) vdd_mipi_cdphy_rx: disabling
+[   33.357305] (spc_manager) INFO, path: /blackbox, size: 3553.09MB -> 3546.21MB, rate: -13.7578MB/min
+[   61.537403] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[   63.390753] (spc_manager) INFO, path: /blackbox, size: 3546.21MB -> 3548.43MB, rate: 4.4375MB/min
+[   64.142867] (sys_time_record)  Thu Nov 12 12:15:08 GMT 2026 GMT+3
+[   93.421734] (spc_manager) INFO, path: /blackbox, size: 3548.43MB -> 3550.34MB, rate: 3.8047MB/min
+[  123.356380] (dcs_server) unrd_set_item Pid: 726, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+[  123.452475] (spc_manager) INFO, path: /blackbox, size: 3550.34MB -> 3551.02MB, rate: 1.3594MB/min
+[  123.853594] (logd.auditd) type=2 
+[  123.853662] (logd.auditd) type=1400 audit(1794474968.327:5): avc: denied { getattr } for pid=1503 comm="ls" path="/dev/event-log-tags" dev="devtmpfs" ino=3435 scontext=u:r:dji_services:s0 tcontext=u:object_r:runtime_event_log_tags_file:s0 tclass=file permissive=0
+[  123.860195] (logd.auditd) type=1400 audit(1794474968.327:5): avc: denied { getattr } for pid=1503 comm="ls" path="/dev/event-log-tags" dev="devtmpfs" ino=3435 scontext=u:r:dji_services:s0 tcontext=u:object_r:runtime_event_log_tags_file:s0 tclass=file permissive=0
+[  123.860255] (logd.auditd) type=1400 audit(1794474968.327:6): avc: denied { getattr } for pid=1503 comm="ls" path="/dev/fd" dev="devtmpfs" ino=3431 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=lnk_file permissive=0
+[  123.862412] (logd.auditd) type=1400 audit(1794474968.327:6): avc: denied { getattr } for pid=1503 comm="ls" path="/dev/fd" dev="devtmpfs" ino=3431 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=lnk_file permissive=0
+[  123.865753] (logd.auditd) type=1400 audit(1794474968.327:7): avc: denied { getattr } for pid=1503 comm="ls" path="/dev/camfreq" dev="devtmpfs" ino=2268 scontext=u:r:dji_services:s0 tcontext=u:object_r:device:s0 tclass=lnk_file permissive=0
+[  124.916395] (sys_time_record)  Thu Nov 12 12:16:09 GMT 2026 GMT+3

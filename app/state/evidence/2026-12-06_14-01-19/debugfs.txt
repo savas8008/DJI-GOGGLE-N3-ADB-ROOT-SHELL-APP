@@ -1,0 +1,49 @@
+none on /config type configfs (rw,nosuid,nodev,noexec,relatime)
+/sys/kernel/debug on /sys/kernel/debug type debugfs (rw,seclabel,relatime,mode=755)
+none on /sys/kernel/config type configfs (rw,relatime)
+adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
+bulk on /dev/usb-ffs/bulk type functionfs (rw,relatime)
+bulk4 on /dev/usb-ffs/bulk4 type functionfs (rw,relatime)
+bulk5 on /dev/usb-ffs/bulk5 type functionfs (rw,relatime)
+bulk6 on /dev/usb-ffs/bulk6 type functionfs (rw,relatime)
+bulk1 on /dev/usb-ffs/bulk1 type functionfs (rw,relatime)
+total 0
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 asoc
+drwxr-xr-x   7 root root 0 1970-01-01 03:00 bdi
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 binder
+drwxr-xr-x   6 root root 0 1970-01-01 03:00 block
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 boot_reason
+drwxr-xr-x   3 root root 0 1970-01-01 03:00 ccree
+--w-------   1 root root 0 1970-01-01 03:00 clear_warn_once
+drwxr-xr-x 415 root root 0 1970-01-01 03:00 clk
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 cma
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 cpumon
+-r--r--r--   1 root root 0 1970-01-01 03:00 crashk_usable_mem
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 ddr_temp_monitor
+-rw-r--r--   1 root root 0 1970-01-01 03:00 debug_enabled
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 device_component
+-r--r--r--   1 root root 0 1970-01-01 03:00 devices_deferred
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dji_breakpoint
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dma_buf
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dri
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 dynamic_debug
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 error_injection
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 extfrag
+drwxr-xr-x  26 root root 0 1970-01-01 03:00 f9100000.usb
+-rw-r--r--   1 root root 0 1970-01-01 03:00 fault_around_bytes
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 freq_monitor
+-rw-------   1 root root 0 1970-01-01 03:00 fulldump_enable
+-rw-------   1 root root 0 1970-01-01 03:00 fulldump_offset
+-rw-------   1 root root 0 1970-01-01 03:00 fulldump_size
+-r--r--r--   1 root root 0 1970-01-01 03:00 gpio
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 hid
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 icc
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 iio
+drwxr-xr-x   4 root root 0 1970-01-01 03:00 ion
+-rw-------   1 root root 0 1970-01-01 03:00 irq-monitor-threshold
+-rw-------   1 root root 0 1970-01-01 03:00 irq_monitor_burst_panic
+-rw-------   1 root root 0 1970-01-01 03:00 irq_monitor_period
+-rw-r--r--   1 root root 0 1970-01-01 03:00 kmemleak
+-rw-r--r--   1 root root 0 1970-01-01 03:00 kpanic
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 kprobes
+drwxr-xr-x   2 root root 0 1970-01-01 03:00 memblock

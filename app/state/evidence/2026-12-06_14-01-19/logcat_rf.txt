@@ -1,0 +1,98 @@
+01-01 03:00:01.031   239   239 I vold    : Broadcast: code=650, msg=emulated 5 "" ""
+01-01 03:00:01.031   239   239 I vold    : Broadcast: code=680, msg=emulated 0
+01-01 03:00:01.031   239   239 I vold    : Broadcast: code=651, msg=emulated 0
+01-01 03:00:01.032   239   272 I vold    : Broadcast: code=680, msg=emulated 0
+01-01 03:00:01.032   239   272 I vold    : Broadcast: code=651, msg=emulated 1
+01-01 03:00:01.090   239   272 I vold    : Broadcast: code=652, msg=emulated exfat
+01-01 03:00:01.090   239   272 I vold    : Broadcast: code=653, msg=emulated 007C-8F43
+01-01 03:00:01.090   239   272 I vold    : Broadcast: code=654, msg=emulated InternalStorage
+01-01 03:00:01.147   239   272 I vold    : Broadcast: code=678, msg=emulated 0
+01-01 03:00:01.147   239   272 I vold    : Broadcast: code=656, msg=emulated /mnt/media_rw/emulated
+01-01 03:00:01.147   239   272 I vold    : Broadcast: code=655, msg=emulated /mnt/media_rw/emulated
+01-01 03:00:01.422   239   272 I vold    : Broadcast: code=663, msg=emulated 512
+01-01 03:00:01.424   239   272 I vold    : Broadcast: code=652, msg=emulated exfat
+01-01 03:00:01.424   239   272 I vold    : Broadcast: code=680, msg=emulated 1
+01-01 03:00:01.424   239   272 I vold    : Broadcast: code=651, msg=emulated 2
+01-01 03:00:01.441   239   312 I vold    : Broadcast: code=640, msg=disk:179,24 6
+01-01 03:00:01.441   239   312 I vold    : Broadcast: code=641, msg=disk:179,24 31914983424
+01-01 03:00:01.441   239   312 I vold    : Broadcast: code=642, msg=disk:179,24 SanDisk
+01-01 03:00:01.441   239   312 I vold    : Broadcast: code=644, msg=disk:179,24 /sys/devices/platform/soc/f0000000.ahb/f9304000.dwsd0/mmc_host/mmc1/mmc1:aaaa/block/mmcblk1
+01-01 03:00:01.512   239   312 I vold    : Broadcast: code=646, msg=disk:179,24 sdcard0 2
+01-01 03:00:01.512   239   312 I vold    : Broadcast: code=650, msg=sdcard0 5 "disk:179,24" ""
+01-01 03:00:01.513   239   312 I vold    : Broadcast: code=680, msg=sdcard0 0
+01-01 03:00:01.513   239   312 I vold    : Broadcast: code=651, msg=sdcard0 0
+01-01 03:00:01.513   239   312 I vold    : Broadcast: code=643, msg=disk:179,24
+01-01 03:00:01.513   239   422 I vold    : Broadcast: code=680, msg=sdcard0 0
+01-01 03:00:01.513   239   422 I vold    : Broadcast: code=651, msg=sdcard0 1
+01-01 03:00:01.559   239   422 I vold    : Broadcast: code=652, msg=sdcard0 exfat
+01-01 03:00:01.559   239   422 I vold    : Broadcast: code=653, msg=sdcard0 5D62-379B
+01-01 03:00:01.559   239   422 I vold    : Broadcast: code=654, msg=sdcard0 SD_Card
+01-01 03:00:01.592   239   422 I vold    : Broadcast: code=675, msg=sdcard0 4
+01-01 03:00:01.625   239   422 I vold    : Broadcast: code=676, msg=sdcard0 3
+01-01 03:00:01.671   239   422 I vold    : Broadcast: code=677, msg=sdcard0 31166976
+01-01 03:00:01.672   239   422 I vold    : Broadcast: code=678, msg=sdcard0 0
+01-01 03:00:01.673   239   422 I vold    : Broadcast: code=656, msg=sdcard0 /mnt/media_rw/sdcard0
+01-01 03:00:01.673   239   422 I vold    : Broadcast: code=655, msg=sdcard0 /mnt/media_rw/sdcard0
+01-01 03:00:02.248   239   422 I vold    : DEBUG: /Android/data/com.google.android.youtube/files/offline/jFchkDe_IckNhCIQ: contiguous, 131072 bytes, cluster 38.
+01-01 03:00:02.257   239   422 I vold    : DEBUG: /Android/data/com.google.android.youtube/files/offline/jFchkDe_IckNhCIQ/streams: contiguous, 131072 bytes, cluster 1316.
+01-01 03:00:02.748   239   422 I vold    : Broadcast: code=663, msg=sdcard0 512
+01-01 03:00:02.748   239   422 I vold    : Broadcast: code=652, msg=sdcard0 exfat
+01-01 03:00:02.748   239   422 I vold    : Broadcast: code=680, msg=sdcard0 1
+01-01 03:00:02.748   239   422 I vold    : Broadcast: code=651, msg=sdcard0 2
+11-12 12:14:09.332   239  1000 I vold    : Broadcast: code=680, msg=sdcard0 0
+11-12 12:14:09.332   239  1000 I vold    : Broadcast: code=651, msg=sdcard0 5
+11-12 12:14:09.406   239  1000 I vold    : Broadcast: code=680, msg=sdcard0 0
+11-12 12:14:09.406   239  1000 I vold    : Broadcast: code=651, msg=sdcard0 0
+11-12 12:14:09.421   239  1000 I vold    : Broadcast: code=680, msg=sdcard0 1
+11-12 12:14:09.421   239  1000 I vold    : Broadcast: code=651, msg=sdcard0 9
+11-12 12:14:18.660   659  1060 E chatty  : uid=0(root) sdr state timer expire 66 lines
+11-12 12:14:21.460   659  1060 E chatty  : uid=0(root) sdr state timer expire 85 lines
+11-12 12:14:24.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 100 lines
+11-12 12:14:28.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 100 lines
+11-12 12:14:32.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 103 lines
+11-12 12:14:36.861   659  1060 E chatty  : uid=0(root) sdr state timer expire 102 lines
+11-12 12:14:41.060   659  1060 E chatty  : uid=0(root) sdr state timer expire 110 lines
+11-12 12:14:45.460   659  1060 E chatty  : uid=0(root) sdr state timer expire 110 lines
+11-12 12:14:49.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 110 lines
+11-12 12:14:54.260   659  1060 E chatty  : uid=0(root) sdr state timer expire 112 lines
+11-12 12:14:58.660   659  1060 E chatty  : uid=0(root) sdr state timer expire 106 lines
+11-12 12:15:02.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 108 lines
+11-12 12:15:07.260   659  1060 E chatty  : uid=0(root) sdr state timer expire 104 lines
+11-12 12:15:11.460   659  1060 E chatty  : uid=0(root) sdr state timer expire 107 lines
+11-12 12:15:15.660   659  1060 E chatty  : uid=0(root) sdr state timer expire 103 lines
+11-12 12:15:19.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 100 lines
+11-12 12:15:23.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 102 lines
+11-12 12:15:27.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 93 lines
+11-12 12:15:31.660   659  1060 E chatty  : uid=0(root) sdr state timer expire 73 lines
+11-12 12:15:34.460   659  1060 E chatty  : uid=0(root) sdr state timer expire 82 lines
+11-12 12:15:37.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 70 lines
+11-12 12:15:40.660   659  1060 E chatty  : uid=0(root) sdr state timer expire 80 lines
+11-12 12:15:43.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 66 lines
+11-12 12:15:46.461   659  1060 E chatty  : uid=0(root) sdr state timer expire 74 lines
+11-12 12:15:49.460   659  1060 E chatty  : uid=0(root) sdr state timer expire 65 lines
+11-12 12:15:52.060   659  1060 E chatty  : uid=0(root) sdr state timer expire 65 lines
+11-12 12:15:54.660   659  1060 E chatty  : uid=0(root) sdr state timer expire 60 lines
+11-12 12:15:57.060   659  1060 E chatty  : uid=0(root) sdr state timer expire 60 lines
+11-12 12:15:59.460   659  1060 E chatty  : uid=0(root) sdr state timer expire 60 lines
+11-12 12:16:01.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 55 lines
+11-12 12:16:04.060   659  1060 E chatty  : uid=0(root) sdr state timer expire 50 lines
+11-12 12:16:06.060   659  1060 E chatty  : uid=0(root) sdr state timer expire 50 lines
+11-12 12:16:08.060   659  1060 E chatty  : uid=0(root) sdr state timer expire 20 lines
+11-12 12:16:08.860   659  1060 E chatty  : uid=0(root) sdr state timer expire 17 lines
+11-12 12:16:09.461   659  1060 E chatty  : uid=0(root) sdr state timer expire 18 lines
+11-12 12:16:14.461   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:14.661   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:14.860   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:15.061   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:15.261   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:15.461   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:15.660   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:15.861   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:16.061   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:16.260   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:16.461   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:16.663   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:16.864   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:17.061   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:17.261   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007 
+11-12 12:16:17.461   659  1060 E DUSS5A  : [ZV300] Get SDR state failed, result -1007

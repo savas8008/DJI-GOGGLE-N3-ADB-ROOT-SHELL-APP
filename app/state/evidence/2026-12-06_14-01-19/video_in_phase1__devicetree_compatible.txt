@@ -1,0 +1,2 @@
+/sys/firmware/devicetree/base/soc/video_tx@f3501000: dji,video-tx
+/sys/firmware/devicetree/base/soc/video_tx_vop_adapter: dji,video-tx-vop-adapter

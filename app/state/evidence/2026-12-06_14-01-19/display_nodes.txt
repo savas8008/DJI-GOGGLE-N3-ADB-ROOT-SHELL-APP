@@ -1,0 +1,19 @@
+total 0
+-r--r--r-- 1 root root 0 2026-11-12 12:16 feature
+-r--r--r-- 1 root root 0 2026-11-12 12:16 irq
+-r--r--r-- 1 root root 0 2026-11-12 12:16 plane
+-r--r--r-- 1 root root 0 2026-11-12 12:16 regcfg
+-r--r--r-- 1 root root 0 2026-11-12 12:16 status
+-r--r--r-- 1 root root 0 2026-11-12 12:16 testcmd
+-r--r--r-- 1 root root 0 2026-11-12 12:16 timing
+--- SUPPORT TEST COMMAND ---
+1. dumpregs
+2. dumpframe
+3. setparam
+4. print
+
+usage:
+	echo [cmd],[param]=[value],[param]=[value],... > /proc/display/testcmd
+get cmd params:
+	echo [cmd],help > /proc/display/testcmd
+crw------- 1 root root 10, 123 1970-01-01 03:00 /dev/dji_display

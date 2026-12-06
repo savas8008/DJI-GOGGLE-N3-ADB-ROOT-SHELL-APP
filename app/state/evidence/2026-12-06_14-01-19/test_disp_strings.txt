@@ -1,0 +1,17 @@
+frame_id: %d
+       $picture_pixfmt $fps $reserved_lines $plane_id
+        else, we set the plane's csc.
+        [OPTION]: $brightness_ratio $frame_file_path
+ will restore the brightness before.        $frame_file_path:            If we not set $frame_f
+ile_path or $frame_file_path is invalid,
+            we used last frame as AOD frame. Otherwise, we use the provided
+            frame as the AOD display frame.
+        else, we get the plane's csc.
+        else, we set the plane's cfc.
+        else, we get the plane's cfc.
+         else, we set the plane's cfc.
+hdisplay: %d, hsync_start: %d, hsync_end: %d, htotal:
+vdisplay: %d, vsync_start: %d, vsync_end: %d, vtotal:
+hdisplay: %d, hsync_start: %d, hsync_end: %d, htotal:
+vdisplay: %d, vsync_start: %d, vsync_end: %d, vtotal:
+@G<googletestframework@@googlegroups.com>@D.

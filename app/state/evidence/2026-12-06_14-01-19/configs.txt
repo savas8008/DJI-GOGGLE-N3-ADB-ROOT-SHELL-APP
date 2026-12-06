@@ -1,0 +1,12 @@
+-rw-r--r-- 1 root root   5122 2008-12-31 19:00 display_frame_rate_map.json
+-rw-r--r-- 1 root root 208942 2008-12-31 19:00 dji.json
+drwxr-xr-x 2 root root   4096 2008-12-31 19:00 dji_autoflight
+drwxr-xr-x 4 root root   4096 2008-12-31 19:00 dji_autotest
+-rw-r--r-- 1 root root  11307 2008-12-31 19:00 dji_bb_dls.json
+-rw-r--r-- 1 root root     33 2008-12-31 19:00 dji_dc_ecc_public_key.bin
+-rw-r--r-- 1 root root   2171 2008-12-31 19:00 dji_media_service.json
+-rw-r--r-- 1 root root   4698 2008-12-31 19:00 gfsk_agent_cfg.json
+-rw-r--r-- 1 root root   2467 2008-12-31 19:00 media_file2.json
+-rw-r--r-- 1 root root    569 2008-12-31 19:00 media_file2_setting.json
+-rw-r--r-- 1 root root    882 2008-12-31 19:00 media_storage_conf.json
+-rw-r--r-- 1 root root  25573 2008-12-31 19:00 wlm_cfg.json

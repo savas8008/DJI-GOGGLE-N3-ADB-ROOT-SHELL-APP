@@ -1,0 +1,4 @@
+[    0.185215] (kworker/u8:2) djivisi video_in_probe\x09[759]:video_in device probe success
+[    0.185315] (kworker/u8:1) djidssI display_consumer_init\x09[1142]:dji_display_consumer driver init
+[    0.185948] (kworker/u8:1) dji_display dji_display.0: bound soc:display_consumer (ops dji_consumer_component_ops)
+[    0.211751] (swapper/0) usbcore: registered new interface driver uvcvideo

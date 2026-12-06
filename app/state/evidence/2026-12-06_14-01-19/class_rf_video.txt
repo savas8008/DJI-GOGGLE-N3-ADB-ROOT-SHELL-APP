@@ -1,0 +1,15 @@
+/sys/class/drm:
+total 0
+-r--r--r-- 1 root root 4096 2026-11-12 12:16 version
+
+/sys/class/net:
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 12:16 lo -> ../../devices/virtual/net/lo
+lrwxrwxrwx 1 root root 0 2026-11-12 12:14 rndis0 -> ../../devices/platform/soc/f0000000.ahb/f9100000.usb/gadget/net/rndis0
+
+/sys/class/udc:
+total 0
+lrwxrwxrwx 1 root root 0 2026-11-12 12:16 f9100000.usb -> ../../devices/platform/soc/f0000000.ahb/f9100000.usb/udc/f9100000.usb
+
+/sys/class/video4linux:
+total 0

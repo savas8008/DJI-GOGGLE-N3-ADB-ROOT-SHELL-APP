@@ -1,0 +1,2 @@
+DRIVER=dji_video_in
+MODALIAS=platform:dji_video_in
