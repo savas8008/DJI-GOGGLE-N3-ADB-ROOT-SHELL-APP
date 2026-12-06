@@ -1,0 +1,8 @@
+== /cali/sdr/nvram/amt.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/amt_bak.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/cp_nvram.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/cp_nvram_bak.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/rf_nvram.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/rf_nvram_bak.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/share_info.bin (printable runs >=5 chars)
+== /cali/sdr/nvram/share_info_bak.bin (printable runs >=5 chars)

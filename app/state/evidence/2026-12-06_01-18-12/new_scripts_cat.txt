@@ -1,0 +1,170 @@
+##### test_pair_key.sh
+#!/system/bin/sh
+
+IO_LEVEL=`cat /sys/kernel/debug/gpio | busybox grep pair_key | busybox awk '{print $6}'`
+echo $IO_LEVEL
+if [ "$IO_LEVEL" == "lo" ]; then
+    echo "pair key pressed ..."
+    exit 0
+fi
+exit 1
+##### test_keys.sh
+#!/system/bin/sh
+
+log_path=/tmp/key_event.txt
+self_pid=$$
+
+key_enter=0
+key_up=0
+key_down=0
+key_left=0
+key_right=0
+key_back=0
+
+
+check_key_event() {
+echo "KEY TEST START..." > $log_path
+
+while [ 1 ]; do
+    getevent -c 4 >> $log_path
+    echo ">>>> get event <<<<<<"  >> $log_path
+
+    if [ $key_enter == 0 ]; then
+        if grep -q "001c" $log_path; then
+            key_enter=1
+            echo ">>>> enter key pressed! <<<<<<"
+            echo ">>>> enter key pressed! <<<<<< \n"  >> $log_path
+            exit 0
+        fi
+    fi
+
+    if [ $key_up == 0 ]; then
+        if grep -q "006c" $log_path; then
+            key_up=1
+            echo ">>>> up key pressed! <<<<<<"
+            echo ">>>> up key pressed! <<<<<< \n" >> $log_path
+            exit 0
+        fi
+    fi
+
+    if [ $key_down == 0 ]; then
+        if grep -q "0067" $log_path; then
+            key_down=1
+            echo ">>>> down key pressed! <<<<<<"
+            echo ">>>> down key pressed! <<<<<< \n" >> $log_path
+            exit 0
+        fi
+    fi
+
+    if [ $key_left == 0 ]; then
+        if grep -q "006a" $log_path; then
+            key_left=1
+            echo ">>>> left key pressed! <<<<<<"
+            echo ">>>> left key pressed! <<<<<< \n" >> $log_path
+            exit 0
+        fi
+    fi
+
+    if [ $key_right == 0 ]; then
+        if grep -q "0069" $log_path; then
+            key_right=1
+            echo ">>>> right key pressed! <<<<<<"
+            echo ">>>> right key pressed! <<<<<< \n" >> $log_path
+            exit 0
+        fi
+    fi
+
+    if [ $key_back == 0 ]; then
+        if grep -q "009e" $log_path; then
+            key_back=1
+            echo ">>>> back key pressed! <<<<<<"
+            echo ">>>> back key pressed! <<<<<< \n" >> $log_path
+            exit 0
+        fi
+    fi
+
+    if [ $key_enter -eq 1 -a $key_up -eq 1 -a $key_down -eq 1 -a $key_left -eq 1 -a $key_right -eq 1 -a $key_back -eq 1 ]; then
+        echo "test key pass!"
+        exit 0
+    fi
+done
+}
+
+echo ">>>> self_pid pid=$self_pid <<<<<<"
+check_key_event
+
+exit 0
+##### test_pigeon_reset.sh
+#!/system/bin/sh
+
+adb shell "getprop | grep version > /dev/null"
+if [ $? != 0 ]; then
+	echo "pigeon offline! link test failed"
+	exit 1
+fi
+
+echo "pigeon state normal, start reset!"
+
+echo 0 > /sys/class/gpio/export
+echo 0 > /sys/class/gpio/gpio0/value
+usleep 200
+echo 1 > /sys/class/gpio/gpio0/value
+
+sleep 1
+
+adb shell "getprop | grep version > /dev/null"
+if [ $? = 0 ]; then
+	echo "pigeon reset failed"
+	exit 1
+fi
+
+echo "test_pigeon_reset success"
+
+exit 0
+##### test_audio_calibrate.sh
+#!/system/bin/sh
+
+#    DATA SECTION STRUCTURE:
+#    uint8_t test_category;            0x07
+#    uint8_t test_item;                0x16
+#    uint8_t start_cmd;                0x02
+#    uint8_t sub_class;                0x01:start 0x02:stop
+#    uint16_t param_len;               0x0700
+
+#    ------- calibrate info ----------
+#    uint8_t  data_type                 0x00:headphone; 0x01:speaker
+#    uint8_t  channels;
+#    uint8_t  freq_bin_num;
+#    uint16_t freq_val;
+#    uint32_t response_val
+#    uint16_t freq_val;
+#    uint32_t response_val
+#    uint16_t freq_val;
+#    uint32_t response_val
+
+#
+#V1 CMD: save speaker cali file,  cmdset is 0x00, cmdid is 0x90, data section: 0x07,0x16,0x02,0x01,0x33,0x00,0x01,0x02,0x04,0x00,0x00,0x48,0x43,0x00,0x00,0x80,0x3F,0x00,0x00,0x00,0x40,0x00,0x40,0xFA,0x43,0x00,0x00,0x40,0x40,0x00,0x00,0x80,0x40,0xCD,0x2C,0x7A,0x44,0x00,0x00,0xA0,0x40,0x00,0x00,0xC0,0x40,0x66,0x0E,0x7A,0x45,0x00,0x00,0xE0,0x40,0x00,0x00,0x00,0x41
+#V1 CMD: save speaker cali file:  dji_mb_ctrl -S test -R diag -g 28 -t 2 -s 0 -c 90 071602013300010204000048430000803F000000400040FA430000404000008040CD2C7A440000A0400000C040660E7A450000E04000000041
+
+
+mode=$1
+log_path="/blackbox/system/factory_test.log"
+cali_file=("/factory_data/headphone.cali"
+           "/factory_data/speaker.cali")
+
+echo "*********************AUDIO CALIB START*********************\n"
+echo "*********************AUDIO CALIB START*********************" >> $log_path
+start_date=`date`
+echo "start time:$start_date" >> $log_path
+
+mv /factory_data/init.cali ${cali_file[$mode]}
+sync /factory_data/
+echo "CALIBRATE: mode:$mode;  file:${cali_file[$mode]} \n"
+echo "CALIBRATE: mode:$mode;  file:${cali_file[$mode]} \n" >> $log_path
+
+end_date=`date`
+echo "end time:$end_date" >> $log_path
+
+echo "*********************AUDIO CALIB FINISH********************\n\n\n" >> $log_path
+echo "*********************AUDIO CALIB FINISH********************\n\n\n"
+exit 0

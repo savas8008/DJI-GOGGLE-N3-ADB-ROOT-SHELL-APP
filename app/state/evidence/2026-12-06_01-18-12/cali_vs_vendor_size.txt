@@ -1,0 +1,8 @@
+amt.bin: cali=428128 vendor=428128
+amt_bak.bin: cali=428128 vendor=
+cp_nvram.bin: cali=1120 vendor=1120
+cp_nvram_bak.bin: cali=1120 vendor=
+rf_nvram.bin: cali=10336 vendor=10336
+rf_nvram_bak.bin: cali=10336 vendor=
+share_info.bin: cali=80 vendor=80
+share_info_bak.bin: cali=80 vendor=
