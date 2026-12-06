@@ -279,3 +279,75 @@ aşamasına geçilmemeli.
 
 ---
 Bu belge mevcut repo kanıtlarının ve araştırma notlarının özetidir. "Bilinmiyor" olarak işaretlenen noktalar doğrulanmış sonuç gibi sunulmamalıdır.
+
+
+## 8. Sparrow2 firmware imajları — header ve payload analizi
+
+**Hedef dosyalar:** `/vendor/modem_firmware/sparrow2/` altında bulunan
+`ap.img`, `cp.img`, `dsp.img`, `l1c.img`, `scp.img`.
+
+### 8.1 Header — mevcut analiz
+
+İmajların başındaki yapı için aşağıdaki alanlar raporlandı:
+
+| Offset | İçerik | Durum |
+|---|---|---|
+| `0x00` | `IM*H` magic | Biliniyor |
+| `0x04` | Sürüm: 2 | Biliniyor |
+| `0x08` | Toplam dosya boyutu | Dosyaya bağlı |
+| `0x0c` | `0x00940000` | Sabit olarak gözlendi |
+| `0x10` | Header uzunluğu A: 224 veya 256 | İmaj varyantına bağlı |
+| `0x14` | Header uzunluğu B: 384 | Sabit olarak gözlendi |
+| `0x18` | Payload boyutu | Dosyaya bağlı |
+| `0x1c` | Toplam dosya boyutu (tekrar) | Dosyaya bağlı |
+| `0x20` | 0 | Gözlendi |
+| `0x24` | 3 | Sabit bayrak olarak gözlendi |
+| `0x28` | ASCII `PRAKTBIE` | Sabit 8 bayt etiket |
+| `0x30` | 12 bayt deterministik, payload'a bağlı değer | Anlamı bilinmiyor |
+
+Header uzunluğu A+B toplamına göre 608 veya 640 bayt:
+- 224 + 384 = 608 = `0x260`
+- 256 + 384 = 640 = `0x280`
+
+Bu nedenle payload başlangıcı ilgili imajda `0x260` veya `0x280` olarak raporlandı. Offset `0x30`'daki 12 baytın hash, MAC, imza parçası veya başka bir kontrol değeri olduğu henüz belirlenmedi.
+
+### 8.2 Payload — henüz çözümlenmedi
+
+Header sonrasındaki payload yüksek entropili (yaklaşık 8.0 bit/bayt) ve doğrudan metin olarak okunamıyor. Bu gözlem payload'ın şifreli olabileceğiyle uyumludur; ancak tek başına şifreleme kanıtı değildir. Sıkıştırma, şifreleme, paketlenmiş/firmware'e özgü kodlama veya bunların birleşimi olasılıkları açık tutulmalıdır.
+
+Şu aşamada doğrulanmamış iddialar:
+- Algoritmanın AES veya belirli bir mod olduğu.
+- Anahtarın cihazda bulunmadığı veya payload'ın anahtarsız çözülemeyeceği.
+- Payload'ın içinde IQ/analog komut tablosu bulunduğu.
+- Her dosyanın payload'ının aynı biçimde kodlandığı.
+
+Payload içinde işlemci kodu, DSP/L1C işlevleri, konfigürasyon tabloları veya RF ile ilgili veriler bulunması olasıdır; içerik analizi yapılmadan bunların varlığı ve konumu kesinleştirilemez.
+
+### 8.3 Önerilen güvenli analiz sırası
+
+1. **Orijinal imajları koru:** Dosyaları değiştirmeden kopyala; her dosyanın boyutunu ve SHA-256 özetini kaydet.
+2. **Header'ları karşılaştır:** Beş dosyada alanları aynı tabloya çıkar; toplam boyut, payload boyutu, header varyantı ve `0x30` alanını karşılaştır.
+3. **Boyut tutarlılığını doğrula:** Header'daki toplam boyut ve payload boyutunun gerçek dosya boyutuyla ilişkisini kontrol et; padding/alignment olup olmadığını belirle.
+4. **Entropiyi bölgesel ölç:** Tek bir bütün-dosya değeri yerine header ve payload'ı, ardından payload'ı sabit bloklar halinde ölç. Tekrarlanan bloklar ve dosyalar arası benzerlikleri incele.
+5. **Bilinen format izlerini ara:** Payload kopyalarında yaygın sıkıştırma/firmware magic değerleri, dosya sistemi imzaları, executable/container başlıkları ve bilinen blok yapıları için salt-okunur tarama yap. Magic bulunmaması formatı dışlamaz.
+6. **12 bayt alanı sınamaya al:** Beş imajda bu alanın değişimini payload değişimiyle karşılaştır. Hash/MAC/imza demeden önce aday algoritmaların çıktı uzunluğu ve değişim davranışı test edilmeli.
+7. **Kod mu veri mi ayrıştır:** Mimari, endian, yükleme adresi, bölüm tablosu ve boot zinciri hakkında kanıt bulmadan payload'ı doğrudan çalıştırılabilir kod kabul etme.
+8. **Anahtar/algoritma araştırması:** Yalnızca statik dosya ve mevcut firmware binary'leri üzerinde, ilgili loader/decrypt/verify fonksiyonlarının izini sür. Cihazın RF/NVRAM alanlarına yazma veya firmware flash etme.
+9. **Sonuçları sınıflandır:** Her iddiayı “doğrulandı”, “kuvvetli emare”, “olasılık” veya “bilinmiyor” olarak etiketle.
+
+**Güvenlik:** Analiz yalnızca dosyaların çevrimdışı kopyaları üzerinde yapılmalı. İmajları cihaza geri yazma, değiştirilmiş firmware başlatma veya tahmini anahtar/komutlarla cihaz üzerinde deneme yapma.
+
+### 8.4 Bu aşamadaki karar
+
+| Konu | Durum |
+|---|---|
+| Magic ve temel header alanları | Kullanıcı analizine göre çözümlendi; ham imajlarla bağımsız doğrulama bekliyor |
+| Header toplam uzunluğu | 608 veya 640 bayt; dosya bazında doğrulanmalı |
+| `0x30` alanının işlevi | Bilinmiyor |
+| Payload yüksek entropili | Yaklaşık 8.0 bit/bayt olarak raporlandı; ölçüm yöntemi/ham çıktı eklenmeli |
+| Payload şifreli | Kanıtlanmadı |
+| Şifreleme algoritması/modu | Bilinmiyor |
+| Payload'da işlemci kodu / RF tabloları | Olası, henüz doğrulanmadı |
+| IQ veya analog video komut tablosu | Kanıt yok |
+
+**Öncelikli sonraki adım:** Beş imajın header alanlarını, dosya boyutlarını ve SHA-256 değerlerini tek bir karşılaştırma tablosunda toplamak; ardından payload entropisini blok bazında yeniden ölçmek. Bu sonuçlar gelmeden “şifreli” veya “AES” sonucuna varılmamalı.
