@@ -1,0 +1,140 @@
+
+namespace StreamProfile;
+
+table cam_link_node_t {
+    id: string;
+    parameter: string;
+}
+
+table cam_stream_filter_t {
+    type: string;
+    id: string;
+    style: string;
+    parameter: string;
+}
+
+table cam_stream_filter_info_t {
+    filter_id: string;
+    port_index: int8;
+}
+
+table topology_t {
+    usage: string;
+    port: string;
+}
+
+enum cam_buffer_type_e: uint8 {
+    CAM_BUFFER_TYPE_CAM_FRAME,
+    CAM_BUFFER_TYPE_JPEG_RESULT,
+    CAM_BUFFER_TYPE_VIDEO_RESULT,
+    CAM_BUFFER_TYPE_IMAGE_PACKET,
+    CAM_BUFFER_TYPE_MAX = 64,
+}
+
+table cam_stream_t {
+    copy_from: string;
+    type: string;
+    id: string;
+    fps: string;
+    topologys: [topology_t];
+    usage: string;
+    behavior: string;
+    source: string;
+    flag: [string];
+    format: string;
+    width: int16;
+    height: int16;
+    budget: int16;
+    line_sync_connection: string;
+    stream_param: string;
+    width_alignment: int32;
+    height_alignment: int32;
+    ex_vmem_heaps: string;
+    buffer_nr: int16;
+    buffer_nr_max: int16;
+    batch_cnt: int16;
+    meta_capacity: string;
+    warning_buffer_nr: int32;
+    warning_buffer_percentage: int32;
+    error_buffer_nr: int32;
+    error_buffer_percentage: int32;
+    vmem_flag: uint32;
+    vmem_heap_id: uint32;
+    priority: string;
+    buffer_type: cam_buffer_type_e;
+    metadata_tag: [int32];
+    stream_stop_max_timeout: int32;
+    is_dummy_stream: bool;
+    sink_filters: [cam_stream_filter_info_t];
+    source_filter: cam_stream_filter_info_t;
+    named_buffer_queue: string;
+    metadata_tags: [string];
+    hw_fps_sample_rate: string;
+    batch_mode_enable: int16;
+}
+
+table dcam_focal_length_range_t {
+    range: string;
+    zoom_type: string;
+    sensor_zoom_ratio: string;
+    default_gdc_zoom_ratio: string;
+}
+
+table dcam_tplgy_map_t {
+    focal_length_range: [dcam_focal_length_range_t];
+    max_dzoom_ratio: uint32;
+    sensor_zoom_ratio: uint32;
+    default_gdc_zoom_ratio: uint32;
+    repeating_tplgy_id: string;
+    capture_tplgy_id: string;
+    zoom_mf_tplgy_id: string;
+    preflash_tplgy_id: string;
+    group_id: int32;
+    batch_port: string;
+    batch_cnt: int32;
+    co_runtime_thresh: string;
+}
+
+table cam_resolution_t {
+    width: int32;
+    height: int32;
+}
+
+table cam_stream_config_t {
+    id: string;
+    supported_resolutions: [cam_resolution_t];
+}
+
+table cam_stream_group_t {
+    id: string;
+    priority: string;
+    shooter_id: string;
+    shooter_param: string;
+    fast_mode_switch_enable: string;
+    filters: [cam_stream_filter_t];
+    tplgy_map: [dcam_tplgy_map_t];
+    link_nodes: [cam_link_node_t];
+    config_id: string;
+    sensor_fps: string;
+    output_fov: string;
+    streams: [cam_stream_t];
+    coordinate_transform_enable: string;
+    cooperation_mode: string;
+    cooperation_batch_cnt: string;
+    container_swap_enable: string;
+}
+
+table stream_profile_t {
+    name: string;
+    fbs_md5: string;
+    stream_groups: [cam_stream_group_t];
+    stream_configs: [cam_stream_config_t];
+    template: bool;
+    link_nodes: [cam_link_node_t];
+}
+
+table cam_stream_profile_t {
+    stream_profile: stream_profile_t;
+}
+
+root_type cam_stream_profile_t;

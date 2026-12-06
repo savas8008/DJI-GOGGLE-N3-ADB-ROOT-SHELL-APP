@@ -1,0 +1,86 @@
+{
+    "crc": 33158,
+    "version": 1,
+    "timeout_ms": 15,
+    "cmodel_tag": "0",
+    "debug": 0,
+    "memc": {
+        "frames":
+        [
+            {"file":"matchpair0000.bin","q_target":[0.89911556, 0.0011174515, -0.028516406, -0.4367801],"zoom":1.0},
+            {"file":"matchpair0001.bin","q_target":[0.89886165, -0.0008119582, -0.028395858, -0.43731087],"zoom":1.0},
+            {"file":"matchpair0002.bin","q_target":[0.8988631, -0.0025411886, -0.028439162, -0.43729848],"zoom":1.0},
+            {"file":"matchpair0003.bin","q_target":[0.89881384, -0.0032027136, -0.028366685, -0.4374001],"zoom":1.0}
+        ],
+
+        "COMMENT" : "outlier rejection",
+        "ransac_times": 80,
+        "ransac_thresh":  0.0002,
+
+        "COMMENT" : "Content preserving warps",
+        "cpw_sim_wt": 0.5,
+        "cpw_grid_num": 80,
+        "cpw_edge_cell_num": 8,
+
+        "COMMENT" : "temporal filter",
+        "tpr_flt_buffer_num": 3,
+
+        "COMMENT" : "output meshgrid",
+        "out_cell_w": 32,
+        "out_cell_h": 16,
+
+        "COMMENT" : "dump",
+        "dump_prefix": "./data/smoking/pipeline/memc/40/dump/",
+        "dump_inliers":     0,
+        "dump_res_points":  0,
+        "dump_cpw_mesh":    0,
+        "dump_out_mesh":    0
+    },
+    "mee":{
+        "img_sz": [960, 540],
+        "img_s_sz": [960, 540],
+        "pts_num": 400,
+        "blk_sz": 64,
+        "roi": [ 32,32,928,508 ]
+    },
+    "eis":{
+        "sensor_equi_w": 3840,
+        "sensor_equi_h": 2160,
+        "crop_ratio": 0.9333,
+        "lens_param":
+        {
+            "lens": 0,
+            "fisheye_param": {
+                "calib_size": [ 4000, 3000 ],
+                "ss_param": [ -1392.4069, -0.038786486, 0.00047969085, -1.2644347e-06, 2.2085460e-09, -2.2005260e-12, 1.2509793e-15, -3.7593190e-19, 4.6567469e-23 ],
+                "fe_param": [ 2497.2568, 1836.8933, 11284.420, 48722.219, 91261.352, 93114.633, 54291.293, 17063.793, 2248.3167 ],
+                "cx": 1999.5,
+                "cy": 1499.5,
+                "c": 1.0,
+                "d": 0.0,
+                "e": 0.0,
+                "A_inv": [ 1.0, 0.0, 0.0, 1.0 ]
+            },
+            "pinhole_param": {
+                "calib_size": [ 4000, 3000 ],
+                "focal_length": 1555.5,
+                "K": [1555.5, 0, 1999.5, 0, 1555.5, 1499.5, 0, 0, 1],
+                "k1": 0,
+                "k2": 0,
+                "k3": 0,
+                "p1": 0,
+                "p2": 0
+            },
+            "lens_max_param": {
+                "calib_size": [3672, 2754],
+                "radial_map": 1.171,
+                "vertical_map": 0.9,
+                "horizontal_map": 0.3,
+                "radial_norm": 2294.3,
+                "vertical_norm": 1376.5,
+                "horizontal_norm": 1835.5,
+                "ver_hor_ratio": 0.75
+            }
+        }
+    }
+}

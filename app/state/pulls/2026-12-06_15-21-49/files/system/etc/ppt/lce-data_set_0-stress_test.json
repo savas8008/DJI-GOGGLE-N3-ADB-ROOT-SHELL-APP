@@ -1,0 +1,30 @@
+{
+    "version":1,
+    "stress_param_num":1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK",
+    "input": {
+        "width":[3840, 960, 3840],
+        "height":[2160, 540, 2160],
+        "stride":[3840, 1024, 3840],
+        "format":["yuv420", "yuv420", "yuv420"],
+        "bitwidth": 8,
+        "depth":[8, 8, 8],
+        "width_alignment":[128, 128, 128],
+        "height_alignment":[8, 8, 8],
+        "planar": ["nonplanar", "nonplanar", "nonplanar"],
+        "pack":["unpack", "unpack", "unpack"],
+        "tile":["raster", "raster", "raster"],
+        "endian":["little", "little", "little"],
+        "label": ["image", "image", "image"],
+        "sign":[0, 0, 0],
+        "black_level":[16,16,16],
+        "white_level":[256,256, 256],
+        "ev":       [-3.00000, -1.50000, 0],
+        "lv":       [8, 8, 8],
+        "iso":      [100,100, 100],
+        "file_name":["hl_gdc_mctf_vtx_outport0_9989_3840x2160_344987333.yuv",
+                     "hl_gdc_mctf_vtx_outport1_9989_960x540_344987333.yuv",
+                     "hl_gdc_mctf_vtx_outport1_9989_960x540_344987333.yuv"]
+    }
+}

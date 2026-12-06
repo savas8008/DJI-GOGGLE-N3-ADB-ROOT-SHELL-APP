@@ -1,0 +1,23 @@
+{
+    "version": 1,
+    "stress_param_num":1,
+    "input":
+    {
+        "width":[5280, 5280, 5280, 5280, 5280, 5280, 5280, 5280],
+        "height":[3956, 3956, 3956, 3956, 3956, 3956, 3956, 3956],
+        "width_alignment": [1, 1, 1, 1, 1, 1, 1, 1],
+        "height_alignment": [1, 1, 1, 1, 1, 1, 1, 1],
+        "depth": [16, 16, 16, 16, 16, 16, 16, 16],
+        "format": ["raw", "raw", "raw", "raw", "raw", "raw", "raw", "raw"],
+        "file_name" : ["DJI_0029.raw",
+                      "DJI_0030.raw",
+                      "DJI_0031.raw",
+                      "DJI_0032.raw",
+                      "DJI_0033.raw",
+                      "DJI_0034.raw",
+                      "DJI_0035.raw",
+                      "DJI_0036.raw"]
+    },
+    "core_mask": 3,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

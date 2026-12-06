@@ -1,0 +1,9 @@
+#line 1 "device/dji/e3t/sepolicy/property_contexts"
+sensors.                   u:object_r:sensors_prop:s0
+#line 1 "external/gnss/unicore/sepolicy/property_contexts"
+#vendor_gnss_default_prop
+persist.vendor.config.      u:object_r:hal_gnss_default_prop:s0
+#line 1 "system/sepolicy/reqd_mask/property_contexts"
+# empty property_contexts file - this file is used to generate an empty
+# non-platform property context for devices without any property_contexts
+# customizations.

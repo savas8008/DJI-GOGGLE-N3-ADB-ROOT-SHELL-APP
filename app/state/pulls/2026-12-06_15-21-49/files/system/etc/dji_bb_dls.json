@@ -1,0 +1,152 @@
+{
+      "mb_diagnosis": {
+          "active": 1,
+          "soc": "E3T",
+          "buf_number": 256,
+          "timebase": "monotonic",
+          "log_channel": "diag_recorder",
+          "filter_mode": "none",
+          "filter_list": []
+      },
+        "log": {
+            "default_level": "error",
+            "default_channel": "android_log",
+            "default_mask": "enable_all",
+            "default_format": [
+                "basic"
+            ],
+            "default_module": [
+                "unknow",
+                "osal",
+                "mb",
+                "tm",
+                "event",
+                "sketch",
+                "hal",
+                "wl"
+            ]
+        },
+        "blackbox": {
+            "active"            : 0,
+            "base_dir"          : "/blackbox/misc",
+            "prefix"            : "",
+            "demuxed"           : 0,
+            "file_num_limit"    : 100,
+            "file_max_size_m"   : 2,
+            "space_limit_m"     : 16,
+            "cache_size_m"      : 1,
+            "output_port"       : 8919,
+            "bb_service":{
+                "channels":[
+                    {"name":"v1_flyctrl",  "id":1, "active":1, "max_flow":7000, "input":"", "output":["big_fly"]},
+                    {"name":"gls_flyctrl_rpc", "id":2, "active":1, "max_flow":7000, "input":"gls_fly_rtos", "latency":200, "output":["gls_fly_ctrl"]},
+                    {"name":"flyctrl_rpc", "id":3, "active":1, "max_flow":7000, "input":"fly_rtos", "latency":200, "output":["fly_ctrl"]},
+                    {"name":"diag_recorder", "id":4, "active":1, "max_flow":7000, "input":"", "output":["diag_recorder"]}
+                ]
+            },
+            "sdrs_agent":{
+              "channels":[
+                  {"name":"da_log_store",    "id":1, "active":1, "max_flow":7000, "input":"", "output":["sdr_da","sdr_da_sd"]},
+                  {"name":"uart_log_store",  "id":2, "active":1, "max_flow":8000, "input":"", "output":["sdr_uart","sdr_uart_sd"]},
+                  {"name":"ap_crash_store",  "id":3, "active":1, "max_flow":8000, "input":"", "output":["sdr_ap_crash","sdr_ap_crash_sd"]},
+                  {"name":"cp_crash_store",  "id":4, "active":1, "max_flow":8000, "input":"", "output":["sdr_cp_crash","sdr_cp_crash_sd"]},
+                  {"name":"l1c_crash_store", "id":5, "active":1, "max_flow":8000, "input":"", "output":["sdr_l1c_crash","sdr_l1c_crash_sd"]},
+                  {"name":"dsp_crash_store", "id":6, "active":1, "max_flow":8000, "input":"", "output":["sdr_dsp_crash","sdr_dsp_crash_sd"]}
+              ]
+            },
+            "dji_sec_optee_log":{
+              "channels":[
+                  {"name":"optee_log_chn", "id":1, "active":1, "max_flow":1000, "input":"", "output":["optee_log"]}
+              ]
+            },
+            "dji_charger":{
+              "channels": [
+                    {"name": "charger", "id": 1, "active": 1, "max_flow": 8000, "input": "", "output": ["charger"]},
+                    {"name": "charger_log", "id": 2, "active": 1, "max_flow": 8000, "input": "", "output": ["charger_log"]}
+              ]
+            },
+            "testbb":{
+                "channels":[
+                    {"name":"testbb1","id":1,       "active":1,"max_flow":8000,"input":"","output":["fly_sd"]}
+                ]
+            },
+            "dji_gfsk_agent": {
+                  "channels":[
+                        {"name":"gfsk_chip_log", "id":1, "active":1, "max_flow":7000,  "input":"", "output":["gfsk_log"]},
+                        {"name":"gfsk_crash_dump", "id":2, "active":1, "max_flow":7000,  "input":"", "output":["gfsk_crash_dump"]}
+                  ]
+            },
+            "storage":{
+                "dir_layout":"by_flight",
+                "prefix_name":"flight",
+                "flight_limit":999,
+                "partitions":[
+                  {"name":"blackbox", "id":1, "root_dir":"/blackbox", "space_limit":3600},
+                  {"name":"ssd",      "id":2, "root_dir":"/mnt/media_rw/usb_storage", "space_limit": 8000, "vold":1},
+                  {"name":"sdcard",   "id":3, "root_dir":"/sdcard",   "space_limit":4096, "vold":1}
+                ]
+            },
+            "output_info": [
+                {"name": "gfsk_log", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"gls_gfsk", "prefix": "GFSK", "dio" : 0, "file_num_limit":5, "file_max_size": 5, "space_limit": 25, "cache_size": 0, "burst_size": 0}},
+                {"name": "gfsk_crash_dump", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"gls_gfsk", "prefix": "CRASH", "dio" : 0, "file_num_limit":5, "file_max_size": 1, "space_limit": 8, "cache_size": 0, "burst_size": 0}},
+                {"name": "fly_ctrl", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"flyctrl",   "prefix": "FLY", "ext":"DAT", "file_num_limit":99, "file_max_size": 50,  "space_limit": 200, "cache_size": 2048, "burst_size": 128}},
+                {"name": "gls_fly_ctrl", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"gls_flyctrl",   "prefix": "GFLY", "ext":"DAT", "file_num_limit":99, "file_max_size": 100,  "space_limit": 700, "cache_size": 2048, "burst_size": 128}},
+                {"name": "fly_sd",  "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"",          "prefix": "FLYSD",  "muxed" : 0, "file_num_limit":1, "file_max_size": 50,  "space_limit": 1500, "cache_size": 0}},
+                {"name": "big_fly", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"big_fly",   "prefix": "BIGFLY", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 1500, "cache_size": 512}},
+                {"name": "sdr_da", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "S2Whole",   "file_num_limit":99, "file_max_size": 100, "space_limit": 1910, "cache_size": 1024, "burst_size": 16}},
+                {"name": "sdr_uart",    "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "SDRUART", "file_num_limit":99, "file_max_size": 5, "space_limit": 50, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_ap_crash", "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "APDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_cp_crash",     "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "CPDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_l1c_crash",     "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "L1CDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_dsp_crash",     "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"sdrs",    "prefix": "DSPDMP",  "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_da_sd",    "active": 1, "type":"file",
+                         "file":{"storage":"sdcard",   "mod_dir":"sdrs_sd","prefix": "S2Whole", "dio" : 0, "file_num_limit":99, "file_max_size": 300, "space_limit": 1910, "cache_size": 1024, "burst_size": 32}},
+                {"name": "sdr_uart_sd",  "active": 1, "type":"file",
+                         "file":{"storage":"sdcard",   "mod_dir":"sdrs_sd","prefix": "SDRUART", "dio" : 0, "file_num_limit":99, "file_max_size": 5, "space_limit": 50, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_ap_crash_sd",  "active": 1, "type":"file",
+                         "file":{"storage":"sdcard",   "mod_dir":"sdrs_sd","prefix": "APDMP", "dio" : 0, "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_cp_crash_sd",  "active": 1, "type":"file",
+                         "file":{"storage":"sdcard",   "mod_dir":"sdrs_sd","prefix": "CPDMP", "dio" : 0, "file_num_limit":99, "file_max_size": 1, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "sdr_l1c_crash_sd", "active": 1, "type":"file",
+                         "file":{"storage":"sdcard",   "mod_dir":"sdrs_sd","prefix": "L1CDMP",  "dio" : 0, "file_num_limit":99, "file_max_size": 1, "space_limit": 10,  "cache_size": 0,  "burst_size": 0}},
+                {"name": "sdr_dsp_crash_sd", "active": 1, "type":"file",
+                         "file":{"storage":"sdcard",   "mod_dir":"sdrs_sd","prefix": "DSPDMP","dio" : 0, "file_num_limit":99, "file_max_size": 1, "space_limit": 10,  "cache_size": 0,    "burst_size": 0}},
+                {"name": "charger", "active": 1, "type": "file",
+                         "file": {"storage": "blackbox",  "mod_dir": "dji_charger", "prefix": "charger","dio": 0, "file_num_limit": 100, "file_max_size": 50, "space_limit": 220,  "cache_size": 4, "burst_size": 1}},
+                {"name": "charger_log", "active": 1, "type": "file",
+                         "file": {"storage": "blackbox",  "mod_dir": "dji_charger", "prefix": "charger_log","dio": 0, "file_num_limit": 100, "file_max_size": 50, "space_limit": 220,  "cache_size": 4, "burst_size": 1}},
+                {"name": "diag_recorder",  "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"diag", "prefix": "diag", "dio" : 0, "encrypt":0, "file_num_limit":99, "file_max_size": 20, "space_limit": 200, "cache_size": 256, "burst_size": 128}},
+                {"name": "optee_log",  "active": 1, "type":"file",
+                         "file":{"storage":"blackbox", "mod_dir":"optee_log", "prefix": "optee", "dio" : 0, "encrypt":0, "file_num_limit":3, "file_max_size": 3, "space_limit": 10, "cache_size": 0, "burst_size": 0}},
+                {"name": "pcie_out","active": 1, "type":"pcie",
+                         "pcie":{"interface": "/dev/", "": ""}},
+                {"name": "icc_out", "active": 1, "type":"icc",
+                        "icc":{"ch-name": "icc_dev:ap3-ap0-0.0", "cache_size": 32768}},
+                {"name": "socket_out", "active": 1, "type":"socket",
+                        "socket":{"protocol": "udp", "port": "2000"}}
+            ],
+            "input_info": [
+                {"name": "fly_rtos", "active": 1, "type":"rtos_rpc",
+                         "rtos_rpc":{"host_type":3, "host_index": 0, "glasses_comdensed_log": 1}},
+                {"name": "gls_fly_rtos", "active": 1, "type":"rtos_rpc",
+                         "rtos_rpc":{"host_type":25, "host_index": 2}},
+                {"name": "prcp_pic", "active": 1, "type":"icc",
+                         "icc":{"ch-name":"icc_dev:ap0-ap3-0.0"}},
+                {"name": "socket_out", "active": 1, "type":"socket",
+                        "socket":{"protocol": "udp", "port": "2000"}}
+            ]
+    }
+}

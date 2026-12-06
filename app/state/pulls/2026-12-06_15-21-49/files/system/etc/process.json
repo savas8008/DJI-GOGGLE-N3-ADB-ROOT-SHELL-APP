@@ -1,0 +1,384 @@
+{
+    "log": {
+        "default_level": "error",
+        "default_channel": "console",
+        "default_mask": "enable_all",
+        "default_format": [
+            "basic"
+        ],
+        "default_module": [
+            "unknow",
+            "osal",
+            "mb",
+            "tm",
+            "event",
+            "sketch",
+            "hal",
+            "wl"
+        ]
+    },
+    "blackbox": {
+        "active"            : 0,
+        "base_dir"          : "/blackbox/misc",
+        "prefix"            : "",
+        "demuxed"           : 0,
+        "file_num_limit"    : 100,
+        "file_max_size_m"   : 2,
+        "space_limit_m"     : 16,
+        "cache_size_m"      : 1,
+        "output_port"       : 8919,
+
+        "channels": [
+            {"name": "duss_file_id",    "active": 0, "id": 0, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "", "file_num_limit" : 100, "file_max_size_m" : 2, "space_limit_m" : 16, "self_inc_index" : 1},
+            {"name": "duss_osal_info",  "active": 0, "id": 1, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "", "file_num_limit" : 100, "file_max_size_m" : 2, "space_limit_m" : 16,  "self_inc_index" : 1},
+            {"name": "duss_mb_msg",     "active": 0, "id": 2, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "", "file_num_limit" : 100, "file_max_size_m" : 2, "space_limit_m" : 16,  "self_inc_index" : 1},
+            {"name": "duss_tm_msg",     "active": 0, "id": 3, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "", "file_num_limit" : 100, "file_max_size_m" : 2, "space_limit_m" : 16,  "self_inc_index" : 1},
+            {"name": "duss_mb_rti_msg", "active": 0, "id": 4, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "", "file_num_limit" : 100, "file_max_size_m" : 2, "space_limit_m" : 16,  "self_inc_index" : 1},
+            {"name": "duss_data_info",  "active": 0, "id": 5, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "", "file_num_limit" : 100, "file_max_size_m" : 2, "space_limit_m" : 16,  "self_inc_index" : 1},
+            {"name": "flyctrl",         "active": 1, "id": 6, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "FLY", "file_num_limit" : 100, "file_max_size_m" : 540, "space_limit_m" : 1500,  "self_inc_index" : 0},
+            {"name": "gimbal",          "active": 1, "id": 7, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "GIMBAL", "file_num_limit" : 100, "file_max_size_m" : 350, "space_limit_m" : 700,  "self_inc_index" : 1},
+            {"name": "dji_flight",      "active": 1, "id": 8, "checksum": "no", "high_priority": 0, "sync": 0, "dma": 0, "shm": 0, "prefix": "DFLY", "file_num_limit" : 100, "file_max_size_m" : 16, "space_limit_m" : 64,  "self_inc_index" : 1}
+        ]
+    },
+    "platform": {
+        "name": "common",
+        "dev_info": "HG211 TEST",
+        "hw_str": "UDP AC"
+    },
+    "hal": {
+        "device_list": [
+
+        ]
+    },
+    "test_rt_tabel_v3": {
+        "tables_num": 4,
+        "new_rti_tables_1_1": {
+                "1e7": {"status":1, "target": "test", "index": 7, "protocol": "logic"}
+        },
+        "new_rti_tables_1_2": {
+                "1e8": {"status":1, "target": "test", "index": 8, "protocol": "logic"}
+        },
+        "new_rti_tables_1_3": {
+                "1e9": {"status":1, "target": "test", "index": 9, "protocol": "logic"}
+        },
+        "new_rti_tables_2": {
+                "1e6": {"status":1, "target": "test", "index": 6, "protocol": "logic"}
+        },
+        "new_rti_tables_3": {
+                "1e6": {"status":1, "target": "test", "index": 6, "protocol": "logic"}
+        },
+        "new_rti_tables_4": {
+                "1e6": {"status":1, "target": "test", "index": 6, "protocol": "logic"}
+        }
+    },
+    "test_rt_tabel_v1": {
+        "mb_route_table": {
+                "rti_tables_1": {
+                        "host": "test", "index": 6,
+                        "1ea": {"status": 1, "target": "test", "index": 10, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 10}},
+                        "1e7": {"status": 1, "target": "test", "index": 7, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 7}}
+                },
+                "rti_tables_2": {
+                        "host": "test", "index": 7,
+                        "1ea": {"status": 1, "target": "test", "index": 10, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 10}},
+                        "1e6": {"status": 1, "target": "test", "index": 6, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 6}}
+                },
+                "rti_tables_3": {
+                        "host": "test", "index": 8,
+                        "1ea": {"status": 1, "target": "test", "index": 10, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 10}}
+                },
+                "rti_tables_4": {
+                        "host": "test", "index": 9,
+                        "1ea": {"status": 1, "target": "test", "index": 10, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 10}}
+                }
+        }
+    },
+    "duml_test": {
+        "mb_route_table": {
+                "common_1": {
+                "host": "test", "index": 20,
+                        "1e21": {"status": 1, "target": "test", "index": 21, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 21}},
+                        "1e22": {"status": 1, "target": "test", "index": 22, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 22}},
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 23}},
+                        "1e24": {"status": 1, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 24}}
+                },
+                "common_2": {
+                "host": "test", "index": 21,
+                        "1e20": {"status": 1, "target": "test", "index": 20, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 20}},
+                        "1e22": {"status": 1, "target": "test", "index": 22, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 22}},
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 23}},
+                        "1e24": {"status": 1, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 24}}
+                },
+                "common_3": {
+                "host": "test", "index": 22,
+                        "1e20": {"status": 1, "target": "test", "index": 20, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 20}},
+                        "1e21": {"status": 1, "target": "test", "index": 21, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 21}},
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 23}},
+                        "1e24": {"status": 1, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 24}}
+                },
+                "func_4": {
+                "host": "test", "index": 23,
+                        "1e20": {"status": 1, "target": "test", "index": 20, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 20},
+                                "blacklist_msg_table": {
+                                        "1": {
+                                              "method": "sed",
+                                              "target_machine": 0,
+                                              "target_host": {"host": "test", "index": 20},
+                                              "cmd_set": 0, "cmd_id": 7
+                                        }
+                                  }},
+                        "1e21": {"status": 1, "target": "test", "index": 21, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 21}},
+                        "1e22": {"status": 1, "target": "test", "index": 22, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 22},
+                                "sync_route_msg_table": {
+                                "test_cmd6": {
+                                        "source_machine": 0,
+                                        "source_host": {"host": "test", "index": 23},
+                                        "cmd_set": 0, "cmd_id": 0,
+                                        "protocol": "logic"
+                                },
+                                "test_cmd5": {
+                                        "source_machine": 0,
+                                        "source_host": {"host": "test", "index": 23},
+                                        "cmd_set": 0, "cmd_id": 1,
+                                        "protocol": "logic"
+                                }
+                                }},
+                        "1e24": {"status": 1, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic",
+                                "route_control": {"sync_route": 1},
+                                "local": {"direct_host": "test", "index": 24}}
+                },
+                "func_5": {
+                "host": "test", "index": 24,
+                        "1e20": {"status": 1, "target": "test", "index": 20, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 20},
+                                "whitelist_msg_table": {
+                                        "1": {
+                                              "method": "sed",
+                                              "target_machine": 0,
+                                              "target_host": {"host": "test", "index": 20},
+                                              "cmd_set": 0, "cmd_id": 7
+                                        }
+                                  }},
+                        "1e21": {"status": 1, "target": "test", "index": 21, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 21}},
+                        "1e22": {"status": 0, "target": "test", "index": 22, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 22}},
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "local", "distance": 0, "protocol": "logic",
+                                "route_control": {"sync_route": 1},
+                                "local": {"direct_host": "test", "index": 23}}
+                }
+        }
+    },
+        "test_duml_shm": {
+                "mb_route_table": {
+                "host_1": {
+                        "host": "test", "index": 23,
+                        "1e24": {"status": 1, "target": "test", "index": 24, "channel": "shm", "distance": 0, "protocol": "logic",
+                                "shm": {"direct_host": "test", "index": 24}}
+                },
+                "host_2": {
+                        "host": "test", "index": 24,
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "shm", "distance": 0, "protocol": "logic",
+                                "shm": {"direct_host": "test", "index": 23}}
+                }
+                }
+        },
+
+        "test_wl_mode": {
+                "mb_route_table": {
+                "host_1": {
+                        "host": "test", "index": 22,
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 23}},
+                        "1e24": {"status": 1, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 24}}
+                },
+                "host_2": {
+                        "host": "test", "index": 23,
+                        "97": {"status": 1, "target": "vt_air", "index": 7, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "vt_air", "index": 7}},
+                        "1e22": {"status": 1, "target": "test", "index": 22, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 22}},
+                        "1e24": {"status": 0, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic", "route_control": {"wl_mode": 0},
+                                "local": {"direct_host": "test", "index": 24}},
+                        "1e24": {"status": 0, "target": "test", "index": 24, "channel": "local", "distance": 0, "protocol": "logic", "route_control": {"wl_mode": 1},
+                                "local": {"direct_host": "test", "index": 25}},
+                        "1e24": {"status": 0, "target": "test",  "index": 24, "channel": "bulk", "distance": 0, "protocol": "v1",
+                                "route_control": {"auto_switch": 0, "wl_mode": 2},
+                                "bulk": {"dev": "/bulk/test", "host": 1, "reconnect": 1, "ep_in": 0, "ep_out": 0, "vid": 0, "pid": 0, "interface": 0, "open_by_device": 0}}
+                },
+                "host_3": {
+                        "host": "test", "index": 24,
+                        "1e22": {"status": 1, "target": "test", "index": 22, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 22}},
+                        "1e23": {"status": 1, "target": "test", "index": 23, "channel": "local", "distance": 0, "protocol": "logic",
+                                "local": {"direct_host": "test", "index": 23}}
+                }
+                }
+        },
+    "test_mem_leak": {
+        "mb_route_table": {
+            "host_1": {
+                "host": "all", "index": 3,
+                "1f4": {"status": 1, "target": "all", "index": 4, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 4}},
+                "1f5": {"status": 1, "target": "all", "index": 5, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 5}}
+            },
+            "host_2": {
+                "host": "all", "index": 4,
+                "1f3": {"status": 1, "target": "all", "index": 3, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 3}},
+                "1f5": {"status": 1, "target": "all", "index": 5, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 3}}
+            },
+            "host_3": {
+                "host": "all", "index": 5,
+                "1f3": {"status": 1, "target": "all", "index": 3, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 3}},
+                "1f4": {"status": 1, "target": "all", "index": 4, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 3}}
+            }
+        }
+    },
+    "component_channel_route" : {
+        "route_list": [
+        { "host_id" : "0x1e20", "this_cid": 1, "channel_list": [
+              { "cid_link": [{"cid": 2}],
+              "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 33},
+                    "transform": {"send_v3_trans_v1": 1, "recv_v1_trans_v3": 1, "send_trans_protocol": "logic"},  "protocol": [{"ver": "logic"}]}}
+        ]
+        },
+        { "host_id" : "0x1e21", "this_cid": 2, "channel_list": [
+                { "cid_link": [{"cid": 1}],
+                "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 32},
+                      "transform": {"send_v3_trans_v1": 0, "recv_v1_trans_v3": 0, "send_trans_protocol": "logic"},  "protocol": [{"ver": "logic"}]}}
+          ]
+        },
+        { "host_id" : "0x1e22", "this_cid": 3, "channel_list": [
+                { "cid_link": [{"cid": 2}],
+                "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 33},
+                      "transform": {"send_v3_trans_v1": 1, "recv_v1_trans_v3": 0, "send_trans_protocol": "logic"},  "protocol": [{"ver": "logic"}]}}
+          ]
+        },
+        { "host_id" : "0x1e23", "this_cid": 4, "channel_list": [
+                { "cid_link": [{"cid": 1}],
+                "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 32},
+                      "transform": {"send_v3_trans_v1": 0, "recv_v1_trans_v3": 1, "send_trans_protocol": "logic"},  "protocol": [{"ver": "logic"}]}}
+          ]
+        },
+        { "host_id" : "0x1e24", "this_cid": 4, "channel_list": [
+                { "cid_link": [{"cid": 16}],
+                "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 32},
+                      "transform": {"send_v3_trans_v1": 0, "recv_v1_trans_v3": 1, "send_trans_protocol": "logic"},  "protocol": [{"ver": "logic"}]}}
+          ]
+        },
+        { "host_id" : "0x1e25", "this_cid": 4, "channel_list": [
+                { "cid_link": [{"cid": 2}],
+                "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 32},
+                      "transform": {"send_v3_trans_v1": 0},  "protocol": [{"ver": "logic"}]}}
+          ]
+        },
+        { "host_id" : "0x1e26", "this_cid": 4, "channel_list": [
+                { "cid_link": [{"cid": 2}],
+                "channel_param": {"channel": "local", "local": {"direct_host": "test", "index": 32},
+                      "transform": {"send_v3_trans_v1": 0, "recv_v1_trans_v3": 1, "send_trans_protocol": "logic"},  "protocol": [{"ver1": "logic"}]}}
+          ]
+        }]
+      },
+    "test_v3": {
+        "mb_route_table": {
+            "host_1": {
+                "host": "all", "index": 3,
+                "1f4": {"status": 1, "target": "all", "index": 4, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 4}},
+                "1f5": {"status": 1, "target": "all", "index": 5, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 5}}
+            },
+            "host_2": {
+                "host": "all", "index": 4,
+                "1f3": {"status": 1, "target": "all", "index": 3, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 3}},
+                "1f6": {"status": 1, "target": "all", "index": 6, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 6}},
+                "1e7": {"status": 1, "target": "test", "index": 7, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "test", "index": 7}}
+            },
+            "host_3": {
+                "host": "all", "index": 5,
+                "1f3": {"status": 1, "target": "all", "index": 3, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 3}},
+                "1f4": {"status": 1, "target": "all", "index": 6, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "all", "index": 6}},
+                "1e7": {"status": 1, "target": "test", "index": 7, "channel": "local", "distance": 0, "protocol": "v1",
+                        "local": {"direct_host": "test", "index": 7}}
+            }
+        }
+    },
+    "component_test": {
+        "mb_route_table": {
+            "host_1": {
+                "host": "test", "index": 32,
+                "1e21": {"status": 1, "target": "test", "index": 33, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 33}}
+            },
+            "host_2": {
+                "host": "test", "index": 33,
+                "1e20": {"status": 1, "target": "test", "index": 32, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 32}},
+                "1e22": {"status": 1, "target": "test", "index": 34, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 34}},
+                "1e23": {"status": 1, "target": "test", "index": 35, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 35}}
+            },
+            "host_3": {
+                "host": "test", "index": 34,
+                "1e20": {"status": 1, "target": "test", "index": 32, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 32}}
+            },
+            "host_4": {
+                "host": "test", "index": 35,
+                "1e20": {"status": 1, "target": "test", "index": 32, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 32}},
+                "1e21": {"status": 1, "target": "test", "index": 33, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 33}}
+            },
+            "host_5": {
+                "host": "test", "index": 36,
+                "1e20": {"status": 1, "target": "test", "index": 32, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 32}}
+            },
+            "host_6": {
+                "host": "test", "index": 37,
+                "1e20": {"status": 1, "target": "test", "index": 32, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 32}}
+            },
+            "host_7": {
+                "host": "test", "index": 38,
+                "1e20": {"status": 1, "target": "test", "index": 32, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 32}}
+            }
+        }
+    }
+}

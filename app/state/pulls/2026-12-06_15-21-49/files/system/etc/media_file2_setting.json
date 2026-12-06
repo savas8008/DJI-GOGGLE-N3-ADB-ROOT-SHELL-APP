@@ -1,0 +1,26 @@
+{
+    "dcf": {
+        "dir_no"       : 100,
+        "file_no"      : 0,
+        "dir_mode"     : 0,
+        "file_mode"    : 0,
+        "camera_index" : 0,
+        "next_reel_no" : 0
+    },
+    "cinema": {
+        "dir_no"       : 0,
+        "file_no"      : 0,
+        "dir_mode"     : 0,
+        "file_mode"    : 1,
+        "camera_index" : 65,
+        "next_reel_no" : 1
+    },
+    "ent": {
+        "dir_no"       : 1,
+        "file_no"      : 1,
+        "dir_mode"     : 0,
+        "file_mode"    : 0,
+        "camera_index" : 0,
+        "next_reel_no" : 0
+    }
+}

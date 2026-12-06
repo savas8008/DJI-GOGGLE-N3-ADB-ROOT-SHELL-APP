@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["SH_road_0392_ISO800_still_ref_nv12_pack10_480x360.bin", "SH_road_0392_ISO800_still_cur_nv12_pack10_480x360.bin"],
+        "width": [480, 480],
+        "height": [360, 360],
+        "width_alignment": [1, 1],
+        "height_alignment": [1, 1],
+        "depth": [10, 10],
+        "format": ["yuv420", "yuv420"],
+        "planar": ["semiplanar", "semiplanar"],
+        "pack": ["pack", "pack"]
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

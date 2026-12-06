@@ -1,0 +1,23 @@
+
+{
+    "param_manager": {
+        "dji_perception": {
+            "active"                : 1,
+            "param_path"            : "/system/etc/test_rtos/param_config.json",
+            "max_subcriber_num"     : 6,
+            "max_notify_cnt"        : 6,
+            "max_pbd_index_cnt"     : 200,
+            "hash_level"            : "AUTH_DJIGO",
+            "channels"              : [
+                {"name": "assistant", "active": 1, "host": 10, "index": 1},
+                {"name": "dcs", "active": 1, "host": 23, "index": 4},
+                {"name": "djigo",     "active": 1, "host": 2,  "index": 0}
+            ],
+            "remote_params"         : {
+                  "HIGH" : [],
+                  "MID"  : [],
+                  "LOW"  : []
+            }
+        }
+    }
+}

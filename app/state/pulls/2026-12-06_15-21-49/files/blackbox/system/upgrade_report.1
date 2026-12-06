@@ -1,0 +1,56 @@
+11-29 13:16:07.484   944   944  I :release version = 01.00.1300
+12-01 12:50:23.800   944   944  F :Set upgrade status to upgrade_idle
+12-01 13:08:29.491   958   958  I :release version = 01.00.1300
+12-03 12:00:28.900   958   958  F :Set upgrade status to upgrade_idle
+12-03 12:05:27.837   958   958  I :release version = 01.00.1300
+12-03 12:20:31.707   958   958  F :Set upgrade status to upgrade_idle
+12-03 12:25:07.150   958  1548  V :**********************************************************************
+12-03 12:25:07.152   958  1548  I :Get 0x83 enter upgrade from 0xa01
+12-03 12:25:08.691   958  1548  F :Set upgrade status to upgrade_start
+12-03 12:25:08.691   958  1548  I :enter upgrade success, action type 4
+12-03 12:25:08.709   958  1548  V :**********************************************************************
+12-03 12:25:08.710   958  1548  I :Get 0x84 upgrade negotiate from 0xa01
+12-03 12:25:08.710   958  1548  I :whole image size = 296041408, enc type = 0, package type = 1.
+12-03 12:25:09.937   958  1548  F :Set upgrade status to upgrade_transfer_data
+12-03 12:25:09.937   958  1548  I :upgrade_negotiate_upgrade_info success
+12-03 12:25:09.937   958  1548  V :**********************************************************************
+12-03 12:25:09.937   958  1548  V :Wait to transfer upgrade package
+12-03 12:25:40.584   958  1548  V :Upgrade package transfer success
+12-03 12:25:40.585   958  1548  V :**********************************************************************
+12-03 12:25:40.585   958  1548  I :Get 0x85 real start upgrade from 0xa01
+12-03 12:25:42.690   958  1548  F :Set upgrade status to upgrade_upgrading
+12-03 12:25:42.691   958  1548  I :Begin external upgrade without triggering sub devices now ...
+12-03 12:25:42.691   958  1548  I :Real start upgrade success
+12-03 12:25:42.692   958  1548  V :Upgrade package transfer success
+12-03 12:25:42.692   958  1548  V :**********************************************************************
+12-03 12:25:42.692   958  1548  I :Get 0x85 real start upgrade from 0xa01
+12-03 12:25:42.693   958  2114  I :<<<<<<<<<<<                                      >>>>>>>>>>>>>
+12-03 12:25:42.693   958  2114  I :<<<<<<<<<<<   Standard external upgrade start    >>>>>>>>>>>>>
+12-03 12:25:42.693   958  2114  I :<<<<<<<<<<<   retry=0, up_mode=1               >>>>>>>>>>>>>
+12-03 12:25:42.693   958  2114  I :<<<<<<<<<<<   up_state = upgrade_idle          >>>>>>>>>>>>>
+12-03 12:25:42.693   958  2114  I :<<<<<<<<<<<                                      >>>>>>>>>>>>>
+12-03 12:25:42.784   958  1548  I :Repeat upgrade_data_finish_check, just return success!
+12-03 12:25:42.784   958  1548  I :Real start upgrade success
+12-03 12:25:43.383   958  2114  I :Start to move firmware from /blackbox/upgrade/ to /blackbox/upgrade///signimgs/
+12-03 12:25:43.411   958  2114  I :Finish to move firmware.
+12-03 12:25:43.412   958  2114  I :Start to parse package.
+12-03 12:25:43.571   958  2114  I :release version = 01.00.1300
+12-03 12:25:47.131   958  2114  I :Finish to parse package.
+12-03 12:25:47.221   958  2114  I :Start to verify package.
+12-03 12:26:01.950   958  2114  I :Finish to verify package.
+12-03 12:26:02.292   958  2114  I :Upgrade prepare stage finish success
+12-03 12:26:02.333   958  2114  I : <<<<<<<<<       Module Upgrade begins      >>>>>>>>>>>>>
+12-03 12:26:02.413   958  2196  I :..... Start to upgrade ZV300_E3T .....
+12-03 12:26:06.352   958  2196  I :ZV300_E3T: same version! Now.Fw = 10.00.67.15, Now.Hw.Str: zv300 gl Ver.02, Targetr.Fw = 10.00.67.15, Targetr.Hw.Str 
+12-03 12:26:06.352   958  2196  I :..... Succeed to upgrade ZV300_E3T ......
+12-03 12:26:06.506   958  2208  I :..... Start to upgrade 	ZV300_GFSK .....
+12-03 12:26:06.641   958  2208  I :	ZV300_GFSK: same version! Now.Fw = 48.00.07.47, Now.Hw.Str: zv300 gfsk v00, Targetr.Fw = 48.00.07.47, Targetr.Hw.Str 
+12-03 12:26:06.742   958  2208  I :..... Succeed to upgrade 	ZV300_GFSK ......
+12-03 12:26:07.679   958  2114  E : <<<<<<<<<       Module Upgrade success      >>>>>>>>>>>>>
+12-03 12:26:07.848   958  2114  I :Start to backup packages and cfg files.
+12-03 12:26:08.120   958  2114  I :release version = 01.00.1300
+12-03 12:26:08.491   958  2114  I :Finish to backup packages and cfg files
+12-03 12:26:08.860   958  1548  I :release version = 01.00.1300
+12-03 12:26:09.080   958  2114  I :release version = 01.00.1300
+12-03 12:26:09.758   958  2114  F :Set upgrade status to upgrade_success
+12-03 12:26:10.365   958  2114  F : ********************** All upgrade success **********************

@@ -1,0 +1,26 @@
+{
+    "param_manager": {
+        "sysmode": {
+            "active"                : 1,
+            "param_path"            : "",
+            "max_subcriber_num"     : 4,
+            "max_notify_cnt"        : 6,
+            "max_pbd_index_cnt"     : 200,
+            "hash_level"            : "AUTH_DJIGO",
+            "connect_dcs_id"        : 0,
+            "connect_dcs_index"     : 0,
+            "channels"              : [
+                {"name": "assistant", "active": 1, "host": 10, "index": 1},
+                {"name": "dcs",       "active": 1, "host": 23, "index": 4},
+                {"name": "djigo",     "active": 1, "host": 2,  "index": 0},
+                {"name": "test",      "active": 1, "host": 30, "index": 0},
+                {"name": "test",      "active": 1, "host": 8,  "index": 7}
+            ],
+            "remote_params"         : {
+                  "HIGH" : [],
+                  "MID"  : [],
+                  "LOW"  : []
+            }
+        }
+    }
+}

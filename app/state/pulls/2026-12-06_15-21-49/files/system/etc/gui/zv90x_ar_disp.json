@@ -1,0 +1,25 @@
+{
+  "version":               "EW.PLATFORM.DISP.CFG.VERSION_0_0",
+  "ew_package_version":    "EW.PLATFORM.SOFT.VERSION_09_30",
+  "lcdc":                  0,
+  "gui_width":             1920,
+  "gui_height":            1080,
+  "screen_orientation":    0,
+  "app_orientation":       0,
+  "dynamic_rotation":      0,
+  "display_timing":       "DEFAULT",
+  "pixel_format":         "DUSS_PIXFMT_ARGB8_I32",
+  "lcd_display_format":   "DUSS_PIXFMT_ARGB8_I32",
+  "port":                 "DUSS_DISP_PORT_DSI",
+  "plane":                "DUSS_DISP_PLANE_GRAP1",
+  "composer":             "lcdc",
+  "trigger_update":       true,
+  "plane_blend": {
+      "bld_enable":       true,
+      "glb_alpha_enable": false,
+      "glb_alpha":        255,
+      "blending_order":   1,
+      "blend_hoffset":    0,
+      "blend_voffset":    0
+    }
+  }

@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["ceva_input.yuv"],
+        "width": [3840],
+        "height": [2160],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [16],
+        "format": ["yuv420"],
+        "planar": ["semiplanar"],
+        "pack": ["unpack"]
+    },
+    "core_mask": 3,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

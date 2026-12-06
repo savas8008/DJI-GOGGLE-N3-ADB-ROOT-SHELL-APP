@@ -1,0 +1,23 @@
+{
+    "version": 1,
+    "stress_param_num":1,
+    "input":
+    {
+        "width":[5472, 5472, 5472, 5472, 5472, 5472, 5472, 5472],
+        "height":[3648, 3648, 3648, 3648, 3648, 3648, 3648, 3648],
+        "width_alignment": [1, 1, 1, 1, 1, 1, 1, 1],
+        "height_alignment": [1, 1, 1, 1, 1, 1, 1, 1],
+        "depth": [16, 16, 16, 16, 16, 16, 16, 16],
+        "format": ["raw", "raw", "raw", "raw", "raw", "raw", "raw", "raw"],
+        "file_name" : ["MAX_0006.raw",
+                      "MAX_0007.raw",
+                      "MAX_0008.raw",
+                      "MAX_0009.raw",
+                      "MAX_0010.raw",
+                      "MAX_0011.raw",
+                      "MAX_0012.raw",
+                      "MAX_0013.raw"]
+    },
+    "core_mask": 3,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

@@ -1,0 +1,22 @@
+{
+    "crc": 28237,
+    "version": 1,
+    "timeout_ms": 0,
+    "cmodel_tag": "null",
+    "hyperlapse_eis_test":
+    {
+        "save_out_img": 0,
+        "frame_num": 35,
+        "method": 1,
+        "is_low_speed": 1,
+        "shoot_mode": 1,
+        "lapse_eis_sacle_ratio": 1,
+        "proc_w": 1440,
+        "proc_h": 1080,
+        "render_input_w": 4032,
+        "render_input_h": 3024,
+        "render_output_w": 3840,
+        "render_output_h": 2160,
+        "frame_cache_num": 30
+    }
+}

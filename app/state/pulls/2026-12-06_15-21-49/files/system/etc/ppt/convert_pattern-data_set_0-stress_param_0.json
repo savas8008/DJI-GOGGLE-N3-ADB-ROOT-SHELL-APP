@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "crc": 41432,
+    "timeout_ms": 0,
+    "cmodel_tag": "dfda5e93ea468c172a07037bfa7fc78358fc5ca2",
+    "convert_pattern": {
+        "debug": 0,
+        "enable": 1,
+        "pattern_mode": 0
+    }
+}

@@ -1,0 +1,8 @@
+[Thu Jan  1 00:00:03 GMT 1970] prepare to do factory log clean
+[Thu Jan  1 00:00:03 GMT 1970] do e3t_zv300 factory log clear
+[Thu Jan  1 00:00:10 GMT 1970] check blackbox, free 3865 MB > limit_free 3500 MB, its okay
+[Thu Jan  1 00:00:10 GMT 1970] check userdata, free 452 MB > limit_free 250 MB, its okay
+[Thu Jan  1 00:00:10 GMT 1970] check cache, free 299 MB > limit_free 180 MB, its okay
+[Thu Jan  1 00:00:10 GMT 1970] check cali, free 10 MB > limit_free 8 MB, its okay
+[Thu Jan  1 00:00:10 GMT 1970] clear_e1e_factory_logs ret is 0
+[Thu Jan  1 00:00:10 GMT 1970] clear log _success_, exit 0

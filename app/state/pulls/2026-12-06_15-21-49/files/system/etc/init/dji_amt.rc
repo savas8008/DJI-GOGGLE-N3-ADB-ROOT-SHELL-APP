@@ -1,0 +1,11 @@
+service dji_amt /system/bin/dji_amt
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.amt_service=1
+    start dji_amt
+
+on property:dji.amt_service=0
+    stop dji_amt

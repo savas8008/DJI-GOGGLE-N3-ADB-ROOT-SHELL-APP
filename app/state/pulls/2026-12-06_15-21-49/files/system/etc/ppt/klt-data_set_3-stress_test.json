@@ -1,0 +1,26 @@
+{
+    "algo": "klt",
+    "method": 0,
+    "version": 1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_DSP_FRWK",
+    "stress_param_num": 1,
+    "input":
+    {
+        "width": [1920, 960, 480, 240, 1920, 960, 480, 240],
+        "height": [1080, 540, 270, 135, 1080, 540, 270, 135],
+        "stride": [1920, 960, 480, 240, 1920, 960, 480, 240],
+        "width_alignment": [1, 1, 1, 1, 1, 1, 1, 1],
+        "height_alignment": [1, 1, 1, 1, 1, 1, 1, 1],
+        "format": ["y", "y", "y", "y", "y", "y", "y", "y"],
+        "depth": [8, 8, 8, 8, 8, 8, 8, 8],
+        "file_name": ["klt_in_pre_w1920_h1080_s1920_l0.raw",
+                      "klt_in_pre_w960_h540_s960_l1.raw",
+                      "klt_in_pre_w480_h270_s480_l2.raw",
+                      "klt_in_pre_w240_h135_s240_l3.raw",
+                      "klt_in_cur_w1920_h1080_s1920_l0.raw",
+                      "klt_in_cur_w960_h540_s960_l1.raw",
+					  "klt_in_cur_w480_h270_s480_l2.raw",
+					  "klt_in_cur_w240_h135_s240_l3.raw"]
+    }
+}

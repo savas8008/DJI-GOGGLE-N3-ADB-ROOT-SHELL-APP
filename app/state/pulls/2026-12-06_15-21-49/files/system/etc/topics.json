@@ -1,0 +1,105 @@
+{
+    "camera":
+    [
+        {"topic":"cam_storage", "enabled":"true"},
+        {"topic":"cam_status", "enabled":"false"},
+        {"topic":"cam_sys_status", "enabled":"false"},
+        {"topic":"cam_cap_status", "enabled":"false"},
+        {"topic":"cam_protocol", "enabled":"false"},
+        {"topic":"cam_lens_state", "enabled":"false"},
+        {"topic":"cam_record_time", "enabled":"false"},
+        {"topic":"cam_aperture_range", "enabled":"false"},
+        {"topic":"cam_expo_param", "enabled":"false"},
+        {"topic":"cam_photo_param", "enabled":"false"},
+        {"topic":"cam_video_param", "enabled":"true"},
+        {"topic":"cam_pro_video_param", "enabled":"false"},
+        {"topic":"cam_image_effect", "enabled":"false"},
+        {"topic":"cam_lapse_param", "enabled":"false"},
+        {"topic":"cam_fov", "enabled":"false"},
+        {"topic":"len_info", "enabled":"false"},
+        {"topic":"cam_foto", "enabled":"false"},
+        {"topic":"liveview_subscribe_status", "enabled":"false"},
+        {"topic":"cam_audio_status", "enabled":"false"},
+        {"topic":"cam_imu_motion", "enabled":"false"},
+        {"topic":"media_file_sync", "enabled":"false"},
+        {"topic":"cam_luminance_info", "enabled":"false"},
+        {"topic":"playback_param", "enabled":"false"},
+        {"topic":"timecode_info", "enabled":"false"},
+        {"topic":"cam_imu_calib_info", "enabled":"false"},
+        {"topic":"cinema_dcf_naming_info", "enabled":"false"},
+        {"topic":"lut_param", "enabled":"false"},
+        {"topic":"product_shielded_config", "enabled":"false"}
+    ],
+    "fc":
+    [
+
+    ],
+    "gimbal":
+    [
+
+    ],
+    "rc":
+    [
+
+    ],
+    "hdvt":
+    [
+
+    ],
+    "vision":
+    [
+
+    ],
+    "djiflight":
+    [
+
+    ],
+    "bvision":
+    [
+
+    ],
+    "ads_b":
+    [
+
+    ],
+    "hms":
+    [
+
+    ],
+    "simulator":
+    [
+
+    ],
+    "remote_battery":
+    [
+
+    ],
+    "ui":
+    [
+
+    ],
+    "dm368":
+    [
+
+    ],
+    "special":
+    [
+
+    ],
+    "djiflight2":
+    [
+
+    ],
+    "thirdflight":
+    [
+
+    ],
+    "common":
+    [
+
+    ],
+    "glass":
+    [
+
+    ]
+}

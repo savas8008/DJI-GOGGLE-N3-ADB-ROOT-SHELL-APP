@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["DJI_0009_rltm_in.raw"],
+        "width": [5280],
+        "height": [3956],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [16],
+        "stride": [10560],
+        "format": ["raw"],
+        "planar": ["planar"],
+        "pack": ["unpack"]
+    },
+    "core_mask": 3,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

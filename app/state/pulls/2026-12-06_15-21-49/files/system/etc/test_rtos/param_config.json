@@ -1,0 +1,69 @@
+{
+  "param_blocks": [
+  {
+    "name": "param_block_0",
+    "param_items": [
+        {"name": "var0_1","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255},
+        {"name": "var0_2","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 2, "minValue": 0, "maxValue": 255},
+        {"name": "var0_3","alias": "NULL","type":"_32F", "options": "PM_OPT_READ_ONLY", "auth":"AUTH_DJIGO", "initValue": 2.33, "minValue": 0, "maxValue": 255},
+        {"name": "var0_4","alias": "NULL","type":"_32F", "options": "PM_OPT_READ_ONLY", "auth":"AUTH_DJIGO", "initValue": 4.33, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "param_block_1",
+    "param_items": [
+        {"name": "var1_1","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255},
+        {"name": "var1_2","alias": "NULL","type":"_32U", "options": "PM_OPT_RWS", "auth":"AUTH_DJIGO", "initValue": 2, "minValue": 0, "maxValue": 255},
+        {"name": "var1_3","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_INTERAL_ASSITANT", "initValue": 3, "minValue": 0, "maxValue": 255},
+        {"name": "var1_4","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 4, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "repeat_block_name",
+    "param_items": [
+        {"name": "repeat_var_0","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255},
+        {"name": "repeat_var_1","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 2, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "repeat_block_name",
+    "param_items": [
+        {"name": "repeat_var_3","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255},
+        {"name": "repeat_var_4","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 2, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "repeat_block_name_1",
+    "param_items": [
+        {"name": "repeat_var_0","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255},
+        {"name": "repeat_var_5","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 2, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "range_error",
+    "param_items": [
+        {"name": "var6_0","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 255, "maxValue": 0}
+    ]
+  },
+  {
+    "name": "range_error_2",
+    "param_items": [
+        {"name": "var7_0","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 256, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "format_error_1",
+    "param_items": [
+        {"name": "","alias": "","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 0, "minValue": 0, "maxValue": 255},
+        {"name": "var8_0","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255}
+    ]
+  },
+  {
+    "name": "format_error_2",
+    "param_items": [
+        {"name": "var9_0","alias": "NULL","type":"_74U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 1, "minValue": 0, "maxValue": 255},
+        {"name": "var10_0","alias": "NULL","type":"_32U", "options": "PM_OPT_RW", "auth":"AUTH_DJIGO", "initValue": 2, "minValue": 0, "maxValue": 255}
+    ]
+  }
+]
+}

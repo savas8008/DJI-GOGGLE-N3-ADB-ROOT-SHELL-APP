@@ -1,0 +1,327 @@
+{
+    "ai_cap3_module_params_v2":
+    [
+        {
+            "module_name": "OV50E40",
+            "ai_cap3_strategy_method": 2,
+            "safe_shutter":              [0.2, 0.2, 0.2, 0.2, 0.2],
+            "safe_shutter_height_thres": [0,   10,  20,  40,  60],
+            "recalc_output_by_input": 0,
+            "shoot_type": 2,
+            "exp_info_val_num": 1,
+            "module_param_cap30":
+            {
+                "ai_cap3_mode_switch": 255,
+                "ai_cap3_ev_step": 2,
+                "sdr_shu_thre": [0.125, 0.167, 0.25, 0.5],
+                "sdr_shot_num": [6,     6,     6,    6],
+                "sdr_shot_ev": 0,
+                "hdr_lv_thres": 6.0,
+                "hdr_min_ev": -4,
+                "hdr_max_ev": 2,
+                "hdr_equivalent_iso": 800,
+                "hdr_group_shot_num": 2,
+                "night_min_ev_offset": 1.6,
+                "night_min_ev_thresh": -2,
+                "night_max_ev_thresh": 3,
+                "night_min_ev": -4,
+                "night_max_ev": 2,
+                "night_iso_0":           [100, 200, 400, 800, 1600, 3200, 6400],
+                "night_iso_target_shot": [100, 200, 400, 400, 800,  800,  1600, 1600],
+                "night_total_frame_num": [5,   6,   7,   8,   9,    10,   11,   12],
+                "night_iso_target_scale": 1,
+                "simulong_lv_thresh": 1,
+                "simulong_min_ev_thresh": -0.2,
+                "simulong_highlight_thresh": 0.01,
+                "simulong_max_shot_num":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "gain",
+                        "gain": [ 24 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 20 ]
+                },
+                "lowlight_mode_enable": 1,
+                "lowlight_min_shoot_num": 2,
+                "lowlight_max_iso": 1600,
+                "lowlight_min_iso": 400,
+                "lowlight_min_ev": -7,
+                "lowlight_max_ev": -4,
+                "lowlight_shu_comp_ratio": 0.2,
+                "lowlight_ev_step": 1.5,
+                "lowlight_lv_thresh": 0,
+                "lowlight_equivalent_iso":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "lv",
+                        "lv": [ -6, -4, -2, 0, 2 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 6400, 6400, 3200, 1600, 800 ]
+                },
+                "lowlight_ev_bias_0ev":
+                {
+                    "acc": [ 0, 0, 0 ],
+                    "index":
+                    {
+                        "type": "lv",
+                        "lv": [ -6, -4, -2, 0, 2 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 0, 0, -1, -2, -3 ]
+                },
+                "lowlight_group_shot_num":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "lv",
+                        "lv": [ -6, -4, -2, 0, 2 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 10, 4, 4, 4, 4 ]
+                },
+                "ll_zsl_iso_thresh": [ 49000, 51200 ],
+                "rawsr_iso_thresh": 1600,
+                "rawsr_equ_focal_length_thresh": 16186,
+                "resource_limitation_during_cap": 0,
+                "consistent_to_liveview_mode": 0,
+                "max_shoot_iso": 25600
+            },
+            "algo_op_time_cap30":
+            {
+                "soft_op":
+                {
+                    "LV_FPS": 60,
+                    "DO_SHOOT_T": 106,
+                    "PREP_T": 55,
+                    "P1_T": 267
+                },
+                "dsp_op":
+                {
+                    "CORE_NUM": 2,
+                    "RAW_STACK_HEAD_T": 65,
+                    "RAW_STACK_BODY_T": 65,
+                    "RAW_STACK_TAIL_T": 120,
+                    "MEE_T": 9,
+                    "RAW_FUSE_MUL_T": 123,
+                    "RAW_FUSE_SUB_T": 0,
+                    "FUSION17_EV_THRESH": -2.5,
+                    "FUSION17_T": 260,
+                    "FUSION17_DRC_HLREC_T": 117,
+                    "RDNS_T": 188,
+                    "RLTM_T": 170,
+                    "RGB_WARP_HEAD_T": 120,
+                    "RGB_WARP_BODY_T": 129,
+                    "RGB_WARP_TAIL_T": 300,
+                    "RAW_SR_UNPACK_PACK_BLEND_T": 100,
+                    "RAW_SR_NET_FORWARD_T": 600
+                },
+                "isp_op":
+                {
+                    "REPROCESS_T": 162,
+                    "REPROCESS_CAP_RAW_T": 50,
+                    "REPROCESS_YUV_T": 50,
+                    "ISP_DGAIN_T": 50,
+                    "HISO_T": 70
+                }
+            },
+            "module_param_cap31":
+            {
+                "ai_cap3_mode_switch": 255,
+                "ai_cap3_ev_step": 2,
+                "sdr_shu_thre": [0.125, 0.167, 0.25, 0.5],
+                "sdr_shot_num": [6,     6,     6,    6],
+                "sdr_shot_ev": 0,
+                "hdr_lv_thres": 6.0,
+                "hdr_min_ev": -4,
+                "hdr_max_ev": 2,
+                "hdr_equivalent_iso": 800,
+                "hdr_group_shot_num": 2,
+                "night_min_ev_offset": 1.6,
+                "night_min_ev_thresh": -2,
+                "night_max_ev_thresh": 3,
+                "night_min_ev": -4,
+                "night_max_ev": 2,
+                "night_iso_0":           [100, 200, 400, 800, 1600, 3200, 6400],
+                "night_iso_target_shot": [100, 200, 400, 400, 800,  800,  1600, 1600],
+                "night_total_frame_num": [5,   6,   7,   8,   9,    10,   11,   12],
+                "night_iso_target_scale": 1,
+                "simulong_lv_thresh": 1,
+                "simulong_min_ev_thresh": -0.2,
+                "simulong_highlight_thresh": 0.01,
+                "simulong_max_shot_num":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "gain",
+                        "gain": [ 24 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 20 ]
+                },
+                "lowlight_mode_enable": 1,
+                "lowlight_min_shoot_num": 2,
+                "lowlight_max_iso": 1600,
+                "lowlight_min_iso": 400,
+                "lowlight_min_ev": -7,
+                "lowlight_max_ev": -4,
+                "lowlight_shu_comp_ratio": 0.2,
+                "lowlight_ev_step": 1.5,
+                "lowlight_lv_thresh": 0,
+                "lowlight_equivalent_iso":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "lv",
+                        "lv": [ -6, -4, -2, 0, 2 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 6400, 6400, 3200, 1600, 800 ]
+                },
+                "lowlight_ev_bias_0ev":
+                {
+                    "acc": [ 0, 0, 0 ],
+                    "index":
+                    {
+                        "type": "lv",
+                        "lv": [ -6, -4, -2, 0, 2 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 0, 0, -1, -2, -3 ]
+                },
+                "lowlight_group_shot_num":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "lv",
+                        "lv": [ -6, -4, -2, 0, 2 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 10, 4, 4, 4, 4 ]
+                },
+                "ll_zsl_iso_thresh": [ 49000, 51200 ],
+                "rawsr_iso_thresh": 1600,
+                "rawsr_equ_focal_length_thresh": 16186,
+                "resource_limitation_during_cap": 0,
+                "consistent_to_liveview_mode": 0,
+                "max_shoot_iso": 25600
+            },
+            "algo_op_time_cap31":
+            {
+                "soft_op":
+                {
+                    "LV_FPS": 60,
+                    "DO_SHOOT_T": 106,
+                    "PREP_T": 55,
+                    "P1_T": 267
+                },
+                "dsp_op":
+                {
+                    "CORE_NUM": 2,
+                    "RAW_STACK_HEAD_T": 65,
+                    "RAW_STACK_BODY_T": 65,
+                    "RAW_STACK_TAIL_T": 120,
+                    "MEE_T": 9,
+                    "RAW_FUSE_MUL_T": 123,
+                    "RAW_FUSE_SUB_T": 0,
+                    "FUSION17_EV_THRESH": -2.5,
+                    "FUSION17_T": 260,
+                    "FUSION17_DRC_HLREC_T": 117,
+                    "RDNS_T": 188,
+                    "RLTM_T": 170,
+                    "RGB_WARP_HEAD_T": 120,
+                    "RGB_WARP_BODY_T": 129,
+                    "RGB_WARP_TAIL_T": 300,
+                    "RAW_SR_UNPACK_PACK_BLEND_T": 100,
+                    "RAW_SR_NET_FORWARD_T": 600
+                },
+                "isp_op":
+                {
+                    "REPROCESS_T": 162,
+                    "REPROCESS_CAP_RAW_T": 50,
+                    "REPROCESS_YUV_T": 50,
+                    "ISP_DGAIN_T": 50,
+                    "HISO_T": 70
+                }
+            },
+            "module_param_cap33":
+            {
+                "ai_cap3_mode_switch": 255,
+                "hdr_lv_thres": 6.0,
+                "hdr_min_ev": -4,
+                "night_min_ev_offset": 1.6,
+                "night_min_ev_thresh": -2,
+                "night_max_ev_thresh": 3,
+                "night_min_ev": -4,
+                "simulong_max_shot_num":
+                {
+                    "acc": [ 16, 16, 0 ],
+                    "index":
+                    {
+                        "type": "gain",
+                        "gain": [ 24 ],
+                        "unit": 1,
+                        "file": 0
+                    },
+                    "data": [ 20 ]
+                },
+                "max_shoot_iso": 25600
+            },
+            "algo_op_time_cap33":
+            {
+                "soft_op":
+                {
+                    "LV_FPS": 60,
+                    "DO_SHOOT_T": 106,
+                    "PREP_T": 55,
+                    "P1_T": 267
+                },
+                "dsp_op":
+                {
+                    "CORE_NUM": 2,
+                    "RAW_STACK_HEAD_T": 65,
+                    "RAW_STACK_BODY_T": 65,
+                    "RAW_STACK_TAIL_T": 120,
+                    "MEE_T": 9,
+                    "RAW_FUSE_MUL_T": 123,
+                    "RAW_FUSE_SUB_T": 0,
+                    "FUSION17_EV_THRESH": -2.5,
+                    "FUSION17_T": 260,
+                    "FUSION17_DRC_HLREC_T": 117,
+                    "RDNS_T": 188,
+                    "RLTM_T": 170,
+                    "RGB_WARP_HEAD_T": 120,
+                    "RGB_WARP_BODY_T": 129,
+                    "RGB_WARP_TAIL_T": 300,
+                    "RAW_SR_UNPACK_PACK_BLEND_T": 100,
+                    "RAW_SR_NET_FORWARD_T": 600
+                },
+                "isp_op":
+                {
+                    "REPROCESS_T": 162,
+                    "REPROCESS_CAP_RAW_T": 50,
+                    "REPROCESS_YUV_T": 50,
+                    "ISP_DGAIN_T": 50,
+                    "HISO_T": 70
+                }
+            }
+        }
+    ]
+}

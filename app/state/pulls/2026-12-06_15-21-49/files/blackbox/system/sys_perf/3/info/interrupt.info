@@ -1,0 +1,42 @@
+           CPU0       CPU1       CPU2       CPU3       
+  2:       1434       1413       1274       1024     GICv3  30 Level     arch_timer
+  3:          0          0          0          0     GICv3  73 Level     timer0_0
+  4:          0          0          0          0     GICv3 512 Level     acpu_noc
+  5:          0          0          0          0     GICv3 333 Level     codec_noc
+  6:          0          0          0          0     GICv3 389 Level     dsp_noc
+  7:          0          0          0          0     GICv3 282 Level     vo_noc
+  8:          0          0          0          0     GICv3  72 Level     hsp_noc
+  9:          0          0          0          0     GICv3 159 Level     peri_noc
+ 10:          0          0          0          0     GICv3 377 Level     ms_noc
+ 11:        702          0          0          0     GICv3  69 Level     dwc3
+ 12:       5028          0          0          0     GICv3  68 Level     mmc0
+ 13:        592          0          0          0     GICv3  71 Level     mmc1
+ 14:          0          0          0          0     GICv3 514 Level     ff211000.illegal_address_monitor
+ 15:          0          0          0          0     GICv3 131 Level     ff211000.illegal_address_monitor
+ 16:          0          0          0          0     GICv3 132 Level     ff211000.illegal_address_monitor
+ 17:          0          0          0          0     GICv3 374 Level     f5f0c000.illegal_ddr_monitor
+ 18:          6          0          0          0     GICv3  39 Level     f8059000.i2c7
+ 20:          0          0          0          0     GICv3  23 Level     arm-pmu
+ 22:          0          0          0          0     GICv3 120 Level     f5e46000.m0_i2c0
+ 23:          0          0          0          0     GICv3 158 Level     ccree
+ 24:       1040          0          0          0     GICv3 110 Level     f8046000.omc
+ 25:          0          0          0          0     GICv3 292 Level     f34c0000.c2d
+ 33:          0          0          0          0     GICv3 196 Edge      gimbal_irq
+ 34:          0          0          0          0     GICv3 369 Level     f5f00000.tzasc
+ 35:          0          0          0          0     GICv3 378 Level     f5f00000.tzasc
+ 36:          0          0          0          0     GICv3 367 Level     f5f00000.tzasc
+ 37:          0          0          0          0     GICv3 366 Level     f5f00000.tzasc
+ 38:          0          0          0          0     GICv3 371 Level     f5f00000.tzasc
+ 39:          0          0          0          0     GICv3 370 Level     f5f00000.tzasc
+ 40:          0          0          0          0     GICv3 368 Level     f5f00000.tzasc
+ 44:         43          0          0          0     GICv3 188 Level     scmi_ipcm
+ 48:          0          0          0          0  gpio-dwapb0-2   2 Edge      f9304000.dwsd0 cd
+177:       1524          0          0          0     GICv3 186 Level     icc interrtupt
+IPI0:      3553       6445       5107       3924       Rescheduling interrupts
+IPI1:        17         12         19         16       Function call interrupts
+IPI2:         0          0          0          0       CPU stop interrupts
+IPI3:         0          0          0          0       CPU stop (for crash dump) interrupts
+IPI4:         0          0          0          0       Timer broadcast interrupts
+IPI5:         0          0          0          0       IRQ work interrupts
+IPI6:         0          0          0          0       CPU wake-up interrupts
+Err:          0

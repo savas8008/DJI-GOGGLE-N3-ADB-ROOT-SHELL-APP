@@ -1,0 +1,11 @@
+service dji_arhome /system/bin/dji_arhome
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.arhome_service=1
+    start dji_arhome
+
+on property:dji.arhome_service=0
+    stop  dji_arhome

@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "crc": 6242,
+    "timeout_us": 550,
+    "timeout_ratio": 1.15,
+    "cmodel_tag": "0000000000000000000000000000000000000000",
+    "motion_mask_tiny":
+    {
+        "debug": 0,
+        "dx": 0,
+        "dy": 0,
+        "luma_weight": 128,
+        "max_ratio": [64, 32],
+        "cost_thre": [8, 256],
+        "lpf_coef": [0, 64, 0],
+        "ds_lpf_coef": [16, 16, 16, 16]
+    }
+}

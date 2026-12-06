@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "crc": 0,
+    "timeout_ms": 0,
+    "cmodel_tag": "",
+    "dr_metering": {
+        "debug": 0,
+        "enable": 1,
+        "local_sat_hist_range_start": 16609444,
+        "local_sat_hist_range_end": 16777216,
+        "local_sat_hist_mean_ref": 3355443,
+        "sat_hist_range_start": 16693330,
+        "sat_hist_range_end": 16777216,
+        "sat_hist_mean_ref": 3355443,
+        "ev_gap": 1.5
+    }
+}

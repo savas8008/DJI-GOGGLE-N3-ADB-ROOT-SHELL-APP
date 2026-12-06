@@ -1,0 +1,1486 @@
+<6>[    0.000000][    T0] 000: (swapper) Booting Linux on physical CPU 0x0000000000 [0x412fd050]
+<5>[    0.000000][    T0] 000: (swapper) Linux version 5.4.123-rt59-g9f5c230d0af7-ab29024 (jenkins@android-6and9-ci-18.04-slim-img-release-w99v2) (real-aarch64-linux-android-gcc (GCC) 4.9.x 20150123 (prerelease), GNU ld (binutils-2.27-41d8fcb) 2.27.0.20170315) #4 SMP PREEMPT_RT Wed Mar 25 12:27:08 CST 2026
+<5>[    0.000000][    T0] 000: (swapper) [kernel init]: setup_arch start. 
+<6>[    0.000000][    T0] 000: (swapper) Machine model: DJI E3T ZV300 low power(charger) platform
+<6>[    0.000000][    T0] 000: (swapper) earlycon: uart8250 at MMIO32 0x00000000f8020000 (options '')
+<6>[    0.000000][    T0] 000: (swapper) printk: bootconsole [uart8250] enabled
+<6>[    0.000000][    T0] 000: (swapper) kmemleak: Kernel memory leak detector disabled
+<6>[    0.000000][    T0] 000: (swapper) crashkernel reserved: 0x0000000001e00000 - 0x0000000002a00000 (12 MB)
+<6>[    0.000000][    T0] 000: (swapper) hcs: normal mode
+<6>[    0.000000][    T0] 000: (swapper) OF: fdt:   size is 1112554, allocating...
+<7>[    0.000000][    T0] 000: (swapper) On node 0 totalpages: 244224
+<7>[    0.000000][    T0] 000: (swapper)   DMA32 zone: 3816 pages used for memmap
+<7>[    0.000000][    T0] 000: (swapper)   DMA32 zone: 0 pages reserved
+<7>[    0.000000][    T0] 000: (swapper)   DMA32 zone: 244224 pages, LIFO batch:63
+<6>[    0.000000][    T0] 000: (swapper) psci: probing for conduit method from DT.
+<6>[    0.000000][    T0] 000: (swapper) psci: PSCIv1.1 detected in firmware.
+<6>[    0.000000][    T0] 000: (swapper) psci: Using standard PSCI v0.2 function IDs
+<6>[    0.000000][    T0] 000: (swapper) psci: Trusted OS migration not required
+<6>[    0.000000][    T0] 000: (swapper) psci: SMC Calling Convention v1.1
+<5>[    0.000000][    T0] 000: (swapper) [kernel init]: setup_arch end. 
+<6>[    0.000000][    T0] 000: (swapper) percpu: Embedded 19 pages/cpu s37648 r8192 d31984 u77824
+<7>[    0.000000][    T0] 000: (swapper) pcpu-alloc: s37648 r8192 d31984 u77824 alloc=19*4096
+<7>[    0.000000][    T0] 000: (swapper) pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+<6>[    0.000000][    T0] 000: (swapper) Detected VIPT I-cache on CPU0
+<6>[    0.000000][    T0] 000: (swapper) CPU features: detected: GIC system register CPU interface
+<6>[    0.000000][    T0] 000: (swapper) CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+<6>[    0.000000][    T0] 000: (swapper) Built 1 zonelists, mobility grouping on.  Total pages: 240408
+<5>[    0.000000][    T0] 000: (swapper) [kernel init]: Kernel command line: earlycon=uart8250,mmio32,0xf8020000 no_console_suspend console=secS0 921600 user_debug=255 audit=1 mp_state=production  androidboot.hardware=e3t splashboot=zv900 coherent_pool=0x100000 kmemleak=off crashkernel=12M maxcpus=4 security=selinux androidboot.selinux=enforcing audit=1 androidboot.veritymode=enforcing chip_sn=060918393959534150 board_sn=8EJXMC70A101BJ     production_sn=8HAXN170A156VT       androidboot.slot_suffix=2 androidboot.android_dt_dir=/proc/device-tree/firmware_b/android/ androidboot.hw_version=02.02.01.00 ptn_panic=0x0002000000,0x0001000000 ptn_media=0x01c9400000,0x0008bfb000 androidboot.mode=Charger fc_sn_addr=F2801000 androidboot.active=00010000 androidboot.verity=1 androidboot.secure_debug=0 wifi_key=b02338a6 quiet @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+<6>[    0.000000][    T0] 000: (swapper) audit: enabled (after initialization)
+<6>[    0.000000][    T0] 000: (swapper) audit: enabled (after initialization)
+<6>[    0.000000][    T0] 000: (swapper) Dentry cache hash table entries: 131072 (order: 10, 4194304 bytes, linear)
+<6>[    0.000000][    T0] 000: (swapper) Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+<6>[    0.000000][    T0] 000: (swapper) mem auto-init: stack:off, heap alloc:off, heap free:off
+<6>[    0.000000][    T0] 000: (swapper) Memory: 449428K/976896K available (9918K kernel code, 2046K rwdata, 4544K rodata, 576K init, 11978K bss, 527468K reserved, 0K cma-reserved)
+<6>[    0.000000][    T0] 000: (swapper) SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+<6>[    0.000000][    T0] 000: (swapper) knotify_early_init
+<6>[    0.000000][    T0] 000: (swapper/0) rcu: Preemptible hierarchical RCU implementation.
+<6>[    0.000000][    T0] 000: (swapper/0) rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+<6>[    0.000000][    T0] 000: (swapper/0) rcu: 	RCU_SOFTIRQ processing moved to rcuc kthreads.
+<6>[    0.000000][    T0] 000: (swapper/0) 	No expedited grace period (rcu_normal_after_boot).
+<6>[    0.000000][    T0] 000: (swapper/0) 	Tasks RCU enabled.
+<6>[    0.000000][    T0] 000: (swapper/0) rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+<6>[    0.000000][    T0] 000: (swapper/0) NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+<6>[    0.000000][    T0] 000: (swapper/0) GICv3: 544 SPIs implemented
+<6>[    0.000000][    T0] 000: (swapper/0) GICv3: 0 Extended SPIs implemented
+<6>[    0.000000][    T0] 000: (swapper/0) GICv3: Distributor has no Range Selector support
+<6>[    0.000000][    T0] 000: (swapper/0) GICv3: 16 PPIs implemented
+<6>[    0.000000][    T0] 000: (swapper/0) GICv3: no VLPI support, no direct LPI support
+<6>[    0.000000][    T0] 000: (swapper/0) GICv3: CPU0: found redistributor 0 region 0:0x00000000ff040000
+<5>[    0.000000][    T0] 000: (swapper/0) random: get_random_bytes called from start_kernel+0x2cc/0x4ac with crng_init=0
+<6>[    0.000000][    T0] 000: (swapper/0) media4_pll is enabled @ 1305600000
+<6>[    0.000000][    T0] 000: (swapper/0) fg_pll is enabled @ 614400000
+<6>[    0.000000][    T0] 000: (swapper/0) media2_pll is enabled @ 1651200000
+<6>[    0.000000][    T0] 000: (swapper/0) media0_pll is enabled @ 2376000000
+<6>[    0.000000][    T0] 000: (swapper/0) media1_pll is enabled @ 1401600000
+<6>[    0.000000][    T0] 000: (swapper/0) sys_pll is enabled @ 1600000000
+<6>[    0.000000][    T0] 000: (swapper/0) acpu_pll is enabled @ 1200000000
+<6>[    0.000000][    T0] 000: (swapper/0) arch_timer: cp15 timer(s) running at 3.84MHz (phys).
+<6>[    0.000000][    T0] 000: (swapper/0) clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1c570327e, max_idle_ns: 881590404752 ns
+<6>[    0.000000][    T0] 000: (swapper/0) sched_clock: 56 bits at 3840kHz, resolution 260ns, wraps every 4398046510987ns
+<5>[    0.001742][    T0] 000: (swapper/0) [kernel init]: time_init end. 
+<6>[    0.001765][    T0] 000: (swapper/0) clocksource: Switched to clocksource arch_sys_counter
+<6>[    0.001817][    T0] 000: (swapper/0) printk: console [secS0] enabled
+<6>[    0.001823][    T0] 000: (swapper/0) printk: bootconsole [uart8250] disabled
+<6>[    0.001881][    T0] 000: (swapper/0) Console: colour dummy device 80x25
+<6>[    0.001915][    T0] 000: (swapper/0) Calibrating delay loop (skipped), value calculated using timer frequency.. 7.68 BogoMIPS (lpj=38400)
+<6>[    0.001921][    T0] 000: (swapper/0) pid_max: default: 32768 minimum: 301
+<6>[    0.002010][    T0] 000: (swapper/0) LSM: Security Framework initializing
+<6>[    0.002039][    T0] 000: (swapper/0) SELinux:  Initializing.
+<6>[    0.002140][    T0] 000: (swapper/0) Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+<6>[    0.002151][    T0] 000: (swapper/0) Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+<5>[    0.003079][    T0] 000: (swapper/0) [kernel init]: thread0 idle. 
+<5>[    0.003112][    T1] 000: (swapper/0) [kernel init]: kernel_init_freeable start run. 
+<6>[    0.003612][    T1] 000: (swapper/0) ASID allocator initialised with 32768 entries
+<6>[    0.003709][    T1] 000: (swapper/0) rcu: Hierarchical SRCU implementation.
+<6>[    0.006597][    T1] 000: (swapper/0) smp: Bringing up secondary CPUs ...
+<6>[    0.030048][    T0] 001: (swapper/1) Detected VIPT I-cache on CPU1
+<6>[    0.030076][    T0] 001: (swapper/1) GICv3: CPU1: found redistributor 100 region 0:0x00000000ff060000
+<6>[    0.030105][    T0] 001: (swapper/1) CPU1: Booted secondary processor 0x0000000100 [0x412fd050]
+<6>[    0.030849][    T0] 002: (swapper/2) Detected VIPT I-cache on CPU2
+<6>[    0.030874][    T0] 002: (swapper/2) GICv3: CPU2: found redistributor 200 region 0:0x00000000ff080000
+<6>[    0.030898][    T0] 002: (swapper/2) CPU2: Booted secondary processor 0x0000000200 [0x412fd050]
+<6>[    0.031569][    T0] 003: (swapper/3) Detected VIPT I-cache on CPU3
+<6>[    0.031589][    T0] 003: (swapper/3) GICv3: CPU3: found redistributor 300 region 0:0x00000000ff0a0000
+<6>[    0.031608][    T0] 003: (swapper/3) CPU3: Booted secondary processor 0x0000000300 [0x412fd050]
+<6>[    0.031694][    T1] 000: (swapper/0) smp: Brought up 1 node, 4 CPUs
+<6>[    0.031700][    T1] 000: (swapper/0) SMP: Total of 4 processors activated.
+<6>[    0.031704][    T1] 000: (swapper/0) CPU features: detected: Privileged Access Never
+<6>[    0.031707][    T1] 000: (swapper/0) CPU features: detected: User Access Override
+<6>[    0.031709][    T1] 000: (swapper/0) CPU features: detected: 32-bit EL0 Support
+<6>[    0.031712][    T1] 000: (swapper/0) CPU features: detected: Common not Private translations
+<6>[    0.031715][    T1] 000: (swapper/0) CPU features: detected: RAS Extension Support
+<6>[    0.031717][    T1] 000: (swapper/0) CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+<6>[    0.031720][    T1] 000: (swapper/0) CPU features: detected: CRC32 instructions
+<6>[    0.032173][    T1] 000: (swapper/0) CPU: All CPU(s) started at EL1
+<6>[    0.032196][   T14] 000: (migration/0) alternatives: patching kernel code
+<6>[    0.032921][    T1] 000: (swapper/0) CPU3: update max cpu_capacity 1024
+<5>[    0.033148][    T1] 000: (swapper/0) [kernel init]: driver_init start. 
+<6>[    0.033574][    T1] 000: (swapper/0) devtmpfs: initialized
+<6>[    0.041814][   T21] 001: (ksoftirqd/1) CPU2: update max cpu_capacity 1024
+<5>[    0.064675][    T1] 000: (swapper/0) [kernel init]: driver_init end. 
+<5>[    0.064766][    T1] 000: (swapper/0) [kernel init]: do_initcalls start. 
+<6>[    0.066305][    T1] 001: (swapper/0) clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+<6>[    0.066322][    T1] 001: (swapper/0) futex hash table entries: 1024 (order: 5, 131072 bytes, linear)
+<6>[    0.066612][    T1] 001: (swapper/0) pinctrl core: initialized pinctrl subsystem
+<3>[    0.066959][    T1] 001: (swapper/0) boot reason : (Cold Boot)
+<6>[    0.066963][    T1] 001: (swapper/0) hardware reset source:0x0
+<6>[    0.066967][    T1] 001: (swapper/0) software reset source:0x0
+<6>[    0.066969][    T1] 001: (swapper/0) last poweroff die step:0x0 die_step_reg:0x604
+<6>[    0.067666][    T1] 001: (swapper/0) NET: Registered protocol family 16
+<6>[    0.072111][    T1] 001: (swapper/0) DMA: preallocated 1024 KiB pool for atomic allocations
+<6>[    0.072136][    T1] 001: (swapper/0) audit: initializing netlink subsys (enabled)
+<5>[    0.072358][   T42] 001: (kauditd) audit: type=2000 audit(0.069:1): state=initialized audit_enabled=1 res=1
+<3>[    0.072980][   T41] 001: (kworker/u8:1) kpanic_init_async: kpanic,device-type not found
+<6>[    0.072988][   T41] 001: (kworker/u8:1) kpanic part initilized with start(0x2000000), end(0x3000000)
+<3>[    0.073369][   T41] 001: (kworker/u8:1) target_mmc_prepare: Cannot get phy-dl1-cfg
+<6>[    0.073863][   T41] 001: (kworker/u8:1) kpanic_init_async: 'dji,optee_ramconsole' not defined
+<6>[    0.073868][   T41] 001: (kworker/u8:1) Android kernel panic handler initialized
+<6>[    0.073934][    T1] 003: (swapper/0) hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+<6>[    0.075679][    T1] 003: (swapper/0) printk: console [pstore-1] enabled
+<6>[    0.075687][    T1] 003: (swapper/0) pstore: Registered ramoops as persistent store backend
+<6>[    0.075690][    T1] 003: (swapper/0) ramoops: using 0x100000@0x3b900000, ecc: 0
+<6>[    0.100263][    T1] 003: (swapper/0) dji-hwlock f8041000.hw_lock_nsec: hwlock init done! 8 locks registered!
+<6>[    0.118611][    T1] 001: (swapper/0) pinctrl-single f5e45000.pinmux: 1024 pins, size 4096
+<3>[    0.125179][    T7] 002: (kworker/u8:0) fulldump_init_async: fulldump,memory size exceeds the partition size
+<4>[    0.125336][    T7] 002: (kworker/u8:0) wlk index 0 pmx f5e45000 1000 4 268
+<3>[    0.125400][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 1
+<4>[    0.125404][    T7] 002: (kworker/u8:0) wlk index 1 gpio0 f8036000 1000 0 74
+<3>[    0.125427][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 2
+<4>[    0.125430][    T7] 002: (kworker/u8:0) wlk index 2 gpio1 f8037000 1000 0 74
+<3>[    0.125447][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 3
+<4>[    0.125449][    T7] 002: (kworker/u8:0) wlk index 3 gpio2 f8038000 1000 0 74
+<3>[    0.125496][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 4
+<4>[    0.125499][    T7] 002: (kworker/u8:0) wlk index 4 gpio3 f8039000 1000 0 74
+<3>[    0.125516][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 5
+<4>[    0.125519][    T7] 002: (kworker/u8:0) wlk index 5 m0_gpio f5e48000 1000 0 74
+<6>[    0.126782][    T1] 001: (swapper/0) sgm3804_init
+<3>[    0.126808][    T1] 001: (swapper/0) Driver 'scmi-reset' was unable to register with bus_type 'scmi_protocol' because the bus was not initialized.
+<5>[    0.127215][    T1] 001: (swapper/0) SCSI subsystem initialized
+<6>[    0.127867][    T1] 001: (swapper/0) usbcore: registered new interface driver usbfs
+<6>[    0.127910][    T1] 001: (swapper/0) usbcore: registered new interface driver hub
+<6>[    0.127946][    T1] 001: (swapper/0) usbcore: registered new device driver usb
+<6>[    0.128024][    T1] 001: (swapper/0) mc: Linux media interface: v0.10
+<6>[    0.128050][    T1] 001: (swapper/0) videodev: Linux video capture interface: v2.00
+<6>[    0.128072][    T1] 001: (swapper/0) pps_core: LinuxPPS API ver. 1 registered
+<6>[    0.128075][    T1] 001: (swapper/0) pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+<6>[    0.128086][    T1] 001: (swapper/0) PTP clock support registered
+<6>[    0.128260][   T41] 000: (kworker/u8:1) i2c_designware_async f5e46000.m0_i2c0: running with Bus Clear recovery mode!
+<6>[    0.128296][    T7] 002: (kworker/u8:0) i2c_designware_async f8059000.i2c7: running with Bus Clear recovery mode!
+<6>[    0.128347][    T1] 001: (swapper/0) sdhci-dji-emmc f9300000.dwmmc0: no io standard defined
+<6>[    0.134845][    T1] 001: (swapper/0) start mmc host:mmc0, caps:0x438f074f, caps2:0x402a4020, flags:0x0,max_busy_timeout:0x5368709, max_req_size_in_bytes:1048576
+<6>[    0.134863][    T1] 001: (swapper/0) mmc0: SDHCI controller on f9300000.dwmmc0 [f9300000.dwmmc0] using ADMA, flags:0x4c083, quirks:0x80000, quirks2:0x20000088,caps:0x246cc899, caps1:0x8000077, max_clk:200000000, timeout_clk:25000
+<6>[    0.134971][   T22] 001: (kworker/1:0) mmc0: mmc_rescan_try_freq: trying to init card at 400000 Hz
+<6>[    0.135170][   T22] 001: (kworker/1:0) mmc0: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.135913][    T1] 001: (swapper/0) arm-scmi soc:scmi: SCMI Protocol v1.0 'dji:dji' Firmware version 0x2030000
+<6>[    0.136978][   T22] 001: (kworker/1:0) mmc0: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 15
+<6>[    0.138958][    T1] 000: (swapper/0) scmi-power-domain scmi_dev.1: VISUB get bulk regulators num: 1
+<6>[    0.141609][    T1] 000: (swapper/0) Advanced Linux Sound Architecture Driver Initialized.
+<6>[    0.142314][   T22] 001: (kworker/1:0) mmc0: mmc_send_cxd_native: CMD2 arg 00000000, flags 00000007, err 0, resp 15010038 47544634 52068495 c042ca00, print_cnt: 16
+<5>[    0.143156][    T1] 001: (swapper/0) VFS: Disk quotas dquot_6.6.0
+<6>[    0.143205][    T1] 001: (swapper/0) VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+<6>[    0.143221][   T22] 001: (kworker/1:0) mmc0: mmc_send_cxd_native: CMD9 arg 00010000, flags 00000007, err 0, resp d0270132 0f5903ff f6dbffef 8e404000, print_cnt: 15
+<6>[    0.143228][   T22] 001: (kworker/1:0) mmc manfid: 0x15
+<6>[    0.143564][   T22] 001: (kworker/1:0) mmc0: _mmc_select_card: CMD7 arg 00010000, flags 00000015, err 0, resp 00000700 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.144360][    T1] 001: (swapper/0) typec-dji-otg f910c000.typecotg: successful probe typec dji OTG device.
+<6>[    0.144695][    T1] 001: (swapper/0) thermal_sys: Registered thermal governor 'step_wise'
+<6>[    0.145457][    T1] 001: (swapper/0) NET: Registered protocol family 2
+<6>[    0.145572][    T1] 001: (swapper/0) IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+<6>[    0.146369][    T1] 001: (swapper/0) tcp_listen_portaddr_hash hash table entries: 512 (order: 3, 40960 bytes, linear)
+<6>[    0.146404][    T1] 001: (swapper/0) TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+<6>[    0.146526][    T1] 001: (swapper/0) TCP bind hash table entries: 8192 (order: 7, 589824 bytes, linear)
+<6>[    0.146895][    T1] 001: (swapper/0) TCP: Hash tables configured (established 8192 bind 8192)
+<6>[    0.147025][    T1] 001: (swapper/0) UDP hash table entries: 512 (order: 4, 81920 bytes, linear)
+<6>[    0.147097][    T1] 001: (swapper/0) UDP-Lite hash table entries: 512 (order: 4, 81920 bytes, linear)
+<6>[    0.147329][    T1] 001: (swapper/0) NET: Registered protocol family 1
+<6>[    0.147560][    T1] 001: (swapper/0) Unpacking initramfs...
+<3>[    0.154319][   T22] 001: (kworker/1:0) read ext_csd: mmc lifetime 1 1
+<6>[    0.158841][   T22] 001: (kworker/1:0) mmc0, the cid is 0x15 
+<6>[    0.162250][   T22] 001: (kworker/1:0) sdhci-dji-emmc f9300000.dwmmc0: mmc0: hardware tuning result: 99
+<6>[    0.162342][   T22] 001: (kworker/1:0) mmc0: new HS200 MMC card at address 0001, erase_shift:10, pref_erase:8192
+<6>[    0.164020][   T22] 001: (kworker/1:0) sdhci-dji-emmc f9300000.dwmmc0: mmc0: Save tuning result success
+<6>[    0.177528][    T1] 001: (swapper/0) Freeing initrd memory: 10808K
+<6>[    0.179866][    T1] 003: (swapper/0) hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+<6>[    0.180440][    T1] 003: (swapper/0) DJI knotify init OK!
+<5>[    0.181921][    T1] 002: (swapper/0) Initialise system trusted keyrings
+<6>[    0.182079][    T1] 002: (swapper/0) workingset: timestamp_bits=46 max_order=17 bucket_order=0
+<6>[    0.182234][    T1] 002: (swapper/0) nullfs: version [0.8] initialized
+<5>[    0.183090][    T1] 002: (swapper/0) Asymmetric key parser 'x509' registered
+<5>[    0.183095][    T7] 003: (kworker/u8:0) Key type asymmetric registered
+<6>[    0.183284][    T1] 003: (swapper/0) io scheduler mq-deadline registered
+<6>[    0.183289][    T1] 003: (swapper/0) io scheduler kyber registered
+<6>[    0.185167][    T1] 003: (swapper/0) djidssI dji_dsc_init	[887]:dji_dsc mod init, ret 0!
+<6>[    0.185414][    T1] 003: (swapper/0) dji_lm3631_init: entry
+<6>[    0.185440][    T1] 003: (swapper/0) dji_lm3631_init: end
+<3>[    0.185444][    T1] 003: (swapper/0) Error: Driver 'dji_panel_i2c_ctrl' is already registered, aborting...
+<7>[    0.185876][   T89] 002: (kworker/2:1) VOSUB: Power-off latency 7292 ns, start: 184106770 ns
+<3>[    0.187427][    T7] 002: (kworker/u8:0) djivisi video_in_probe	[759]:video_in device probe success
+<7>[    0.187596][    T1] 003: (swapper/0) VISUB_MCTFSUB_OTHER: Power-on latency 1041 ns, start: 185833854 ns
+<3>[    0.187964][    T7] 002: (kworker/u8:0) djivisi dji_vis_init_async	[93]:dji_vis_init
+<6>[    0.187992][   T41] 000: (kworker/u8:1) djidssI tc358775_init	[1004]:tc358775 mod init, ret 0
+<6>[    0.187998][   T41] 000: (kworker/u8:1) djidssI display_consumer_init	[1142]:dji_display_consumer driver init
+<6>[    0.188144][   T41] 000: (kworker/u8:1) djidssI dji_consumer_bind	[1038]:display consumer probe begin...
+<6>[    0.188169][   T41] 000: (kworker/u8:1) djidssI dji_logo_init_logo_config	[663]:not get panel_id, set default:27
+<6>[    0.188176][   T41] 000: (kworker/u8:1) djidssI dji_logo_init_logo_config	[725]:init logo config success, res: 0, w: 1920, h: 1080, fmt: 0
+<6>[    0.188182][   T41] 000: (kworker/u8:1) djidssI dji_logo_init_logo_control	[760]:update phase_num: 1
+<6>[    0.188186][   T41] 000: (kworker/u8:1) djidssI dji_logo_init_logo_control	[768]:update end_sig: 0x30
+<6>[    0.188193][   T41] 000: (kworker/u8:1) djidssI dji_logo_init_logo_control	[889]:load_info_num: 0, mask: 16, name: /logo, fb_type: 2
+<6>[    0.188200][   T41] 000: (kworker/u8:1) djidssI disp_dev_reset	[3093]:display device reset successs
+<6>[    0.188453][   T41] 001: (kworker/u8:1) djidssI dji_consumer_bind	[1071]:display consumer probe success
+<6>[    0.188459][  T107] 000: (boot_logo) djidssI logo_kthread_main	[1289]:start...
+<6>[    0.188464][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<6>[    0.188464][   T41] 001: (kworker/u8:1) dji_display dji_display.0: bound soc:display_consumer (ops dji_consumer_component_ops)
+<3>[    0.188469][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.188485][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<7>[    0.190583][    T1] 003: (swapper/0) VISUB_MCTFSUB_OTHER: Power-off latency 1302 ns, start: 188820833 ns
+<7>[    0.190764][    T1] 003: (swapper/0) VISUB_MCTFSUB_OTHER: Power-on latency 1042 ns, start: 189002343 ns
+<7>[    0.191598][    T1] 003: (swapper/0) VISUB_MCTFSUB_OTHER: Power-off latency 781 ns, start: 189836979 ns
+<7>[    0.191698][    T1] 003: (swapper/0) VISUB_MCTFSUB_OTHER: Power-on latency 781 ns, start: 189937239 ns
+<7>[    0.194565][    T1] 000: (swapper/0) VISUB_MCTFSUB_OTHER: Power-off latency 781 ns, start: 192802864 ns
+<6>[    0.194848][    T1] 000: (swapper/0) dji unrd driver initialized
+<4>[    0.194985][    T1] 000: (swapper/0) sysak module loaded.
+<6>[    0.195318][    T1] 000: (swapper/0) On-Chip-Timer f8114000.oct_3_84M: 3840000Hz clock source with id#0, mask:1FFFFF, address:f8114000 probe done
+<6>[    0.195338][    T1] 000: (swapper/0) On-chip-timer clock source with id#0, counter = 5238822
+<6>[    0.195470][    T1] 000: (swapper/0) Oct get delta 1170697 between systime 1364407 boottime 193710.
+<6>[    0.195659][    T1] 000: (swapper/0) On-Chip-Timer f8116000.peri_timestamp: 3840000Hz clock source with id#1, mask:1FFFFF, address:f8116000 probe done
+<6>[    0.195732][    T1] 000: (swapper/0) On-chip-timer clock source with id#1, counter = 5240281
+<6>[    0.195860][    T1] 000: (swapper/0) Oct get delta 1170697 between systime 1364797 boottime 194100.
+<6>[    0.196472][   T41] 001: (kworker/u8:1) tzasc port 0 configured with 1 filters, 9 regions
+<6>[    0.196597][    T7] 003: (kworker/u8:0) isr monitor work with monitor-period(1000), burst-irq-avg(40000)
+<6>[    0.196890][   T41] 001: (kworker/u8:1) tzasc port 1 configured with 1 filters, 9 regions
+<6>[    0.197041][   T41] 001: (kworker/u8:1) tzasc port 2 configured with 1 filters, 9 regions
+<6>[    0.197176][   T41] 001: (kworker/u8:1) tzasc port 3 configured with 1 filters, 9 regions
+<6>[    0.197279][    T1] 002: (swapper/0) dji_breakpoint initialization done!
+<6>[    0.197306][   T41] 001: (kworker/u8:1) tzasc port 4 configured with 1 filters, 9 regions
+<6>[    0.197429][   T41] 001: (kworker/u8:1) tzasc port 5 configured with 1 filters, 9 regions
+<6>[    0.197552][   T41] 001: (kworker/u8:1) tzasc port 6 configured with 1 filters, 9 regions
+<6>[    0.197558][   T41] 001: (kworker/u8:1) TZASC limit: 0x20000000 0x43e00000 0x00000000 0xffffffc0
+<6>[    0.197788][   T41] 001: (kworker/u8:1) tzasc f5f00000.tzasc: TZASC setup succesed
+<6>[    0.197796][   T41] 001: (kworker/u8:1) 15 register master ip tzasc callback successfully!
+<6>[    0.198058][    T7] 001: (kworker/u8:0) DJI ISR-MONITOR initialized
+<3>[    0.199362][    T1] 002: (swapper/0) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<3>[    0.199432][    T1] 002: (swapper/0) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<6>[    0.199700][    T1] 002: (swapper/0) Serial: 8250/16550 driver, 8 ports, IRQ sharing disabled
+<6>[    0.202029][    T1] 002: (swapper/0) f8020000.uart: ttyS0 at MMIO 0xf8020000 (irq = 21, base_baud = 2400000) is a 16550A
+<6>[    0.202332][    T1] 002: (swapper/0) uraw: add uart raw device ttyS0_raw
+<6>[    0.202891][    T1] 002: (swapper/0) [drm] Register 2 platform drivers success.
+<4>[    0.203184][   T16] 000: (cpuhp/0) cacheinfo: Unable to detect cache hierarchy for CPU 0
+<7>[    0.203266][    T1] 002: (swapper/0) mfi_i2c_client addr:16
+<7>[    0.203271][    T1] 002: (swapper/0) mfi_i2c_client timeout: 1 s
+<7>[    0.203452][    T1] 002: (swapper/0) applecp module init ok
+<6>[    0.203579][    T1] 002: (swapper/0) suspend monitor probe
+<6>[    0.203933][    T1] 002: (swapper/0) i2c /dev entries driver
+<6>[    0.204902][    T1] 002: (swapper/0) libphy: Fixed MDIO Bus: probed
+<6>[    0.204955][    T1] 002: (swapper/0) usbcore: registered new interface driver cdc_ether
+<6>[    0.204990][    T1] 002: (swapper/0) usbcore: registered new interface driver cdc_eem
+<6>[    0.205017][    T1] 002: (swapper/0) usbcore: registered new interface driver net1080
+<6>[    0.205043][    T1] 002: (swapper/0) usbcore: registered new interface driver rndis_host
+<6>[    0.205069][    T1] 002: (swapper/0) usbcore: registered new interface driver cdc_subset
+<6>[    0.205110][    T1] 002: (swapper/0) usbcore: registered new interface driver cdc_ncm
+<6>[    0.205150][    T1] 002: (swapper/0) usbcore: registered new interface driver qmi_wwan_f
+<6>[    0.205184][    T1] 002: (swapper/0) usbcore: registered new interface driver qmi_wwan_q
+<6>[    0.205211][    T1] 002: (swapper/0) usbcore: registered new interface driver qmi_wwan
+<4>[    0.205544][    T1] 002: (swapper/0) dji_composite_phy f9311000.usbphy: missing hsp_sc memory resource
+<6>[    0.205577][    T1] 002: (swapper/0) dji_composite_phy f9311000.usbphy: ssp-phy config not found
+<6>[    0.206197][    T1] 002: (swapper/0) dwc3 f9100000.usb: dwc3_clk_enable
+<6>[    0.206257][    T1] 002: (swapper/0) dji_composite_phy f9311000.usbphy: comp_phy_init
+<6>[    0.206846][    T1] 002: (swapper/0) dwc3 f9100000.usb: dwc3_core_off
+<6>[    0.206872][    T1] 002: (swapper/0) dwc3 f9100000.usb: dwc3_clk_disable
+<6>[    0.206882][    T1] 002: (swapper/0) dji_composite_phy f9311000.usbphy: control phy power: 0
+<6>[    0.206893][    T1] 002: (swapper/0) dji_composite_phy f9311000.usbphy: comp_phy_runtime_suspend
+<7>[    0.206904][    T1] 002: (swapper/0) USBSUB0: Power-off latency 4167 ns, start: 205139062 ns
+<6>[    0.206914][    T1] 002: (swapper/0) dwc3 f9100000.usb: initialize usb mode 3
+<6>[    0.209767][    T1] 002: (swapper/0) usbcore: registered new interface driver cdc_acm
+<6>[    0.209772][    T1] 002: (swapper/0) cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+<6>[    0.209807][    T1] 002: (swapper/0) usbcore: registered new interface driver cdc_wdm
+<6>[    0.209848][    T1] 002: (swapper/0) usbcore: registered new interface driver usb-storage
+<6>[    0.209922][    T1] 002: (swapper/0) usbcore: registered new interface driver option
+<6>[    0.209942][    T1] 002: (swapper/0) usbserial: USB Serial support registered for GSM modem (1-port)
+<7>[    0.210075][    T1] 002: (swapper/0) apple_roleswitch module init ok
+<3>[    0.211079][    T1] 002: (swapper/0) aoa_init: usb aoa module init ok
+<6>[    0.214405][    T1] 003: (swapper/0) usbcore: registered new interface driver uvcvideo
+<6>[    0.214410][    T1] 003: (swapper/0) USB Video Class driver (1.1.1)
+<6>[    0.215334][    T1] 003: (swapper/0) failed to get path in dts, set to default: /data/
+<6>[    0.215690][    T1] 003: (swapper/0) device-mapper: uevent: version 1.0.3
+<6>[    0.215808][   T43] 000: (kworker/u8:2) dw_wdt: scp will handle the pm of wdt
+<6>[    0.215937][    T1] 003: (swapper/0) device-mapper: ioctl: 4.41.0-ioctl (2019-09-16) initialised: dm-devel@redhat.com
+<6>[    0.216795][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:200000000 uv:750000 uvmin:700000 uvmax:800000 latency:200000
+<6>[    0.216810][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:300000000 uv:750000 uvmin:700000 uvmax:800000 latency:200000
+<6>[    0.216821][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:400000000 uv:750000 uvmin:700000 uvmax:800000 latency:150000
+<6>[    0.216831][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:500000000 uv:750000 uvmin:700000 uvmax:800000 latency:150000
+<6>[    0.216841][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:600000000 uv:750000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.216852][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:701000000 uv:750000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.216861][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:800000000 uv:750000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.216871][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:900000000 uv:800000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.216881][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:1000000000 uv:800000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.216891][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:1100000000 uv:800000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.216901][    T1] 003: (swapper/0) cpu cpu0: cpu_opp_table, turbo:0 rate:1200000000 uv:800000 uvmin:700000 uvmax:800000 latency:100000
+<6>[    0.217560][    T1] 003: (swapper/0) sdhci: Secure Digital Host Controller Interface driver
+<6>[    0.217565][    T1] 003: (swapper/0) sdhci: Copyright(c) Pierre Ossman
+<6>[    0.217567][    T1] 003: (swapper/0) sdhci-pltfm: SDHCI platform and OF driver helper
+<6>[    0.217946][    T7] 001: (kworker/u8:0) sdhci-dji f9304000.dwsd0: Got CD GPIO
+<6>[    0.217986][    T7] 001: (kworker/u8:0) sdhci-dji f9304000.dwsd0: no io standard defined
+<6>[    0.218069][   T43] 002: (kworker/u8:2) mmc0: calculated max. discard sectors 9160704 for timeout 5368709 ms
+<6>[    0.218087][   T43] 002: (kworker/u8:2) mmcblk0: mmc0:0001 8GTF4R 7.28 GiB 
+<6>[    0.218133][    T7] 001: (kworker/u8:0) sdhci-dji f9304000.dwsd0: has pwrseq: power-off-delay-ms: 100
+<6>[    0.218479][   T43] 002: (kworker/u8:2) mmc0: calculated max. discard sectors 9160704 for timeout 5368709 ms
+<6>[    0.218505][   T43] 002: (kworker/u8:2) mmcblk0boot0: mmc0:0001 8GTF4R partition 1 4.00 MiB
+<6>[    0.218694][    T1] 003: (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:1600000000 uv:0 uvmin:0 uvmax:0 latency:0
+<6>[    0.218796][    T1] 003: (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:2400000000 uv:0 uvmin:0 uvmax:0 latency:0
+<6>[    0.218808][    T1] 003: (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:3200000000 uv:0 uvmin:0 uvmax:0 latency:0
+<6>[    0.218817][    T1] 003: (swapper/0) scmi-perf scmi_dev.3: ddr_opp_table, turbo:0 rate:3733000000 uv:0 uvmin:0 uvmax:0 latency:0
+<6>[    0.218881][   T43] 002: (kworker/u8:2) mmc0: calculated max. discard sectors 9160704 for timeout 5368709 ms
+<6>[    0.218901][   T43] 002: (kworker/u8:2) mmcblk0boot1: mmc0:0001 8GTF4R partition 2 4.00 MiB
+<6>[    0.219595][    T7] 001: (kworker/u8:0) sdhci-dji f9304000.dwsd0: dji_get_max_timeout_count  set large
+<6>[    0.219715][   T43] 002: (kworker/u8:2) mmcblk0rpmb: mmc0:0001 8GTF4R partition 3 512 KiB, chardev (243:0)
+<6>[    0.220501][   T41] 001: (kworker/u8:1) ccree f811a000.dx_cc44p: ARM CryptoCell 712 Driver: HW version 0xEF840015/0xDCC71200, Driver version 5.0
+<6>[    0.220751][    T1] 003: (swapper/0) usbcore: registered new interface driver usbhid
+<6>[    0.220757][    T1] 003: (swapper/0) usbhid: USB HID core driver
+<6>[    0.221129][    T1] 003: (swapper/0) ashmem: initialized
+<6>[    0.221303][    T7] 001: (kworker/u8:0) start mmc host:mmc1, caps:0x439f060f, caps2:0x804a44a0, flags:0x0,max_busy_timeout:0x21474836, max_req_size_in_bytes:1048576
+<6>[    0.221330][    T1] 003: (swapper/0) logger: created 256K log 'log_main'
+<6>[    0.221491][    T7] 001: (kworker/u8:0) mmc1: SDHCI controller on f9304000.dwsd0 [f9304000.dwsd0] using ADMA, flags:0x4c083, quirks:0x80000, quirks2:0x8,caps:0x2769c899, caps1:0x8000077, max_clk:200000000, timeout_clk:25000
+<6>[    0.221524][    T1] 000: (swapper/0) logger: created 256K log 'log_events'
+<6>[    0.221594][   T22] 001: (kworker/1:0) mmc1: mmc_rescan_try_freq: trying to init card at 400000 Hz
+<6>[    0.221882][    T1] 000: (swapper/0) logger: created 256K log 'log_radio'
+<6>[    0.222063][    T1] 002: (swapper/0) logger: created 256K log 'log_system'
+<6>[    0.223445][    T1] 002: (swapper/0) optee: probing for conduit method from DT.
+<6>[    0.223471][    T1] 002: (swapper/0) optee: revision 3.2 (f300a6ea)
+<6>[    0.223567][    T1] 002: (swapper/0) optee: get tee vcom config success.
+<6>[    0.224140][    T1] 002: (swapper/0) optee: initialized driver
+<6>[    0.224404][   T43] 003: (kworker/u8:2)  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20 p21 p22 p23 p24
+<6>[    0.225023][    T1] 002: (swapper/0) Initializing XFRM netlink socket
+<6>[    0.225048][    T1] 002: (swapper/0) NET: Registered protocol family 17
+<6>[    0.225070][    T1] 002: (swapper/0) NET: Registered protocol family 15
+<6>[    0.226167][    T1] 000: (swapper/0) registered taskstats version 1
+<3>[    0.226274][  T163] 002: (async_call) dump 0 items, miss 0 items
+<3>[    0.226286][    T1] 000: (swapper/0) async_call init successfully, sched_policy: 2, prio: 50
+<6>[    0.226292][    T1] 000: (swapper/0) sched tracer cpumon init
+<6>[    0.226319][    T1] 000: (swapper/0) ktop is not recording dead tasks!
+<6>[    0.226596][    T7] 001: (kworker/u8:0) sched tracer rtmon init
+<6>[    0.226324][    T1] 000: (kworker/u8:3) ktop: max_deadtsk_items = 512
+<5>[    0.226713][  T119] 000: (kworker/u8:3) Loading compiled-in X.509 certificates
+<3>[    0.226723][    T1] 002: (swapper/0) pstore: Invalid compression size for deflate: 0
+<4>[    0.227515][    T1] 002: (swapper/0) dji-pm soc:dji_pm: soc:dji_pm supply soc_pwr not found, using dummy regulator
+<6>[    0.227717][    T1] 002: (swapper/0) dji-pm soc:dji_pm: use dji_power_off version: 0
+<4>[    0.227730][    T1] 002: (swapper/0) dji-pm soc:dji_pm: soc:dji_pm supply omc_1v8 not found, using dummy regulator
+<4>[    0.227793][    T1] 002: (swapper/0) dji-pm soc:dji_pm: soc:dji_pm supply usb_3v3 not found, using dummy regulator
+<4>[    0.227861][    T1] 002: (swapper/0) dji-pm soc:dji_pm: soc:dji_pm supply phy_1v8 not found, using dummy regulator
+<7>[    0.228565][    T7] 003: (kworker/u8:0) CODEC_OTHER: Power-on latency 1302 ns, start: 226801822 ns
+<6>[    0.228812][    T7] 003: (kworker/u8:0) codec_noc's power domain mask is 0x200
+<6>[    0.229075][    T7] 003: (kworker/u8:0) codec_noc init done
+<7>[    0.229101][  T124] 003: (kworker/3:2) CODEC_OTHER: Power-off latency 1302 ns, start: 227338802 ns
+<7>[    0.229132][  T119] 002: (kworker/u8:3) DSPSUB_OTHER: Power-on latency 782 ns, start: 227370572 ns
+<6>[    0.229336][  T119] 002: (kworker/u8:3) dsp_noc's power domain mask is 0x4
+<6>[    0.229589][  T119] 003: (kworker/u8:3) dsp_noc init done
+<7>[    0.229612][  T124] 003: (kworker/3:2) DSPSUB_OTHER: Power-off latency 1042 ns, start: 227850260 ns
+<6>[    0.229717][  T181] 002: (kworker/u8:6) hsp_noc init done
+<7>[    0.230095][  T179] 000: (kworker/u8:5) VOSUB: Power-on latency 9114 ns, start: 228325260 ns
+<6>[    0.230305][  T168] 001: (kworker/u8:4) acpu_noc init done
+<6>[    0.230576][  T184] 003: (kworker/u8:8) ms_noc's power domain mask is 0x800000
+<6>[    0.230621][  T182] 000: (kworker/u8:7) peri_noc init done
+<6>[    0.230679][    T1] 001: (swapper/0) fg_pm f2600000.fg_pm: fg_probe: fg no care regulator!
+<6>[    0.230745][  T184] 003: (kworker/u8:8) ms_noc init done
+<6>[    0.230959][  T179] 000: (kworker/u8:5) vo_noc's power domain mask is 0x20000
+<7>[    0.231267][   T15] 000: (kworker/0:1) VOSUB: Power-off latency 6771 ns, start: 229498958 ns
+<6>[    0.231283][  T179] 000: (kworker/u8:5) vo_noc init done
+<6>[    0.231511][    T1] 001: (swapper/0) sched tracer offcpu_trace init
+<3>[    0.231991][    T1] 001: (swapper/0) longpress gpio get error
+<3>[    0.233867][  T124] 003: (kworker/3:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<6>[    0.233925][   T41] 002: (kworker/u8:1) ccree f811a000.dx_cc44p: ARM ccree device initialized
+<3>[    0.234071][  T124] 003: (kworker/3:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    0.234247][  T124] 003: (kworker/3:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<3>[    0.234470][   T92] 001: (kworker/1:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    0.234664][   T92] 001: (kworker/1:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<5>[    0.234755][    T1] 003: (swapper/0) PM: genpd: Disabling unused power domains
+<6>[    0.236389][    T1] 003: (swapper/0) SP-I simple_panel_init              [4923]:dji_simple_panel mod init, ret 0
+<6>[    0.236403][    T1] 003: (swapper/0) ALSA device list:
+<6>[    0.236406][    T1] 003: (swapper/0)   No soundcards found.
+<5>[    0.236408][    T1] 003: (swapper/0) [kernel init]: do_initcalls end. 
+<7>[    0.236583][  T124] 003: (kworker/3:2) USBSUB1: Power-off latency 4427 ns, start: 234817447 ns
+<7>[    0.236607][  T124] 003: (kworker/3:2) MCTF: Power-off latency 9896 ns, start: 234837239 ns
+<7>[    0.236645][  T124] 003: (kworker/3:2) VISUB: Power-off latency 32552 ns, start: 234852604 ns
+<7>[    0.236663][  T124] 003: (kworker/3:2) 265ENC1: Power-off latency 11198 ns, start: 234892447 ns
+<7>[    0.236680][  T124] 003: (kworker/3:2) 265ENC0: Power-off latency 10677 ns, start: 234909895 ns
+<7>[    0.236694][  T124] 003: (kworker/3:2) 264ENC0: Power-off latency 8593 ns, start: 234925781 ns
+<7>[    0.236708][  T124] 003: (kworker/3:2) DEC0: Power-off latency 9114 ns, start: 234939583 ns
+<7>[    0.236719][  T124] 003: (kworker/3:2) CODECSUB: Power-off latency 7031 ns, start: 234952604 ns
+<7>[    0.236736][  T124] 003: (kworker/3:2) DSP1: Power-off latency 10937 ns, start: 234965885 ns
+<7>[    0.236753][  T124] 003: (kworker/3:2) DSPSUB: Power-off latency 11719 ns, start: 234981510 ns
+<3>[    0.241530][   T92] 001: (kworker/1:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    0.241819][   T92] 001: (kworker/1:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<3>[    0.241918][    T1] 003: (swapper/0) End the kernel init. 
+<6>[    0.241925][    T1] 003: (swapper/0) ===================================================================
+<6>[    0.241928][    T1] 003: (swapper/0)                      Fastboot Timestamp Summary
+<6>[    0.241930][    T1] 003: (swapper/0)     - LK Stat
+<6>[    0.241932][    T1] 003: (swapper/0) 	*** no record here ***
+<6>[    0.241934][    T1] 003: (swapper/0) 	*** Reason: lk timestamp NOT ready ***
+<6>[    0.241936][    T1] 003: (swapper/0)     - Kernel Stat
+<6>[    0.241938][    T1] 003: (swapper/0) 	+ start_kernel            :   1.059713  [ 1059 ms ]
+<6>[    0.241943][    T1] 003: (swapper/0) 	+ time_init_end           :   1.170698  [  110 ms ]
+<6>[    0.241946][    T1] 003: (swapper/0) 	+ start_of_do_initcalls   :   1.233709  [   63 ms ]
+<6>[    0.241949][    T1] 003: (swapper/0) 	+ end_of_do_initcalls     :   1.405355  [  171 ms ]
+<6>[    0.241952][    T1] 003: (swapper/0) 	+ End_of_kernel_init      :   1.410869  [    5 ms ]
+<6>[    0.241955][    T1] 003: (swapper/0) ===================================================================
+<6>[    0.252522][   T22] 001: (kworker/1:0) mmc1: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 14
+<6>[    0.254125][   T22] 001: (kworker/1:0) mmc1: mmc_send_if_cond: CMD8 arg 000001aa, flags 000002f5, err 0, resp 000001aa 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.254777][   T22] 001: (kworker/1:0) mmc1: mmc_send_app_op_cond: CMD41, ocr: 00000000, err:0, i: 100, print_cnt: 16
+<6>[    0.254783][   T22] 001: (kworker/1:0) mmc1: mmc_send_app_op_cond: CMD41 arg 40000000, flags 000000e1, err 0, resp 00ff8000 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.254965][   T22] 001: (kworker/1:0) mmc1: mmc_go_idle: CMD0 arg 00000000, flags 000000c0, err 0, resp 00000000 00000000 00000000 00000000, print_cnt: 13
+<6>[    0.256563][   T22] 001: (kworker/1:0) mmc1: mmc_send_if_cond: CMD8 arg 000001aa, flags 000002f5, err 0, resp 000001aa 00000000 00000000 00000000, print_cnt: 15
+<6>[    0.301796][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    0.301805][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.301809][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    0.302047][    T1] 000: (swapper/0) Run /init as init process
+<14>[    0.306819][    T1] 000: (init) init: [BOOTUP]: init first stage started! 
+<14>[    0.307012][    T1] 000: (init) init: Using Android DT directory /proc/device-tree/firmware_b/android/
+<14>[    0.307218][    T1] 000: (init) init: boot_device_type emmc
+<14>[    0.307426][    T1] 000: (init) init: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+<14>[    0.307959][    T1] 000: (init) init: [libfs_mgr]fs_mgr_read_fstab_default(): failed to find device default fstab
+<14>[    0.308006][    T1] 000: (init) init: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+<14>[    0.308069][    T1] 000: (init) init: wait for '/dev/block/mmcblk0p14' took 0ms
+<14>[    0.308097][    T1] 000: (init) init: wait for '/dev/block/mmcblk0p16' took 0ms
+<6>[    0.308847][   T15] 000: (kworker/0:1) Running trigger_deferred_initcalls_early().
+<14>[    0.312091][    T1] 001: (init) init: [libfs_mgr]Enabling dm-verity for system (mode 2)
+<14>[    0.312144][    T1] 001: (init) init: [libfs_mgr]loading verity table: '1 /dev/block/dm/by-name/system /dev/block/dm/by-name/system 4096 4096 158486 158486 sha256 16b4f29aa2460ceb4c253cb7e70f50ff46b16547673247ff8b87e7ae8d4769f6 aee087a5be3b982978c923f566a94613496b417f2af592639bc80d141e34dfe7 2 ignore_zero_blocks restart_on_corruption'
+<6>[    0.312283][    T1] 001: (init) device-mapper: verity: sha256 using implementation "sha256-generic"
+<6>[    0.321741][    T1] 003: (init) EXT4-fs (dm-0): mounted filesystem with ordered data mode. Opts: (null)
+<14>[    0.321923][    T1] 003: (init) init: [libfs_mgr]__mount(source=/dev/block/dm-0,target=/system,type=ext4)=0: Success
+<6>[    0.323583][   T15] 000: (kworker/0:1) SP-I boe_rs035_init                 [2396]:dji_boe_rs035 mod init, ret 0
+<3>[    0.324087][   T15] 000: (kworker/0:1) address_limit_init: can't find 'dji,address_limit' compatible
+<6>[    0.325161][    T1] 003: (init) EXT4-fs (mmcblk0p16): mounted filesystem with ordered data mode. Opts: (null)
+<14>[    0.325265][    T1] 003: (init) init: [libfs_mgr]__mount(source=/dev/block/mmcblk0p16,target=/vendor,type=ext4)=0: Success
+<14>[    0.329248][    T1] 003: (init) init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+<14>[    0.329423][  T219] 001: (init) init: Parsing file /system/etc/mount/init.mount.rc...
+<14>[    0.329480][    T1] 003: (init) init: [BOOTUP]: first stage selinux setup start! 
+<14>[    0.329510][    T1] 003: (init) init: Loading SELinux policy
+<14>[    0.330715][  T219] 001: (init) init: processing action (init) from (/system/etc/mount/init.mount.rc:1)
+<5>[    0.331692][   T90] 000: (irq/12-mmc0) random: fast init done
+<14>[    0.332222][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/userdata, fs is_extfs, dev_sz is:536870912
+<14>[    0.333428][  T219] 001: (init) init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/by-name/userdata
+<14>[    0.333523][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/userdata, s_blocks_count_lo:131072, s_r_blocks_count_lo:1310
+<14>[    0.333546][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/userdata, has right size, fs_stat is:3
+<14>[    0.333564][  T219] 001: (init) init: [libfs_mgr]Filesystem on /dev/block/by-name/userdata was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x246
+<6>[    0.346788][  T219] 001: (init) EXT4-fs (mmcblk0p22): recovery complete
+<6>[    0.347245][  T219] 001: (init) EXT4-fs (mmcblk0p22): mounted filesystem with ordered data mode. Opts: discard,data=ordered,nodelalloc
+<14>[    0.347356][  T219] 001: (init) init: [libfs_mgr]__mount(source=/dev/block/by-name/userdata,target=/data,type=ext4)=0: Success
+<12>[    0.347431][  T219] 001: (init) init: [libfs_mgr]log_fs_stat() cannot log 
+<12>[    0.347440][  T219] 001: (init) init: fs_stat,/dev/block/by-name/userdata,0xb
+<12>[    0.347446][  T219] 001: (init) init: 
+<14>[    0.347659][  T219] 001: (init) init: Command 'pre_mount_all /vendor/etc/fstab.e3t --early' action=init (/system/etc/mount/init.mount.rc:28) took 16ms and succeeded
+<14>[    0.347961][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/blackbox, fs is_extfs, dev_sz is:4261412864
+<14>[    0.348471][  T219] 001: (init) init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/by-name/blackbox
+<14>[    0.348555][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/blackbox, s_blocks_count_lo:1040384, s_r_blocks_count_lo:10403
+<14>[    0.348574][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/blackbox, has right size, fs_stat is:3
+<14>[    0.348591][  T219] 001: (init) init: [libfs_mgr]Filesystem on /dev/block/by-name/blackbox was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x246
+<6>[    0.364589][    T1] 000: (init) SELinux:  policy capability network_peer_controls=1
+<6>[    0.364602][    T1] 000: (init) SELinux:  policy capability open_perms=1
+<6>[    0.364604][    T1] 000: (init) SELinux:  policy capability extended_socket_class=1
+<6>[    0.364607][    T1] 000: (init) SELinux:  policy capability always_check_network=0
+<6>[    0.364609][    T1] 000: (init) SELinux:  policy capability cgroup_seclabel=0
+<6>[    0.364611][    T1] 000: (init) SELinux:  policy capability nnp_nosuid_transition=0
+<6>[    0.421812][  T107] 001: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    0.421828][  T107] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.421832][  T107] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    0.454858][   T22] 001: (kworker/1:0) mmc1: mmc_send_app_op_cond: CMD41, ocr: 41200000, err:0, i: 85, print_cnt: 15
+<6>[    0.454876][   T22] 001: (kworker/1:0) mmc1: mmc_send_app_op_cond: CMD41 arg 41200000, flags 000000e1, err 0, resp c1ff8000 00000000 00000000 00000000, print_cnt: 15
+<6>[    0.455206][   T22] 001: (kworker/1:0) mmc1: mmc_set_uhs_voltage: CMD11 arg 00000000, flags 00000015, err 0, resp 00000320 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.471900][   T22] 001: (kworker/1:0) mmc1: mmc_send_cxd_native: CMD2 arg 00000000, flags 00000007, err 0, resp 03534453 45333247 80938408 08017800, print_cnt: 14
+<6>[    0.472260][   T22] 001: (kworker/1:0) mmc1: mmc_send_relative_addr: CMD3 arg 00000000, flags 00000075, err 0, resp aaaa0500 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.472819][   T22] 001: (kworker/1:0) mmc1: mmc_send_cxd_native: CMD9 arg aaaa0000, flags 00000007, err 0, resp 400e0032 5b590000 edc87f80 0a404000, print_cnt: 13
+<6>[    0.473157][   T22] 001: (kworker/1:0) mmc1: _mmc_select_card: CMD7 arg aaaa0000, flags 00000015, err 0, resp 00000700 00000000 00000000 00000000, print_cnt: 15
+<6>[    0.474188][   T22] 001: (kworker/1:0) mmc1: mmc_app_send_scr: CMD51 arg 00000000, flags 000000b5, err 0, resp 00000920 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.474195][   T22] 001: (kworker/1:0) mmc1: mmc_app_send_scr: data blksz 8, blocks 1, flags 00000200, bytes transferred 8, data error 0
+<6>[    0.476523][   T22] 001: (kworker/1:0) mmc1: mmc_app_sd_status: CMD13 arg 00000000, flags 000001b5, err 0, resp 00000920 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.476530][   T22] 001: (kworker/1:0) mmc1: mmc_app_sd_status: data blksz 64, blocks 1, flags 00000200, bytes transferred 64, data error 0
+<6>[    0.476536][   T22] 001: (kworker/1:0) sd card erase arg is 0
+<6>[    0.478866][   T22] 001: (kworker/1:0) mmc1: mmc_sd_switch: CMD6 mode: 0, group: 0, value: 0, print_cnt: 32
+<6>[    0.478875][   T22] 001: (kworker/1:0) mmc1: mmc_sd_switch: CMD6 arg 00fffff0, flags 000000b5, err 0, resp 00000900 00000000 00000000 00000000, print_cnt: 32
+<6>[    0.478881][   T22] 001: (kworker/1:0) mmc1: mmc_sd_switch: data blksz 64, blocks 1, flags 00000200, bytes transferred 64, data error 0
+<6>[    0.479414][  T219] 003: (init) EXT4-fs (mmcblk0p21): recovery complete
+<6>[    0.479554][   T22] 001: (kworker/1:0) mmc1: mmc_app_set_bus_width: CMD6 arg 00000002, flags 00000015, err 0, resp 00000920 00000000 00000000 00000000, print_cnt: 16
+<6>[    0.479949][  T219] 003: (init) EXT4-fs (mmcblk0p21): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+<14>[    0.480179][  T219] 003: (init) init: [libfs_mgr]__mount(source=/dev/block/by-name/blackbox,target=/blackbox,type=ext4)=0: Success
+<12>[    0.480310][  T219] 003: (init) init: [libfs_mgr]log_fs_stat() cannot log 
+<12>[    0.480320][  T219] 003: (init) init: fs_stat,/dev/block/by-name/blackbox,0xb
+<12>[    0.480327][  T219] 003: (init) init: 
+<14>[    0.480525][  T219] 003: (init) init: [libfs_mgr]Device is /dev/block/by-name/cali, fs is_extfs, dev_sz is:16777216
+<14>[    0.480971][  T219] 003: (init) init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/by-name/cali
+<14>[    0.481049][  T219] 003: (init) init: [libfs_mgr]Device is /dev/block/by-name/cali, s_blocks_count_lo:4096, s_r_blocks_count_lo:40
+<14>[    0.481069][  T219] 003: (init) init: [libfs_mgr]Device is /dev/block/by-name/cali, has right size, fs_stat is:3
+<14>[    0.481088][  T219] 003: (init) init: [libfs_mgr]Filesystem on /dev/block/by-name/cali was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x246
+<6>[    0.482328][   T22] 001: (kworker/1:0) mmc1: mmc_sd_switch: CMD6 mode: 1, group: 0, value: 3, print_cnt: 31
+<6>[    0.482336][   T22] 001: (kworker/1:0) mmc1: mmc_sd_switch: CMD6 arg 80fffff3, flags 000000b5, err 0, resp 00000900 00000000 00000000 00000000, print_cnt: 31
+<6>[    0.482342][   T22] 001: (kworker/1:0) mmc1: mmc_sd_switch: data blksz 64, blocks 1, flags 00000200, bytes transferred 64, data error 0
+<6>[    0.486366][  T219] 003: (init) EXT4-fs (mmcblk0p5): recovery complete
+<6>[    0.486933][  T219] 003: (init) EXT4-fs (mmcblk0p5): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+<14>[    0.487370][  T219] 003: (init) init: [libfs_mgr]__mount(source=/dev/block/by-name/cali,target=/cali,type=ext4)=0: Success
+<12>[    0.487437][  T219] 003: (init) init: [libfs_mgr]log_fs_stat() cannot log 
+<12>[    0.487446][  T219] 003: (init) init: fs_stat,/dev/block/by-name/cali,0xb
+<12>[    0.487453][  T219] 003: (init) init: 
+<14>[    0.487579][  T219] 003: (init) init: [libfs_mgr]Device is /dev/block/by-name/cache, fs is_extfs, dev_sz is:352321536
+<6>[    0.487995][   T22] 001: (kworker/1:0) sdhci-dji f9304000.dwsd0: mmc1: hardware tuning result: 61
+<14>[    0.488002][  T219] 003: (init) init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/by-name/cache
+<6>[    0.488019][   T22] 001: (kworker/1:0) mmc1: new ultra high speed SDR104 SDHC card at address aaaa, erase_shift:13, pref_erase:8192
+<14>[    0.488072][  T219] 003: (init) init: [libfs_mgr]Device is /dev/block/by-name/cache, s_blocks_count_lo:86016, s_r_blocks_count_lo:860
+<14>[    0.488091][  T219] 003: (init) init: [libfs_mgr]Device is /dev/block/by-name/cache, has right size, fs_stat is:3
+<14>[    0.488109][  T219] 003: (init) init: [libfs_mgr]Filesystem on /dev/block/by-name/cache was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x246
+<6>[    0.488839][   T43] 003: (kworker/u8:2) mmc1: calculated max. discard sectors 2665349120 for timeout 21474836 ms
+<6>[    0.488860][   T43] 003: (kworker/u8:2) mmcblk1: mmc1:aaaa SE32G 29.7 GiB 
+<6>[    0.493744][  T219] 001: (init) EXT4-fs (mmcblk0p20): recovery complete
+<6>[    0.494275][  T219] 001: (init) EXT4-fs (mmcblk0p20): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+<14>[    0.494688][  T219] 001: (init) init: [libfs_mgr]__mount(source=/dev/block/by-name/cache,target=/cache,type=ext4)=0: Success
+<12>[    0.494765][  T219] 001: (init) init: [libfs_mgr]log_fs_stat() cannot log 
+<12>[    0.494774][  T219] 001: (init) init: fs_stat,/dev/block/by-name/cache,0xb
+<12>[    0.494781][  T219] 001: (init) init: 
+<14>[    0.494921][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/factory, fs is_extfs, dev_sz is:16777216
+<14>[    0.495353][  T219] 001: (init) init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/by-name/factory
+<14>[    0.495437][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/factory, s_blocks_count_lo:4096, s_r_blocks_count_lo:40
+<14>[    0.495456][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/factory, has right size, fs_stat is:3
+<14>[    0.495476][  T219] 001: (init) init: [libfs_mgr]Filesystem on /dev/block/by-name/factory was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x246
+<6>[    0.500032][  T219] 001: (init) EXT4-fs (mmcblk0p4): recovery complete
+<6>[    0.500544][  T219] 001: (init) EXT4-fs (mmcblk0p4): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+<14>[    0.500926][  T219] 001: (init) init: [libfs_mgr]__mount(source=/dev/block/by-name/factory,target=/factory_data,type=ext4)=0: Success
+<12>[    0.500989][  T219] 001: (init) init: [libfs_mgr]log_fs_stat() cannot log 
+<12>[    0.500998][  T219] 001: (init) init: fs_stat,/dev/block/by-name/factory,0xb
+<12>[    0.501004][  T219] 001: (init) init: 
+<14>[    0.501127][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/upgrade, fs is_extfs, dev_sz is:641728512
+<14>[    0.501572][  T219] 001: (init) init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/by-name/upgrade
+<14>[    0.501641][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/upgrade, s_blocks_count_lo:156672, s_r_blocks_count_lo:1566
+<14>[    0.501661][  T219] 001: (init) init: [libfs_mgr]Device is /dev/block/by-name/upgrade, has right size, fs_stat is:3
+<14>[    0.501679][  T219] 001: (init) init: [libfs_mgr]Filesystem on /dev/block/by-name/upgrade was not cleanly shutdown; state flags: 0x1, incompat feature flags: 0x246
+<6>[    0.504446][  T219] 001: (init) EXT4-fs (mmcblk0p23): recovery complete
+<6>[    0.504466][  T219] 001: (init) EXT4-fs (mmcblk0p23): mounted filesystem with ordered data mode. Opts: discard,data=ordered
+<14>[    0.504574][  T219] 001: (init) init: [libfs_mgr]__mount(source=/dev/block/by-name/upgrade,target=/blackbox/upgrade,type=ext4)=0: Success
+<12>[    0.504632][  T219] 001: (init) init: [libfs_mgr]log_fs_stat() cannot log 
+<12>[    0.504641][  T219] 001: (init) init: fs_stat,/dev/block/by-name/upgrade,0xb
+<12>[    0.504648][  T219] 001: (init) init: 
+<14>[    0.505045][  T219] 001: (init) init: Command 'pre_mount_all /vendor/etc/fstab.e3t --late' action=init (/system/etc/mount/init.mount.rc:29) took 157ms and succeeded
+<14>[    0.505070][  T219] 001: (init) init: finishing action (init) in 175 ms
+<14>[    0.505647][  T219] 001: (init) init: duml_firewall cannot find config file
+<5>[    0.521967][   T42] 001: (kauditd) audit: type=1403 audit(0.329:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+<14>[    0.522185][    T1] 000: (init) selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+<14>[    0.522185][    T1] 000: 
+<5>[    0.522695][   T42] 001: (kauditd) audit: type=1404 audit(0.519:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+<6>[    0.535391][   T43] 001: (kworker/u8:2)  mmcblk1: p1
+<3>[    0.536933][   T22] 001: (kworker/1:0) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    0.537215][   T22] 001: (kworker/1:0) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<6>[    0.541832][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    0.541842][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.541846][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<14>[    0.582212][    T1] 002: (init) init: [BOOTUP]: first stage selinux setup end! 
+<14>[    0.587568][    T1] 002: (init) selinux: SELinux: Loaded file_contexts
+<14>[    0.587568][    T1] 002: 
+<14>[    0.588167][    T1] 002: (init) init: [BOOTUP]: init first stage end! 
+<5>[    0.589341][    T1] 002: (init) random: init: uninitialized urandom read (40 bytes read)
+<14>[    0.592673][    T1] 002: (init) init: [BOOTUP]: init second stage started! 
+<14>[    0.608254][    T1] 002: (init) init: Using Android DT directory /proc/device-tree/firmware_b/android/
+<14>[    0.609709][    T1] 002: (init) init: [BOOTUP]: second stage selinux setup start! 
+<14>[    0.612545][    T1] 002: (init) selinux: SELinux: Loaded file_contexts
+<14>[    0.612545][    T1] 002: 
+<14>[    0.612576][    T1] 002: (init) init: Running restorecon...
+<14>[    0.627523][    T1] 002: (init) init: [BOOTUP]: second stage selinux setup end! 
+<14>[    0.627781][    T1] 002: (init) init: Untracked pid 219 exited with status 0
+<11>[    0.627841][    T1] 002: (init) init: waitid failed: No child processes
+<14>[    0.638328][    T1] 003: (init) init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+<14>[    0.638499][    T1] 003: (init) init: [BOOTUP]: second stage reload policy start! 
+<14>[    0.638629][    T1] 003: (init) init: [BOOTUP]: second stage reload policy end! 
+<14>[    0.639389][    T1] 003: (init) init: Forked subcontext for 'u:r:vendor_init:s0' with pid 236
+<14>[    0.640136][    T1] 003: (init) init: Forked subcontext for 'u:r:vendor_init:s0' with pid 237
+<14>[    0.640383][    T1] 003: (init) init: Parsing file /init.rc...
+<14>[    0.640709][    T1] 003: (init) init: Added '/init.environ.rc' to import list
+<5>[    0.640830][  T236] 000: (init) random: init: uninitialized urandom read (40 bytes read)
+<5>[    0.641160][  T237] 001: (init) random: init: uninitialized urandom read (40 bytes read)
+<14>[    0.642233][    T1] 003: (init) init: Parsing file /init.environ.rc...
+<11>[    0.642349][    T1] 003: (init) init: /init.environ.rc: 10: export requires 2 arguments
+<11>[    0.642376][    T1] 003: (init) init: /init.environ.rc: 11: export requires 2 arguments
+<14>[    0.642415][    T1] 003: (init) init: Parsing file /init.devtmpfs.rc...
+<14>[    0.642610][    T1] 003: (init) init: Parsing directory /system/etc/init...
+<14>[    0.643460][    T1] 003: (init) init: Parsing file /system/etc/init/android.hardware.configstore@1.1-service.rc...
+<14>[    0.644082][    T1] 003: (init) init: Parsing file /system/etc/init/dbus.rc...
+<14>[    0.644720][    T1] 003: (init) init: Parsing file /system/etc/init/dji_agent.rc...
+<14>[    0.645271][    T1] 003: (init) init: Parsing file /system/etc/init/dji_amt.rc...
+<14>[    0.645806][    T1] 003: (init) init: Parsing file /system/etc/init/dji_arhome.rc...
+<14>[    0.646316][    T1] 003: (init) init: Parsing file /system/etc/init/dji_audio.rc...
+<14>[    0.646838][    T1] 003: (init) init: Parsing file /system/etc/init/dji_blackbox.rc...
+<14>[    0.647439][    T1] 003: (init) init: Parsing file /system/etc/init/dji_charger.rc...
+<14>[    0.648030][    T1] 003: (init) init: Parsing file /system/etc/init/dji_ftpd.rc...
+<14>[    0.648533][    T1] 003: (init) init: Parsing file /system/etc/init/dji_glasses.rc...
+<14>[    0.648980][    T1] 003: (init) init: Parsing file /system/etc/init/dji_hms.rc...
+<14>[    0.649431][    T1] 003: (init) init: Parsing file /system/etc/init/dji_media_player.rc...
+<14>[    0.649902][    T1] 003: (init) init: Parsing file /system/etc/init/dji_media_server.rc...
+<14>[    0.650346][    T1] 003: (init) init: Parsing file /system/etc/init/dji_sec.rc...
+<14>[    0.650760][    T1] 003: (init) init: Parsing file /system/etc/init/dji_system.rc...
+<14>[    0.651189][    T1] 003: (init) init: Parsing file /system/etc/init/dji_upgrade.rc...
+<14>[    0.651604][    T1] 003: (init) init: Parsing file /system/etc/init/djiconfigstore.rc...
+<11>[    0.652088][    T1] 003: (init) init: /system/etc/init/djiconfigstore.rc: 1: ignored duplicate definition of service 'dji_config_store'
+<14>[    0.652125][    T1] 003: (init) init: Parsing file /system/etc/init/init.e3t.rc...
+<14>[    0.652713][    T1] 003: (init) init: Parsing file /system/etc/init/init.e3t.usb.rc...
+<14>[    0.653653][    T1] 003: (init) init: Parsing file /system/etc/init/init.log.rc...
+<14>[    0.654150][    T1] 003: (init) init: Parsing file /system/etc/init/lmkd.rc...
+<14>[    0.654537][    T1] 003: (init) init: Parsing file /system/etc/init/logd.rc...
+<14>[    0.655040][    T1] 003: (init) init: Parsing file /system/etc/init/logtagd.rc...
+<14>[    0.655463][    T1] 003: (init) init: Parsing file /system/etc/init/netd.rc...
+<11>[    0.655916][    T1] 003: (init) init: /system/etc/init/netd.rc: 1: ignored duplicate definition of service 'netd'
+<14>[    0.655935][    T1] 003: (init) init: Parsing file /system/etc/init/servicemanager.rc...
+<14>[    0.656386][    T1] 003: (init) init: Parsing file /system/etc/init/tombstoned.rc...
+<14>[    0.656862][    T1] 003: (init) init: Parsing file /system/etc/init/upgrade_test.rc...
+<14>[    0.657265][    T1] 003: (init) init: Parsing file /system/etc/init/vold.rc...
+<14>[    0.657696][    T1] 003: (init) init: Parsing file /system/etc/init/wait_for_keymaster.rc...
+<12>[    0.658525][    T1] 003: (init) [BOOTUP]: triggered early-init-charger test
+<14>[    0.658583][    T1] 003: (init) init: [BOOTUP]: second stage start action! 
+<14>[    0.658622][    T1] 003: (init) init: processing action (SetupCgroups) from (<Builtin Action>:0)
+<14>[    0.661648][    T1] 003: (init) init: finishing action (SetupCgroups) in 3 ms
+<14>[    0.661706][    T1] 003: (init) init: processing action (early-init) from (/init.rc:9)
+<6>[    0.661829][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    0.661840][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.661844][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<11>[    0.663378][    T1] 003: (init) enable omc
+<14>[    0.663851][    T1] 003: (init) init: Command 'mount cgroup none /acct nodev noexec nosuid cpuacct' action=early-init (/init.rc:19) took 0ms and failed: mount() failed: Device or resource busy
+<14>[    0.664724][    T1] 003: (init) init: Command 'mount cgroup none /dev/memcg nodev noexec nosuid memory' action=early-init (/init.rc:30) took 0ms and failed: mount() failed: Device or resource busy
+<14>[    0.666439][    T1] 003: (init) init: wait for '/dev/.pre_mount_late_done' took 0ms
+<14>[    0.666993][    T1] 003: (init) selinux: SELinux: Skipping restorecon_recursive(/blackbox)
+<14>[    0.666993][    T1] 003: 
+<14>[    0.667072][    T1] 003: (init) selinux: SELinux: Skipping restorecon_recursive(/data)
+<14>[    0.667072][    T1] 003: 
+<14>[    0.671848][    T1] 003: (init) init: starting service 'logd'...
+<14>[    0.673609][  T238] 001: (init) init: Created socket '/dev/socket/logd', mode 666, user 1036, group 1036
+<14>[    0.674236][  T238] 001: (init) init: Created socket '/dev/socket/logdr', mode 666, user 1036, group 1036
+<14>[    0.674557][    T1] 003: (init) init: finishing action (early-init) in 13 ms
+<14>[    0.674592][    T1] 003: (init) init: processing action (early-init) from (/init.devtmpfs.rc:7)
+<14>[    0.674823][  T238] 001: (init) init: Created socket '/dev/socket/logdw', mode 222, user 1036, group 1036
+<14>[    0.674916][    T1] 003: (init) init: finishing action (early-init) in 1 ms
+<14>[    0.674980][    T1] 003: (init) init: processing action (MixHwrngIntoLinuxRng) from (<Builtin Action>:0)
+<14>[    0.675025][    T1] 003: (init) init: /dev/hw_random not found
+<14>[    0.675040][  T238] 001: (init) init: Opened file '/proc/kmsg', flags 0
+<14>[    0.675046][    T1] 003: (init) init: finishing action (MixHwrngIntoLinuxRng) in 0 ms
+<14>[    0.675100][  T238] 001: (init) init: Opened file '/dev/kmsg', flags 1
+<14>[    0.675103][    T1] 003: (init) init: processing action (SetMmapRndBits) from (<Builtin Action>:0)
+<11>[    0.675158][  T238] 001: (init) init: couldn't write 238 to /dev/cpuset/system-background/tasks: No such file or directory
+<4>[    0.675202][  T238] 001: (init) commit_creds:init disable coredump.
+<4>[    0.675228][  T238] 001: (init) commit_creds:init disable coredump.
+<14>[    0.676023][    T1] 003: (init) init: finishing action (SetMmapRndBits) in 1 ms
+<14>[    0.676060][    T1] 003: (init) init: processing action (keychord_init) from (<Builtin Action>:0)
+<14>[    0.676085][    T1] 003: (init) init: finishing action (keychord_init) in 0 ms
+<14>[    0.676114][    T1] 003: (init) init: processing action (console_init) from (<Builtin Action>:0)
+<14>[    0.676143][    T1] 003: (init) init: finishing action (console_init) in 0 ms
+<14>[    0.676177][    T1] 003: (init) init: processing action (init) from (/init.rc:59)
+<4>[    0.680647][  T238] 002: (logd) commit_creds:logd disable coredump.
+<14>[    0.684515][    T1] 003: (init) init: Command 'mount cgroup none /dev/cpuctl nodev noexec nosuid cpu' action=init (/init.rc:123) took 0ms and failed: mount() failed: Device or resource busy
+<14>[    0.685058][    T1] 003: (init) init: Command 'write /dev/cpuctl/cpu.rt_period_us 1000000' action=init (/init.rc:127) took 0ms and failed: Unable to write to file '/dev/cpuctl/cpu.rt_period_us': open() failed: Permission denied
+<14>[    0.685387][    T1] 003: (init) init: Command 'write /dev/cpuctl/cpu.rt_runtime_us 950000' action=init (/init.rc:128) took 0ms and failed: Unable to write to file '/dev/cpuctl/cpu.rt_runtime_us': open() failed: Permission denied
+<6>[    0.741844][  T167] 000: (cpumon) cpumon stop
+<14>[    0.742053][    T1] 002: (init) init: Command 'mount cpuset none /dev/cpuset nodev noexec nosuid' action=init (/init.rc:132) took 56ms and succeeded
+<14>[    0.753078][    T1] 002: (init) init: finishing action (init) in 77 ms
+<14>[    0.753110][    T1] 002: (init) init: processing action (init) from (/init.environ.rc:2)
+<14>[    0.753183][    T1] 002: (init) init: finishing action (init) in 0 ms
+<14>[    0.753207][    T1] 002: (init) init: processing action (init) from (/system/etc/init/init.e3t.rc:1)
+<14>[    0.753790][    T1] 002: (init) init: starting service 'watchdogd'...
+<14>[    0.755124][    T1] 002: (init) init: finishing action (init) in 2 ms
+<14>[    0.755191][    T1] 002: (init) init: processing action (MixHwrngIntoLinuxRng) from (<Builtin Action>:0)
+<14>[    0.755255][    T1] 002: (init) init: /dev/hw_random not found
+<14>[    0.755276][    T1] 002: (init) init: finishing action (MixHwrngIntoLinuxRng) in 0 ms
+<14>[    0.755331][    T1] 002: (init) init: processing action (late-init) from (/init.rc:227)
+<14>[    0.755395][    T1] 002: (init) init: finishing action (late-init) in 0 ms
+<14>[    0.755421][    T1] 002: (init) init: processing action (queue_property_triggers) from (<Builtin Action>:0)
+<14>[    0.755451][    T1] 002: (init) init: finishing action (queue_property_triggers) in 0 ms
+<14>[    0.755489][    T1] 002: (init) init: processing action (early-fs) from (/system/etc/init/init.e3t.rc:9)
+<14>[    0.755531][    T1] 002: (init) init: starting service 'init_part'...
+<14>[    0.756803][    T1] 002: (init) init: finishing action (early-fs) in 1 ms
+<14>[    0.759969][  T239] 000: (watchdogd) watchdogd: set watchdogd scheduling policy as 2, priority as 10 ret 0
+<14>[    0.759996][  T239] 000: (watchdogd) watchdogd: watchdogd started (interval 2, margin 6)!
+<6>[    0.760026][  T239] 000: (watchdogd) dw_wdt: wdt is first init, but the pause is enable.
+<14>[    0.764333][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/system >> /dev/block/mirror/system_2 success.
+<14>[    0.764447][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/vendor >> /dev/block/mirror/vendor_2 success.
+<14>[    0.764527][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/normal >> /dev/block/mirror/normal_2 success.
+<14>[    0.764601][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/system_2 >> /dev/block/mirror/system success.
+<14>[    0.764675][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/vendor_2 >> /dev/block/mirror/vendor success.
+<14>[    0.764747][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/normal_2 >> /dev/block/mirror/normal success.
+<14>[    0.764828][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/tos >> /dev/block/mirror/tos_2 success.
+<14>[    0.764902][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/tos_2 >> /dev/block/mirror/tos success.
+<14>[    0.764974][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/scp >> /dev/block/mirror/scp_2 success.
+<14>[    0.765046][  T240] 001: (init_part) init_part: 0 do symlink: /dev/block/by-name/scp_2 >> /dev/block/mirror/scp success.
+<4>[    0.765582][  T241] 001: (init) commit_creds:init disable coredump.
+<4>[    0.765604][  T241] 001: (init) commit_creds:init disable coredump.
+<4>[    0.772870][  T243] 003: (init) commit_creds:init disable coredump.
+<6>[    0.791872][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    0.791885][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.791889][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<4>[    0.815531][  T245] 000: (init) commit_creds:init disable coredump.
+<4>[    0.815559][  T245] 000: (init) commit_creds:init disable coredump.
+<4>[    0.818245][  T245] 003: (logd) commit_creds:logd disable coredump.
+<4>[    0.823481][  T238] 000: (init) __do_sys_prctl:logd diable coredump.
+<4>[    0.827503][  T247] 000: (init) commit_creds:init disable coredump.
+<4>[    0.827530][  T247] 000: (init) commit_creds:init disable coredump.
+<38>[    0.838298][  T238] 002: (logd) logd.auditd: start
+<4>[    0.848018][    T1] 000: (init) using random self ethernet address
+<4>[    0.848029][    T1] 000: (init) using random host ethernet address
+<6>[    0.848344][    T1] 000: (init) Mass Storage Function, version: 2009/09/11
+<6>[    0.848353][    T1] 000: (init) LUN: removable file: (no medium)
+<6>[    0.848623][    T1] 000: (init) file system registered
+<12>[    0.869605][  T253] 003: (start_dji_syste) [BOOTUP]: Init to start_dji_system. 
+<36>[    0.879123][  T260] 002: (logd.auditd) type=1403 audit(0.329:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+<36>[    0.879707][  T260] 002: (logd.auditd) type=1403 audit(0.329:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+<36>[    0.879733][  T260] 002: (logd.auditd) type=1404 audit(0.519:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+<36>[    0.880935][  T260] 002: (logd.auditd) type=1404 audit(0.519:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+<36>[    0.880962][  T260] 002: (logd.auditd) type=1305 audit(0.829:4): op=set audit_pid=238 old=0 auid=4294967295 ses=4294967295 subj=u:r:logd:s0 res=1
+<36>[    0.881427][  T260] 002: (logd.auditd) type=1305 audit(0.829:4): op=set audit_pid=238 old=0 auid=4294967295 ses=4294967295 subj=u:r:logd:s0 res=1
+<36>[    0.881481][  T260] 002: (logd.auditd) type=1305 audit(0.829:4): op=set audit_rate_limit=5 old=0 auid=4294967295 ses=4294967295 subj=u:r:logd:s0 res=1
+<36>[    0.882247][  T260] 002: (logd.auditd) type=1305 audit(0.829:4): op=set audit_rate_limit=5 old=0 auid=4294967295 ses=4294967295 subj=u:r:logd:s0 res=1
+<36>[    0.882299][  T260] 002: (logd.auditd) type=2 
+<6>[    0.892263][  T254] 000: (usb_bulk_raw) read descriptors
+<6>[    0.892281][  T254] 000: (usb_bulk_raw) read strings
+<6>[    0.892603][  T258] 000: (usb_bulk_raw) read descriptors
+<6>[    0.892619][  T258] 000: (usb_bulk_raw) read strings
+<6>[    0.900813][  T257] 001: (usb_bulk_raw) read descriptors
+<6>[    0.900830][  T257] 001: (usb_bulk_raw) read strings
+<6>[    0.905222][  T255] 001: (usb_bulk_raw) read descriptors
+<6>[    0.905243][  T255] 001: (usb_bulk_raw) read strings
+<6>[    0.906309][  T256] 001: (usb_bulk_raw) read descriptors
+<6>[    0.906327][  T256] 001: (usb_bulk_raw) read strings
+<6>[    0.911979][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    0.911996][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    0.911999][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<12>[    0.964340][  T253] 003: (start_dji_syste) bootmode: 1
+<6>[    1.031875][  T107] 000: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.031891][  T107] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.031895][  T107] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<12>[    1.067281][  T253] 000: (start_dji_syste) INIT, start to create folders
+<6>[    1.151947][  T107] 002: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.151962][  T107] 002: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.151966][  T107] 002: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    1.271839][  T107] 002: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.271854][  T107] 002: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.271858][  T107] 002: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    1.391894][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.391911][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.391915][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    1.425121][  T273] 000: (vold) exFAT-fs (mmcblk0p24): trying to mount
+<6>[    1.433767][  T273] 000: (vold) exFAT-fs (mmcblk0p24): begin load bitmap, map_clu:2, map_size:140
+<6>[    1.433977][  T273] 000: (vold) exFAT-fs (mmcblk0p24): Load bitmap costs 0 ms
+<6>[    1.433988][  T273] 000: (vold) exFAT-fs (mmcblk0p24): total cluster:1112, used_clusters:773
+<6>[    1.435361][  T273] 000: (vold) exFAT-fs (mmcblk0p24): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:256, root_dir_cluster:4
+<12>[    1.474207][  T253] 002: (start_dji_syste) INIT, driver deferred probe
+<4>[    1.484652][  T402] 001: (sh) disk_io_behavior_store io_behavior: 2048
+<4>[    1.497107][  T403] 003: (cat) Running do_deferred_initcalls()
+<6>[    1.511871][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.511884][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.511888][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<4>[    1.587435][  T404] 002: (insmod) icc_chnl: loading out-of-tree module taints kernel.
+<6>[    1.590075][  T404] 002: (insmod) icc1.4[icc_dev_parse_dt,2130]<inf> 5 interrupts are mapping, domain 0xffffff801e411200!
+<6>[    1.590105][  T404] 002: (insmod) icc1.4[icc_dev_probe,2246]<inf> sram base phys 0xfffc0000, ioremap 0xffffffc012aa0000!, size 0x1f000
+<6>[    1.590118][  T404] 002: (insmod) icc1.4[icc_dev_probe,2256]<inf> dram base phys 0x3bc00000, ioremap 0xffffffc014000000!, size 0x200000
+<6>[    1.590128][  T404] 002: (insmod) icc1.4[icc_dev_probe,2262]<inf> ipcm io base phys 0xf8112000, ioremap 0xffffffc0121e2000!
+<6>[    1.590136][  T404] 002: (insmod) icc1.4[icc_dev_probe,2270]<inf> ion addr location phys 0xfffeff40, ioremap 0xffffffc0121e7f40!
+<6>[    1.590148][  T404] 002: (insmod) icc1.4[icc_chnl_store_cfg,405]<inf> init system/chnl config start, system config 0xffffffc012aa0000!
+<6>[    1.590424][  T404] 002: (insmod) icc1.4[icc_chnl_store_cfg,534]<inf> 28 configs(phy_chnl_num) and 40 virt channels found!
+<6>[    1.590429][  T404] 002: (insmod) icc1.4[icc_chnl_store_cfg,590]<inf> dbg region chnl num: 6 in sram, 34 in ddr.
+<6>[    1.590434][  T404] 002: (insmod) icc1.4[icc_chnl_store_cfg,596]<inf> init system/chnl config done, driver version 1.4!
+<6>[    1.590441][  T404] 002: (insmod) icc1.4[icc_chnl_store_cfg,598]<inf> ICC_SHMEM_BASE phys: 0xfffc0000, size 0x1f000
+<6>[    1.590445][  T404] 002: (insmod) icc1.4[icc_chnl_store_cfg,600]<inf> MCU_SBUF_BASE phys: 0xfffcac00, size 0x14400
+<6>[    1.590445][  T404] 002: (insmod) icc1.4[icc_chnl_load_cfg,622]<inf> icc instance 0xffffff801e5e2800!
+<6>[    1.590452][  T404] 002: (insmod) icc1.4[icc_chnl_load_cfg,709]<inf> system_config_virt 0xffffffc012aa0000!
+<6>[    1.590455][  T404] 002: (insmod) icc1.4[icc_chnl_load_cfg,710]<inf> configs num 0x1c!
+<6>[    1.590458][  T404] 002: (insmod) icc1.4[icc_chnl_load_cfg,711]<inf> config reset 0x10!
+<6>[    1.590549][  T404] 002: (insmod) icc1.4[icc_irq_request,345]<inf> request irq for id 186, vint 177
+<6>[    1.590555][  T404] 002: (insmod) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+<6>[    1.590559][  T404] 002: (insmod) icc1.4[icc_chnl_init,997]<inf> icc chnl init finished.
+<6>[    1.590563][  T404] 002: (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180326
+<6>[    1.590567][  T404] 002: (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180327
+<6>[    1.590571][  T404] 002: (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180328
+<6>[    1.590574][  T404] 002: (insmod) icc1.4[init_log2arm_new,1146]<inf> subsys log buffer magic num:0x20180329
+<6>[    1.590578][  T404] 002: (insmod) icc1.4[icc_get_buffer_handle,828]<inf> system config 0xffffffc012aa0000, buffer count:10
+<6>[    1.590583][  T404] 002: (insmod) icc1.4[icc_buffer_alloc,16]<inf> attr(0) get mem(2) fffc6400/1800
+<6>[    1.590587][  T404] 002: (insmod) icc1.4[icc_dev_heap_init,2156]<inf> sram base phys 0xfffc0000, ioremap 0xffffffc012aa0000!, size 0x1f000
+<6>[    1.590591][  T404] 002: (insmod) icc1.4[icc_dev_heap_init,2158]<inf> buffer base phys 0xfffc6400, ioremap 0xffffffc012aa6400!, size 0x1800
+<6>[    1.590596][  T404] 002: (insmod) icc1.4[icc_buffer_alloc,16]<inf> attr(1) get mem(3) 3bc80000/af000
+<6>[    1.591009][  T404] 002: (insmod) icc1.4[get_subsys_hb_addr,149]<inf> dsp heartbeat base phys is 0xfffef000, virt is 0xffffffc012289000
+<6>[    1.591019][  T404] 002: (insmod) icc1.4[get_subsys_hb_addr,154]<inf> mcu heartbeat phys is 0xfffeff4c, virt is 0xffffffc01228ff4c
+<6>[    1.591606][  T404] 002: (insmod) icc1.4[get_subsys_hb_addr,164]<wrn> failed to find 'dji,rtos' compatible
+<6>[    1.591614][  T404] 002: (insmod) icc1.4[icc_subsys_heartbeat_monitor,196]<wrn> failed to get subsys heartbeat addr, ret:-8000.
+<6>[    1.591743][  T404] 002: (insmod) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 0
+<6>[    1.592933][  T404] 002: (insmod) icc1.4[icc_dev_init_debugmon,1061]<inf> icc debugfs total chnl num is 40
+<3>[    1.593238][   T89] 002: (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    1.593507][   T89] 002: (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<6>[    1.595525][  T253] 000: (start_dji_syste) icc1.4[icc_dev_proc_write,598]<inf> got cmd:send 3.0
+<6>[    1.595525][  T253] 000: 
+<6>[    1.595542][  T253] 000: (start_dji_syste) icc1.4[icc_dev_proc_write,619]<inf> send interrupt to 3.0
+<6>[    1.595546][  T253] 000: (start_dji_syste) icc1.4[icc_light_chnl_send,2035]<inf> cpu_type 3, cpu_id 0
+<6>[    1.596156][  T216] 000: (kworker/0:2) icc1.4[icc_light_event_process,951]<err> !!!icc version mismatch(local:36, peer:33),please check!!!
+<6>[    1.596166][  T216] 000: (kworker/0:2) icc1.4[icc_light_event_process,956]<inf> receive subsystem handshake interrupt.
+<6>[    1.596183][  T253] 002: (start_dji_syste) icc1.4[icc_light_chnl_send_sync,1305]<inf> finish light channel sync.
+<6>[    1.596323][  T253] 002: (start_dji_syste) icc1.4[icc_dev_proc_write,598]<inf> got cmd:log info
+<6>[    1.596323][  T253] 002: 
+<6>[    1.596333][  T253] 002: (start_dji_syste) icc1.4[icc_dev_proc_write,652]<inf> set log level to info
+<12>[    1.596444][  T253] 002: (start_dji_syste) charger bootmode, do not insmod module
+<6>[    1.641908][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.641925][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.641929][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<3>[    1.708842][  T216] 000: (kworker/0:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    1.709123][  T216] 000: (kworker/0:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<7>[    1.710095][  T403] 000: (cat) DSPSUB: Power-on latency 22656 ns, start: 1708308593 ns
+<7>[    1.710108][  T403] 000: (cat) DSPSUB_OTHER: Power-on latency 261 ns, start: 1708348176 ns
+<3>[    1.710564][  T216] 000: (kworker/0:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    1.710837][  T216] 000: (kworker/0:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<7>[    1.711028][  T216] 000: (kworker/0:2) DSPSUB_OTHER: Power-off latency 781 ns, start: 1709265364 ns
+<7>[    1.711051][  T216] 000: (kworker/0:2) DSPSUB: Power-off latency 14323 ns, start: 1709276562 ns
+<6>[    1.711784][    C2] 002: (cat) task: 295    Binder:243_4    prio=98, policy=2, nr_cpus_allowed=1 migrate_disable=1 is delay 18551823(ns) too long, need push rq->curr task:561    cat             prio=98, policy=2, nr_cpus_allowed=4 migrate_disable=0 to other cpu!
+<12>[    1.714267][  T253] 002: (start_dji_syste) update '/blackbox/info/poweron_count': '660' -> '661'
+<3>[    1.714743][  T216] 000: (kworker/0:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+<3>[    1.715076][  T216] 000: (kworker/0:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+<6>[    1.722740][  T403] 000: (cat) Freeing unused kernel memory: 576K
+<6>[    1.761889][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.761905][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.761910][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<12>[    1.790185][  T253] 000: (start_dji_syste) update 'persist.sys.boot_index': '684' -> '685'
+<12>[    1.790310][  T253] 000: (start_dji_syste) update '/blackbox/info/boot_index': '684' -> '685'
+<12>[    1.790449][  T253] 000: (start_dji_syste) INIT, start to run daemons and services
+<31>[    1.879059][  T248] 000: (logd.reader) logd: logdr: UID=0 GID=0 PID=590 b tail=0 logMask=19 pid=0 start=0ns timeout=0ns
+<6>[    1.881880][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    1.881895][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    1.881898][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<31>[    1.913690][  T248] 000: (logd.reader) logd: logdr: UID=0 GID=0 PID=594 b tail=0 logMask=19 pid=0 start=0ns timeout=0ns
+<12>[    1.948432][  T600] 001: (setup_usb.sh) start setup_usb
+<12>[    1.948573][  T600] 001: (setup_usb.sh) setting serial number
+<11>[    1.951377][  T602] 000: (coredump_monito) coredump:info: get arg coredump path:/blackbox/system/coredump
+<11>[    1.951422][  T602] 000: (coredump_monito) coredump:info: limit file num: 5
+<11>[    1.951432][  T602] 000: (coredump_monito) coredump:info: limit file size: 52428800
+<11>[    1.952696][  T602] 001: (coredump_monito) coredump:error: open latest_flight path: /tmp/latest_flight failed: No such file or directory
+<11>[    1.952711][  T602] 001: (coredump_monito) coredump:info: get latest_flight from path: /tmp/latest_flight failed
+<4>[    1.982204][  T601] 001: (init) commit_creds:init disable coredump.
+<4>[    1.982240][  T601] 001: (init) commit_creds:init disable coredump.
+<6>[    2.001898][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    2.001910][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    2.001914][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<11>[    1.951465][  T602] 000: (logd.reader) coredump:info: set coredump monitor nice value to 5
+<31>[    2.004638][  T248] 000: (logd.reader) logd: logdr: UID=0 GID=0 PID=603 b tail=0 logMask=19 pid=0 start=0ns timeout=0ns
+<6>[    2.014720][  T606] 002: (dji_crashdump.s) magic is zero 
+<6>[    2.121904][  T107] 003: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    2.121918][  T107] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    2.121922][  T107] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<12>[    2.130529][  T606] 001: (dji_crashdump.s) kexec load kernel2
+<12>[    2.140791][  T600] 002: (setup_usb.sh) enable usb g1, mpstate: 0, sec_debug: 0, 0
+<11>[    2.143032][  T240] 001: (init_part) init_part: E1E x_mmc is not ready.
+<6>[    2.248301][  T107] 002: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    2.248319][  T107] 002: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    2.248323][  T107] 002: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<12>[    2.282497][  T600] 002: (setup_usb.sh) enable usb g1 without adb
+<6>[    2.361853][  T107] 002: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    2.361867][  T107] 002: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    2.361871][  T107] 002: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    2.378280][    T1] 000: (init) udc f9100000.usb: registering UDC driver [g1]
+<6>[    2.380919][    T1] 000: (init) rndis0: HOST MAC fa:49:80:a5:fa:75
+<6>[    2.381095][    T1] 000: (init) rndis0: MAC ce:8f:87:61:de:90
+<6>[    2.381518][  T653] 002: (file-storage) fsg clear stop_command
+<6>[    2.481853][  T107] 001: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    2.481870][  T107] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    2.481874][  T107] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<6>[    2.608769][  T107] 002: (boot_logo) djidssI disp_vop_init	[410]:vop init, vop id: 0, instance_id: 0xabcdef
+<3>[    2.608785][  T107] 002: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+<3>[    2.608789][  T107] 002: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+<3>[    2.608792][  T107] 002: (boot_logo) djidssE logo_kthread_main	[1305]:vop init fail.
+<12>[    2.684690][  T253] 003: (start_dji_syste) charger bootmode, do not start service
+<6>[    2.757216][  T419] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): trying to mount
+<6>[    2.766660][  T419] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): begin load bitmap, map_clu:2, map_size:30436
+<6>[    2.767758][  T419] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): Load bitmap costs 0 ms
+<6>[    2.768059][  T419] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): total cluster:243480, used_clusters:42048
+<6>[    2.768400][  T419] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:2048, root_dir_cluster:4
+<12>[    2.847919][  T253] 000: (start_dji_syste) charger bootmode, pull down fg_gpio(imu/cps/uart)
+<12>[    2.848145][  T253] 000: (start_dji_syste) INIT, start to run debug tools
+<6>[    2.882115][  T686] 002: (unrd) unrd_set_item Pid: 686, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+<6>[    2.909375][  T687] 002: (unrd) unrd_set_item Pid: 687, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+<6>[    2.926211][  T688] 002: (unrd) unrd_set_item Pid: 688, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+<6>[    2.967661][  T690] 001: (boot_control) unrd_set_item Pid: 690, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+<6>[    3.006717][  T692] 003: (dji_crashdump.s) magic is zero 
+<12>[    3.080320][  T692] 003: (dji_crashdump.s) kexec load kernel2
+<12>[    3.133441][  T660] 000: (dji_blackbox) blackbox service startup time: 3131570 us
+<12>[    3.241092][  T660] 001: (dji_blackbox) get boot_index from '/blackbox/info/boot_index': 685 
+<6>[    3.333993][  T660] 001: (dji_blackbox) icc1.4[icc_dev_vdev_create,140]<inf> 1st icc virtual device opens icc driver
+<6>[    3.334008][  T660] 001: (dji_blackbox) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+<6>[    3.334084][  T660] 001: (dji_blackbox) icc1.4[icc_dev_chnl_open,1137]<inf> alloc 1024 bytes shm 0xfffc6440 of heap0
+<6>[    3.334092][  T660] 001: (dji_blackbox) icc1.4[split_chnl_name,56]<inf> channel name ap0-mcu0-2, port 0 !
+<6>[    3.334123][  T660] 001: (dji_blackbox) icc1.4[icc_chnl_open,1181]<inf> channel ap0-mcu0-2.0, channel config fffc01c0(phy), queue head 0xffffffc01225f040(vir)/fffc2040(phy)!
+<6>[    3.334136][  T660] 001: (dji_blackbox) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+<6>[    3.334141][  T660] 001: (dji_blackbox) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+<6>[    3.334175][  T660] 001: (dji_blackbox) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+<6>[    3.334188][  T660] 001: (dji_blackbox) icc1.4[split_chnl_name,56]<inf> channel name mcu0-ap0-2, port 0 !
+<6>[    3.334202][  T660] 001: (dji_blackbox) icc1.4[icc_chnl_open,1181]<inf> channel mcu0-ap0-2.0, channel config fffc01e8(phy), queue head 0xffffffc012261650(vir)/fffc2650(phy)!
+<6>[    3.334209][  T660] 001: (dji_blackbox) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+<6>[    3.334213][  T660] 001: (dji_blackbox) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+<6>[    3.433250][  T776] 001: (unrd) unrd_get_item Pid: 776, Opt: Read, Size: 2, Partition: /dev/block/by-name/env 
+<6>[    3.527592][  T790] 001: (unrd) unrd_get_item Pid: 790, Opt: Read, Size: 2509, Partition: /dev/block/by-name/env 
+<3>[    3.569070][  T662] 000: (dji_sys) mfi read i2c send_retry 4 error -121, reg=0
+<6>[    3.576341][  T796] 001: (unrd) ioctl 80287587 7d4a828060 returned -22
+<7>[    3.577052][  T662] 002: (dji_sys) apple roleswitch open
+<6>[    3.577818][  T798] 000: (dji_sys) usbcore: registered new interface driver usb_aoa
+<3>[    3.577829][  T798] 000: (dji_sys) aoa_ioctl: aoa start ok
+<6>[    3.577965][  T662] 002: (dji_sys) usbcore: registered new interface driver apple_roleswitch
+<7>[    3.578605][  T662] 002: (dji_sys) apple roleswitch start ok
+<6>[    3.590108][  T800] 003: (unrd) ioctl 80287587 7d71e28060 returned -22
+<6>[    3.593948][  T807] 001: (busybox) do_settimeofday64: ts: 1794475368 ts_delta: 1794475365 
+<6>[    3.601813][   T28] 002: (ksoftirqd/2) icc1.4[icc_heartbeat_do_timer,124]<inf> subsys status changed, heartbeat value:old(0x0) now(0x30000)
+<6>[    3.604229][  T806] 003: (unrd) ioctl 80287587 71ee428060 returned -22
+<3>[    3.618635][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.618726][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<6>[    3.618750][  T829] 003: (unrd) ioctl 80287587 7f82828060 returned -22
+<3>[    3.618779][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.618878][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.618977][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.619436][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.619546][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.619630][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.619706][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<3>[    3.619768][  T662] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+<6>[    3.648824][  T662] 001: (dji_sys) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+<6>[    3.648864][  T662] 001: (dji_sys) icc1.4[icc_dev_chnl_open,1137]<inf> alloc 1024 bytes shm 0xfffc6850 of heap0
+<6>[    3.648873][  T662] 001: (dji_sys) icc1.4[split_chnl_name,56]<inf> channel name ap0-mcu0-1, port 0 !
+<6>[    3.648910][  T662] 001: (dji_sys) icc1.4[icc_chnl_open,1181]<inf> channel ap0-mcu0-1.0, channel config fffc0170(phy), queue head 0xffffffc012278420(vir)/fffc1420(phy)!
+<6>[    3.648925][  T662] 001: (dji_sys) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+<6>[    3.648930][  T662] 001: (dji_sys) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+<6>[    3.648967][  T662] 001: (dji_sys) icc1.4[icc_dev_open,1078]<inf> open a icc virtual device!
+<6>[    3.648980][  T662] 001: (dji_sys) icc1.4[split_chnl_name,56]<inf> channel name mcu0-ap0-1, port 0 !
+<6>[    3.649000][  T662] 001: (dji_sys) icc1.4[icc_chnl_open,1181]<inf> channel mcu0-ap0-1.0, channel config fffc0198(phy), queue head 0xffffffc01227aa30(vir)/fffc1a30(phy)!
+<6>[    3.649008][  T662] 001: (dji_sys) icc1.4[icc_irq_enable,540]<inf> enable irq for id 186
+<6>[    3.649012][  T662] 001: (dji_sys) icc1.4[icc_chnl_state_change,231]<inf> status change: 255 -> 1
+<11>[    3.774962][  T882] 000: (sysmode_sm_thre) scene change: (init)->(charger)
+<6>[    3.791363][  T726] 002: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 2568, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.792538][  T662] 001: (dji_sys) do_settimeofday64: ts: 1794475368 ts_delta: 0 
+<12>[    3.792624][  T895] 002: (sys_time_record)  Thu Nov 12 12:22:48 GMT 2026 GMT+3
+<6>[    3.811571][  T726] 002: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 1288, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.831576][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.851569][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.871616][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+<6>[    3.891603][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+<6>[    3.911540][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.925384][  T943] 003: (sh) user change otg state, state is idle, action is 0
+<3>[    3.925400][  T943] 003: (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 0
+<6>[    3.931551][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.936285][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+<6>[    3.936416][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 8200, Partition: /dev/block/by-name/factory_raw 
+<6>[    3.936525][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 2568, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.936614][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 1288, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.936699][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.936761][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 264, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.936828][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.936898][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 8200, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.954451][  T726] 001: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.971580][  T726] 001: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 3848, Partition: /dev/block/by-name/cali_raw1 
+<6>[    3.991556][  T726] 001: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 1032, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.011554][  T726] 001: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.031646][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 2056, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.051631][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 6152, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.071702][  T726] 000: (event_task) unrd_get_item Pid: 726, Opt: Read, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162053][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162225][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 1032, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162321][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 3848, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162416][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162505][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 2056, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162605][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 6152, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.162669][  T730] 003: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 4104, Partition: /dev/block/by-name/cali_raw1 
+<6>[    4.182650][  T955] 001: (unrd) unrd_set_item Pid: 955, Opt: Write, Size: 2, Partition: /dev/block/by-name/env 
+<6>[    4.241444][  T961] 001: (unrd) ioctl 80287587 7895228060 returned -22
+<12>[    4.304683][  T962] 002: (dji_cpu_pll_fre) acpu_pll check: The product is e3t_zv300, acpu_pll is 1200000000HZ.
+<6>[    4.346717][  T972] 002: (sh) user change otg state, state is idle, action is 1
+<3>[    4.346735][  T972] 002: (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 1
+<6>[    4.346742][  T972] 002: (sh) typec-dji-otg f910c000.typecotg: change from state idle to peripheral
+<6>[    4.346747][  T972] 002: (sh) typec-dji-otg f910c000.typecotg: gadget on
+<12>[    4.369385][  T974] 002: (sys_perf_monito) sys_perf_monitor parse product.conf fail, use common.conf
+<12>[    4.373361][  T974] 001: (sys_perf_monito) sys_perf logpath /blackbox/system/sys_perf
+<12>[    4.373867][  T974] 001: (sys_perf_monito) /system/bin/light_perf not exist, so disable light_perf
+<6>[    4.373920][  T974] 001: (sys_perf_monito) enter ktop_enable_store, set val 0
+<12>[    4.373970][  T974] 001: (sys_perf_monito) enable ktop tracing
+<6>[    4.373981][  T974] 001: (sys_perf_monito) ktop: interval set to 500 ms
+<6>[    4.373992][  T974] 001: (sys_perf_monito) Kevent log path(/blackbox/system/sys_perf/3/kevent.log) set successful
+<6>[    4.373995][  T974] 001: (sys_perf_monito) ktop: set log directory to : /blackbox/system/sys_perf/3/
+<6>[    4.374001][  T974] 001: (sys_perf_monito) ktop: set log path to : /blackbox/system/sys_perf/3/ktop.log
+<6>[    4.374007][  T974] 001: (sys_perf_monito) ktop: set info path to : /blackbox/system/sys_perf/3/ktop_info.log
+<6>[    4.374014][  T974] 001: (sys_perf_monito) ktop: log_size_mb set to 10
+<6>[    4.374018][  T974] 001: (sys_perf_monito) enter ktop_enable_store, set val 1
+<6>[    4.374209][  T974] 001: (sys_perf_monito) icc1.4[icc_dev_proc_write,598]<inf> got cmd:monitor path /blackbox/system/sys_perf/3
+<6>[    4.401967][  T974] 001: (sys_perf_monito) icc1.4[icc_is_ktop_enabled,470]<inf> icc read ktop enabled: 1
+<6>[    4.401983][  T974] 001: (sys_perf_monito) icc1.4[icc_mon_filp_create,534]<inf> creating icc_mon filp!
+<6>[    4.401991][  T974] 001: (sys_perf_monito) icc1.4[icc_mon_filp_create,549]<inf> filp file name : /blackbox/system/sys_perf/3/icc-config1.0
+<6>[    4.402369][  T974] 001: (sys_perf_monito) icc1.4[icc_mon_start,921]<inf> start monitoring icc!!
+<6>[    4.411858][  T972] 002: (sh) dwc3 f9100000.usb: dwc3_core_on
+<6>[    4.411872][  T972] 002: (sh) dji_composite_phy f9311000.usbphy: control phy power: 1
+<7>[    4.411892][  T972] 002: (sh) USBSUB0: Power-on latency 7031 ns, start: 4410124476 ns
+<6>[    4.411903][  T972] 002: (sh) dji_composite_phy f9311000.usbphy: comp_phy_runtime_resume
+<6>[    4.411912][  T972] 002: (sh) dwc3 f9100000.usb: dwc3_clk_enable
+<6>[    4.411929][  T972] 002: (sh) dji_composite_phy f9311000.usbphy: comp_phy_init
+<6>[    4.450922][  T986] 002: (unrd) ioctl 80287587 758f628060 returned -22
+<6>[    4.452729][  T165] 003: (ktop) ktop is running now, KTOP_API_VERSION:1.8
+<6>[    4.453057][  T165] 003: (ktop) ktop: open log: /blackbox/system/sys_perf/3/ktop.log.0
+<6>[    4.453147][  T165] 003: (ktop) ktop: open info: /blackbox/system/sys_perf/3/ktop_info.log.0
+<6>[    4.453797][  T165] 003: (ktop) => total tasks 379
+<6>[    4.453827][  T165] 003: (ktop) => write2 group_i 0, tasks 379
+<3>[    4.722339][  T216] 000: (kworker/0:2) android_work: g1 sent uevent USB_STATE=CONNECTED
+<6>[    4.763577][  T998] 001: (unrd) unrd_get_item Pid: 998, Opt: Read, Size: 4, Partition: /dev/block/by-name/env 
+<12>[    4.764684][  T253] 002: (start_dji_syste) startup_counter:0x2ad
+<6>[    4.823967][  T982] 000: (irq/11-dwc3) configfs-gadget gadget: high-speed config #1: c
+<3>[    4.824113][  T982] 000: (irq/11-dwc3) send_signal sig=10 current->comm=irq/11-dwc3 current->tgid=982 t->comm=file-storage t->tgid=653
+<6>[    4.824205][  T653] 002: (file-storage) FSG_STATE_CONFIG_CHANGE, new_fsg = (____ptrval____)
+<3>[    4.824917][  T216] 000: (kworker/0:2) android_work: g1 sent uevent USB_STATE=CONFIGURED
+<6>[    4.881959][ T1005] 000: (Binder:243_2) exFAT-fs (mmcblk1p1): trying to unmount
+<6>[    4.881982][ T1005] 000: (Binder:243_2) exFAT-fs (mmcblk1p1): unmount success
+<6>[    4.895495][ T1011] 001: (sh) fsg_lun_opts_file_store: lun_id: 0
+<6>[    4.895549][ T1011] 001: (sh) fsg_store_file: suc, count = 24
+<6>[    4.910403][ T1015] 001: (unrd) unrd_get_item Pid: 1015, Opt: Read, Size: 4, Partition: /dev/block/by-name/env 
+<12>[    4.936494][ T1017] 001: (cat) ===================================================================
+<12>[    4.936494][ T1017] 001:                       Fastboot Timestamp Summary
+<12>[    4.936494][ T1017] 001:     - LK Stat
+<12>[    4.936494][ T1017] 001: 	*** no record here ***
+<12>[    4.936494][ T1017] 001: 	*** Reason: lk timestamp NOT ready ***
+<12>[    4.936494][ T1017] 001:     - Kernel Stat
+<12>[    4.936494][ T1017] 001: 	+ start_kernel            :   1.059713  [ 1059 ms ]
+<12>[    4.936494][ T1017] 001: 	+ time_init_end           :   1.170698  [  110 ms ]
+<12>[    4.936494][ T1017] 001: 	+ start_of_do_initcalls   :   1.233709  [   63 ms ]
+<12>[    4.936494][ T1017] 001: 	+ end_of_do_initcalls     :   1.405355  [  171 ms ]
+<12>[    4.936494][ T1017] 001: 	+ End_of_kernel_init      :   1.410869  [    5 ms ]
+<12>[    4.936494][ T1017] 001: ===================================================================
+<12>[    4.938344][  T253] 000: (start_dji_syste) set prefetch = 0
+<6>[    4.938417][  T253] 000: (start_dji_syste) set para value success: value=0
+<6>[    4.938423][  T253] 000: (start_dji_syste) Modify cpuectlr module loaded
+<6>[    4.938725][ T1019] 000: (my_thread) Modify cpuectlr enter
+<6>[    4.938916][ T1020] 001: (my_thread) Modify cpuectlr enter
+<6>[    4.939001][ T1021] 002: (my_thread) Modify cpuectlr enter
+<6>[    4.939921][ T1022] 003: (my_thread) Modify cpuectlr enter
+<12>[    4.957454][ T1023] 000: (start_upgrade_t) try to reload the upgrade test
+<3>[    5.126169][  T253] 001: (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=253 t->comm=trace_mmc.sh t->tgid=985
+<12>[    5.192265][  T253] 001: (start_dji_syste) sys_perf cgroup: set limit 10000 us/ 100000 us
+<12>[    5.234270][  T253] 003: (start_dji_syste) sys_perf cgroup: get pid of sys_perf_log service success, pid=974
+<12>[    5.234575][  T253] 003: (start_dji_syste) sys_perf cgroup: add 974 to /dev/cpuctl/sys_perf/cgroup.procs
+<4>[    5.343498][ T1044] 003: (insmod) snd_usb_audio: Unknown symbol snd_usbmidi_suspend (err -2)
+<4>[    5.343528][ T1044] 003: (insmod) snd_usb_audio: Unknown symbol __snd_usbmidi_create (err -2)
+<4>[    5.343547][ T1044] 003: (insmod) snd_usb_audio: Unknown symbol snd_hwdep_new (err -2)
+<4>[    5.343617][ T1044] 003: (insmod) snd_usb_audio: Unknown symbol snd_usbmidi_resume (err -2)
+<4>[    5.343670][ T1044] 003: (insmod) snd_usb_audio: Unknown symbol snd_usbmidi_disconnect (err -2)
+<6>[    5.361945][   T84] 003: (kexception) Kevent: Get flight is 662
+<14>[    7.107370][    T1] 000: (init) init: Untracked pid 1037 exited with status 0
+<12>[   10.476320][  T253] 001: (start_dji_syste) [BOOTUP]: start_dji_system end. 
+<14>[   10.478488][    T1] 000: (init) init: Service 'start_dji_system' (pid 253) exited with status 0
+<5>[   10.721813][  T124] 003: (kworker/3:2) clk: Disabling unused clocks
+<7>[   10.722028][  T124] 003: (kworker/3:2) VISUB: Power-on latency 32291 ns, start: 10720234111 ns
+<7>[   10.722038][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 521 ns, start: 10720277600 ns
+<7>[   10.722070][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 781 ns, start: 10720309632 ns
+<7>[   10.722102][  T124] 003: (kworker/3:2) VISUB: Power-off latency 26822 ns, start: 10720315882 ns
+<7>[   10.722130][  T124] 003: (kworker/3:2) VISUB: Power-on latency 20313 ns, start: 10720350777 ns
+<7>[   10.722135][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720375517 ns
+<7>[   10.722149][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 260 ns, start: 10720389319 ns
+<7>[   10.722178][  T124] 003: (kworker/3:2) VISUB: Power-off latency 25000 ns, start: 10720394007 ns
+<7>[   10.722205][  T124] 003: (kworker/3:2) VISUB: Power-on latency 20052 ns, start: 10720426038 ns
+<7>[   10.722210][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720450257 ns
+<7>[   10.722223][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 261 ns, start: 10720463277 ns
+<7>[   10.722252][  T124] 003: (kworker/3:2) VISUB: Power-off latency 24740 ns, start: 10720467704 ns
+<7>[   10.722278][  T124] 003: (kworker/3:2) VISUB: Power-on latency 19531 ns, start: 10720499215 ns
+<7>[   10.722282][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720522913 ns
+<7>[   10.722295][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 261 ns, start: 10720535673 ns
+<7>[   10.722324][  T124] 003: (kworker/3:2) VISUB: Power-off latency 25000 ns, start: 10720539840 ns
+<7>[   10.722351][  T124] 003: (kworker/3:2) VISUB: Power-on latency 19531 ns, start: 10720571611 ns
+<7>[   10.722354][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720595048 ns
+<7>[   10.722367][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 261 ns, start: 10720607548 ns
+<7>[   10.722396][  T124] 003: (kworker/3:2) VISUB: Power-off latency 25000 ns, start: 10720611715 ns
+<7>[   10.722422][  T124] 003: (kworker/3:2) VISUB: Power-on latency 20052 ns, start: 10720643225 ns
+<7>[   10.722427][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720667444 ns
+<7>[   10.722440][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720680204 ns
+<7>[   10.722468][  T124] 003: (kworker/3:2) VISUB: Power-off latency 24739 ns, start: 10720684111 ns
+<7>[   10.722495][  T124] 003: (kworker/3:2) VISUB: Power-on latency 19791 ns, start: 10720715882 ns
+<7>[   10.722499][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720739319 ns
+<7>[   10.722512][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720752340 ns
+<7>[   10.722540][  T124] 003: (kworker/3:2) VISUB: Power-off latency 24739 ns, start: 10720756507 ns
+<7>[   10.722567][  T124] 003: (kworker/3:2) VISUB: Power-on latency 19531 ns, start: 10720787757 ns
+<7>[   10.722571][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 260 ns, start: 10720811194 ns
+<7>[   10.722583][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 261 ns, start: 10720823954 ns
+<7>[   10.722612][  T124] 003: (kworker/3:2) VISUB: Power-off latency 24740 ns, start: 10720828121 ns
+<7>[   10.722639][  T124] 003: (kworker/3:2) VISUB: Power-on latency 19792 ns, start: 10720859371 ns
+<7>[   10.722642][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720883069 ns
+<7>[   10.722655][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720895569 ns
+<7>[   10.722684][  T124] 003: (kworker/3:2) VISUB: Power-off latency 24739 ns, start: 10720899736 ns
+<7>[   10.722710][  T124] 003: (kworker/3:2) VISUB: Power-on latency 19531 ns, start: 10720930986 ns
+<7>[   10.722714][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-on latency 0 ns, start: 10720954423 ns
+<7>[   10.722726][  T124] 003: (kworker/3:2) VISUB_MCTFSUB_OTHER: Power-off latency 0 ns, start: 10720966923 ns
+<7>[   10.722755][  T124] 003: (kworker/3:2) VISUB: Power-off latency 24740 ns, start: 10720970829 ns
+<5>[   18.842232][  T875] 000: (NodeLooperThrea) CPU3: shutdown
+<6>[   18.843269][  T875] 000: (NodeLooperThrea) psci: CPU3 killed (polled 0 ms)
+<5>[   18.882225][  T875] 000: (NodeLooperThrea) CPU2: shutdown
+<6>[   18.883277][  T875] 001: (NodeLooperThrea) psci: CPU2 killed (polled 0 ms)
+<6>[   18.885061][  T875] 001: (NodeLooperThrea) [dji_clk_pll] target_rate: 600000000, rate: 600000000, M: 125, N: 2, P1: 4, P2: 1, F: 0
+<6>[   18.885288][  T875] 001: (NodeLooperThrea) [dji_clk_pll_v3] write PLLCFG0 30207D
+<6>[   18.885293][  T875] 001: (NodeLooperThrea) [dji_clk_pll_v3] clk_pll_v3_rate_config acpu_pll rate 1200000000->600000000
+<5>[   18.885803][  T875] 001: (NodeLooperThrea) scmi-perf scmi_dev.3: ddr dfs notify need time: 13us
+<5>[   18.885818][  T875] 001: (NodeLooperThrea) scmi-perf scmi_dev.3: ddr freq will adjust from 3733000000 Hz to 1600000000 Hz
+<5>[   18.886554][  T875] 001: (NodeLooperThrea) scmi-perf scmi_dev.3: Success to adjust ddr freq from 3733000000 Hz to 1600000000 Hz, consume 709us
+<5>[   18.886617][  T875] 001: (NodeLooperThrea) scmi-perf scmi_dev.3: ddr dfs whole process consume 844us
+<6>[   18.891876][   T21] 001: (ksoftirqd/1) CPU1: update max cpu_capacity 1024
+<5>[   25.822467][  T122] 000: (irq/24-f8046000) random: crng init done
+<5>[   25.822486][  T122] 000: (irq/24-f8046000) random: 7 urandom warning(s) missed due to ratelimiting
+<6>[   30.561877][  T216] 000: (kworker/0:2) efuse-power: disabling
+<6>[   30.561901][  T216] 000: (kworker/0:2) vdd_mipi_cdphy_rx: disabling
+<12>[   33.419454][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3576.60MB -> 3575.76MB, rate: -1.6797MB/min
+<6>[   61.397880][  T730] 000: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<12>[   63.455902][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3575.76MB -> 3577.97MB, rate: 4.4219MB/min
+<12>[   64.607069][  T895] 001: (sys_time_record)  Thu Nov 12 12:23:48 GMT 2026 GMT+3
+<12>[   93.487469][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3577.97MB -> 3579.82MB, rate: 3.6953MB/min
+<14>[   95.153306][    T1] 000: (init) init: processing action (sys.usb.config=none) from (/system/etc/init/init.e3t.usb.rc:90)
+<4>[   95.155359][  T653] 001: (file-storage) configfs-gadget gadget: error in submission: ep2out --> -107
+<3>[   95.155384][  T653] 001: (file-storage) start_out_transfer: queue return -ENOTCONN
+<6>[   95.155390][  T653] 001: (file-storage) fsg set stop_command
+<6>[   95.155394][  T653] 001: (file-storage) fsg wait for disconnect singnal
+<3>[   95.155725][    T1] 000: (init) send_signal sig=10 current->comm=init current->tgid=1 t->comm=file-storage t->tgid=653
+<6>[   95.155830][  T653] 001: (file-storage) FSG_STATE_CONFIG_CHANGE, new_fsg = 0000000000000000
+<6>[   95.155843][  T653] 001: (file-storage) fsg clear stop_command
+<6>[   95.162430][  T216] 000: (kworker/0:2) android_work: g1 sent uevent USB_STATE=DISCONNECTED
+<6>[   95.165046][    T1] 000: (init) dwc3 f9100000.usb: dwc3_core_off
+<6>[   95.165067][    T1] 000: (init) dwc3 f9100000.usb: dwc3_clk_disable
+<6>[   95.165091][    T1] 000: (init) dji_composite_phy f9311000.usbphy: control phy power: 0
+<6>[   95.165112][    T1] 000: (init) dji_composite_phy f9311000.usbphy: comp_phy_runtime_suspend
+<7>[   95.165132][    T1] 000: (init) USBSUB0: Power-off latency 7032 ns, start: 95163363264 ns
+<14>[   95.165647][    T1] 000: (init) init: Command 'rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f1' action=sys.usb.config=none (/system/etc/init/init.e3t.usb.rc:93) took 11ms and succeeded
+<14>[   95.166836][    T1] 000: (init) init: finishing action (sys.usb.config=none) in 14 ms
+<6>[   95.179645][ T1223] 000: (sh) fsg_lun_opts_file_store: lun_id: 0
+<6>[   95.179667][ T1223] 000: (sh) fsg_store_file: suc, count = 1
+<6>[   95.751773][    C0] 000: (exfatfsck) task: 12     rcuc/0          prio=98, policy=1, nr_cpus_allowed=1 migrate_disable=2 is delay 19932291(ns) too long, need push rq->curr task:1231   exfatfsck       prio=98, policy=2, nr_cpus_allowed=2 migrate_disable=0 to other cpu!
+<6>[   95.791776][    C1] 001: (exfatfsck) task: 20     rcuc/1          prio=98, policy=1, nr_cpus_allowed=1 migrate_disable=2 is delay 19943750(ns) too long, need push rq->curr task:1231   exfatfsck       prio=98, policy=2, nr_cpus_allowed=2 migrate_disable=0 to other cpu!
+<14>[   97.264638][    T1] 001: (init) init: processing action (sys.usb.config=rndis,mass_storage,bulk,acm,adb) from (/system/etc/init/init.e3t.usb.rc:104)
+<14>[   97.264946][    T1] 001: (init) init: starting service 'adbd'...
+<6>[   97.323952][ T1222] 000: (Binder:243_2) exFAT-fs (mmcblk1p1): trying to mount
+<6>[   97.338935][ T1222] 000: (Binder:243_2) exFAT-fs (mmcblk1p1): begin load bitmap, map_clu:2, map_size:30436
+<6>[   97.341885][ T1222] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): Load bitmap costs 10 ms
+<6>[   97.342485][ T1222] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): total cluster:243480, used_clusters:42048
+<6>[   97.342991][ T1222] 001: (Binder:243_2) exFAT-fs (mmcblk1p1): mount success, cluster_size_inBytes:131072, FAT1_start_sector:128, data_start_sector:2048, root_dir_cluster:4
+<36>[   97.421903][  T260] 001: (logd.auditd) type=2 
+<36>[   97.421977][  T260] 001: (logd.auditd) type=1400 audit(1794475461.808:5): avc: denied { write } for pid=1234 comm="adbd" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<6>[   97.423871][ T1237] 001: (usb ffs open) read descriptors
+<6>[   97.423900][ T1237] 001: (usb ffs open) read strings
+<14>[   97.426253][    T1] 000: (init) init: wait for '/dev/usb-ffs/adb/ep2' took 159ms
+<14>[   97.426353][    T1] 000: (init) init: Command 'wait /dev/usb-ffs/adb/ep2 5' action=sys.usb.config=rndis,mass_storage,bulk,acm,adb (/system/etc/init/init.e3t.usb.rc:106) took 159ms and succeeded
+<36>[   97.426520][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:7): avc: denied { write } for pid=1234 comm="adbd" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[   97.426699][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:8): avc: denied { write } for pid=1234 comm=75736220666673206F70656E path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[   97.427828][ T1237] 001: (usb ffs open) audit: audit_lost=1 audit_rate_limit=5 audit_backlog_limit=64
+<3>[   97.427841][ T1237] 001: (usb ffs open) audit: rate limit exceeded
+<11>[   97.431111][    T1] 000: (init) selinux: avc:  denied  { set } for property=ctl.start$mdnsd pid=1234 uid=0 gid=0 scontext=u:r:su:s0 tcontext=u:object_r:ctl_start_prop:s0 tclass=property_service permissive=0
+<11>[   97.431111][    T1] 000: 
+<11>[   97.431216][    T1] 000: (init) init: Unable to set property 'ctl.start' to 'mdnsd' from uid:0 gid:0 pid:1234: Invalid permissions to perform 'start' on 'mdnsd'
+<36>[   97.435659][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:9): avc: denied { write } for pid=1234 comm=75736220666673206F70656E path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[   97.435724][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:10): avc: denied { write } for pid=1234 comm="adbd" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[   97.436160][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:11): avc: denied { write } for pid=1234 comm="adbd" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[   97.436199][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:12): avc: denied { write } for pid=1234 comm=73657276657220736F636B6574 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[   97.436390][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:12): avc: denied { write } for pid=1234 comm=73657276657220736F636B6574 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[   97.436427][  T260] 001: (logd.auditd) type=1400 audit(1794475461.818:13): avc: denied { write } for pid=1234 comm=75736220666673206F70656E path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<6>[   97.438357][    T1] 000: (init) udc f9100000.usb: registering UDC driver [g1]
+<6>[   97.438634][    T1] 000: (init) dwc3 f9100000.usb: dwc3_core_on
+<6>[   97.438647][    T1] 000: (init) dji_composite_phy f9311000.usbphy: control phy power: 1
+<7>[   97.438678][    T1] 000: (init) USBSUB0: Power-on latency 10938 ns, start: 97436905191 ns
+<6>[   97.438697][    T1] 000: (init) dji_composite_phy f9311000.usbphy: comp_phy_runtime_resume
+<6>[   97.438711][    T1] 000: (init) dwc3 f9100000.usb: dwc3_clk_enable
+<6>[   97.438740][    T1] 000: (init) dji_composite_phy f9311000.usbphy: comp_phy_init
+<14>[   97.441035][    T1] 000: (init) init: finishing action (sys.usb.config=rndis,mass_storage,bulk,acm,adb) in 177 ms
+<3>[   97.748985][   T15] 000: (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONNECTED
+<6>[   97.843409][ T1243] 000: (irq/11-dwc3) configfs-gadget gadget: high-speed config #1: c
+<3>[   97.843635][ T1243] 000: (irq/11-dwc3) send_signal sig=10 current->comm=irq/11-dwc3 current->tgid=1243 t->comm=file-storage t->tgid=653
+<6>[   97.843790][  T653] 001: (file-storage) FSG_STATE_CONFIG_CHANGE, new_fsg = 00000000842d5d91
+<3>[   97.845754][   T15] 000: (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONFIGURED
+<6>[   97.891952][ T1246] 000: (Binder:243_2) exFAT-fs (mmcblk1p1): trying to unmount
+<6>[   97.891992][ T1246] 000: (Binder:243_2) exFAT-fs (mmcblk1p1): unmount success
+<6>[   97.917086][ T1247] 000: (sh) fsg_lun_opts_file_store: lun_id: 0
+<6>[   97.917170][ T1247] 000: (sh) fsg_store_file: suc, count = 24
+<14>[   98.428612][    T1] 000: (init) init: Untracked pid 1208 exited with status 0
+<36>[   98.761998][  T260] 000: (logd.auditd) type=1400 audit(1794475461.818:13): avc: denied { write } for pid=1234 comm=75736220666673206F70656E path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[   98.762061][  T260] 000: (logd.auditd) type=1400 audit(1794475463.158:30): avc: denied { write } for pid=1234 comm="adbd" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<6>[  123.398805][  T730] 001: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<12>[  123.520522][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3579.82MB -> 3580.61MB, rate: 1.5781MB/min
+<12>[  125.075810][  T895] 001: (sys_time_record)  Thu Nov 12 12:24:49 GMT 2026 GMT+3
+<12>[  153.551922][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3580.61MB -> 3582.56MB, rate: 3.9141MB/min
+<12>[  183.583339][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3582.56MB -> 3584.53MB, rate: 3.9297MB/min
+<6>[  185.421728][  T730] 001: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<12>[  185.701390][  T895] 000: (sys_time_record)  Thu Nov 12 12:25:50 GMT 2026 GMT+3
+<12>[  213.615845][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3584.53MB -> 3586.49MB, rate: 3.9219MB/min
+<12>[  243.648418][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3586.49MB -> 3588.44MB, rate: 3.9062MB/min
+<12>[  246.147646][  T895] 000: (sys_time_record)  Thu Nov 12 12:26:50 GMT 2026 GMT+3
+<6>[  247.443285][  T730] 001: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<12>[  273.679734][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3588.44MB -> 3590.41MB, rate: 3.9375MB/min
+<12>[  303.712358][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3590.41MB -> 3592.37MB, rate: 3.9141MB/min
+<12>[  306.592965][  T895] 000: (sys_time_record)  Thu Nov 12 12:27:50 GMT 2026 GMT+3
+<6>[  309.464973][  T730] 000: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<12>[  333.745436][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3592.37MB -> 3594.32MB, rate: 3.9062MB/min
+<12>[  363.778542][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3594.32MB -> 3596.14MB, rate: 3.6406MB/min
+<12>[  367.129887][  T895] 001: (sys_time_record)  Thu Nov 12 12:28:51 GMT 2026 GMT+3
+<6>[  371.485237][  T730] 001: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<36>[  392.374027][  T260] 001: (logd.auditd) type=1400 audit(1794475469.828:33): avc: denied { write } for pid=1234 comm="adbd" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  392.374088][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:34): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_sepolicy.cil" dev="dm-0" ino=182 scontext=u:r:dji_services:s0 tcontext=u:object_r:sepolicy_file:s0 tclass=file permissive=0
+<36>[  392.376005][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:34): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_sepolicy.cil" dev="dm-0" ino=182 scontext=u:r:dji_services:s0 tcontext=u:object_r:sepolicy_file:s0 tclass=file permissive=0
+<36>[  392.376113][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:35): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_mac_permissions.xml" dev="dm-0" ino=184 scontext=u:r:dji_services:s0 tcontext=u:object_r:mac_perms_file:s0 tclass=file permissive=0
+<4>[  392.376352][ T4935] 000: (find) audit: audit_lost=17 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  392.376365][ T4935] 000: (find) audit: rate limit exceeded
+<36>[  392.376388][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:35): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_mac_permissions.xml" dev="dm-0" ino=184 scontext=u:r:dji_services:s0 tcontext=u:object_r:mac_perms_file:s0 tclass=file permissive=0
+<36>[  392.376432][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:36): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/mapping/28.0.cil" dev="dm-0" ino=186 scontext=u:r:dji_services:s0 tcontext=u:object_r:sepolicy_file:s0 tclass=file permissive=0
+<36>[  392.376721][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:36): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/mapping/28.0.cil" dev="dm-0" ino=186 scontext=u:r:dji_services:s0 tcontext=u:object_r:sepolicy_file:s0 tclass=file permissive=0
+<36>[  392.376766][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:37): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_hwservice_contexts" dev="dm-0" ino=178 scontext=u:r:dji_services:s0 tcontext=u:object_r:hwservice_contexts_file:s0 tclass=file permissive=0
+<36>[  392.376988][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:37): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_hwservice_contexts" dev="dm-0" ino=178 scontext=u:r:dji_services:s0 tcontext=u:object_r:hwservice_contexts_file:s0 tclass=file permissive=0
+<36>[  392.377029][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:38): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_seapp_contexts" dev="dm-0" ino=179 scontext=u:r:dji_services:s0 tcontext=u:object_r:seapp_contexts_file:s0 tclass=file permissive=0
+<36>[  392.377623][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:38): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_seapp_contexts" dev="dm-0" ino=179 scontext=u:r:dji_services:s0 tcontext=u:object_r:seapp_contexts_file:s0 tclass=file permissive=0
+<36>[  392.377669][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:39): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_and_mapping_sepolicy.cil.sha256" dev="dm-0" ino=180 scontext=u:r:dji_services:s0 tcontext=u:object_r:sepolicy_file:s0 tclass=file permissive=0
+<36>[  393.633651][  T260] 001: (logd.auditd) type=1400 audit(1794475756.768:39): avc: denied { getattr } for pid=4935 comm="find" path="/system/etc/selinux/plat_and_mapping_sepolicy.cil.sha256" dev="dm-0" ino=180 scontext=u:r:dji_services:s0 tcontext=u:object_r:sepolicy_file:s0 tclass=file permissive=0
+<36>[  393.633719][  T260] 001: (logd.auditd) type=1400 audit(1794475758.028:48): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  393.641054][  T260] 000: (logd.auditd) type=1400 audit(1794475758.028:49): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  393.641132][  T260] 000: (logd.auditd) type=1400 audit(1794475758.028:50): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<12>[  393.811225][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3596.14MB -> 3598.10MB, rate: 3.9219MB/min
+<4>[  394.154785][ T4967] 001: (sync svc 17) audit: audit_lost=25 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  394.154805][ T4967] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  395.556415][ T5007] 001: (sync svc 17) audit: audit_lost=28 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  395.556435][ T5007] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  398.484237][ T5099] 001: (sync svc 17) audit: audit_lost=29 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  398.484256][ T5099] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  399.679074][ T5122] 001: (sync svc 17) audit: audit_lost=32 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  399.679093][ T5122] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  400.979328][ T5164] 001: (sync svc 17) audit: audit_lost=34 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  400.979347][ T5164] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  403.177540][ T5238] 001: (sync svc 17) audit: audit_lost=35 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  403.177559][ T5238] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  403.690416][  T260] 000: (logd.auditd) type=1400 audit(1794475767.918:105): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  403.690583][  T260] 000: (logd.auditd) type=1400 audit(1794475768.078:106): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  403.696987][  T260] 000: (logd.auditd) type=1400 audit(1794475768.078:107): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  403.697057][  T260] 000: (logd.auditd) type=1400 audit(1794475768.088:108): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  404.222646][ T5257] 001: (sync svc 17) audit: audit_lost=38 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  404.222665][ T5257] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  408.358976][ T5385] 001: (sync svc 17) audit: audit_lost=40 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  408.358996][ T5385] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  409.503209][ T5407] 001: (sync svc 17) audit: audit_lost=42 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  409.503227][ T5407] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  410.586850][ T5441] 001: (sync svc 17) audit: audit_lost=43 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  410.586869][ T5441] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  412.851450][ T5519] 001: (sync svc 17) audit: audit_lost=44 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  412.851469][ T5519] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  413.696326][  T260] 000: (logd.auditd) type=1400 audit(1794475777.928:161): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  413.696479][  T260] 000: (logd.auditd) type=1400 audit(1794475778.088:162): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  413.860355][ T5538] 001: (sync svc 17) audit: audit_lost=47 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  413.860373][ T5538] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  414.040104][  T260] 000: (logd.auditd) type=1400 audit(1794475778.088:162): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  414.040173][  T260] 000: (logd.auditd) type=1400 audit(1794475778.428:166): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  414.883801][ T5557] 000: (sync svc 17) audit: audit_lost=48 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  414.883819][ T5557] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  416.162344][ T5614] 001: (sync svc 17) audit: audit_lost=50 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  416.162363][ T5614] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  418.280095][ T5673] 001: (sync svc 17) audit: audit_lost=51 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  418.280114][ T5673] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  419.445683][ T5695] 001: (sync svc 17) audit: audit_lost=53 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  419.445702][ T5695] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  420.481615][ T5729] 000: (sync svc 17) audit: audit_lost=54 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  420.481634][ T5729] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  422.775264][ T5807] 001: (sync svc 17) audit: audit_lost=55 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  422.775283][ T5807] 001: (sync svc 17) audit: rate limit exceeded
+<12>[  423.859591][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3598.10MB -> 3500.07MB, rate: -196.0625MB/min
+<4>[  423.909478][ T5829] 001: (sync svc 17) audit: audit_lost=59 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  423.909497][ T5829] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  425.073915][ T5852] 001: (sync svc 17) audit: audit_lost=61 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  425.073934][ T5852] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  426.170234][ T5905] 001: (sync svc 17) audit: audit_lost=62 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  426.170254][ T5905] 001: (sync svc 17) audit: rate limit exceeded
+<12>[  427.662475][  T895] 001: (sys_time_record)  Thu Nov 12 12:29:52 GMT 2026 GMT+3
+<4>[  428.475901][ T5964] 001: (sync svc 17) audit: audit_lost=63 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  428.475920][ T5964] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  429.587976][ T5986] 001: (sync svc 17) audit: audit_lost=65 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  429.587994][ T5986] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  430.774898][ T6028] 000: (sync svc 17) audit: audit_lost=67 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  430.774917][ T6028] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  432.982285][ T6101] 001: (sync svc 17) audit: audit_lost=68 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  432.982304][ T6101] 001: (sync svc 17) audit: rate limit exceeded
+<6>[  433.509276][  T730] 000: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<36>[  433.814417][  T260] 000: (logd.auditd) type=1400 audit(1794475798.038:275): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  433.814551][  T260] 000: (logd.auditd) type=1400 audit(1794475798.208:276): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  434.152507][  T260] 000: (logd.auditd) type=1400 audit(1794475798.208:276): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  434.152575][  T260] 000: (logd.auditd) type=1400 audit(1794475798.538:280): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  434.983307][ T6139] 001: (sync svc 17) audit: audit_lost=72 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  434.983326][ T6139] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  438.260880][ T6253] 001: (sync svc 17) audit: audit_lost=74 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  438.260899][ T6253] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  439.410075][ T6275] 001: (sync svc 17) audit: audit_lost=76 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  439.410094][ T6275] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  440.559170][ T6312] 001: (sync svc 17) audit: audit_lost=78 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  440.559190][ T6312] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  442.781882][ T6390] 001: (sync svc 17) audit: audit_lost=79 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  442.781902][ T6390] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  443.903410][ T1242] 000: (<-transport) audit: audit_lost=81 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  443.903428][ T1242] 000: (<-transport) audit: rate limit exceeded
+<4>[  445.065099][ T6434] 001: (sync svc 17) audit: audit_lost=85 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  445.065118][ T6434] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  446.170022][ T6488] 001: (sync svc 17) audit: audit_lost=86 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  446.170041][ T6488] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  448.285826][ T6547] 001: (sync svc 17) audit: audit_lost=87 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  448.285845][ T6547] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  449.418340][ T6569] 000: (sync svc 17) audit: audit_lost=89 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  449.418358][ T6569] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  450.650484][ T6606] 001: (sync svc 17) audit: audit_lost=91 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  450.650503][ T6606] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  451.800703][ T6661] 000: (sync svc 17) audit: audit_lost=92 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  451.800723][ T6661] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  452.950602][ T6687] 001: (sync svc 17) audit: audit_lost=93 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  452.950622][ T6687] 001: (sync svc 17) audit: rate limit exceeded
+<12>[  453.891169][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3500.07MB -> 3502.05MB, rate: 3.9609MB/min
+<4>[  454.099402][ T6709] 000: (sync svc 17) audit: audit_lost=97 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  454.099420][ T6709] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  455.246386][ T6732] 001: (sync svc 17) audit: audit_lost=99 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  455.246405][ T6732] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  456.394862][ T6790] 001: (sync svc 17) audit: audit_lost=100 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  456.394882][ T6790] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  457.601917][ T6828] 000: (sync svc 17) audit: audit_lost=101 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  457.601935][ T6828] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  458.727195][ T6850] 001: (sync svc 17) audit: audit_lost=103 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  458.727214][ T6850] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  459.878705][ T6872] 001: (sync svc 17) audit: audit_lost=105 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  459.878723][ T6872] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  460.990550][ T6911] 000: (sync svc 17) audit: audit_lost=106 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  460.990568][ T6911] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  463.154108][ T6984] 000: (sync svc 17) audit: audit_lost=107 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  463.154176][ T6984] 000: (sync svc 17) audit: rate limit exceeded
+<36>[  463.964583][  T260] 000: (logd.auditd) type=1400 audit(1794475828.188:449): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  463.964723][  T260] 000: (logd.auditd) type=1400 audit(1794475828.358:450): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  464.294214][ T7007] 001: (sync svc 17) audit: audit_lost=111 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  464.294233][ T7007] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  464.453672][  T260] 001: (logd.auditd) type=1400 audit(1794475828.358:450): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  464.453738][  T260] 001: (logd.auditd) type=1400 audit(1794475828.848:455): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  465.438707][ T7035] 001: (sync svc 17) audit: audit_lost=113 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  465.438726][ T7035] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  467.739834][ T7122] 001: (sync svc 17) audit: audit_lost=114 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  467.739853][ T7122] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  468.902497][ T7144] 001: (sync svc 17) audit: audit_lost=116 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  468.902517][ T7144] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  470.052413][ T7166] 000: (sync svc 17) audit: audit_lost=118 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  470.052431][ T7166] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  471.167306][ T7219] 000: (sync svc 17) audit: audit_lost=119 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  471.167324][ T7219] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  473.331125][ T7279] 001: (sync svc 17) audit: audit_lost=120 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  473.331144][ T7279] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  473.968658][  T260] 001: (logd.auditd) type=1400 audit(1794475838.198:506): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  473.968722][  T260] 001: (logd.auditd) type=1400 audit(1794475838.358:507): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  473.975964][  T260] 001: (logd.auditd) type=1400 audit(1794475838.358:508): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  473.976037][  T260] 001: (logd.auditd) type=1400 audit(1794475838.368:509): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  474.465249][ T7301] 000: (sync svc 17) audit: audit_lost=124 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  474.465267][ T7301] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  475.715932][ T7338] 000: (sync svc 17) audit: audit_lost=126 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  475.715950][ T7338] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  477.976110][ T7416] 001: (sync svc 17) audit: audit_lost=127 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  477.976129][ T7416] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  479.123504][ T7438] 001: (sync svc 17) audit: audit_lost=129 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  479.123523][ T7438] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  480.257940][ T7461] 001: (sync svc 17) audit: audit_lost=131 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  480.257960][ T7461] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  482.555993][ T7554] 001: (sync svc 17) audit: audit_lost=132 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  482.556013][ T7554] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  483.673478][ T7576] 001: (sync svc 17) audit: audit_lost=134 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  483.673496][ T7576] 001: (sync svc 17) audit: rate limit exceeded
+<12>[  483.926805][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3502.05MB -> 3504.03MB, rate: 3.9531MB/min
+<36>[  483.984622][  T260] 001: (logd.auditd) type=1400 audit(1794475848.218:563): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  483.984692][  T260] 001: (logd.auditd) type=1400 audit(1794475848.378:564): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  483.988671][  T260] 000: (logd.auditd) type=1400 audit(1794475848.378:565): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  483.988733][  T260] 000: (logd.auditd) type=1400 audit(1794475848.378:566): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<12>[  488.204419][  T895] 001: (sys_time_record)  Thu Nov 12 12:30:52 GMT 2026 GMT+3
+<4>[  488.616291][ T7707] 001: (sync svc 17) audit: audit_lost=138 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  488.616310][ T7707] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  489.800792][ T7729] 001: (sync svc 17) audit: audit_lost=140 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  489.800811][ T7729] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  493.181810][ T7841] 001: (sync svc 17) audit: audit_lost=142 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  493.181830][ T7841] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  494.057518][  T260] 000: (logd.auditd) type=1400 audit(1794475858.288:614): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  494.057654][  T260] 000: (logd.auditd) type=1400 audit(1794475858.448:615): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  494.217986][ T7860] 001: (sync svc 17) audit: audit_lost=145 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  494.218005][ T7860] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  494.378523][  T260] 000: (logd.auditd) type=1400 audit(1794475858.448:615): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  494.378598][  T260] 000: (logd.auditd) type=1400 audit(1794475858.768:619): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  495.377751][ T7885] 001: (sync svc 17) audit: audit_lost=147 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  495.377770][ T7885] 001: (sync svc 17) audit: rate limit exceeded
+<6>[  495.533542][  T730] 001: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<4>[  498.542493][ T7990] 000: (sync svc 17) audit: audit_lost=148 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  498.542510][ T7990] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  499.707661][ T8012] 001: (sync svc 17) audit: audit_lost=150 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  499.707680][ T8012] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  500.759097][ T8052] 000: (sync svc 17) audit: audit_lost=152 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  500.759115][ T8052] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  502.967369][ T8125] 000: (sync svc 17) audit: audit_lost=153 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  502.967387][ T8125] 000: (sync svc 17) audit: rate limit exceeded
+<36>[  503.473196][  T260] 000: (logd.auditd) type=1400 audit(1794475867.858:669): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  503.473263][  T260] 000: (logd.auditd) type=1400 audit(1794475867.858:670): avc: denied { getattr } for pid=1234 comm=73796E6320737663203137 path="/system/etc/selinux/plat_file_contexts" dev="dm-0" ino=183 scontext=u:r:su:s0 tcontext=u:object_r:file_contexts_file:s0 tclass=file permissive=0
+<36>[  503.509523][  T260] 000: (logd.auditd) type=1400 audit(1794475867.858:670): avc: denied { getattr } for pid=1234 comm=73796E6320737663203137 path="/system/etc/selinux/plat_file_contexts" dev="dm-0" ino=183 scontext=u:r:su:s0 tcontext=u:object_r:file_contexts_file:s0 tclass=file permissive=0
+<36>[  503.509677][  T260] 000: (logd.auditd) type=1400 audit(1794475867.898:671): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  504.003260][ T8145] 001: (sync svc 17) audit: audit_lost=156 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  504.003278][ T8145] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  504.148780][  T260] 000: (logd.auditd) type=1400 audit(1794475867.898:671): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  504.148975][  T260] 000: (logd.auditd) type=1400 audit(1794475868.538:675): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  504.156247][  T260] 001: (logd.auditd) type=1400 audit(1794475868.538:676): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  504.156318][  T260] 001: (logd.auditd) type=1400 audit(1794475868.548:677): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  505.108595][ T8167] 001: (sync svc 17) audit: audit_lost=160 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  505.108615][ T8167] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  508.166662][ T8276] 001: (sync svc 17) audit: audit_lost=161 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  508.166681][ T8276] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  509.315778][ T8299] 001: (sync svc 17) audit: audit_lost=163 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  509.315798][ T8299] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  510.338832][ T8319] 001: (sync svc 17) audit: audit_lost=165 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  510.338851][ T8319] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  512.461395][ T8409] 001: (sync svc 17) audit: audit_lost=169 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  512.461414][ T8409] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  513.693345][ T8433] 000: (sync svc 17) audit: audit_lost=173 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  513.693363][ T8433] 000: (sync svc 17) audit: rate limit exceeded
+<12>[  513.959433][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3504.03MB -> 3506.01MB, rate: 3.9688MB/min
+<36>[  514.205579][  T260] 000: (logd.auditd) type=1400 audit(1794475878.438:738): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  514.205747][  T260] 000: (logd.auditd) type=1400 audit(1794475878.598:739): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  514.213435][  T260] 000: (logd.auditd) type=1400 audit(1794475878.598:740): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  514.213517][  T260] 000: (logd.auditd) type=1400 audit(1794475878.598:741): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  524.208660][  T260] 000: (logd.auditd) type=1400 audit(1794475886.218:746): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  524.208745][  T260] 000: (logd.auditd) type=1400 audit(1794475888.598:747): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  527.077664][  T260] 000: (logd.auditd) type=1400 audit(1794475888.598:748): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  527.077728][  T260] 000: (logd.auditd) type=1400 audit(1794475891.468:749): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  534.220054][  T260] 000: (logd.auditd) type=1400 audit(1794475897.168:752): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  534.220122][  T260] 000: (logd.auditd) type=1400 audit(1794475898.608:753): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  537.619617][  T260] 000: (logd.auditd) type=1400 audit(1794475898.608:754): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  537.619682][  T260] 000: (logd.auditd) type=1400 audit(1794475902.008:755): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<12>[  543.997383][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3506.01MB -> 3443.97MB, rate: -124.0859MB/min
+<36>[  544.234079][  T260] 000: (logd.auditd) type=1400 audit(1794475907.698:760): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  544.239206][  T260] 000: (logd.auditd) type=1400 audit(1794475908.628:761): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  548.188146][  T260] 000: (logd.auditd) type=1400 audit(1794475908.628:762): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  548.188217][  T260] 000: (logd.auditd) type=1400 audit(1794475912.578:763): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<12>[  549.043400][  T895] 000: (sys_time_record)  Thu Nov 12 12:31:53 GMT 2026 GMT+3
+<4>[  549.711194][ T8785] 001: (sync svc 17) audit: audit_lost=174 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  549.711213][ T8785] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  554.241447][  T260] 000: (logd.auditd) type=1400 audit(1794475916.088:781): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  554.241634][  T260] 000: (logd.auditd) type=1400 audit(1794475918.628:782): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  555.018968][  T260] 000: (logd.auditd) type=1400 audit(1794475918.628:783): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  555.019040][  T260] 000: (logd.auditd) type=1400 audit(1794475919.408:784): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  557.036321][ T8910] 001: (sync svc 17) audit: audit_lost=176 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  557.036341][ T8910] 001: (sync svc 17) audit: rate limit exceeded
+<6>[  557.560971][  T730] 001: (dcs_server) unrd_set_item Pid: 730, Opt: Write, Size: 39944, Partition: /dev/block/by-name/cali_raw1 
+<4>[  558.168136][ T8929] 001: (sync svc 17) audit: audit_lost=177 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  558.168155][ T8929] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  559.306397][ T8951] 001: (sync svc 17) audit: audit_lost=179 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  559.306416][ T8951] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  564.297489][  T260] 000: (logd.auditd) type=1400 audit(1794475928.538:820): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  564.297624][  T260] 000: (logd.auditd) type=1400 audit(1794475928.688:821): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  564.301436][ T9056] 001: (sync svc 17) audit: audit_lost=180 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  564.301453][ T9056] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  564.949068][  T260] 000: (logd.auditd) type=1400 audit(1794475928.688:822): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  564.949140][  T260] 000: (logd.auditd) type=1400 audit(1794475929.338:827): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  574.299185][  T260] 000: (logd.auditd) type=1400 audit(1794475935.428:833): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  574.299260][  T260] 000: (logd.auditd) type=1400 audit(1794475938.688:834): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<12>[  574.443666][  T746] 001: (spc_manager) INFO, path: /blackbox, size: 3443.97MB -> 3445.96MB, rate: 3.9844MB/min
+<36>[  576.053880][  T260] 001: (logd.auditd) type=1400 audit(1794475938.688:835): avc: denied { write } for pid=1234 comm="->transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  576.053954][  T260] 001: (logd.auditd) type=1400 audit(1794475940.448:836): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  584.304138][  T260] 001: (logd.auditd) type=1400 audit(1794475948.148:843): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  584.304256][  T260] 001: (logd.auditd) type=1400 audit(1794475948.688:844): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  588.501052][  T260] 001: (logd.auditd) type=1400 audit(1794475948.688:845): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  588.501124][  T260] 001: (logd.auditd) type=1400 audit(1794475952.888:846): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  589.511545][ T9330] 001: (sync svc 17) audit: audit_lost=184 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  589.511564][ T9330] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  594.404525][  T260] 000: (logd.auditd) type=1400 audit(1794475958.458:866): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  594.404655][  T260] 000: (logd.auditd) type=1400 audit(1794475958.798:867): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  594.411210][  T260] 000: (logd.auditd) type=1400 audit(1794475958.798:868): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  594.411279][  T260] 000: (logd.auditd) type=1400 audit(1794475958.798:869): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  594.957107][ T9445] 001: (sync svc 17) audit: audit_lost=185 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  594.957126][ T9445] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  596.322098][ T9501] 000: (sync svc 17) audit: audit_lost=189 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  596.322116][ T9501] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  597.534082][ T9545] 001: (sync svc 17) audit: audit_lost=191 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  597.534100][ T9545] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  598.854662][ T9566] 000: (sync svc 17) audit: audit_lost=193 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  598.854680][ T9566] 000: (sync svc 17) audit: rate limit exceeded
+<4>[  599.880288][ T9586] 001: (sync svc 17) audit: audit_lost=195 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  599.880307][ T9586] 001: (sync svc 17) audit: rate limit exceeded
+<4>[  600.993910][ T9625] 001: (sync svc 17) audit: audit_lost=196 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  600.993929][ T9625] 001: (sync svc 17) audit: rate limit exceeded
+<12>[  604.750157][  T746] 000: (spc_manager) INFO, path: /blackbox, size: 3445.96MB -> 3447.81MB, rate: 3.6953MB/min
+<36>[  604.883314][  T260] 000: (logd.auditd) type=1400 audit(1794475966.228:912): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  604.883492][  T260] 000: (logd.auditd) type=1400 audit(1794475969.278:913): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  604.890370][  T260] 001: (logd.auditd) type=1400 audit(1794475969.278:914): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  604.890446][  T260] 001: (logd.auditd) type=1400 audit(1794475969.278:915): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  609.935966][  T260] 000: (logd.auditd) type=1400 audit(1794475974.328:927): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  609.936246][  T260] 000: (logd.auditd) type=1400 audit(1794475974.328:928): avc: denied { dac_read_search } for pid=1234 comm=73796E6320737663203137 capability=2 scontext=u:r:su:s0 tcontext=u:r:su:s0 tclass=capability permissive=0
+<12>[  610.000939][  T895] 000: (sys_time_record)  Thu Nov 12 12:32:54 GMT 2026 GMT+3
+<4>[  610.088121][ T9720] 001: (sync svc 17) audit: audit_lost=197 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  610.088140][ T9720] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  613.696111][  T260] 001: (logd.auditd) type=1400 audit(1794475974.328:929): avc: denied { dac_read_search } for pid=1234 comm=73796E6320737663203137 capability=2 scontext=u:r:su:s0 tcontext=u:r:su:s0 tclass=capability permissive=0
+<36>[  613.696183][  T260] 001: (logd.auditd) type=1400 audit(1794475978.088:937): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  614.541344][ T9802] 001: (sync svc 17) audit: audit_lost=204 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  614.541363][ T9802] 001: (sync svc 17) audit: rate limit exceeded
+<36>[  614.963642][  T260] 000: (logd.auditd) type=1400 audit(1794475979.178:945): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0 duplicate messages suppressed
+<36>[  614.963814][  T260] 000: (logd.auditd) type=1400 audit(1794475979.358:946): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  614.970981][  T260] 001: (logd.auditd) type=1400 audit(1794475979.358:947): avc: denied { write } for pid=1234 comm="<-transport" path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<36>[  614.971047][  T260] 001: (logd.auditd) type=1400 audit(1794475979.358:948): avc: denied { write } for pid=1234 comm=73796E6320737663203137 path="socket:[17899]" dev="sockfs" ino=17899 scontext=u:r:su:s0 tcontext=u:r:adbd:s0 tclass=unix_dgram_socket permissive=0
+<4>[  615.643563][ T9820] 001: (sync svc 17) audit: audit_lost=208 audit_rate_limit=5 audit_backlog_limit=64
+<3>[  615.643582][ T9820] 001: (sync svc 17) audit: rate limit exceeded

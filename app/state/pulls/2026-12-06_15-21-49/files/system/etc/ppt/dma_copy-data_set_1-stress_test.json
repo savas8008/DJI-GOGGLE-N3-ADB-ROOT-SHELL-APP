@@ -1,0 +1,18 @@
+{
+	"version":	1,
+	"stress_param_num":	1,
+	"crc":	36322,
+	"core_mask":	1,
+	"platform":	"PP_PLATFORM_ASYNC_DSP_FRWK",
+	"input":	{
+		"width":	[4096],
+		"height":	[3072],
+		"width_alignment":	[1],
+		"height_alignment":	[1],
+		"depth":	[24],
+		"stride": [12288],
+		"file_name":	["rgb_in_r_24bit.raw"],
+		"format":	["raw"],
+		"pack": ["pack"]
+	}
+}

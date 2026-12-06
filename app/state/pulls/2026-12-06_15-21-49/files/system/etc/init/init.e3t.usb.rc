@@ -1,0 +1,132 @@
+service adbd /system/bin/adbd --root_seclabel=u:r:su:s0
+    class core
+    #socket adbd stream 660 system system
+    disabled
+    seclabel u:r:adbd:s0
+
+service usb_bulk_raw /system/bin/usb_bulk_raw
+    class core
+    disabled
+    seclabel u:r:shell:s0
+
+service usb_bulk_raw_04 /system/bin/usb_bulk_raw 4
+    class core
+    disabled
+    seclabel u:r:shell:s0
+
+ service usb_bulk_raw_05 /system/bin/usb_bulk_raw 5
+    class core
+    disabled
+    seclabel u:r:shell:s0
+
+service usb_bulk_raw_06 /system/bin/usb_bulk_raw 6
+    class core
+    disabled
+    seclabel u:r:shell:s0
+
+service usb_bulk_raw_01 /system/bin/usb_bulk_raw 1
+    class core
+    disabled
+    seclabel u:r:shell:s0
+
+service setup_usb /system/bin/setup_usb.sh 1
+    disabled
+    oneshot
+    seclabel u:r:shell:s0
+
+on init_usb1
+    mkdir /dev/usb-ffs/
+    mkdir /dev/usb-ffs/adb
+    mkdir /dev/usb-ffs/bulk
+    mkdir /dev/usb-ffs/bulk4
+    mkdir /dev/usb-ffs/bulk5
+    mkdir /dev/usb-ffs/bulk6
+    mkdir /dev/usb-ffs/bulk1
+    mount configfs none /sys/kernel/config
+    mkdir /sys/kernel/config/usb_gadget/g1
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/rndis.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1
+    mkdir /sys/kernel/config/usb_gadget/g1/functions/ffs.adb
+    write /sys/kernel/config/usb_gadget/g1/idVendor "0x2ca3"
+    write /sys/kernel/config/usb_gadget/g1/idProduct "0x0020"
+    mkdir /sys/kernel/config/usb_gadget/g1/strings/0x409
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/serialnumber "987654321ABCDEF"
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/manufacturer "DJI"
+    write /sys/kernel/config/usb_gadget/g1/strings/0x409/product "Goggles_N3 "
+    mkdir /sys/kernel/config/usb_gadget/g1/configs/c.1
+    mkdir /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm,adb"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5 /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6 /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1 /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f8
+    mount functionfs adb /dev/usb-ffs/adb mode=0777,uid=2000,gid=2000
+    mount functionfs bulk /dev/usb-ffs/bulk mode=0777,uid=2000,gid=2000
+    mount functionfs bulk4 /dev/usb-ffs/bulk4 mode=0777,uid=2000,gid=2000
+    mount functionfs bulk5 /dev/usb-ffs/bulk5 mode=0777,uid=2000,gid=2000
+    mount functionfs bulk6 /dev/usb-ffs/bulk6 mode=0777,uid=2000,gid=2000
+    mount functionfs bulk1 /dev/usb-ffs/bulk1 mode=0777,uid=2000,gid=2000
+
+on init_usb2
+    setprop service.adb.tcp.port 5555
+    start usb_bulk_raw
+    start usb_bulk_raw_04
+    start usb_bulk_raw_05
+    start usb_bulk_raw_06
+    start usb_bulk_raw_01
+    exec /system/bin/toybox sleep 1
+    start setup_usb
+
+#Used to disable USB when switching states
+on property:sys.usb.config=none
+    write /sys/kernel/config/usb_gadget/g1/UDC ""
+    stop adbd
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    rm /sys/kernel/config/usb_gadget/g1/configs/c.1/f8
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,mass_storage,bulk,acm,adb for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm,adb
+    start adbd
+    wait /dev/usb-ffs/adb/ep2 5
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm,adb"
+    write /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4/maxpacket "65536"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5 /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6 /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1 /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.adb /sys/kernel/config/usb_gadget/g1/configs/c.1/f8
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}
+
+#rndis,mass_storage,bulk for DJI USB
+on property:sys.usb.config=rndis,mass_storage,bulk,acm
+    write /sys/kernel/config/usb_gadget/g1/configs/c.1/strings/0x409/configuration "rndis,mass_storage,bulk,acm"
+    write /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4/maxpacket "65536"
+    symlink /sys/kernel/config/usb_gadget/g1/functions/rndis.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f1
+    symlink /sys/kernel/config/usb_gadget/g1/functions/mass_storage.0 /sys/kernel/config/usb_gadget/g1/configs/c.1/f2
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk /sys/kernel/config/usb_gadget/g1/configs/c.1/f3
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk4 /sys/kernel/config/usb_gadget/g1/configs/c.1/f4
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk5 /sys/kernel/config/usb_gadget/g1/configs/c.1/f5
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk6 /sys/kernel/config/usb_gadget/g1/configs/c.1/f6
+    symlink /sys/kernel/config/usb_gadget/g1/functions/ffs.bulk1 /sys/kernel/config/usb_gadget/g1/configs/c.1/f7
+    write /sys/kernel/config/usb_gadget/g1/UDC "f9100000.usb"
+    setprop sys.usb.state ${sys.usb.config}

@@ -1,0 +1,29 @@
+{
+    "crc": 48400,
+    "version": 1,
+    "timeout_ms": 0,
+    "cmodel_tag": "0e1444a62ccf4f2290518cd8c7f2871aacef6458",
+    "hyperlapse_ae_test": {
+        "width": 4032,
+        "height": 3024,
+        "max_test_num": 5,
+        "frame_cache_num": 4,
+        "win_work_dir": "D:\\0000_HYPERLAPSE\\00data_set\\ppt\\02_antiNight_seaSky_5pic",
+        "win_adj_json": "D:\\PROJ\\CEVA_SIM\\postprocess\\data\\image\\hyperlapse_ae\\hyperlapse_ae_param_e3t.json",
+        "board_adj_dir": "/etc/adj/hyperlapse_ae_param_ppt.json",
+        "is_show_output": 1,
+        "is_full_range_gain_test": 0,
+        "match_pts_num_stride": 1536,
+        "again": 1.0,
+        "dgain": 1.0,
+        "autoknee_gamma_ev": 0.0,
+        "iso": 100.0,
+        "shutter_time": 0.01,
+        "fnum": 2.8,
+        "av": 0.0,
+        "tv": 0.0,
+        "sv": 0.0,
+        "lv": 15.0,
+        "is_expo_auto": 1
+    }
+}

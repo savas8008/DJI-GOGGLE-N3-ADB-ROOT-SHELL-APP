@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["1_24b.raw", "1_16b.raw","2_motion_mask.raw", "2_wt_sum.raw"],
+        "width": [4000, 4000, 4000, 4000],
+        "height": [3000, 3000, 3000, 3000],
+        "width_alignment": [1, 1, 1, 1],
+        "height_alignment": [1, 1, 1, 1],
+        "depth": [32, 16, 8, 16],
+        "stride": [16000, 8000, 4000, 8000],
+        "format": ["raw", "raw", "raw", "raw"],
+        "planar": ["planar", "planar", "planar", "planar"],
+        "pack": ["unpack", "unpack", "unpack", "unpack"]
+    },
+    "core_mask":3,
+    "platform":"PP_PLATFORM_ASYNC_DSP_FRWK"
+}

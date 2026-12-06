@@ -1,0 +1,85 @@
+{
+    "Nodes": [
+        {
+            "Name": "CPU3Hotplug",
+            "Path": "/sys/devices/system/cpu/cpu3/online",
+            "Values": [
+                "0", "1"
+            ],
+            "DefaultIndex": 1,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "CPU2Hotplug",
+            "Path": "/sys/devices/system/cpu/cpu2/online",
+            "Values": [
+                "0", "1"
+            ],
+            "DefaultIndex": 1,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "CPU1Hotplug",
+            "Path": "/sys/devices/system/cpu/cpu1/online",
+            "Values": [
+                "0", "1"
+            ],
+            "DefaultIndex": 1,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "CPUFreq",
+            "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_setspeed",
+            "Values": [
+                "200000", "300000", "400000", "600000", "800000", "1200000"
+            ],
+            "DefaultIndex": 5,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "DDRFreq",
+            "Path": "/sys/devices/platform/soc/soc:scmi/scmi_dev.3/devfreq/scmi_dev.3/userspace/set_freq",
+            "CheckPath": "/sys/devices/platform/soc/soc:scmi/scmi_dev.3/devfreq/scmi_dev.3/cur_freq",
+            "Values": [
+                "1600000000", "2400000000", "3200000000", "3733000000"
+            ],
+            "DefaultIndex": 1,
+            "ResetOnInit": false
+        }
+    ],
+
+    "Actions": [
+        {"PowerHint": "PERF_Level_0", "Node": "CPU1Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_0", "Node": "CPU2Hotplug", "Duration": 0, "Value": "0"},
+        {"PowerHint": "PERF_Level_0", "Node": "CPU3Hotplug", "Duration": 0, "Value": "0"},
+        {"PowerHint": "PERF_Level_0", "Node": "CPUFreq",     "Duration": 0, "Value": "600000"},
+        {"PowerHint": "PERF_Level_0", "Node": "DDRFreq",     "Duration": 0, "Value": "1600000000"},
+
+        {"PowerHint": "PERF_Level_1", "Node": "CPU1Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_1", "Node": "CPU2Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_1", "Node": "CPU3Hotplug", "Duration": 0, "Value": "0"},
+        {"PowerHint": "PERF_Level_1", "Node": "CPUFreq",     "Duration": 0, "Value": "800000"},
+
+        {"PowerHint": "PERF_Level_2", "Node": "CPU1Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_2", "Node": "CPU2Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_2", "Node": "CPU3Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_2", "Node": "CPUFreq",     "Duration": 0, "Value": "800000"},
+
+        {"PowerHint": "PERF_Level_3", "Node": "CPU1Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_3", "Node": "CPU2Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_3", "Node": "CPU3Hotplug", "Duration": 0, "Value": "1"},
+        {"PowerHint": "PERF_Level_3", "Node": "CPUFreq",     "Duration": 0, "Value": "1200000"}
+    ],
+
+    "Actions_info": [{
+        "Module": 0,
+        "DefaultIndex": 3,
+        "Description": "PERF_LEVEL",
+        "Values": [
+            {"Name": "PERF_Level_0",  "Capability": 500},
+            {"Name": "PERF_Level_1",  "Capability": 1000},
+            {"Name": "PERF_Level_2",  "Capability": 2000},
+            {"Name": "PERF_Level_3",  "Capability": 3000}
+        ]
+    }]
+}

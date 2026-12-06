@@ -1,0 +1,19 @@
+{
+    "algo": "gftt",
+    "method":0,
+    "version": 1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_DSP_FRWK",
+    "stress_param_num":4,
+    "input":
+    {
+        "width": [1920],
+        "height": [1080],
+        "stride": [2560],
+        "width_alignment": [256],
+        "height_alignment": [1],
+        "format": ["y"],
+        "depth": [10],
+        "file_name": ["input_w1920_h1080_s2560.yuv"]
+    }
+}

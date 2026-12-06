@@ -1,0 +1,9 @@
+service dji_glasses /system/bin/dji_glasses -g -f
+    disabled
+    user root
+
+on property:dji.glasses_service=1
+    start dji_glasses
+
+on property:dji.glasses_service=0
+    stop  dji_glasses

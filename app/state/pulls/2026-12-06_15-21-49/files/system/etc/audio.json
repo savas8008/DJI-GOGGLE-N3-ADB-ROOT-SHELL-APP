@@ -1,0 +1,182 @@
+{
+     "audio": {
+        "dev_num": 3,
+        "dev0": {
+            "dev_node": "/dev/snd/pcmC0D0p",
+            "capability": {
+                "max_period_count": 2048,
+                "min_period_count": 2,
+                "max_period_size": 4096,
+                "min_period_size": 256,
+                "rate": [
+                    "8000",
+                    "16000",
+                    "32000",
+                    "48000",
+                    "96000",
+                    "192000"
+                ],
+                "bits": [
+                    "s16le",
+                    "s24le"
+                ],
+                "channels": [
+                    "stereo"
+                ],
+                "layout": [
+                    "interlaved"
+                ],
+                "position": [
+                    "front_left",
+                    "front_right",
+                    "front_center"
+                ]
+            },
+            "def_cfg": {
+                "period_count": 4,
+                "period_size": 1024,
+                "rate": "48000",
+                "bits": "s16le",
+                "channels": "stereo",
+                "layout": "interlaved",
+                "position": "front_center"
+            }
+        },
+        "dev1": {
+            "dev_node": "/dev/snd/pcmC0D0c",
+            "capability": {
+                "max_period_count": 2048,
+                "min_period_count": 2,
+                "max_period_size": 4096,
+                "min_period_size": 256,
+                "rate": [
+                    "8000",
+                    "16000",
+                    "32000",
+                    "48000",
+                    "96000",
+                    "192000"
+                ],
+                "bits": [
+                    "s16le",
+                    "s24le"
+                ],
+                "channels": [
+                    "stereo"
+                ],
+                "layout": [
+                    "interlaved"
+                ],
+                "position": [
+                    "front_left",
+                    "front_right",
+                    "front_center"
+                ]
+            },
+            "def_cfg": {
+                "period_count": 4,
+                "period_size": 1024,
+                "rate": "48000",
+                "bits": "s16le",
+                "channels": "stereo",
+                "layout": "interlaved",
+                "position": "front_center"
+            }
+        },
+        "dev2": {
+            "dev_node": "dynamic_p",
+            "capability": {
+                "max_period_count": 2048,
+                "min_period_count": 2,
+                "max_period_size": 4096,
+                "min_period_size": 256,
+                "rate": [
+                    "48000"
+                ],
+                "bits": [
+                    "s16le"
+                ],
+                "channels": [
+                    "stereo"
+                ],
+                "layout": [
+                    "interlaved"
+                ],
+                "position": [
+                    "front_left",
+                    "front_right",
+                    "front_center"
+                ]
+            },
+            "def_cfg": {
+                "period_count": 4,
+                "period_size": 1024,
+                "rate": "48000",
+                "bits": "s16le",
+                "channels": "stereo",
+                "layout": "interlaved",
+                "position": "front_center"
+            }
+        },
+        "iodevs": [
+            {
+                "name": "headphone",
+                "iodev_dev": "dev0",
+                "policy_sort": "selectable",
+                "online_status": "online",
+                "prio": 1
+            },
+            {
+                "name": "dp-in",
+                "iodev_dev": "dev1",
+                "policy_sort": "selectable",
+                "online_status": "online",
+                "prio": 0
+            },
+            {
+                "name": "usb_out",
+                "iodev_dev": "dev2",
+                "cfg_adaptive": "on",
+                "product_key_words": "common",
+                "policy_sort": "selectable",
+                "online_status": "offline",
+                "prio": 0
+            }
+        ],
+        "stream_capability": {
+            "rate": [
+                "8000",
+                "16000",
+                "32000",
+                "44100",
+                "48000",
+                "96000",
+                "192000"
+            ],
+            "bits": [
+                "s16le",
+                "s24le_3byte",
+                "s24le",
+                "s32le"
+            ],
+            "channels": [
+                "mono",
+                "stereo",
+                "3chn",
+                "4chn",
+                "5chn",
+                "6chn",
+                "7chn",
+                "8chn"
+            ],
+            "layout": [
+                "interlaved"
+            ],
+            "position": [
+                "front_left",
+                "front_right",
+                "front_center"
+            ]
+        }
+    }
+}

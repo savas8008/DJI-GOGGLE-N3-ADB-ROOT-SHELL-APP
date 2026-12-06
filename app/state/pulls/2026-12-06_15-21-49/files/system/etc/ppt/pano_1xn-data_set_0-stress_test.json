@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": [],
+        "width": [],
+        "height": [],
+        "width_alignment": [],
+        "height_alignment": [],
+        "depth": [],
+        "stride": [],
+        "format": [],
+        "planar": []
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_DSP_FRWK",
+    "_comment_0": "data_set_0 is hg212 pano_1x4"
+}

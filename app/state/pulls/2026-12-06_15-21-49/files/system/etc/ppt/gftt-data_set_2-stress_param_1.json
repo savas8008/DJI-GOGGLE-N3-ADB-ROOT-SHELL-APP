@@ -1,0 +1,18 @@
+{
+    "crc": 31010,
+    "version": 1,
+    "cmodel_tag": "0",
+    "gftt":
+    {
+        "debug": 0,
+        "need_preproc": 0,
+        "need_hist_equalization": 0,
+        "work_mode": 0,
+        "min_harris_thresh": 15,
+        "max_harris_thresh": 30,
+        "quality_level": 0.01,
+        "harris_k_float": 0.04,
+        "min_distance": 30,
+        "max_keypoint_num": 2000
+    }
+}

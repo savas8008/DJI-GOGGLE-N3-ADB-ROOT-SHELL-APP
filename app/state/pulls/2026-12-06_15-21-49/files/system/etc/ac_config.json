@@ -1,0 +1,119 @@
+{
+    "eagle2_wm260_native":{
+        "ssd" : [
+            {
+                "id" : 0,
+                "type": "ssd",
+                "dev_config" : {
+                    "dev_path": "/dev/block/vold/nvme_storage"
+                }
+            }
+        ]
+    },
+    "eagle2_wm261":{
+        "ssd" : [
+            {
+                "id" : 0,
+                "type": "ssd",
+                "dev_config" : {
+                    "dev_path": "/dev/block/vold/nvme_storage"
+                }
+            }
+        ]
+    },
+    "eagle2_hg330_native":{
+        "ssd" : [
+            {
+                "id" : 0,
+                "type": "ssd external",
+                "dev_config": {
+                    "dev_path": "/dev/block/vold/nvme_storage",
+                    "auth_chip_config": {
+                        "chip_type": "a1006",
+                        "conn_type": "i2c",
+                        "conn_data": {
+                            "device_name": "/dev/i2c-4",
+                            "baudrate": 400000
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    "e3t_pm440":{
+        "ciu98_d" : [
+            {
+                "id" : 0,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-8",
+                    "dev_addr": 42,
+                    "dev_mux_type": 0
+                }
+            },
+            {
+                "id" : 1,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-6",
+                    "dev_addr": 42,
+                    "dev_mux_type": 0
+                }
+            },
+            {
+                "id" : 2,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-1",
+                    "dev_addr": 42,
+                    "dev_mux_type": 0
+                }
+            },
+            {
+                "id" : 3,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-12",
+                    "dev_addr": 42,
+                    "dev_mux_type": 0
+                }
+            },
+            {
+                "id" : 4,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-12",
+                    "dev_addr": 42,
+                    "dev_mux_type": 1
+                }
+            },
+            {
+                "id" : 5,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-12",
+                    "dev_addr": 42,
+                    "dev_mux_type": 2
+                }
+            },
+            {
+                "id" : 6,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-12",
+                    "dev_addr": 42,
+                    "dev_mux_type": 3
+                }
+            },
+            {
+                "id" : 7,
+                "type": "iic external",
+                "dev_config": {
+                    "iic_dev": "/dev/i2c-12",
+                    "dev_addr": 42,
+                    "dev_mux_type": 4
+                }
+            }
+        ]
+    }
+}

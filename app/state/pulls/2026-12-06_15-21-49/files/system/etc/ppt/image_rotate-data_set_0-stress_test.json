@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["input_1280x720.yuv"],
+        "width": [1280],
+        "height": [720],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [8],
+        "format": ["yuv420"],
+        "planar": ["planar"]
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

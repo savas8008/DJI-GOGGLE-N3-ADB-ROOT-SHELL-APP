@@ -1,0 +1,21 @@
+{
+    "general_info": {
+        "ssid_prefix"       : "DJI-ZV300-",
+        "def_bt_name"       : "DJI-default",
+        "ble_product_id"    : "0x51",
+        "auth_host_type"    : 11,
+        "auth_host_index"   : 0,
+        "sec_host_type"     : 8,
+        "sec_host_index"    : 4,
+        "gen_ssid_rule"     : "POSTFIX_FROM_MAC"
+    },
+
+    "chip_info": [
+        {
+            "bus":"sdio",
+            "vendor":"unisoc",
+            "vendor_id":"0x0",
+            "device_id":"0x0"
+        }
+    ]
+}

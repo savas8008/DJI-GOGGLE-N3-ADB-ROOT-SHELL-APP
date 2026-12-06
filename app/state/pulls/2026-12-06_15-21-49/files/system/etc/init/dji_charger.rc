@@ -1,0 +1,11 @@
+service dji_charger /system/bin/dji_charger
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.charger_service=1
+    start dji_charger
+
+on property:dji.charger_service=0
+    stop dji_charger

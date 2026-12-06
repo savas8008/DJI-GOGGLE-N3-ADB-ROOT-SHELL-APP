@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["pd_stats_frame5686_lens996_idx1_3840x540.raw"],
+        "width": [3840],
+        "height": [540],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [16],
+        "stride": [7680],
+        "format": ["raw"],
+        "planar": ["planar"],
+        "pack": ["unpack"]
+    },
+    "core_mask":1,
+    "platform":"PP_PLATFORM_DSP_FRWK"
+}

@@ -1,0 +1,86 @@
+{
+    "MediaRecorderList": [
+        {
+            "Type": "NormalRecord",
+            "IsEnable": true,
+            "HasOmxGraph": true
+        },
+        {
+            "Type": "BackgroundRecord",
+            "IsEnable": true,
+            "HasOmxGraph": false,
+            "ShareOmxGraphWith": "NormalRecord"
+        },
+        {
+            "Type": "3DVideoRecord",
+            "IsEnable": false,
+            "HasOmxGraph": false
+        },
+        {
+            "Type": "RecordStreamSink",
+            "IsEnable": true,
+            "HasOmxGraph": false,
+            "ShareOmxGraphWith": "NormalRecord"
+        }
+    ],
+    "IsVideoOnly": true,
+    "RecSink": {
+        "RecStreamSink": {
+            "Name": "OMX.dji.iv_renderer.avc.mdc_sender",
+            "IsEnable": true
+        },
+        "BackgroundRec": {
+            "Name": "container_muxer.ldremux",
+            "Duration": 30,
+            "IsEnable": true
+        },
+        "DefaultSink": "container_muxer.mp4",
+        "EnableShineIO": true,
+        "MemoryPoolSize": 6
+    },
+    "MediaPipes":
+        [
+            {
+                "RecSrc": {
+                    "Name": "video_reader.mdc",
+                    "DefaultRecvChlID": 0,
+                    "MdcChannelList": [
+                        { "ChlType": 0, "ChlName": "zv900_liveview_lcdc_chn", "ChlDev": "local_mdc", "ChlId": 1 },
+                        { "ChlType": 0, "ChlName": "zv900_liveview_pigeon_chn", "ChlDev": "local_mdc", "ChlId": 1 }
+                    ]
+                },
+                "Splitter": "video_splitter.yuv",
+                "ThumbNailGenerator": {
+                    "Name": "thumb_nail_gen.jpeg",
+                    "ThumbNailConfig": {
+                        "ImageIndex": 0,
+                        "ThumbNailCfgArr":
+                        [
+                            {
+                                "Width": 1920,
+                                "Height": 1080
+                            }
+                        ]
+                    }
+                },
+                "Encoder": {
+                    "Name": "video_encoder.avc",
+                    "AllProfiles": [
+                        "res_1440x1080_fps_6000 = 30000000, 30000000, 40000000",
+                        "res_1440x1080_fps_5000 = 30000000, 30000000, 40000000",
+                        "res_1440x1080_fps_3000 = 30000000, 30000000, 40000000",
+                        "res_1920x1080_fps_6000 = 30000000, 30000000, 40000000",
+                        "res_1920x1080_fps_5000 = 30000000, 30000000, 40000000",
+                        "res_1920x1080_fps_3000 = 30000000, 30000000, 40000000"
+                    ],
+                    "Codec": "h264",
+                    "FrameRate": {
+                        "Num": 50000,
+                        "Den": 1000
+                    },
+                    "BitRate": 30000000
+                },
+                "MediaType": "video"
+            }
+        ]
+}

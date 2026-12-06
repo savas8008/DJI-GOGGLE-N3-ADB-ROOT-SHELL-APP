@@ -1,0 +1,24 @@
+{
+    "venc": {
+        "instance_active_num": 1,
+        "instances": [
+        {
+            "total_enc": 100,
+            "input_width": 4096,
+            "input_height": 2160,
+	    "input_pix_fmt": "NV12_10",
+            "frame_rate": 60,
+            "idr_interval": 32,
+	    "bitrate": 160000000,
+            "codec_type": "h265",
+	    "enc_mode": "storage",
+            "config_num": 1,
+	    "hw_core_num": 2,
+            "sync": 0,
+            "fps_ctrl": -1,
+	    "preload_num": 4,
+            "in_file": "/system/etc/crown_run_4096x2160_4f.nv1210",
+            "out_file": "/system/etc/pef_test_crown_run_4096x2160_4f.h265"
+        }]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["ehl_1.pack10"],
+        "width": [4000],
+        "height": [3000],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [10],
+        "format": ["yuv420"],
+        "planar": ["semiplanar"],
+        "pack": ["pack"]
+    },
+    "core_mask": 3,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

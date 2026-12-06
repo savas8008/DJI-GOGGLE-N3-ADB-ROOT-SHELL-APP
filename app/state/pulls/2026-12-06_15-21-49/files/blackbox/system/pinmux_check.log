@@ -1,0 +1,4 @@
+Start to check linux pinmux consistency
+e3t platform pinmux check
+[pinmux_check] check_pinmux_config:303 ==>open /blackbox/system/ap_iomux_standard.dat failed! You may need to cold reboot!!
+[pinmux_check] main:702 ==>check_ap_pinmux_config failed:-5

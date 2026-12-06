@@ -1,0 +1,13 @@
+# Android fstab file.
+#<src>									<mnt_point>	<type>	<mnt_flags and options>				<fs_mgr_flags>
+# The filesystem that contains the filesystem checker binary (typically /system) cannot
+# specify MF_CHECK, and must come before any filesystems that do specify MF_CHECK
+
+/dev/block/by-name/media						auto		auto	defaults					voldmanaged=emulated:auto,fs_label=InternalStorage,no_exportpc
+/devices/platform/soc/f0000000.ahb/f9304000.dwsd0/mmc_host/mmc*/mmc*	auto		auto	defaults					voldmanaged=sdcard0:auto,noemulatedsd,fs_label=SD_Card
+/dev/block/by-name/userdata						/data		ext4	rw,nosuid,discard,data=ordered,nodelalloc	wait,formattable,nonremovable,skip_check_before_mount,force_format
+/dev/block/by-name/blackbox						/blackbox	ext4	rw,discard,data=ordered				wait,latemount,formattable,nonremovable,skip_check_before_mount,force_format
+/dev/block/by-name/cali							/cali		ext4	rw,discard,data=ordered				wait,latemount,formattable,nonremovable,skip_check_before_mount,force_format
+/dev/block/by-name/cache						/cache		ext4	rw,discard,data=ordered				wait,latemount,formattable,nonremovable,skip_check_before_mount,force_format
+/dev/block/by-name/factory						/factory_data	ext4	rw,discard,data=ordered				wait,latemount,formattable,nonremovable,skip_check_before_mount,force_format
+/dev/block/by-name/upgrade						/blackbox/upgrade	ext4	rw,discard,data=ordered				wait,latemount,formattable,nonremovable,skip_check_before_mount,force_format

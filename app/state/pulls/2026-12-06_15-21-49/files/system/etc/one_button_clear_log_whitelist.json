@@ -1,0 +1,8 @@
+{
+    "blackbox_whitelist": [
+        "upgrade"
+    ],
+    "blackbox_block_mount_path": [
+    ],
+    "need_clear_sd": "false"
+}

@@ -1,0 +1,18 @@
+{
+    "version": 1,
+   "stress_param_num":1,
+   "input":
+    {
+        "width" :  [4000],
+        "height":  [2250],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "format": ["rgb"],
+        "pack": ["pack"],
+        "planar": ["planar"],
+        "depth": [10],
+        "file_name" : ["img0.pack10"]
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_DSP_FRWK"
+}

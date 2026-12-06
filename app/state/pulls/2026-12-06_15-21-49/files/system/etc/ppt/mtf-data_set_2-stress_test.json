@@ -1,0 +1,21 @@
+{
+    "version":1,
+    "stress_param_num":1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK",
+    "input": {
+        "width"             :[240,  240,  240,  120,  240],
+        "height"            :[136,  136,  136,  68,  136],
+        "stride"            :[240,  240,  240,  120,  240],
+        "format"            :["yuv420", "yuv420", "yuv420", "raw", "raw"],
+        "bitwidth"          :[10,    10,    10,    8,     8],
+        "depth"             :[10,    10,    10,    8,     8],
+        "width_alignment"   :[1,     1,     1,     1,     1],
+        "height_alignment"  :[1,     1,     1,     1,     1],
+        "file_name":["cur_240x136_21_nv12.yuv",
+                     "cur_240x136_20_nv12.yuv",
+                     "sf_240x136_21_nv12.yuv",
+                     "ma_ds_21.bin",
+                     "ma_pre_21.bin"]
+    }
+}

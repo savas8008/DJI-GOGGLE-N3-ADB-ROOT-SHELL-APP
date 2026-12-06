@@ -1,0 +1,67 @@
+{
+    "Edges": [
+        {
+            "fromNode": 0,
+            "fromPort": 0,
+            "toNode": 1,
+            "toPort": 0
+        },
+        {
+            "fromNode": 1,
+            "fromPort": 1,
+            "toNode": 2,
+            "toPort": 0
+        }
+    ],
+    "Nodes": [
+        {
+            "name": "OMX.dji.video_reader.lcdc",
+            "nodeId": 0,
+            "parameter": {
+                "portDef": [
+                    {
+                        "portIndex": 0,
+                        "bufferCount": 5
+                    }
+                ]
+            },
+            "role": "source"
+        },
+        {
+            "name": "OMX.dji.camera_2d.yuv",
+            "nodeId": 1,
+            "parameter": {
+                "portDef": [
+                    {
+                        "portIndex": 0,
+                        "bufferCount": 5
+                    },
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 1,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ]
+            },
+            "role": "filter"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.yuv.mdc_sender",
+            "nodeId": 2,
+            "parameter": {
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ]
+            },
+            "role": "sink"
+        }
+    ]
+}

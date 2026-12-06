@@ -1,0 +1,2424 @@
+2026-11-11 23:17:12.069   gfsk_chip:   sync time ab: diff:(10349 0) local:74415 ssfn:0
+2026-11-11 23:17:12.119   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:0,0
+2026-11-11 23:17:13.020   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-11 23:17:13.025   gfsk_chip:   send:1204,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-11 23:17:13.030   gfsk_chip:   v1 resend:965 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-11 23:17:13.035   gfsk_chip:   sleep:0,level:5,rtc tick:0,sys_time:1794441755
+2026-11-11 23:17:13.045   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-11 23:17:13.256   gfsk_chip:   agent get rtc:1794441756
+2026-11-12 03:02:36.660   gfsk_chip:   poll:1075 io:0 io_ab:0 poll_ab:1 fm:1 m:2064
+2026-11-12 03:02:36.665   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:36.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:37.260   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:37.265   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:37.270   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:37.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:37.861   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:4,0
+2026-11-12 03:02:38.762   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:38.767   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:38.772   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:38.777   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441758
+2026-11-12 03:02:38.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:39.662   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:39.668   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:39.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:40.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:40.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:40.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:40.784   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:40.859   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:9,0
+2026-11-12 03:02:41.759   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:02:41.764   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:41.770   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:41.774   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:41.779   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441761
+2026-11-12 03:02:41.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:42.660   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:42.665   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:42.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:43.261   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:43.266   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:43.271   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:43.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:43.861   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:13,0
+2026-11-12 03:02:44.757   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:44.762   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:44.767   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:44.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441764
+2026-11-12 03:02:44.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:45.658   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:45.663   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:45.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:46.259   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:46.264   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:46.269   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:46.784   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:46.859   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:19,0
+2026-11-12 03:02:47.760   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:47.765   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:47.770   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:47.775   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441767
+2026-11-12 03:02:47.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:48.661   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:48.666   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:48.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:49.262   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:49.267   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:49.272   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:49.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:49.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:23,0
+2026-11-12 03:02:50.758   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:50.763   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:50.768   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:50.773   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441770
+2026-11-12 03:02:50.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:51.659   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:51.664   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:51.779   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:02:51.784   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:52.260   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:52.264   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:52.270   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:52.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:52.860   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:28,0
+2026-11-12 03:02:53.761   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:53.766   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:53.771   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:53.776   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441773
+2026-11-12 03:02:53.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:54.657   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:54.662   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:54.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:55.257   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:55.262   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:55.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:55.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:55.858   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:32,0
+2026-11-12 03:02:56.759   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:56.764   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:56.769   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:56.774   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441776
+2026-11-12 03:02:56.784   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:57.660   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:02:57.665   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:02:57.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:58.260   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:02:58.265   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:02:58.270   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:02:58.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:02:58.861   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:37,0
+2026-11-12 03:02:59.757   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:02:59.762   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:02:59.767   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:02:59.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441779
+2026-11-12 03:02:59.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:00.658   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:00.663   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:00.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:01.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:01.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:01.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:01.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:01.804   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:03:01.859   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:41,0
+2026-11-12 03:03:02.760   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:02.765   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:02.770   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:02.775   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441782
+2026-11-12 03:03:02.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:03.660   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:03.665   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:03.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:04.261   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:04.266   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:04.271   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:04.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:04.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:46,0
+2026-11-12 03:03:05.757   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:05.762   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:05.768   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:05.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441785
+2026-11-12 03:03:05.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:06.658   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:06.663   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:06.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:07.259   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:07.264   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:07.269   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:07.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:07.860   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:50,0
+2026-11-12 03:03:08.760   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:08.765   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:08.770   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:08.775   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441788
+2026-11-12 03:03:08.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:09.656   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:09.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:09.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:10.257   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:10.262   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:10.267   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:10.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:10.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:55,0
+2026-11-12 03:03:11.758   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:11.763   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:11.768   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:11.773   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441791
+2026-11-12 03:03:11.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:11.823   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:03:12.659   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:12.664   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:12.784   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:13.260   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:13.265   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:13.270   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:13.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:13.860   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:59,0
+2026-11-12 03:03:14.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:14.761   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:14.766   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:14.771   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441794
+2026-11-12 03:03:14.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:15.657   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:15.662   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:15.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:16.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:16.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:16.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:16.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:16.858   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:64,0
+2026-11-12 03:03:17.759   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:17.764   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:17.769   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:17.774   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441797
+2026-11-12 03:03:17.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:18.660   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:18.665   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:18.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:19.255   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:19.260   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:19.265   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:19.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:19.856   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:68,0
+2026-11-12 03:03:20.757   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:20.762   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:20.767   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:20.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441800
+2026-11-12 03:03:20.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:21.658   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:21.663   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:21.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:21.848   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:03:22.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:22.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:22.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:22.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:22.859   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:73,0
+2026-11-12 03:03:23.760   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:23.765   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:23.770   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:23.775   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441803
+2026-11-12 03:03:23.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:24.656   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:24.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:24.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:25.256   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:25.261   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:25.266   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:25.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:25.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:77,0
+2026-11-12 03:03:26.758   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:26.763   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:26.768   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:26.773   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441806
+2026-11-12 03:03:26.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:27.658   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:27.663   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:27.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:28.259   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:28.264   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:28.269   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:28.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:28.860   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:82,0
+2026-11-12 03:03:29.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:29.760   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:29.765   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:29.770   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441809
+2026-11-12 03:03:29.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:30.656   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:30.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:30.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:31.257   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:31.262   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:31.267   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:31.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:31.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:86,0
+2026-11-12 03:03:31.872   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:03:32.758   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:32.763   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:32.768   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:32.773   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441812
+2026-11-12 03:03:32.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:33.659   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:33.664   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:33.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:34.255   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:34.260   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:34.265   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:34.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:34.855   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:91,0
+2026-11-12 03:03:35.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:35.761   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:35.766   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:35.771   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441815
+2026-11-12 03:03:35.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:36.657   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:36.662   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:36.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:37.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:37.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:37.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:37.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:37.858   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:95,0
+2026-11-12 03:03:38.759   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:38.764   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:38.769   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:38.774   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441818
+2026-11-12 03:03:38.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:39.655   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:39.660   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:39.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:40.256   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:40.261   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:40.266   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:40.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:40.856   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:100,0
+2026-11-12 03:03:41.757   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:41.762   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:41.767   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:41.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441821
+2026-11-12 03:03:41.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:41.892   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:03:42.658   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:42.663   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:42.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:43.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:43.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:43.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:43.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:43.854   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:104,0
+2026-11-12 03:03:44.755   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:44.760   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:44.765   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:44.770   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441824
+2026-11-12 03:03:44.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:45.656   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:45.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:45.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:46.256   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:46.261   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:46.266   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:46.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:46.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:109,0
+2026-11-12 03:03:47.758   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:47.763   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:47.768   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:47.773   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441827
+2026-11-12 03:03:47.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:48.654   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:48.659   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:48.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:49.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:49.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:49.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:49.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:49.855   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:113,0
+2026-11-12 03:03:50.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:50.761   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:50.766   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:50.771   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441830
+2026-11-12 03:03:50.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:51.656   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:51.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:51.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:51.917   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:03:52.257   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:52.262   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:52.267   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:52.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:52.858   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:118,0
+2026-11-12 03:03:53.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:53.758   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:53.764   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:53.769   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441833
+2026-11-12 03:03:53.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:54.654   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:54.659   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:54.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:55.255   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:55.260   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:55.265   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:55.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:55.855   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:122,0
+2026-11-12 03:03:56.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:56.761   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:56.766   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:56.771   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441836
+2026-11-12 03:03:56.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:57.657   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:03:57.662   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:03:57.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:58.258   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:03:58.263   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:03:58.268   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:03:58.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:03:58.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:127,0
+2026-11-12 03:03:59.754   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:03:59.759   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:03:59.764   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:03:59.769   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441839
+2026-11-12 03:03:59.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:00.655   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:00.660   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:00.785   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:01.256   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:01.261   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:01.266   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:01.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:01.856   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:131,0
+2026-11-12 03:04:01.937   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:04:02.757   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:02.762   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:02.767   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:02.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441842
+2026-11-12 03:04:02.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:03.653   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:03.658   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:03.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:04.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:04.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:04.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:04.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:04.854   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:136,0
+2026-11-12 03:04:05.755   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:05.760   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:05.765   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:05.770   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441845
+2026-11-12 03:04:05.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:06.656   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:06.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:06.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:07.256   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:07.261   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:07.266   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:07.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:07.857   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:140,0
+2026-11-12 03:04:08.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:08.758   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:08.763   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:08.768   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441848
+2026-11-12 03:04:08.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:09.654   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:09.659   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:09.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:10.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:10.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:10.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:10.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:10.855   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:145,0
+2026-11-12 03:04:11.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:11.761   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:11.766   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:11.771   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441851
+2026-11-12 03:04:11.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:11.961   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:04:12.657   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:12.662   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:12.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:13.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:13.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:13.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:13.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:13.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:149,0
+2026-11-12 03:04:14.754   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:14.759   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:14.764   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:14.769   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441854
+2026-11-12 03:04:14.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:15.655   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:15.660   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:15.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:16.255   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:16.260   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:16.265   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:16.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:16.856   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:154,0
+2026-11-12 03:04:17.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:17.761   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:17.767   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:17.772   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441857
+2026-11-12 03:04:17.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:18.652   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:18.657   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:18.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:19.253   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:19.258   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:19.263   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:19.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:19.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:158,0
+2026-11-12 03:04:20.754   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:20.759   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:20.764   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:20.770   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441860
+2026-11-12 03:04:20.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:21.655   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:21.660   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:21.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:21.981   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:04:22.256   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:22.261   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:22.266   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:22.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:22.856   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:163,0
+2026-11-12 03:04:23.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:23.757   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:23.762   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:23.767   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441863
+2026-11-12 03:04:23.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:24.653   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:24.658   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:24.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:25.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:25.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:25.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:25.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:25.854   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:167,0
+2026-11-12 03:04:26.755   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:26.760   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:26.765   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:26.770   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441866
+2026-11-12 03:04:26.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:27.656   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:27.661   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:27.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:28.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:28.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:28.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:28.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:28.852   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:172,0
+2026-11-12 03:04:29.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:29.758   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:29.763   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:29.768   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441869
+2026-11-12 03:04:29.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:30.654   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:30.659   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:30.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:31.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:31.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:31.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:31.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:31.855   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:176,0
+2026-11-12 03:04:32.005   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:04:32.756   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:32.761   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:32.766   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:32.771   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441872
+2026-11-12 03:04:32.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:33.652   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:33.657   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:33.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:34.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:34.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:34.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:34.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:34.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:181,0
+2026-11-12 03:04:35.754   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:35.759   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:35.764   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:35.769   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441875
+2026-11-12 03:04:35.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:36.655   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:36.660   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:36.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:37.255   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:37.260   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:37.265   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:37.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:37.851   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:185,0
+2026-11-12 03:04:38.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:38.757   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:38.762   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:38.767   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441878
+2026-11-12 03:04:38.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:39.653   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:39.658   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:39.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:40.253   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:40.258   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:40.263   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:40.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:40.854   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:190,0
+2026-11-12 03:04:41.755   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:41.760   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:41.765   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:41.770   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441881
+2026-11-12 03:04:41.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:42.025   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:04:42.655   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:42.660   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:42.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:43.251   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:43.256   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:43.261   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:43.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:43.852   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:194,0
+2026-11-12 03:04:44.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:44.757   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:44.763   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:44.768   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441884
+2026-11-12 03:04:44.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:45.653   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:45.658   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:45.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:46.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:46.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:46.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:46.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:46.855   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:199,0
+2026-11-12 03:04:47.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:47.755   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:47.760   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:47.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441887
+2026-11-12 03:04:47.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:48.651   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:48.656   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:48.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:49.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:49.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:49.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:49.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:49.852   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:203,0
+2026-11-12 03:04:50.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:50.758   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:50.763   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:50.768   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441890
+2026-11-12 03:04:50.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:51.654   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:51.659   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:51.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:52.050   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:04:52.255   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:52.260   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:52.265   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:52.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:52.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:208,0
+2026-11-12 03:04:53.751   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:53.756   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:53.761   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:53.766   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441893
+2026-11-12 03:04:53.786   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:54.652   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:54.657   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:54.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:55.253   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:55.258   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:55.263   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:55.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:55.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:212,0
+2026-11-12 03:04:56.754   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:56.759   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:56.764   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:56.769   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441896
+2026-11-12 03:04:56.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:57.650   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:04:57.655   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:04:57.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:58.250   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:04:58.255   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:04:58.260   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:04:58.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:04:58.851   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:217,0
+2026-11-12 03:04:59.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:04:59.757   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:04:59.762   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:04:59.767   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441899
+2026-11-12 03:04:59.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:00.653   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:00.658   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:00.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:01.253   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:01.258   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:01.263   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:01.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:01.854   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:221,0
+2026-11-12 03:05:02.074   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:05:02.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:02.755   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:02.760   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:02.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441902
+2026-11-12 03:05:02.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:03.651   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:03.656   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:03.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:04.251   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:04.256   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:04.261   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:04.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:04.852   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:226,0
+2026-11-12 03:05:05.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:05.758   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:05.763   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:05.768   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441905
+2026-11-12 03:05:05.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:06.654   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:06.659   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:06.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:07.254   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:07.259   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:07.264   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:07.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:07.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:230,0
+2026-11-12 03:05:08.751   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:08.756   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:08.761   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:08.766   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441908
+2026-11-12 03:05:08.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:09.652   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:09.656   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:09.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:10.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:10.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:10.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:10.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:10.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:235,0
+2026-11-12 03:05:11.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:11.758   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:11.764   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:11.769   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441911
+2026-11-12 03:05:11.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:12.094   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:05:12.649   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:12.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:12.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:13.250   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:13.255   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:13.260   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:13.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:13.851   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:239,0
+2026-11-12 03:05:14.751   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:14.756   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:14.761   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:14.766   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441914
+2026-11-12 03:05:14.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:15.652   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:15.657   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:15.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:16.253   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:16.258   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:16.263   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:16.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:16.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:244,0
+2026-11-12 03:05:17.749   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:17.754   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:17.759   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:17.764   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441917
+2026-11-12 03:05:17.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:18.650   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:18.655   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:18.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:19.251   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:19.256   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:19.261   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:19.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:19.851   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:248,0
+2026-11-12 03:05:20.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:20.757   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:20.762   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:20.767   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441920
+2026-11-12 03:05:20.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:21.653   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:21.658   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:21.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:22.119   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:05:22.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:22.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:22.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:22.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:22.849   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:253,0
+2026-11-12 03:05:23.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:23.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:23.760   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:23.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441923
+2026-11-12 03:05:23.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:24.651   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:24.656   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:24.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:25.251   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:25.256   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:25.261   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:25.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:25.852   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:257,0
+2026-11-12 03:05:26.753   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:26.758   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:26.763   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:26.768   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441926
+2026-11-12 03:05:26.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:27.649   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:27.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:27.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:28.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:28.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:28.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:28.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:28.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:262,0
+2026-11-12 03:05:29.751   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:29.756   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:29.761   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:29.766   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441929
+2026-11-12 03:05:29.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:30.652   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:30.657   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:30.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:31.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:31.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:31.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:31.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:31.853   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:266,0
+2026-11-12 03:05:32.138   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:05:32.749   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:32.754   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:32.759   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:32.764   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441932
+2026-11-12 03:05:32.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:33.649   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:33.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:33.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:34.250   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:34.255   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:34.260   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:34.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:34.851   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:271,0
+2026-11-12 03:05:35.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:35.757   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:35.762   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:35.767   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441935
+2026-11-12 03:05:35.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:36.653   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:36.657   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:36.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:37.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:37.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:37.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:37.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:37.849   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:275,0
+2026-11-12 03:05:38.749   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:38.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:38.759   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:38.764   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441938
+2026-11-12 03:05:38.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:39.650   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:39.655   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:39.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:40.251   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:40.256   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:40.261   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:40.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:40.852   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:280,0
+2026-11-12 03:05:41.752   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:41.757   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:41.762   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:41.767   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441941
+2026-11-12 03:05:41.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:42.163   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:05:42.648   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:42.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:42.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:43.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:43.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:43.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:43.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:43.849   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:284,0
+2026-11-12 03:05:44.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:44.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:44.760   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:44.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441944
+2026-11-12 03:05:44.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:45.651   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:45.656   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:45.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:46.252   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:46.257   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:46.262   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:46.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:46.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:289,0
+2026-11-12 03:05:47.748   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:47.753   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:47.758   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:47.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441947
+2026-11-12 03:05:47.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:48.649   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:48.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:48.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:49.250   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:49.255   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:49.260   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:49.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:49.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:293,0
+2026-11-12 03:05:50.751   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:50.756   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:50.761   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:50.766   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441950
+2026-11-12 03:05:50.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:51.647   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:51.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:51.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:52.182   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:05:52.247   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:52.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:52.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:52.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:52.848   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:298,0
+2026-11-12 03:05:53.749   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:53.754   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:53.759   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:53.764   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441953
+2026-11-12 03:05:53.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:54.650   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:54.655   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:54.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:55.250   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:55.255   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:55.260   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:55.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:55.851   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:302,0
+2026-11-12 03:05:56.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:56.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:56.757   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:56.762   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441956
+2026-11-12 03:05:56.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:57.648   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:05:57.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:05:57.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:58.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:05:58.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:05:58.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:05:58.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:05:58.849   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:307,0
+2026-11-12 03:05:59.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:05:59.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:05:59.760   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:05:59.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441959
+2026-11-12 03:05:59.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:00.651   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:00.656   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:00.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:01.251   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:01.256   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:01.261   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:01.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:01.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:311,0
+2026-11-12 03:06:02.207   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:06:02.748   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:02.753   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:02.758   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:02.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441962
+2026-11-12 03:06:02.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:03.649   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:03.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:03.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:04.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:04.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:04.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:04.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:04.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:316,0
+2026-11-12 03:06:05.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:05.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:05.760   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:05.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441965
+2026-11-12 03:06:05.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:06.646   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:06.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:06.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:07.247   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:07.252   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:07.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:07.787   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:07.848   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:320,0
+2026-11-12 03:06:08.748   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:08.753   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:08.758   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:08.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441968
+2026-11-12 03:06:08.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:09.649   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:09.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:09.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:10.250   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:10.255   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:10.260   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:10.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:10.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:325,0
+2026-11-12 03:06:11.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:11.751   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:11.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:11.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441971
+2026-11-12 03:06:11.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:12.227   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:06:12.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:12.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:12.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:13.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:13.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:13.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:13.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:13.848   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:329,0
+2026-11-12 03:06:14.749   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:14.754   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:14.759   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:14.764   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441974
+2026-11-12 03:06:14.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:15.650   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:15.655   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:15.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:16.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:16.251   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:16.256   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:16.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:16.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:334,0
+2026-11-12 03:06:17.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:17.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:17.757   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:17.762   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441977
+2026-11-12 03:06:17.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:18.648   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:18.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:18.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:19.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:19.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:19.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:19.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:19.849   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:338,0
+2026-11-12 03:06:20.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:20.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:20.760   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:20.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441980
+2026-11-12 03:06:20.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:21.646   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:21.651   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:21.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:22.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:22.252   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:22.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:22.266   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:06:22.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:22.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:343,0
+2026-11-12 03:06:23.748   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:23.753   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:23.758   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:23.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441983
+2026-11-12 03:06:23.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:24.649   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:24.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:24.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:25.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:25.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:25.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:25.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:25.850   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:347,0
+2026-11-12 03:06:26.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:26.751   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:26.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:26.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441986
+2026-11-12 03:06:26.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:27.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:27.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:27.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:28.247   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:28.252   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:28.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:28.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:28.848   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:352,0
+2026-11-12 03:06:29.749   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:29.754   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:29.759   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:29.764   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441989
+2026-11-12 03:06:29.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:30.650   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:30.655   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:30.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:31.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:31.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:31.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:31.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:31.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:356,0
+2026-11-12 03:06:32.276   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:06:32.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:32.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:32.757   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:32.762   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441992
+2026-11-12 03:06:32.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:33.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:33.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:33.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:34.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:34.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:34.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:34.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:34.849   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:361,0
+2026-11-12 03:06:35.750   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:35.755   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:35.760   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:35.765   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441995
+2026-11-12 03:06:35.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:36.645   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:36.650   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:36.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:37.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:37.251   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:37.256   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:37.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:37.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:365,0
+2026-11-12 03:06:38.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:38.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:38.757   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:38.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794441998
+2026-11-12 03:06:38.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:39.648   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:39.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:39.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:40.249   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:40.254   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:40.259   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:40.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:40.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:370,0
+2026-11-12 03:06:41.745   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:41.750   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:41.755   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:41.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442001
+2026-11-12 03:06:41.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:42.296   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:06:42.646   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:42.651   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:42.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:43.247   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:43.252   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:43.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:43.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:43.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:374,0
+2026-11-12 03:06:44.748   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:44.753   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:44.758   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:44.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442004
+2026-11-12 03:06:44.788   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:45.649   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:45.654   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:45.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:46.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:46.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:46.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:46.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:46.845   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:379,0
+2026-11-12 03:06:47.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:47.751   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:47.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:47.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442007
+2026-11-12 03:06:47.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:48.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:48.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:48.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:49.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:49.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:49.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:49.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:49.848   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:383,0
+2026-11-12 03:06:50.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:50.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:50.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:50.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442010
+2026-11-12 03:06:50.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:51.645   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:51.650   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:51.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:52.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:52.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:52.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:52.321   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:06:52.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:52.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:388,0
+2026-11-12 03:06:53.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:53.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:53.757   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:53.762   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442013
+2026-11-12 03:06:53.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:54.648   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:54.653   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:54.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:55.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:55.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:55.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:55.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:55.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:392,0
+2026-11-12 03:06:56.745   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:56.750   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:56.755   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:56.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442016
+2026-11-12 03:06:56.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:57.646   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:06:57.651   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:06:57.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:58.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:06:58.251   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:06:58.256   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:06:58.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:06:58.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:397,0
+2026-11-12 03:06:59.748   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:06:59.753   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:06:59.758   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:06:59.763   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442019
+2026-11-12 03:06:59.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:00.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:00.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:00.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:01.244   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:01.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:01.254   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:01.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:01.845   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:401,0
+2026-11-12 03:07:02.340   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:07:02.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:02.751   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:02.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:02.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442022
+2026-11-12 03:07:02.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:03.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:03.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:03.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:04.247   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:04.252   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:04.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:04.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:04.848   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:406,0
+2026-11-12 03:07:05.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:05.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:05.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:05.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442025
+2026-11-12 03:07:05.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:06.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:06.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:06.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:07.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:07.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:07.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:07.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:07.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:410,0
+2026-11-12 03:07:08.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:08.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:08.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:08.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442028
+2026-11-12 03:07:08.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:09.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:09.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:09.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:10.248   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:10.253   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:10.258   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:10.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:10.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:415,0
+2026-11-12 03:07:11.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:11.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:11.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:11.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442031
+2026-11-12 03:07:11.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:12.365   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:07:12.645   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:12.650   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:12.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:13.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:13.251   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:13.256   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:13.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:13.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:419,0
+2026-11-12 03:07:14.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:14.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:14.757   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:14.762   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442034
+2026-11-12 03:07:14.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:15.643   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:15.648   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:15.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:16.244   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:16.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:16.254   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:16.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:16.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:424,0
+2026-11-12 03:07:17.745   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:17.750   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:17.755   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:17.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442037
+2026-11-12 03:07:17.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:18.646   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:18.651   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:18.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:19.247   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:19.252   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:19.257   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:19.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:19.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:428,0
+2026-11-12 03:07:20.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:20.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:20.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:20.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442040
+2026-11-12 03:07:20.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:21.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:21.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:21.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:22.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:22.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:22.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:22.385   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:07:22.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:22.845   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:433,0
+2026-11-12 03:07:23.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:23.751   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:23.756   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:23.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442043
+2026-11-12 03:07:23.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:24.647   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:24.652   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:24.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:25.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:25.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:25.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:25.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:25.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:437,0
+2026-11-12 03:07:26.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:26.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:26.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:26.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442046
+2026-11-12 03:07:26.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:27.645   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:27.650   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:27.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:28.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:28.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:28.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:28.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:28.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:442,0
+2026-11-12 03:07:29.747   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:29.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:29.757   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:29.762   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442049
+2026-11-12 03:07:29.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:30.643   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:30.648   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:30.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:31.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:31.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:31.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:31.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:31.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:446,0
+2026-11-12 03:07:32.409   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:07:32.745   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:32.750   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:32.755   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:32.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442052
+2026-11-12 03:07:32.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:33.646   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:33.651   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:33.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:34.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:34.251   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:34.256   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:34.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:34.847   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:451,0
+2026-11-12 03:07:35.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:35.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:35.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:35.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442055
+2026-11-12 03:07:35.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:36.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:36.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:36.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:37.244   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:37.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:37.254   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:37.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:37.845   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:455,0
+2026-11-12 03:07:38.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:38.751   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:38.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:38.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442058
+2026-11-12 03:07:38.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:39.646   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:39.651   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:39.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:40.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:40.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:40.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:40.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:40.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:460,0
+2026-11-12 03:07:41.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:41.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:41.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:41.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442061
+2026-11-12 03:07:41.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:42.429   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:07:42.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:42.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:42.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:43.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:43.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:43.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:43.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:43.846   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:464,0
+2026-11-12 03:07:44.746   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:44.752   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:44.756   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:44.761   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442064
+2026-11-12 03:07:44.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:45.642   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:45.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:45.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:46.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:46.248   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:46.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:46.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:46.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:469,0
+2026-11-12 03:07:47.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:47.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:47.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:47.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442067
+2026-11-12 03:07:47.789   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:48.645   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:48.650   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:48.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:49.246   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:49.251   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:49.256   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:49.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:49.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:473,0
+2026-11-12 03:07:50.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:50.747   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:50.752   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:50.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442070
+2026-11-12 03:07:50.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:51.643   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:51.648   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:51.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:52.244   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:52.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:52.254   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:52.454   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:07:52.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:52.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:478,0
+2026-11-12 03:07:53.745   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:53.750   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:53.755   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:53.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442073
+2026-11-12 03:07:53.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:54.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:54.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:54.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:55.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:55.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:55.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:55.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:55.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:482,0
+2026-11-12 03:07:56.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:56.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:56.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:56.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442076
+2026-11-12 03:07:56.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:57.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:07:57.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:07:57.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:58.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:07:58.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:07:58.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:07:58.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:07:58.845   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:487,0
+2026-11-12 03:07:59.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:07:59.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:07:59.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:07:59.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442079
+2026-11-12 03:07:59.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:00.642   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:00.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:00.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:01.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:01.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:01.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:01.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:01.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:491,0
+2026-11-12 03:08:02.479   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:08:02.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:02.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:02.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:02.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442082
+2026-11-12 03:08:02.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:03.645   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:03.650   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:03.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:04.245   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:04.250   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:04.255   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:04.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:04.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:496,0
+2026-11-12 03:08:05.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:05.747   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:05.752   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:05.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442085
+2026-11-12 03:08:05.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:06.643   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:06.648   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:06.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:07.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:07.248   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:07.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:07.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:07.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:500,0
+2026-11-12 03:08:08.745   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:08.750   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:08.755   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:08.760   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442088
+2026-11-12 03:08:08.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:09.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:09.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:09.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:10.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:10.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:10.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:10.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:10.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:505,0
+2026-11-12 03:08:11.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:11.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:11.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:11.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442091
+2026-11-12 03:08:11.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:12.498   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:08:12.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:12.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:12.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:13.244   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:13.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:13.254   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:13.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:13.845   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:509,0
+2026-11-12 03:08:14.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:14.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:14.751   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:14.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442094
+2026-11-12 03:08:14.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:15.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:15.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:15.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:16.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:16.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:16.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:16.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:16.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:514,0
+2026-11-12 03:08:17.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:17.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:17.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:17.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442097
+2026-11-12 03:08:17.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:18.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:18.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:18.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:19.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:19.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:19.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:19.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:19.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:518,0
+2026-11-12 03:08:20.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:20.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:20.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:20.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442100
+2026-11-12 03:08:20.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:21.642   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:21.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:21.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:22.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:22.248   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:22.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:22.523   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:08:22.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:22.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:523,0
+2026-11-12 03:08:23.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:23.749   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:23.754   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:23.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442103
+2026-11-12 03:08:23.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:24.640   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:24.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:24.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:25.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:25.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:25.251   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:25.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:25.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:527,0
+2026-11-12 03:08:26.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:26.747   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:26.752   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:26.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442106
+2026-11-12 03:08:26.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:27.643   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:27.648   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:27.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:28.244   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:28.249   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:28.254   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:28.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:28.844   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:532,0
+2026-11-12 03:08:29.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:29.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:29.750   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:29.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442109
+2026-11-12 03:08:29.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:30.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:30.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:30.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:31.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:31.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:31.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:31.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:31.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:536,0
+2026-11-12 03:08:32.543   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:08:32.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:32.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:32.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:32.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442112
+2026-11-12 03:08:32.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:33.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:33.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:33.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:34.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:34.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:34.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:34.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:34.840   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:541,0
+2026-11-12 03:08:35.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:35.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:35.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:35.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442115
+2026-11-12 03:08:35.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:36.642   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:36.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:36.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:37.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:37.248   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:37.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:37.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:37.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:545,0
+2026-11-12 03:08:38.744   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:38.749   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:38.754   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:38.759   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442118
+2026-11-12 03:08:38.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:39.640   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:39.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:39.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:40.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:40.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:40.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:40.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:40.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:550,0
+2026-11-12 03:08:41.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:41.747   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:41.752   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:41.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442121
+2026-11-12 03:08:41.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:42.568   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:08:42.643   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:42.648   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:42.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:43.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:43.248   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:43.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:43.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:43.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:554,0
+2026-11-12 03:08:44.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:44.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:44.750   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:44.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442124
+2026-11-12 03:08:44.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:45.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:45.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:45.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:46.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:46.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:46.251   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:46.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:46.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:559,0
+2026-11-12 03:08:47.743   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:47.748   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:47.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:47.758   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442127
+2026-11-12 03:08:47.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:48.644   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:48.649   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:48.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:49.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:49.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:49.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:49.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:49.840   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:563,0
+2026-11-12 03:08:50.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:50.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:50.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:50.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442130
+2026-11-12 03:08:50.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:51.642   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:51.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:51.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:52.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:52.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:52.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:52.587   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:08:52.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:52.843   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:568,0
+2026-11-12 03:08:53.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:53.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:53.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:53.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442133
+2026-11-12 03:08:53.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:54.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:54.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:54.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:55.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:55.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:55.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:55.790   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:55.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:572,0
+2026-11-12 03:08:56.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:56.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:56.752   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:56.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442136
+2026-11-12 03:08:56.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:57.642   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:08:57.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:08:57.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:58.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:08:58.248   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:08:58.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:08:58.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:08:58.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:577,0
+2026-11-12 03:08:59.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:08:59.744   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:08:59.749   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:08:59.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442139
+2026-11-12 03:08:59.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:00.640   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:00.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:00.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:01.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:01.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:01.251   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:01.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:01.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:581,0
+2026-11-12 03:09:02.612   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:09:02.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:02.747   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:02.753   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:02.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442142
+2026-11-12 03:09:02.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:03.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:03.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:03.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:04.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:04.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:04.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:04.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:04.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:586,0
+2026-11-12 03:09:05.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:05.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:05.750   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:05.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442145
+2026-11-12 03:09:05.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:06.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:06.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:06.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:07.242   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:07.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:07.252   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:07.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:07.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:590,0
+2026-11-12 03:09:08.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:08.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:08.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:08.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442148
+2026-11-12 03:09:08.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:09.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:09.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:09.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:10.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:10.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:10.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:10.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:10.840   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:595,0
+2026-11-12 03:09:11.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:11.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:11.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:11.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442151
+2026-11-12 03:09:11.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:12.632   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:09:12.642   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:12.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:12.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:13.243   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:13.247   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:13.253   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:13.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:13.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:599,0
+2026-11-12 03:09:14.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:14.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:14.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:14.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442154
+2026-11-12 03:09:14.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:15.640   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:15.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:15.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:16.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:16.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:16.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:16.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:16.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:604,0
+2026-11-12 03:09:17.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:17.747   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:17.752   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:17.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442157
+2026-11-12 03:09:17.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:18.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:18.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:18.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:19.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:19.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:19.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:19.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:19.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:608,0
+2026-11-12 03:09:20.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:20.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:20.750   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:20.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442160
+2026-11-12 03:09:20.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:21.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:21.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:21.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:22.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:22.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:22.251   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:22.657   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:09:22.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:22.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:613,0
+2026-11-12 03:09:23.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:23.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:23.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:23.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442163
+2026-11-12 03:09:23.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:24.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:24.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:24.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:25.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:25.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:25.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:25.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:25.840   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:617,0
+2026-11-12 03:09:26.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:26.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:26.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:26.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442166
+2026-11-12 03:09:26.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:27.642   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:27.647   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:27.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:28.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:28.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:28.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:28.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:28.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:622,0
+2026-11-12 03:09:29.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:29.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:29.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:29.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442169
+2026-11-12 03:09:29.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:30.640   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:30.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:30.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:31.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:31.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:31.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:31.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:31.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:626,0
+2026-11-12 03:09:32.681   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:09:32.742   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:32.747   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:32.752   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:32.757   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442172
+2026-11-12 03:09:32.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:33.637   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:33.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:33.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:34.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:34.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:34.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:34.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:34.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:631,0
+2026-11-12 03:09:35.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:35.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:35.749   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:35.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442175
+2026-11-12 03:09:35.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:36.640   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:36.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:36.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:37.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:37.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:37.251   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:37.791   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:37.842   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:635,0
+2026-11-12 03:09:38.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:38.742   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:38.747   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:38.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442178
+2026-11-12 03:09:38.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:39.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:39.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:39.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:40.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:40.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:40.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:40.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:40.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:640,0
+2026-11-12 03:09:41.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:41.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:41.750   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:41.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442181
+2026-11-12 03:09:41.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:42.641   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:42.646   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:42.701   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:09:42.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:43.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:43.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:43.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:43.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:43.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:644,0
+2026-11-12 03:09:44.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:44.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:44.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:44.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442184
+2026-11-12 03:09:44.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:45.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:45.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:45.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:46.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:46.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:46.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:46.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:46.840   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:649,0
+2026-11-12 03:09:47.741   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:47.746   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:47.751   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:47.756   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442187
+2026-11-12 03:09:47.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:48.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:48.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:48.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:49.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:49.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:49.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:49.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:49.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:653,0
+2026-11-12 03:09:50.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:50.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:50.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:50.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442190
+2026-11-12 03:09:50.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:51.640   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:51.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:51.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:52.241   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:52.246   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:52.251   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:52.726   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:09:52.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:52.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:658,0
+2026-11-12 03:09:53.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:53.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:53.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:53.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442193
+2026-11-12 03:09:53.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:54.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:54.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:54.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:55.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:55.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:55.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:55.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:55.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:662,0
+2026-11-12 03:09:56.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:56.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:56.750   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:56.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442196
+2026-11-12 03:09:56.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:57.636   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:09:57.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:09:57.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:58.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:09:58.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:09:58.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:09:58.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:09:58.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:667,0
+2026-11-12 03:09:59.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:09:59.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:09:59.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:09:59.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442199
+2026-11-12 03:09:59.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:00.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:00.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:00.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:01.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:01.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:01.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:01.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:01.841   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:671,0
+2026-11-12 03:10:02.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:02.741   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:02.746   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:02.751   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442202
+2026-11-12 03:10:02.761   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:10:02.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:03.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:03.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:03.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:04.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:04.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:04.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:04.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:04.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:676,0
+2026-11-12 03:10:05.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:05.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:05.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:05.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442205
+2026-11-12 03:10:05.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:06.640   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:06.645   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:06.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:07.240   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:07.245   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:07.250   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:07.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:07.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:680,0
+2026-11-12 03:10:08.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:08.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:08.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:08.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442208
+2026-11-12 03:10:08.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:09.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:09.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:09.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:10.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:10.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:10.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:10.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:10.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:685,0
+2026-11-12 03:10:11.740   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:11.745   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:11.750   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:11.755   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442211
+2026-11-12 03:10:11.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:12.636   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:12.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:12.771   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:10:12.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:13.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:13.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:13.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:13.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:13.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:689,0
+2026-11-12 03:10:14.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:14.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:14.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:14.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442214
+2026-11-12 03:10:14.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:15.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:15.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:15.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:16.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:16.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:16.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:16.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:16.840   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:694,0
+2026-11-12 03:10:17.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:17.740   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:17.745   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:17.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442217
+2026-11-12 03:10:17.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:18.636   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:18.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:18.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:19.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:19.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:19.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:19.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:19.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:698,0
+2026-11-12 03:10:20.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:20.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:20.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:20.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442220
+2026-11-12 03:10:20.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:21.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:21.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:21.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:22.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:22.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:22.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:22.790   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:10:22.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:22.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:703,0
+2026-11-12 03:10:23.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:23.741   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:23.746   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:23.751   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442223
+2026-11-12 03:10:23.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:24.637   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:24.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:24.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:25.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:25.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:25.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:25.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:25.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:707,0
+2026-11-12 03:10:26.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:26.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:26.750   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:26.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442226
+2026-11-12 03:10:26.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:27.635   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:27.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:27.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:28.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:28.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:28.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:28.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:28.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:712,0
+2026-11-12 03:10:29.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:29.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:29.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:29.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442229
+2026-11-12 03:10:29.792   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:30.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:30.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:30.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:31.239   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:31.244   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:31.249   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:31.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:31.839   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:716,0
+2026-11-12 03:10:32.735   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:32.740   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:32.745   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:32.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442232
+2026-11-12 03:10:32.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:32.815   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:10:33.636   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:33.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:33.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:34.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:34.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:34.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:34.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:34.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:721,0
+2026-11-12 03:10:35.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:35.743   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:35.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:35.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442235
+2026-11-12 03:10:35.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:36.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:36.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:36.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:37.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:37.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:37.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:37.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:37.835   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:725,0
+2026-11-12 03:10:38.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:38.741   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:38.746   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:38.751   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442238
+2026-11-12 03:10:38.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:39.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:39.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:39.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:40.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:40.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:40.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:40.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:40.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:730,0
+2026-11-12 03:10:41.739   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:41.744   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:41.749   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:41.754   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442241
+2026-11-12 03:10:41.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:42.635   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:42.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:42.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:42.835   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:10:43.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:43.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:43.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:43.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:43.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:734,0
+2026-11-12 03:10:44.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:44.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:44.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:44.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442244
+2026-11-12 03:10:44.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:45.638   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:45.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:45.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:46.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:46.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:46.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:46.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:46.834   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:739,0
+2026-11-12 03:10:47.735   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:47.740   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:47.745   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:47.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442247
+2026-11-12 03:10:47.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:48.636   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:48.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:48.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:49.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:49.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:49.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:49.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:49.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:743,0
+2026-11-12 03:10:50.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:50.743   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:50.748   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:50.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442250
+2026-11-12 03:10:50.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:51.639   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:51.644   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:51.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:52.234   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:52.239   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:52.244   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:52.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:52.835   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:748,0
+2026-11-12 03:10:52.860   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:10:53.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:53.741   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:53.746   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:53.751   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442253
+2026-11-12 03:10:53.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:54.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:54.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:54.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:55.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:55.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:55.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:55.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:55.838   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:752,0
+2026-11-12 03:10:56.734   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:56.739   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:56.744   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:56.749   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442256
+2026-11-12 03:10:56.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:57.635   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:10:57.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:10:57.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:58.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:10:58.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:10:58.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:10:58.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:10:58.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:757,0
+2026-11-12 03:10:59.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:10:59.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:10:59.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:10:59.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442259
+2026-11-12 03:10:59.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:00.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:00.643   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:00.798   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:01.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:01.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:01.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:01.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:01.834   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:761,0
+2026-11-12 03:11:02.735   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:02.739   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:02.745   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:02.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442262
+2026-11-12 03:11:02.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:02.885   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:11:03.635   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:03.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:03.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:04.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:04.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:04.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:04.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:04.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:766,0
+2026-11-12 03:11:05.738   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:05.743   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:05.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:05.753   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442265
+2026-11-12 03:11:05.798   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:06.633   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:06.638   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:06.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:07.234   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:07.239   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:07.244   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:07.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:07.835   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:770,0
+2026-11-12 03:11:08.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:08.740   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:08.745   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:08.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442268
+2026-11-12 03:11:08.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:09.636   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:09.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:09.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:10.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:10.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:10.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:10.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:10.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:775,0
+2026-11-12 03:11:11.733   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:11.738   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:11.743   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:11.748   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442271
+2026-11-12 03:11:11.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:12.634   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:12.639   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:12.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:12.905   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:11:13.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:13.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:13.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:13.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:13.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:779,0
+2026-11-12 03:11:14.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:14.741   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:14.746   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:14.751   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442274
+2026-11-12 03:11:14.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:15.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:15.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:15.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:16.238   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:16.243   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:16.248   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:16.793   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:16.833   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:784,0
+2026-11-12 03:11:17.734   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:17.739   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:17.744   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:17.749   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442277
+2026-11-12 03:11:17.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:18.635   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:18.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:18.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:19.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:19.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:19.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:19.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:19.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:788,0
+2026-11-12 03:11:20.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:20.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:20.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:20.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442280
+2026-11-12 03:11:20.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:21.633   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:21.638   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:21.798   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:22.234   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:22.239   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:22.244   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:22.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:22.834   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:793,0
+2026-11-12 03:11:22.929   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:11:23.735   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:23.740   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:23.745   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:23.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442283
+2026-11-12 03:11:23.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:24.636   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:24.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:24.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:25.237   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:25.242   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:25.247   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:25.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:25.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:797,0
+2026-11-12 03:11:26.733   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:26.738   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:26.743   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:26.748   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442286
+2026-11-12 03:11:26.798   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:27.634   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:27.639   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:27.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:28.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:28.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:28.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:28.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:28.835   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:802,0
+2026-11-12 03:11:29.736   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:29.741   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:29.746   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:29.751   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442289
+2026-11-12 03:11:29.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:30.637   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:30.642   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:30.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:31.232   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:31.237   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:31.242   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:31.798   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:31.833   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:806,0
+2026-11-12 03:11:32.734   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:32.739   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:32.744   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:32.749   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442292
+2026-11-12 03:11:32.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:32.949   gfsk_chip:   coexist poll src:2 en:0 tl:1000 dl:252
+2026-11-12 03:11:33.635   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:33.640   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:33.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:34.235   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:34.240   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:34.245   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:34.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:34.836   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:811,0
+2026-11-12 03:11:35.737   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:35.742   gfsk_chip:   send:1194,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:35.747   gfsk_chip:   v1 resend:955 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:35.752   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442295
+2026-11-12 03:11:35.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:36.633   gfsk_chip:   poll:1195 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:36.638   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:36.798   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:37.233   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:37.238   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:37.243   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:37.794   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:37.834   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:815,0
+2026-11-12 03:11:38.735   gfsk_chip:   RF_M:1 err:slc:0,src=0,ocp=0,ccm:0,0
+2026-11-12 03:11:38.740   gfsk_chip:   send:1195,receive:0,crc:0 stick:0 co:0 i/o:0
+2026-11-12 03:11:38.745   gfsk_chip:   v1 resend:956 rerecv:0 max_dis:0 er:0 r_dc:0 s_dc:0
+2026-11-12 03:11:38.750   gfsk_chip:   sleep:0,level:ff,rtc tick:0,sys_time:1794442298
+2026-11-12 03:11:38.795   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:39.636   gfsk_chip:   poll:1194 io:0 io_ab:0 poll_ab:0 fm:1 m:0
+2026-11-12 03:11:39.641   gfsk_chip:   sync time local:74415912  ssfn:0
+2026-11-12 03:11:39.796   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:40.236   gfsk_chip:   fifo:0,0,0,0,0 ocp=0
+2026-11-12 03:11:40.241   gfsk_chip:   ping:>spi:0,spi>:0,>gfsk:0,gfsk>:0 sdr io:0
+2026-11-12 03:11:40.246   gfsk_chip:   ret:0,0,0,lna:0
+2026-11-12 03:11:40.797   gfsk_chip:   sync time not recv i/o sync:0
+2026-11-12 03:11:40.837   gfsk_chip:   upgrade:>spi:0,spi>:0,>gfsk:0,gfsk>:0 v1:820,0
+2026-11-12 03:11:41.493   gfsk_chip:   Enter sleep mode.

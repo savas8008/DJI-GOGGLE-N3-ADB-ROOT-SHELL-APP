@@ -1,0 +1,67 @@
+{
+    "Attributes": [
+        {
+            "Name": "MemLimit",
+            "Controller": "memory",
+            "File": "memory.limit_in_bytes"
+        },
+        {
+            "Name": "MemSoftLimit",
+            "Controller": "memory",
+            "File": "memory.soft_limit_in_bytes"
+        },
+        {
+            "Name": "MemSwappiness",
+            "Controller": "memory",
+            "File": "memory.swappiness"
+        },
+        {
+            "Name": "CpuShares",
+            "Controller": "cpu",
+            "File": "cpu.shares"
+        },
+        {
+            "Name": "CpuCFSPeriod",
+            "Controller": "cpu",
+            "File": "cpu.cfs_period_us"
+        },
+        {
+            "Name": "CpuCFSQuota",
+            "Controller": "cpu",
+            "File": "cpu.cfs_quota_us"
+        }
+    ],
+    "Profiles": [
+        {
+            "Name": "LowCPULoading",
+            "Actions": [
+                {
+                    "Name": "JoinCgroup",
+                    "Params": {
+                        "Controller": "cpu",
+                        "Path": "lowloading"
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "SetLowCPUUsage",
+            "Actions": [
+                {
+                    "Name": "SetAttribute",
+                    "Params": {
+                        "Name": "CpuCFSPeriod",
+                        "Value": "100000"
+                    }
+                },
+                {
+                    "Name": "SetAttribute",
+                    "Params": {
+                        "Name": "CpuCFSQuota",
+                        "Value": "20000"
+                    }
+                }
+            ]
+        }
+    ]
+}

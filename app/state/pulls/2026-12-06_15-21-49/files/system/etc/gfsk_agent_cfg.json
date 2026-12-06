@@ -1,0 +1,91 @@
+{
+    "general_info": {
+        "service_type"          : "GND",
+        "product_type"          : "ZV300",
+        "gfsk_rf_hw_ver"        : "zv300 gfsk v00",
+        "host_id"               : "0x0e03",
+        "local_router_host_id"  : "0x1c01"
+    },
+    "hw_info": {
+        "gpio": {
+            "gpio_dev_path"     : "/sys/class/gpio",
+            "group_list"        : {
+                "reset_pin"     : {
+                    "gpio_group": 1,
+                    "pin_number": 24,
+                    "gpio"      : 56,
+                    "config"    : 1
+                },
+                "fem_pin"       : {
+                    "gpio_group": 2,
+                    "pin_number": 27,
+                    "gpio"      : 91,
+                    "config"    : 1
+                },
+                "sync_pin"      : {
+                    "gpio_group": 2,
+                    "pin_number": 19,
+                    "gpio"      : 83,
+                    "config"    : 1
+                },
+                "dtm_uart_pin"  : {
+                    "gpio_group": 2,
+                    "pin_number": 29,
+                    "gpio"      : 93,
+                    "config"    : 1
+                }
+            }
+        },
+        "spi": {
+            "spi_master_path"   : "/dev/master_nrf52810_rx",
+            "spi_slave_path"    : "/dev/slave_nrf52810_rx"
+        }
+    },
+    "gfsk_log_info": {
+        "dls_channel_name"      : "gfsk_chip_log",
+        "dls_dump_channel_name" : "gfsk_crash_dump"
+    },
+    "protocol_info": {
+        "v1": {
+            "v1_ack_wait_times" : 400,
+            "v1_ack_sleep_ms"   : 5
+        },
+        "wl": {
+            "wl_ack_wait_times" : 50,
+            "wl_ack_sleep_ms"   : 5
+        }
+    },
+    "rm_info": {
+        "freq_mode_config": [
+            {"mode_idx": 1, "range_num": 1, "range_list": [{"center":2467, "bw":16, "dw":2460, "up":2474, "location":1}]},
+            {"mode_idx": 2, "range_num": 1, "range_list": [{"center":2409, "bw":16, "dw":2402, "up":2416, "location":0}]},
+            {"mode_idx": 3, "range_num": 2, "range_list": [{"center":2405, "bw":8,  "dw":2402, "up":2408, "location":0}, {"center":2471, "bw":8, "dw":2468, "up":2474, "location":1}]},
+            {"mode_idx": 4, "range_num": 1, "range_list": [{"center":2439, "bw":16, "dw":2432, "up":2446, "location":1}]},
+            {"mode_idx": 5, "range_num": 1, "range_list": [{"center":2467, "bw":16, "dw":2460, "up":2474, "location":1}]},
+            {"mode_idx": 6, "range_num": 1, "range_list": [{"center":2409, "bw":16, "dw":2402, "up":2416, "location":0}]},
+            {"mode_idx": 7, "range_num": 2, "range_list": [{"center":2405, "bw":10, "dw":2401, "up":2409, "location":0}, {"center":2471, "bw":8, "dw":2468, "up":2474, "location":1}]},
+            {"mode_idx": 8, "range_num": 1, "range_list": [{"center":2411, "bw":16, "dw":2404, "up":2418, "location":0}]},
+            {"mode_idx": 9, "range_num": 2, "range_list": [{"center":2407, "bw":8,  "dw":2404, "up":2410, "location":0}, {"center":2471, "bw":8, "dw":2468, "up":2474, "location":1}]},
+            {"mode_idx": 10, "range_num": 1, "range_list": [{"center":2465, "bw":16, "dw":2458, "up":2472, "location":1}]},
+            {"mode_idx": 11, "range_num": 2, "range_list": [{"center":2407, "bw":8,  "dw":2404, "up":2410, "location":0}, {"center":2469, "bw":8, "dw":2466, "up":2472, "location":1}]},
+            {"mode_idx": 12, "range_num": 1, "range_list": [{"center":2465, "bw":16, "dw":2458, "up":2472, "location":1}]},
+            {"mode_idx": 13, "range_num": 1, "range_list": [{"center":2411, "bw":16, "dw":2404, "up":2418, "location":0}]},
+            {"mode_idx": 14, "range_num": 2, "range_list": [{"center":2407, "bw":10, "dw":2403, "up":2411, "location":0}, {"center":2469, "bw":8, "dw":2466, "up":2472, "location":1}]},
+            {"mode_idx": 15, "range_num": 1, "range_list": [{"center":2438, "bw":74, "dw":2402, "up":2474, "location":0}]}
+        ],
+        "area_config": {
+            "EMPTY" : {"area_idx": 0, "f_mode_pri": [0, 0, 0], "gfsk_wifi_gap": 0},
+            "CE"    : {"area_idx": 1, "f_mode_pri": [14, 12, 13], "gfsk_wifi_gap": 5},
+            "KCC"   : {"area_idx": 2, "f_mode_pri": [11, 10, 8], "gfsk_wifi_gap": 5},
+            "FCC"   : {"area_idx": 3, "f_mode_pri": [10, 8, 11], "gfsk_wifi_gap": 5},
+            "MIC"   : {"area_idx": 4, "f_mode_pri": [10, 8, 11], "gfsk_wifi_gap": 5},
+            "OTHER" : {"area_idx": 5, "f_mode_pri": [11, 10, 8], "gfsk_wifi_gap": 5}
+        }
+    },
+    "conn_alarm_info": {
+        "enable"                : 1,
+        "sliding_window_cnt"    : 3,
+        "packet_loss_min_threshold" : 800,
+        "packet_loss_max_threshold" : 995
+    }
+}

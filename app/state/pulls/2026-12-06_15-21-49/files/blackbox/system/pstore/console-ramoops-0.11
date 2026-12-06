@@ -1,0 +1,114 @@
+[    0.068040][    T1] 000: (swapper/0) boot reason : (Cold Boot)
+[    0.072874][   T41] 000: (kworker/u8:1) kpanic_init_async: kpanic,device-type not found
+[    0.073129][   T41] 000: (kworker/u8:1) target_mmc_prepare: Cannot get phy-dl1-cfg
+[    0.125805][    T7] 002: (kworker/u8:0) fulldump_init_async: fulldump,memory size exceeds the partition size
+[    0.126039][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 1
+[    0.126066][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 2
+[    0.126086][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 3
+[    0.126139][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 4
+[    0.126158][    T7] 002: (kworker/u8:0) power_monitor soc:power_monitor: failed to read pinctrl-range 5
+[    0.127465][    T1] 001: (swapper/0) Driver 'scmi-reset' was unable to register with bus_type 'scmi_protocol' because the bus was not initialized.
+[    0.154958][   T36] 003: (kworker/3:0) read ext_csd: mmc lifetime 1 1
+[    0.182984][    T1] 000: (swapper/0) Error: Driver 'dji_panel_i2c_ctrl' is already registered, aborting...
+[    0.185051][   T43] 000: (kworker/u8:2) djivisi video_in_probe	[759]:video_in device probe success
+[    0.185376][   T43] 000: (kworker/u8:2) djivisi dji_vis_init_async	[93]:dji_vis_init
+[    0.185678][  T109] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.185694][  T109] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    0.196356][    T1] 003: (swapper/0) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    0.196426][    T1] 003: (swapper/0) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    0.208067][    T1] 003: (swapper/0) aoa_init: usb aoa module init ok
+[    0.224342][    T1] 000: (swapper/0) async_call init successfully, sched_policy: 2, prio: 50
+[    0.224342][  T177] 002: (async_call) dump 0 items, miss 0 items
+[    0.224881][    T1] 002: (swapper/0) pstore: Invalid compression size for deflate: 0
+[    0.229728][    T1] 000: (swapper/0) longpress gpio get error
+[    0.231478][  T124] 000: (kworker/0:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    0.231663][  T124] 000: (kworker/0:2) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    0.231928][  T124] 000: (kworker/0:2) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    0.232149][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    0.232344][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    0.234232][    T1] 000: (swapper/0) End the kernel init. 
+[    0.306216][  T124] 000: (kworker/0:2) address_limit_init: can't find 'dji,address_limit' compatible
+[    0.311839][  T109] 003: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.311843][  T109] 003: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    0.431870][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.431874][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    0.526989][   T91] 001: (kworker/1:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    0.527255][   T91] 001: (kworker/1:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    0.548097][    T1] 003: (init) init: waitid failed: No child processes
+[    0.551834][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.551838][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    0.562201][    T1] 001: (init) init: /init.environ.rc: 10: export requires 2 arguments
+[    0.562228][    T1] 001: (init) init: /init.environ.rc: 11: export requires 2 arguments
+[    0.572074][    T1] 001: (init) init: /system/etc/init/djiconfigstore.rc: 1: ignored duplicate definition of service 'dji_config_store'
+[    0.575942][    T1] 001: (init) init: /system/etc/init/netd.rc: 1: ignored duplicate definition of service 'netd'
+[    0.583451][    T1] 001: (init) enable omc
+[    0.595018][  T236] 003: (init) init: couldn't write 236 to /dev/cpuset/system-background/tasks: No such file or directory
+[    0.671857][  T109] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.671862][  T109] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    0.791841][  T109] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.791845][  T109] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    0.911899][  T109] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    0.911903][  T109] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.031861][  T109] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.031864][  T109] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.160571][  T109] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.160575][  T109] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.271896][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.271899][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.391959][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.391963][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.463100][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.463379][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.512002][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.512007][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.598876][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.599179][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.600841][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.601136][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.603523][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_isp: Failed to get PWM: -517
+[    1.603832][   T94] 002: (kworker/2:1) pwm-regulator regulator_e3t_codec: Failed to get PWM: -517
+[    1.641911][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.641915][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.761837][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.761841][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.891823][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    1.891827][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    1.967252][  T594] 000: (coredump_monito) coredump:info: get arg coredump path:/blackbox/system/coredump
+[    1.967299][  T594] 000: (coredump_monito) coredump:info: limit file num: 5
+[    1.967309][  T594] 000: (coredump_monito) coredump:info: limit file size: 52428800
+[    1.971159][  T594] 002: (coredump_monito) coredump:error: open latest_flight path: /tmp/latest_flight failed: No such file or directory
+[    1.971177][  T594] 002: (coredump_monito) coredump:info: get latest_flight from path: /tmp/latest_flight failed
+[    1.967910][  T594] 000: (boot_logo) coredump:info: set coredump monitor nice value to 5
+[    2.011866][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    2.011870][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    2.131851][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    2.131855][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    2.221952][  T238] 001: (init_part) init_part: E1E x_mmc is not ready.
+[    2.261867][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    2.261871][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    2.381833][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    2.381837][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    2.501843][  T109] 000: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    2.501847][  T109] 000: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    2.621873][  T109] 001: (boot_logo) djidssE display_get_vop_info	[158]:unsupported vop id: 0
+[    2.621878][  T109] 001: (boot_logo) djidssE disp_vop_init	[414]:vop 0: get info failed
+[    2.621881][  T109] 001: (boot_logo) djidssE logo_kthread_main	[1305]:vop init fail.
+[    3.498289][  T658] 000: (dji_sys) mfi read i2c send_retry 4 error -121, reg=0
+[    3.506361][  T792] 001: (dji_sys) aoa_ioctl: aoa start ok
+[    3.548181][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548275][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548327][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548415][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548482][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548559][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548632][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548711][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548767][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.548845][  T658] 001: (dji_sys) sock: fail to alloc skb, wmem_alloc:229632, sk_sndbuf:229376 type:2, family:1, return -11
+[    3.714251][  T877] 002: (sysmode_sm_thre) scene change: (init)->(charger)
+[    3.890797][  T941] 001: (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 0
+[    4.347719][  T977] 001: (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 1
+[    4.722991][  T124] 000: (kworker/0:2) android_work: g1 sent uevent USB_STATE=CONNECTED
+[    4.815643][  T985] 000: (irq/11-dwc3) send_signal sig=10 current->comm=irq/11-dwc3 current->tgid=985 t->comm=file-storage t->tgid=649
+[    4.816030][  T124] 000: (kworker/0:2) android_work: g1 sent uevent USB_STATE=CONFIGURED
+[    5.151229][  T246] 003: (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=246 t->comm=trace_mmc.sh t->tgid=982

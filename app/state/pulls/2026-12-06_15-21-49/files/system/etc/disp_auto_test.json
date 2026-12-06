@@ -1,0 +1,797 @@
+{
+    "case1": {
+        "name": "glasses display on/off test",
+        "status": "enable",
+        "run_mode": "sync_run",
+        "disp_log_check": 1,
+        "instance_group": [
+            {"id": 1, "name": "instance1"}
+        ],
+        "action_group": {
+            "action1": {
+                "instance_id": 1,
+                "type": "open",
+                "parms": "0"
+            },
+            "action2": {
+                "instance_id": 1,
+                "type": "delay",
+                "parms": "400000"
+            },
+            "action3": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 4,
+                "parms": "0_1920_1080_chessBoard_1920x1080_nv12$1"
+            },
+            "action4": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action5": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 6,
+                "parms": "6_1920_1080_colorBar_1920x1080_argb$1"
+            },
+            "action6": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 4,
+                "parms": "en_dis_en_0_255_0_0_dis_0"
+            },
+            "action7": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action8": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 6,
+                "parms": "en_dis_dis_2_255_0_0_dis_0"
+            },
+            "action9": {
+                "type": "control_loop_start",
+                "parms": "5"
+            },
+            "action10": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action11": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action12": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action13": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action14": {
+                "instance_id": 1,
+                "type": "port_disable",
+                "parms": "7"
+            },
+            "action15": {
+                "type": "control_loop_end"
+            },
+            "action16": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 4
+                }
+            },
+            "action17": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 5
+                }
+            },
+            "action18": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 6
+                }
+            },
+            "action19": {
+                "instance_id": 1,
+                "type": "close"
+            },
+            "action20": {
+                "type": "delay",
+                "parms": "500000"
+            }
+        }
+    },
+
+    "case2": {
+        "name": "glasses liveview in/out test",
+        "status": "enable",
+        "run_mode": "sync_run",
+        "disp_log_check": 1,
+        "instance_group": [
+            {"id": 1, "name": "instance1"}
+        ],
+        "action_group": {
+            "action1": {
+                "instance_id": 1,
+                "type": "open",
+                "parms": "0"
+            },
+            "action2": {
+                "instance_id": 1,
+                "type": "delay",
+                "parms": "400000"
+            },
+            "action3": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action4": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action5": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action6": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action7": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action8": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 4,
+                "parms": "0_1920_1080_chessBoard_1920x1080_nv12$1"
+            },
+            "action9": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action10": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 6,
+                "parms": "6_1920_1080_colorBar_1920x1080_argb$1"
+            },
+            "action11": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 4,
+                "parms": "en_dis_en_0_255_0_0_dis_0"
+            },
+            "action12": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action13": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 6,
+                "parms": "en_dis_dis_2_255_0_0_dis_0"
+            },
+            "action14": {
+                "type": "control_loop_start",
+                "parms": "5"
+            },
+            "action15": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action16": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action17": {
+                "instance_id": 1,
+                "type": "duss_hal_display_timing_set",
+                "parms": {
+                    "display_timing": {
+                        "disp_res": 1911,
+                        "disp_fmt": 0,
+                        "disp_bitdepth": 0
+                    }
+                }
+            },
+            "action18": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action19": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action20": {
+                "type": "control_loop_end"
+            },
+            "action21": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action22": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action23": {
+                "type": "control_loop_start",
+                "parms": "1"
+            },
+            "action24": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action25": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action26": {
+                "instance_id": 1,
+                "type": "duss_hal_display_timing_set",
+                "parms": {
+                    "display_timing": {
+                        "disp_res": 1911,
+                        "disp_fmt": 0,
+                        "disp_bitdepth": 0
+                    }
+                }
+            },
+            "action27": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action28": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action29": {
+                "instance_id": 1,
+                "type": "port_disable",
+                "parms": "7"
+            },
+            "action30": {
+                "type": "control_loop_end"
+            },
+            "action31": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 4
+                }
+            },
+            "action32": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 5
+                }
+            },
+            "action33": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 6
+                }
+            },
+            "action34": {
+                "instance_id": 1,
+                "type": "close"
+            },
+            "action35": {
+                "type": "delay",
+                "parms": "500000"
+            }
+        }
+    },
+
+    "case3": {
+        "name": "glasses liveview scale test",
+        "status": "enable",
+        "run_mode": "sync_run",
+        "disp_log_check": 1,
+        "instance_group": [
+            {"id": 1, "name": "instance1"}
+        ],
+        "action_group": {
+            "action1": {
+                "instance_id": 1,
+                "type": "open",
+                "parms": "0"
+            },
+            "action2": {
+                "instance_id": 1,
+                "type": "delay",
+                "parms": "400000"
+            },
+            "action3": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 4,
+                "parms": "0_1920_1080_chessBoard_1920x1080_nv12$1"
+            },
+            "action4": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action5": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 6,
+                "parms": "6_1920_1080_colorBar_1920x1080_argb$1"
+            },
+            "action6": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 4,
+                "parms": "en_dis_en_0_255_0_0_dis_0"
+            },
+            "action7": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action8": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 6,
+                "parms": "en_dis_dis_2_255_0_0_dis_0"
+            },
+            "action9": {
+                "type": "control_loop_start",
+                "parms": "5"
+            },
+            "action10": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action11": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action12": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action13": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action14": {
+                "instance_id": 1,
+                "type": "port_disable",
+                "parms": "7"
+            },
+            "action15": {
+                "type": "control_loop_end"
+            },
+            "action16": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 4
+                }
+            },
+            "action17": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 5
+                }
+            },
+            "action18": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 6
+                }
+            },
+            "action19": {
+                "instance_id": 1,
+                "type": "close"
+            },
+            "action20": {
+                "type": "delay",
+                "parms": "500000"
+            }
+        }
+    },
+
+    "case4": {
+        "name": "glasses recording test",
+        "status": "enable",
+        "run_mode": "sync_run",
+        "disp_log_check": 1,
+        "instance_group": [
+            {"id": 1, "name": "instance1"}
+        ],
+        "action_group": {
+            "action1": {
+                "instance_id": 1,
+                "type": "open",
+                "parms": "0"
+            },
+            "action2": {
+                "instance_id": 1,
+                "type": "delay",
+                "parms": "400000"
+            },
+            "action3": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 4,
+                "parms": "0_1920_1080_chessBoard_1920x1080_nv12$1"
+            },
+            "action4": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action5": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 6,
+                "parms": "6_1920_1080_colorBar_1920x1080_argb$1"
+            },
+            "action6": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 4,
+                "parms": "en_dis_en_0_255_0_0_dis_0"
+            },
+            "action7": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action8": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 6,
+                "parms": "en_dis_dis_2_255_0_0_dis_0"
+            },
+            "action9": {
+                "type": "control_loop_start",
+                "parms": "5"
+            },
+            "action10": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action11": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action12": {
+                "instance_id": 1,
+                "type": "duss_hal_display_timing_set",
+                "parms": {
+                    "display_timing": {
+                        "disp_res": 1911,
+                        "disp_fmt": 0,
+                        "disp_bitdepth": 0
+                    }
+                }
+            },
+            "action13": {
+                "instance_id": 1,
+                "type": "control_writeback",
+                "parms": {
+                    "cmd": "9_1920_1080",
+                    "writeback_file": "glasses_case5_wrb"
+                }
+            },
+            "action14": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action15": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action16": {
+                "instance_id": 1,
+                "type": "port_disable",
+                "parms": "7"
+            },
+            "action17": {
+                "type": "control_loop_end"
+            },
+            "action18": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 4
+                }
+            },
+            "action19": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 5
+                }
+            },
+            "action20": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 6
+                }
+            },
+            "action21": {
+                "instance_id": 1,
+                "type": "close"
+            },
+            "action22": {
+                "type": "delay",
+                "parms": "500000"
+            }
+        }
+    },
+
+    "case5": {
+        "name": "glasses display 4:3 test",
+        "status": "enable",
+        "run_mode": "sync_run",
+        "disp_log_check": 1,
+        "instance_group": [
+            {"id": 1, "name": "instance1"}
+        ],
+        "action_group": {
+            "action1": {
+                "instance_id": 1,
+                "type": "open",
+                "parms": "0"
+            },
+            "action2": {
+                "instance_id": 1,
+                "type": "delay",
+                "parms": "400000"
+            },
+            "action3": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 4,
+                "parms": "0_1440_1080_chessBoard_1440x1080_nv12$1"
+            },
+            "action4": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action5": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 6,
+                "parms": "6_1920_1080_colorBar_1920x1080_argb$1"
+            },
+            "action6": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 4,
+                "parms": "en_dis_en_0_255_240_0_dis_0"
+            },
+            "action7": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action8": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 6,
+                "parms": "en_dis_dis_2_255_0_0_dis_0"
+            },
+            "action9": {
+                "type": "control_loop_start",
+                "parms": "5"
+            },
+            "action10": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action11": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action12": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action13": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action14": {
+                "instance_id": 1,
+                "type": "port_disable",
+                "parms": "7"
+            },
+            "action15": {
+                "type": "control_loop_end"
+            },
+            "action16": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 4
+                }
+            },
+            "action17": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 5
+                }
+            },
+            "action18": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 6
+                }
+            },
+            "action19": {
+                "instance_id": 1,
+                "type": "close"
+            },
+            "action20": {
+                "type": "delay",
+                "parms": "500000"
+            }
+        }
+    },
+    "case6": {
+        "name": "glasses long time display test",
+        "status": "enable",
+        "run_mode": "sync_run",
+        "disp_log_check": 1,
+        "instance_group": [
+            {"id": 1, "name": "instance1"}
+        ],
+        "action_group": {
+            "action1": {
+                "instance_id": 1,
+                "type": "open",
+                "parms": "0"
+            },
+            "action2": {
+                "instance_id": 1,
+                "type": "delay",
+                "parms": "400000"
+            },
+            "action3": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 4,
+                "parms": "0_1920_1080_chessBoard_1920x1080_nv12$1"
+            },
+            "action4": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 5,
+                "parms": "6_1920_1080_chessBoard_1920x1080_argb$1"
+            },
+            "action5": {
+                "instance_id": 1,
+                "type": "frame_config",
+                "plane_id": 6,
+                "parms": "6_1920_1080_colorBar_1920x1080_argb$1"
+            },
+            "action6": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 4,
+                "parms": "en_dis_en_0_255_0_0_dis_0"
+            },
+            "action7": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 5,
+                "parms": "en_dis_dis_1_255_0_0_dis_0"
+            },
+            "action8": {
+                "instance_id": 1,
+                "type": "blending",
+                "plane_id": 6,
+                "parms": "en_dis_dis_2_255_0_0_dis_0"
+            },
+            "action9": {
+                "instance_id": 1,
+                "type": "port_enable",
+                "parms": "7"
+            },
+            "action10": {
+                "instance_id": 1,
+                "type": "begin_pushframe"
+            },
+            "action11": {
+                "type": "control_loop_start",
+                "parms": "10"
+            },
+            "action12": {
+                "type": "delay",
+                "parms": "4000000"
+            },
+            "action13": {
+                "type": "control_loop_end"
+            },
+            "action14": {
+                "instance_id": 1,
+                "type": "stop_pushframe"
+            },
+            "action15": {
+                "instance_id": 1,
+                "type": "port_disable",
+                "parms": "7"
+            },
+            "action16": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 4
+                }
+            },
+            "action17": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 5
+                }
+            },
+            "action18": {
+                "instance_id": 1,
+                "type": "duss_hal_display_release_plane",
+                "parms": {
+                    "plane_id": 6
+                }
+            },
+            "action19": {
+                "instance_id": 1,
+                "type": "close"
+            },
+            "action20": {
+                "type": "delay",
+                "parms": "500000"
+            }
+        }
+    }
+}

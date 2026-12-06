@@ -1,0 +1,11 @@
+service dji_audio /system/bin/dji_audio
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.audio_service=1
+    start dji_audio
+
+on property:dji.audio_service=0
+    stop dji_audio

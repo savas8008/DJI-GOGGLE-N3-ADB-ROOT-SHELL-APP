@@ -1,0 +1,20 @@
+{
+    "version": 1,
+    "stress_param_num":1,
+    "input":
+    {
+        "width":[5472, 5472, 5472, 5472, 5472],
+        "height":[3078, 3078, 3078, 3078, 3078],
+        "width_alignment": [1, 1, 1, 1, 1],
+        "height_alignment": [1, 1, 1, 1, 1],
+        "depth": [16, 16, 16, 16, 16],
+        "format": ["raw", "raw", "raw", "raw", "raw"],
+        "file_name" : ["HDR20001.raw",
+                      "HDR20002.raw",
+                      "HDR20003.raw",
+                      "HDR20004.raw",
+                      "HDR20005.raw"]
+    },
+    "core_mask": 3,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

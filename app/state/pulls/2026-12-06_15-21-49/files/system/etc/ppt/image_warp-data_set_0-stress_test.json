@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name":["still_0001.rgb", "mesh_homo_distort"],
+        "width":  [3840, 0],
+        "height": [2160, 0],
+        "width_alignment": [256, 1],
+        "height_alignment": [1, 1],
+        "depth": [16, 0],
+        "stride": [7680, 0],
+        "format": ["rgb", "y"],
+        "planar": ["planar", "planar"]
+    },
+    "core_mask":1,
+    "platform":"PP_PLATFORM_DSP_FRWK"
+}

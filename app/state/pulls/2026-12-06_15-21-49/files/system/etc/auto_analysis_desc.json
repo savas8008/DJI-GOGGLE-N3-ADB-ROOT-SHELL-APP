@@ -1,0 +1,94 @@
+{
+    "problems": [
+        {
+            "name": "mount",
+            "keyword": "vold",
+            "steps": [
+                {
+                    "name":"驱动上报设备连接",
+                    "log": "disk_create:{}",
+                    "suggestions": [
+                        "card is not inserted",
+                        "driver may have error, please ask BSP team for help",
+                        "fstab file may have error"
+                    ],
+                    "mandatory":false
+                },
+                {
+                    "name":"检测分区表是否正常",
+                    "log": "{} begin create volume",
+                    "suggestions": [
+                    ],
+                    "mandatory":false
+                },
+                {
+                    "name":"开始mount",
+                    "log": "{} doMount,",
+                    "suggestions": [
+                    ],
+                    "mandatory":true
+                },
+                {
+                    "name":"执行fsck",
+                    "log": "{} fsck success",
+                    "suggestions": [
+                    ],
+                    "mandatory":true
+                },
+                {
+                    "name":"执行mount系统调用",
+                    "log":"{} Mount Ok",
+                    "suggestions": [
+                        "not have any suggestions for these"
+                    ],
+                    "mandatory":true
+                },
+                {
+                    "name":"将mount信息上报给上层业务",
+                    "log":"vold callback:partition_id:{},state:2",
+                    "suggestions": [
+                        "BSP is okay, please ask camera team about why it is not mounted"
+                    ],
+                    "mandatory":true
+                }
+
+            ]
+        },
+        {
+            "name": "format",
+            "keyword": "vold",
+            "steps": [
+                {
+                    "name":"上层业务下发format命令",
+                    "log":"get cmd: volume format {}",
+                    "suggestions": [
+                    ],
+                    "mandatory":true
+                },
+                {
+                    "name":"开始执行format",
+                    "log":"{} do Format",
+                    "suggestions": [
+                    ],
+                    "mandatory":true
+                },
+                {
+                    "name":"创建文件系统",
+                    "log":"{} format success",
+                    "suggestions": [
+                    ],
+                    "mandatory":true
+                },
+                {
+                    "name":"上报format结果到上层业务",
+                    "log":"vold callback:partition_id:{},state:2",
+                    "suggestions": [
+                        "BSP is okay, please ask camera team about why {} is not mounted"
+                    ],
+                    "mandatory":true
+                }
+
+            ]
+        }
+    ]
+}

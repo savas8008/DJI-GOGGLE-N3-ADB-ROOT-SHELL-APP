@@ -1,0 +1,296 @@
+{
+    "camera":
+    [
+        {"cmdid":"0x1E", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x20", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x28", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x26", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x2A", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x2E", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x3C", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x2C", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x42", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x62", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x16", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x17", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x18", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x01", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x46", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x47", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x1C", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x1D", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x63", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x72", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x78", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x54", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x80", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x81", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x82", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x90", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x9F", "req":"no",  "ack":"yes", "flags":"async"},
+        {"cmdid":"0xA0", "req":"no", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x8E", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xAB", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xAC", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xB5", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xB9", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x1E", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0xDA", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xDC", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xEC", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x7C", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xE1", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xE5", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xE6", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xE8", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x02", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x12", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x16", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x44", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x38", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xE9", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x87", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xB8", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xFF", "req":"yes", "ack":"yes", "flags":"async"}
+    ],
+    "fc":
+    [
+        {"cmdid":"0x09", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x0f", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x36", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x37", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x43", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x44", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x48", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x49", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x51", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x55", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x53", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0xC1", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0xD8", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xDA", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0xED", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xEE", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0xCE", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x42", "req":"skip", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x54", "req":"skip", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x67", "req":"skip", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x6A", "req":"skip", "ack":"skip", "flags":"async"},
+        {"cmdid":"0xAD", "req":"skip", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x2A", "req":"skip", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xF5", "req":"no", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0xEA", "req":"skip", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x5B", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x5C", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x25", "req":"yes", "ack":"skip", "flags":"async"}
+    ],
+    "gimbal":
+    [
+        {"cmdid":"0x05", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x1C", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x66", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x30", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x72", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x77", "req":"yes", "ack":"yes", "flags":"async"}
+    ],
+    "rc":
+    [
+        {"cmdid":"0x05", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x27", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x57", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x43", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x79", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x81", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x2F", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x5A", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x8C", "req":"null", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x84", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x3A", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0xB1", "req":"yes", "ack":"yes", "flags":"zero"}
+    ],
+    "hdvt":
+    [
+        {"cmdid":"0x08", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x0D", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x1B", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x21", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x1D", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x4D", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x4E", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x76", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xA3", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xA4", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xA5", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xA6", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xA7", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xAA", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x40", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0xEE", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x24", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x25", "req":"not_impl", "ack":"not_impl", "flags":"async"},
+        {"cmdid":"0x3F", "req":"skip", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x55", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x36", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xF8", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x43", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x86", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xB8", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xB9", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0xFD", "req":"null", "ack":"yes", "flags":"async"}
+    ],
+    "vision":
+    [
+        {"cmdid":"0x03", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x06", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x19", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x58", "req":"not_impl", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x5A", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0xE9", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x2E", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x5B", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x91", "req":"yes", "ack":"yes:", "flags":"async"},
+        {"cmdid":"0xBC", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x7D", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x7E", "req":"yes", "ack":"null", "flags":"zero"}
+    ],
+    "djiflight":
+    [
+        {"cmdid":"0x08", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x09", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x1B", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x1D", "req":"yes", "ack":"skip", "flags":"async"}
+    ],
+    "bvision":
+    [
+        {"cmdid":"0x08", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x09", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x1B", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x1D", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x71", "req":"yes", "ack":"skip", "flags":"async"}
+    ],
+    "ads_b":
+    [
+        {"cmdid":"0x08", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x14", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x41", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x42", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x43", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x50", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x51", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x52", "req":"yes", "ack":"skip", "flags":"async"}
+    ],
+    "hms":
+    [
+        {"cmdid":"0x05", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x06", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x08", "req":"yes", "ack":"null", "flags":"zero"}
+    ],
+    "simulator":
+    [
+        {"cmdid":"0x1A", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x52", "req":"yes", "ack":"null", "flags":"zero"}
+    ],
+    "remote_battery":
+    [
+        {"cmdid":"0x01", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x02", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x03", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x04", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x08", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x09", "req":"yes", "ack":"null", "flags":"async"}
+    ],
+    "ui":
+    [
+        {"cmdid":"0x00", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x01", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x02", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x0F", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x0E", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x04", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x05", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x06", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x07", "req":"yes", "ack":"yes", "flags":"async"}
+    ],
+    "dm368":
+    [
+        {"cmdid":"0x41", "req":"null", "ack":"yes", "flags":"zero"}
+    ],
+    "special":
+    [
+        {"cmdid":"0x02", "req":"yes", "ack":"null", "flags":"zero"}
+    ],
+    "djiflight2":
+    [
+        {"cmdid":"0x80", "req":"yes", "ack":"skip", "flags":"async"}
+    ],
+    "thirdflight":
+    [
+        {"cmdid":"0x03", "req":"yes", "ack":"skip", "flags":"async"},
+        {"cmdid":"0x0E", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x12", "req":"yes", "ack":"skip", "flags":"async"}
+    ],
+    "common":
+    [
+        {"cmdid":"0x00", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x01", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x0B", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x0E", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x0F", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x27", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xF0", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xF1", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xFA", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xFB", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x32", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x36", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x63", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xFE", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x41", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x42", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x4A", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x4F", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x51", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x88", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x98", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xE5", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x44", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x8d", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x99", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xDE", "req":"yes", "ack":"null", "flags":"async"},
+        {"cmdid":"0x2A", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0xB2", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x74", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x12", "req":"yes", "ack":"yes", "flags":"async"}
+    ],
+    "glass":
+    [
+        {"cmdid":"0x05", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0xdb", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x08", "req":"yes", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x24", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x33", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x34", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x35", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x51", "req":"yes", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x52", "req":"yes", "ack":"yes", "flags":"async"}
+    ],
+    "extend":
+    [
+        {"cmdid":"0x67", "req":"null", "ack":"yes", "flags":"zero"},
+        {"cmdid":"0x73", "req":"yes", "ack":"null", "flags":"zero"}
+    ],
+    "wlm":
+    [
+        {"cmdid":"0x02", "req":"null", "ack":"yes", "flags":"async"},
+        {"cmdid":"0x04", "req":"yes", "ack":"null", "flags":"zero"},
+        {"cmdid":"0x1a", "req":"null", "ack":"yes", "flags":"async"}
+    ],
+    "lte":
+    [
+        {"cmdid":"0x40", "req":"null", "ack":"null", "flags":"zero"}
+    ],
+    "smart_func":
+    [
+        {"cmdid":"0xB3", "req":"yes", "ack":"yes", "flags":"async"}
+    ]
+}

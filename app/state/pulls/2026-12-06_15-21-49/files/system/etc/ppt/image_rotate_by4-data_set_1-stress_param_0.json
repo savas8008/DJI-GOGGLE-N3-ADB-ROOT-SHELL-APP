@@ -1,0 +1,12 @@
+{
+    "version": 1,
+    "crc": 18455,
+    "timeout_ms": 0,
+    "cmodel_tag": "0000000000000000000000000000000000000000",
+    "image_rotate_by4":
+    {
+        "debug": 0,
+        "rotate_angle": 180,
+        "channel_num": 3
+    }
+}

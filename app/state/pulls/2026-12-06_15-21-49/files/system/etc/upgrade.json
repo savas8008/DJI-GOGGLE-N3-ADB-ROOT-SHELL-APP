@@ -1,0 +1,369 @@
+{
+    "upgrade_service_layer_cfg": {
+        "product_lib_name": "libupgrade_product.so",
+        "need_set_upcenter_unsigned_package_name": {
+            "state": "enable",
+            "params": {
+                "upcenter_unsigned_package_name": "/cache/ota.zip"
+            }
+        },
+        "enable_fc_led_ctrl": {
+            "state": "disable",
+            "params": "null"
+        },
+        "enable_storage_upgrading": {
+            "state": "disable",
+            "params": "null"
+        },
+        "register_cold_reboot_function": {
+            "state": "disable",
+            "params": "null"
+        },
+        "register_check_module_allow_skip_func": {
+            "state": "disable",
+            "params": "null"
+        },
+        "enable_secure_access_ctrl": {
+            "state": "disable",
+            "params": {
+                "secure_access_peer": "0x1c04"
+            }
+        },
+        "enable_motor_ctrl": {
+            "state": "enable",
+            "params": {
+                "motor_ctrl_peer": "0x1204",
+                "motor_check_peer": "0x0306",
+                "upgrade_antifly_hms": "0x16200802",
+                "enforce_antifly_hms": "0x16200802"
+            }
+        },
+        "enable_power_ctrl": {
+            "state": "enable",
+            "params": {
+                "safe_bat_ratio":"20",
+                "query_peer_id":"0x1902"
+            }
+        },
+        "register_upcenter_version_getting": {
+            "state": "enable",
+            "params": {
+                "version_provider": "0x1c01"
+            }
+        },
+        "enable_print_upcenter_version": {
+            "state": "enable",
+            "params": "null"
+        },
+        "enable_upgrade_status_change_action": {
+            "state": "enable",
+            "params": {
+                "USC_ACT_OPS_PROPERTY": "enable",
+                "USC_ACT_OPS_DDS": "enable",
+                "USC_ACT_OPS_DDS_JSON": "enable"
+            }
+        },
+        "enable_check_upgrade_prerequisite": {
+            "state": "enable",
+            "params": {
+                "prerequisite_item_1": "DJI_SYSTEM_READY",
+                "prerequisite_item_2": "Not_Set",
+                "prerequisite_item_3": "Not_Set",
+                "prerequisite_item_4": "Not_Set",
+                "prerequisite_item_5": "Not_Set",
+                "prerequisite_item_6": "Not_Set"
+            }
+        },
+        "enable_ftp_switch_before_trans": {
+            "state": "disable",
+            "params": "null"
+        },
+        "enable_set_upgrading_log_level": {
+            "state": "disable",
+            "params": "null"
+        },
+        "enable_check_upgrade_disk_remain_size": {
+            "state": "enable",
+            "params": {
+                "limit_mini_size": "400",
+                "request_peer": "1d02"
+            }
+        },
+        "enable_export_external_version": {
+            "state": "enable",
+            "params": {
+                "export_attribute": "0x01"
+            }
+        },
+        "communication": {
+            "capability": {
+                "V1": {
+                    "ID": "0x1c05",
+                    "domain_name": "upgrade_service",
+                    "role_name": "sec_upgrade"
+                },
+                "V2": {
+                    "ID": "null",
+                    "machine_id": "null"
+                },
+                "IP": {
+                    "ip_addr": "null",
+                    "port": "null"
+                }
+            }
+        },
+        "transfer": {
+            "capability": {
+                "V1_LOW": {
+                    "ID": "0x1c05"
+                },
+                "V1_LOST_LIST": {
+                    "ID": "0x1c05"
+                },
+                "FTP": {
+                    "path": "/blackbox/upgrade",
+                    "ip_addr": "192.168.60.2"
+                }
+            }
+        }
+    },
+
+    "upgrade_core_layer_cfg": {
+        "no_need_register": "false",
+        "support_star_topo": "true",
+        "device register": {
+            "register id": {
+                "method": "null",
+                "dst": "null",
+                "dst_name": "null"
+            },
+            "no_need_check": "true",
+            "interface": "null",
+            "register_list": [
+                {"register_item":{
+                    "dst_name":"app",
+                    "method":"V1",
+                    "ID":"0x0200",
+                    "check_before_register":"usb",
+                    "check_host_name":"dji_sys",
+                    "check_host_id":"0x1c01"
+                }},
+                {"register_item":{
+                    "dst_name":"pc",
+                    "method":"V1",
+                    "ID":"0x0a01",
+                    "check_before_register":"usb",
+                    "check_host_name":"dji_sys",
+                    "check_host_id":"0x1c01"
+                }}
+            ]
+        },
+        "remote register": {
+            "register_list": [
+                {"register_item":{
+                    "dst_name":"app",
+                    "method":"V1",
+                    "ID":"0x0200"
+                }},
+                {"register_item":{
+                    "dst_name":"pc",
+                    "method":"V1",
+                    "ID":"0x0a01"
+                }}
+            ]
+        },
+        "upgrade_info_cfg": {
+            "platform": "LINUX",
+            "LINUX_cfg": {
+                "base_dir": "/cache/"
+            },
+            "RTOS_cfg": {
+                "start_addr": "null",
+                "end_addr": "null"
+            }
+        },
+        "upgrade": {
+            "upgrade center": {
+                "device name": "ZV300",
+                "device type": "normal",
+                "upgrade id": "0x1c05",
+                "et_msg_send_target": "0x1c01",
+                "upgrade_sec_type": "0",
+                "is_device_upcenter": "true",
+                "internal_up_package_name": "dji_system.bin",
+                "upcenter_unsign_name": "/cache/ota.zip",
+                "upgrade_package_base_path": "/blackbox/upgrade/",
+                "upgrade_logs_saving_path": "/blackbox/system/",
+                "unsigned_package_saving_base_path": "/data/upgrade/unsignimgs",
+                "coldreboot_when_success": "false",
+                "place_data_saved_to": "FILE",
+                "upgrade_cfg_saving_path": "/data/upgrade/",
+                "retry_times_normal": "0",
+                "retry_times_accident": "3",
+                "status_push_mode": "PUSH_MODE_TIMER",
+                "status_push_msg_mode": "PUSH_MSG_MODE_DETAIL",
+                "status_push_timer_period_us": 1000000,
+                "whitelist_upgrade_enable": "0",
+                "compatible_upgrade": {
+                    "state": "enable",
+                    "request_peer_name": [
+                        "app",
+                        "pc"
+                    ],
+                    "request_peer_name_with_detail": [
+                        {"dst_name":"glass", "method":"V1",  "ID":"0x1c00"}
+                    ]
+                },
+                "enforce_upgrade": {
+                    "state": "enable",
+                    "request_peer_name": [
+                        "app",
+                        "glass"
+                    ]
+                },
+                "upgrade_error_handle": {
+                    "state": "enable",
+                    "no_space_error": {
+                        "state": "enable",
+                        "white_list_item_list": [
+                            {"white_list_item": {
+                                    "type": "NORMAL_UNSIGN_NO_SPACE",
+                                    "path": "/data",
+                                    "white_list": [
+                                        "/data/upgrade",
+                                        "/data/dji/time_record",
+                                        "/data/tombstones",
+                                        "/data/history",
+                                        "/data/clear_log/clear_log.json"
+                                    ]
+                                }
+                            },
+                            {"white_list_item": {
+                                    "type": "UPCENTER_UNSIGN_NO_SPACE",
+                                    "map_idx": "2805",
+                                    "path": "/cache",
+                                    "white_list": [
+                                        "/cache/upgrade_info",
+                                        "/cache/upgrade_info_temp",
+                                        "/cache/recovery"
+                                    ]
+                                }
+                            },
+                            {"white_list_item": {
+                                    "type": "HANDLE_MV_FROM_RUNTIEM_TO_SIGN_NO_SPACE",
+                                    "path": "/blackbox/upgrade",
+                                    "white_list": [
+                                        "/blackbox/upgrade/backup",
+                                        "/blackbox/upgrade/signimgs",
+                                        "/blackbox/upgrade/part_a",
+                                        "/blackbox/upgrade/part_b"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+
+        "module_detail_list":[
+            {"module": {"name": "ZV300_E3T",
+                        "upgrade_package_name_mapping_str": "2805",
+                        "order": "1",
+                        "is_upgrade_center_self": "true",
+                        "op_lib_name": "libeagle_md_up.so",
+                        "communication": {  "method": "V1",
+                                            "ID": "0x1c01"
+                                        },
+                        "type": "normal",
+                        "only_check_ver": "false",
+                        "loader_needed": "false",
+                        "post_reset": "false",
+                        "post_check_ver": "true",
+                        "reboot_after_fail": "true",
+                        "reboot_notify": "true",
+                        "resp_get_ver": "true",
+                        "support_multi_hw": "false",
+                        "allow_skip": "false",
+                        "force_upgrade": "false",
+                        "delay_after_1_pkg_us": "0",
+                        "delay_after_a_cmd_s": "0",
+                        "fail_repeat": "2",
+                        "sound_file": "null",
+                        "time_config":{ "get_version":          {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "request_upgrade":      {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "check_status":         {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "request_accept_data":  {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "transfer_data":        {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "transfer_complete":    {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "reboot":               {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                        "wait_status_report_time":"null",
+                                        "wait_status_report_time_total":"null"
+                                        }
+                        }
+            },
+            {"module": {"name": "ZV300_GFSK",
+                "upgrade_package_name_mapping_str": "1403",
+                "order": "3",
+                "communication": {  "method": "V1",
+                                    "ID": "0x0e03"
+                                },
+                "type": "normal",
+                "only_check_ver": "false",
+                "loader_needed": "false",
+                "post_reset": "true",
+                "post_check_ver": "true",
+                "reboot_after_fail": "false",
+                "resp_get_ver": "true",
+                "support_multi_hw": "false",
+                "allow_skip": "false",
+                "force_upgrade": "true",
+                "delay_after_1_pkg_us": "0",
+                "delay_after_a_cmd_s": "0",
+                "fail_repeat": "2",
+                "sound_file": "null",
+                "time_config":{ "get_version":          {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                "request_upgrade":      {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                "check_status":         {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                "request_accept_data":  {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                "transfer_data":        {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                "transfer_complete":    {"timeout_s":"80", "delay_after_cmd_s":"null"},
+                                "reboot":               {"timeout_s":"null", "delay_after_cmd_s":"null"},
+                                "wait_status_report_time":"null",
+                                "wait_status_report_time_total":"null"
+                                }
+                }
+            }
+        ]
+    },
+
+    "module_upgrade_lib_cfg": {
+        "eagle_module_up_lib_cfg": {
+            "self_update_tool": "Android9_AB",
+            "support_parallel_upgrade": "true",
+            "reboot_request_peer": {
+                "name": "ZV300_E3T",
+                "method": "V1",
+                "ID": "0x1c01"
+            }
+        }
+    },
+
+    "module_mngr": {
+        "sub_device_parallel_up": "parallel all",
+        "sub_device_fail_abort": "false",
+        "module_dependence": {
+            "ZV300_E3T":{
+                "REBOOT":{
+                    "SUB_DEVICE":"SUCCESS"
+                }
+            },
+            "ZV300_GFSK":{
+                "START_UPGRADE":{
+                    "SUB_DEVICE":"SUCCESS",
+                    "ZV300_E3T":"NOT_REBOOT"
+                }
+            }
+        }
+    }
+}

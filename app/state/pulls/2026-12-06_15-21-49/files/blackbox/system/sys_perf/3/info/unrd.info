@@ -1,0 +1,30 @@
+boot_partition1.slot	        1
+boot_partition2.slot	        2
+uuid	        359fff7a552b405d99ad63b021eff986
+slot_1.system_new_ranges	        14,0,46,50,144,2530,32770,32808,65537,69632,98306,98344,118984,158486,159744
+slot_1.system_new_sha1	        18e104a0f09675b7001d13201f1962a3bce763a4
+slot_1.system_zero_ranges	        18,46,50,144,656,2018,2530,32770,32808,65537,66049,69120,69632,98306,98344,118984,119496,157974,158486
+slot_1.system_zero_sha1	        14eb8e7b65f491989dcb29f33ca15d2feebfca34
+slot_1.status_bootable	        1
+slot_1.status_successful	        1
+slot_2.system_new_ranges	        16,0,43,44,46,50,143,2530,32770,32808,65537,69632,97860,98304,98306,158486,159744
+slot_2.system_new_sha1	        82c0663658f410666c42d5601c2101d46fcb8bea
+slot_2.system_zero_ranges	        20,43,44,46,50,143,655,2018,2530,32770,32808,65537,66049,69120,69632,97860,98304,98306,98818,157974,158486
+slot_2.system_zero_sha1	        e10bc8e5a58b7cf14387a94f6c049e2145f13cd3
+boot.mode	        none
+force_ota	        no
+power.battery_reboot	        cold_reboot
+HW_VER	        02.02.01.00
+dji.build.version	        10.00.59.41
+startup_counter	ad 02 00 00 
+slot_2.status_active	        1
+slot_2.status_bootable	        1
+slot_1.status_active	        0
+vdd_current_leakage1	        37753869
+vdd_current_leakage2	        1081085969
+wipe_counter	        0
+crash_counter	        0
+bootrom_change_num	        0
+slot_2.status_successful	        1
+lk_log_num	        0
+

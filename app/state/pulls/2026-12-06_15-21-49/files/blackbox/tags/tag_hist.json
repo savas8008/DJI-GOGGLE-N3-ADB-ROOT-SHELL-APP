@@ -1,0 +1,11 @@
+{
+	"header":	{
+		"total_tags":	0,
+		"valid_hms_tags":	0,
+		"valid_crash_tags":	0,
+		"valid_manual_tags":	0,
+		"max_seq_num":	0
+	},
+	"valids":	[],
+	"history":	[]
+}

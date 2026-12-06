@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["SH_studio_0402_ISO800_still_ref_nv12_pack10_384x384.bin", "SH_studio_0402_ISO800_still_cur_nv12_pack10_384x384.bin"],
+        "width": [384, 384],
+        "height": [384, 384],
+        "width_alignment": [1, 1],
+        "height_alignment": [1, 1],
+        "depth": [10, 10],
+        "format": ["yuv420", "yuv420"],
+        "planar": ["semiplanar", "semiplanar"],
+        "pack": ["pack", "pack"]
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

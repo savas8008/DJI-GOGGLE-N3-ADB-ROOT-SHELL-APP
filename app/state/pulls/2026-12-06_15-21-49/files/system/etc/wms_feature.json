@@ -1,0 +1,31 @@
+{
+    "common_features": {
+        "feature_channel_5_1_g_support" : 1,
+        "feature_wlm_support"           : 1,
+        "feature_start_sta_mode"        : 0,
+        "feature_wifi_dont_start"       : 1,
+        "feature_scan_list_push"        : 0,
+        "feature_lowpower"              : 0,
+        "feature_lowpower_sw_adaptive"  : 0,
+        "feature_factory_test_server"   : 1,
+        "feature_noise_histogram"       : 0,
+        "feature_dbg_quick_conn_support": 1,
+        "feature_active_bt_startup"     : 0,
+        "feature_opt_cpufreq_support"   : 0,
+        "feature_bt_v1_filter_support"  : 0,
+        "feature_http_server_support"   : 0,
+        "feature_osdk_protocol_support" : 0,
+        "feature_bt_visible_for_uav"    : 1
+    },
+
+    "specific_features": {
+        "feature_switch_pcie"           : 0,
+        "feature_sysmode_ack_sync"      : 0,
+        "feature_ccode_ack_format"      : 1,
+        "feature_vcom_v1_support"       : 0,
+        "feature_vcom_v2_support"       : 0,
+        "feature_vcom_v3_support"       : 1,
+        "feature_need_rmmod_ko"         : 1,
+        "feature_bt_debug_support"      : 0
+    }
+}

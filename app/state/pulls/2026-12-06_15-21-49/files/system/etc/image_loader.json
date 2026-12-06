@@ -1,0 +1,9 @@
+{
+    "schedulers"     : 1,
+    "workers"        : 3,
+    "nice"           : 5,
+    "cache_limit"    : 100,
+    "cache_path"     : "/data/image_loader/",
+    "color_space"    : "bt709l",
+    "adaptive_scale" : false
+}

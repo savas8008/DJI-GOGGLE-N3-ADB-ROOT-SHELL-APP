@@ -1,0 +1,179 @@
+{
+    "NodeCount": 7,
+    "NodeDetail": [
+        {
+            "Name": "1_OMX.dji.container_demuxer",
+            "PortCount": 4,
+            "PortDetail": [
+                {
+                    "portid": 0,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 1,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 2,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 3,
+                    "useAllocator": 0
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 0
+        },
+        {
+            "Name": "2_OMX.dji.iv_renderer.yuv.overlay",
+            "PortCount": 1,
+            "PortDetail": [
+                {
+                    "AllocateMem(Bytes)": 0,
+                    "Height": 1080,
+                    "Width": 1920,
+                    "bufNum": 6,
+                    "bufSize(Bytes)": 3368960,
+                    "portid": 0,
+                    "useAllocator": 1
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 0
+        },
+        {
+            "Name": "6_OMX.dji.clock.binary",
+            "PortCount": 7,
+            "PortDetail": [
+                {
+                    "portid": 0,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 1,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 2,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 3,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 4,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 5,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 6,
+                    "useAllocator": 0
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 0
+        },
+        {
+            "Name": "7_OMX.dji.video_decoder.avc.vc8000d",
+            "PortCount": 2,
+            "PortDetail": [
+                {
+                    "AllocateMem(Bytes)": 37748736,
+                    "Height": 1080,
+                    "Width": 1920,
+                    "bufNum": 6,
+                    "bufSize(Bytes)": 6291456,
+                    "portid": 0,
+                    "useAllocator": 1
+                },
+                {
+                    "AllocateMem(Bytes)": 19906560,
+                    "Height": 1080,
+                    "Width": 1920,
+                    "bufNum": 6,
+                    "bufSize(Bytes)": 3317760,
+                    "portid": 1,
+                    "useAllocator": 1
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 57655296
+        },
+        {
+            "Name": "9_OMX.dji.video_scheduler.binary",
+            "PortCount": 3,
+            "PortDetail": [
+                {
+                    "portid": 0,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 1,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 2,
+                    "useAllocator": 0
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 0
+        },
+        {
+            "Name": "8_OMX.dji.video_splitter.yuv",
+            "PortCount": 4,
+            "PortDetail": [
+                {
+                    "portid": 0,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 1,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 2,
+                    "useAllocator": 0
+                },
+                {
+                    "portid": 3,
+                    "useAllocator": 0
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 0
+        },
+        {
+            "Name": "10_OMX.dji.camera_2d.yuv",
+            "PortCount": 2,
+            "PortDetail": [
+                {
+                    "AllocateMem(Bytes)": 0,
+                    "Height": 1080,
+                    "Width": 1920,
+                    "bufNum": 6,
+                    "bufSize(Bytes)": 3317760,
+                    "portid": 0,
+                    "useAllocator": 1
+                },
+                {
+                    "AllocateMem(Bytes)": 20213760,
+                    "Height": 1080,
+                    "Width": 1920,
+                    "bufNum": 6,
+                    "bufSize(Bytes)": 3368960,
+                    "portid": 1,
+                    "useAllocator": 1
+                }
+            ],
+            "PrivateMem(Bytes)": 0,
+            "TotalMem(Bytes)": 20213760
+        }
+    ],
+    "TotalMem(Bytes)": 77869056
+}

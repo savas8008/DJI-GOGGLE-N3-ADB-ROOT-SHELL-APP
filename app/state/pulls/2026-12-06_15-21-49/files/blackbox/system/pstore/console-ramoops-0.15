@@ -1,0 +1,421 @@
+[    3.227696][  T500] 003: (sa_bootctrl) fastboot /etc/s2_fastboot.json success
+[    3.643095][   T15] 000: (kworker/0:1) usb 2-1: unable to get BOS descriptor or descriptor too short
+[    4.406564][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.424721][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.424904][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.426688][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.426751][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.426811][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.426857][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.427285][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.427337][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.431022][  T895] 002: (dji_wlm) sock: fail to alloc skb, wmem_alloc:229376, sk_sndbuf:229376 type:2, family:1, return -11
+[    4.667609][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.667718][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.667798][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.667896][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.667981][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.668097][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.668182][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.668282][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.668355][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    4.668455][  T930] 003: (dji_sec) unix: recvq may full,unix_peer:ffffff801b6d0d00, sender:ffffff801b59c100(name:unknown)target:ffffff801b6d0d00(name:/dev/socket/logdw@), taget_skb_qlen:601,max_ack_backlog:600
+[    5.565908][  T918] 003: (dji_gfsk_agent) dji,wl-mic-rx-slave: start spi, is_start 0
+[    5.565983][  T918] 003: (dji_gfsk_agent) dji,wl-mic-rx-slave: pinctrl select slave success.
+[    5.768605][ T1154] 003: (9_OMX.dji.video) hantrodec: open success!
+[    5.785621][ T1262] 001: (vdec_decode_loo) hantrodec: open success!
+[    5.785657][ T1262] 001: (vdec_decode_loo) hantrodec: close success!
+[    5.785695][ T1262] 001: (vdec_decode_loo) hantrodec: open success!
+[    5.785840][ T1262] 001: (vdec_decode_loo) hantrodec: close success!
+[    5.785863][ T1262] 001: (vdec_decode_loo) hantrodec: open success!
+[    5.785878][ T1262] 001: (vdec_decode_loo) hantrodec: close success!
+[    5.786585][ T1262] 001: (vdec_decode_loo) hantrodec: open success!
+[    5.786606][ T1262] 001: (vdec_decode_loo) hantrodec: close success!
+[    5.786623][ T1262] 001: (vdec_decode_loo) hantrodec: open success!
+[    5.786634][ T1262] 001: (vdec_decode_loo) hantrodec: close success!
+[    5.874172][  T884] 001: (dji_sys) mfi read i2c send_retry 4 error -121, reg=0
+[    5.889557][ T1277] 003: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.889806][ T1277] 003: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.890037][ T1277] 003: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.890271][ T1277] 002: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.890494][ T1277] 002: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.890745][ T1277] 002: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.890941][ T1277] 002: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.891139][ T1277] 002: (dji_sys) usb_aoa_probe: AOA_CMD_GET_PROTOCOL error:-32
+[    5.892036][ T1277] 002: (dji_sys) aoa_ioctl: aoa start ok
+[    5.900210][ T1291] 000: (vdec_decode_loo) hantrodec: open success!
+[    5.900245][ T1291] 000: (vdec_decode_loo) hantrodec: close success!
+[    5.989093][ T1323] 003: (lcdcwb_producer) djidssW disp_lcdc_push_frame	[4815]:vop 0 - wrb: lcdc receive 1st frame, id: 0, ts: 0
+[    6.004437][  T251] 000: (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle	[8221]:vop 0 - wrb: lcdc config 1st frame
+[    6.005634][  T251] 000: (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process	[8934]:vop 0 - wrb: lcdc display 1st frame
+[    6.598015][ T1549] 000: (CompositorPrivT) djidssW disp_lcdc_push_frame	[4815]:vop 0 - gfx1: lcdc receive 1st frame, id: 0, ts: 0
+[    6.604464][  T251] 000: (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle	[8221]:vop 0 - gfx1: lcdc config 1st frame
+[    6.605625][  T251] 000: (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process	[8934]:vop 0 - gfx1: lcdc display 1st frame
+[    6.616710][ T1409] 001: (Binder:884_2) send_signal sig=10 current->comm=Binder:884_2 current->tgid=884 t->comm=sysmode_lock_th t->tgid=884
+[    6.616766][ T1415] 003: (sysmode_lock_th) handle_signal sig=10 current->comm=sysmode_lock_th current->tgid=884
+[    6.739483][ T1616] 001: (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 0
+[    7.095775][ T1655] 001: (unicore_state) WARNING: there's no temporary state configured for serial port f8022000.uart!!!
+[    7.096007][ T1655] 001: (unicore_state) WARNING: there's no temporary state configured for serial port f8022000.uart!!!
+[    7.112171][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.112751][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.112782][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.112802][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.112815][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.112876][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.113027][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.113422][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.113723][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.113779][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.113793][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.113810][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.113821][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.114390][ T1660] 000: (ImLd-Worker0) hantrodec: open success!
+[    7.114411][ T1660] 000: (ImLd-Worker0) hantrodec: close success!
+[    7.193422][ T1661] 001: (ImLd-Worker1) hantrodec: open success!
+[    7.193606][ T1661] 001: (ImLd-Worker1) hantrodec: close success!
+[    7.193978][ T1661] 001: (ImLd-Worker1) hantrodec: open success!
+[    7.193998][ T1661] 001: (ImLd-Worker1) hantrodec: close success!
+[    7.319520][ T1626] 002: (CompositorPrivT) djidssW disp_lcdc_push_frame	[4815]:vop 0 - gfx0: lcdc receive 1st frame, id: 0, ts: 0
+[    7.321119][  T251] 000: (irq/221-vop0_bl) djidssW lcdc_frame_update_recycle	[8221]:vop 0 - gfx0: lcdc config 1st frame
+[    7.322319][  T251] 000: (irq/221-vop0_bl) djidssW lcdc_vop_irq_rd_start_process	[8934]:vop 0 - gfx0: lcdc display 1st frame
+[    7.816409][ T1712] 003: (sh) typec-dji-otg f910c000.typecotg: otg_notifier_fn called, action = 1
+[    8.108931][ T1728] 000: (sys_perf_monito) ret: 0, mode: 21, rw: 0, master_set: 15f33d70, master_mask :ffffffc0
+[    8.108944][ T1728] 000: (sys_perf_monito) 
+[    8.108944][ T1728] 000: <ERR> wrong parameter, right format is: echo clear > master_filter
+[    8.108944][ T1728] 000: echo mode(0) flag(0/1) > master_filter
+[    8.108944][ T1728] 000: OR
+[    8.108944][ T1728] 000: echo mode(1) flag(0/1) set mask > master_filter
+[    8.108944][ T1728] 000: clear: delete all filter
+[    8.108944][ T1728] 000: mode: 0: delete a filter, 1: add a filter
+[    8.108944][ T1728] 000: flag: 0: read filter, 1: write filter
+[    8.108982][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 0, master_mask :7
+[    8.109019][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 0, master_mask :7
+[    8.109052][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 1, master_mask :7
+[    8.109083][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 1, master_mask :7
+[    8.109114][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 2, master_mask :7
+[    8.109147][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 2, master_mask :7
+[    8.109178][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 3, master_mask :7
+[    8.109209][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 3, master_mask :7
+[    8.109240][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 4, master_mask :7
+[    8.109272][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 4, master_mask :7
+[    8.109303][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 5, master_mask :7
+[    8.109334][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 5, master_mask :7
+[    8.109365][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 6, master_mask :7
+[    8.109398][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 6, master_mask :7
+[    8.109429][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 0, master_set: 0, master_mask :0
+[    8.109460][ T1728] 000: (sys_perf_monito) ret: 4, mode: 1, rw: 1, master_set: 0, master_mask :0
+[    8.336344][   T15] 000: (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONNECTED
+[    8.441155][ T1720] 000: (irq/11-dwc3) send_signal sig=10 current->comm=irq/11-dwc3 current->tgid=1720 t->comm=file-storage t->tgid=775
+[    8.443920][   T15] 000: (kworker/0:1) android_work: g1 sent uevent USB_STATE=CONFIGURED
+[    9.084917][  T320] 003: (start_dji_syste) send_signal sig=9 current->comm=start_dji_syste current->tgid=320 t->comm=trace_mmc.sh t->tgid=1739
+[   10.196904][ T1659] 003: (low-power) hantrodec: close success!
+[   16.302391][ T1418] 000: (sysmode_sm_thre) scene change: (init)->(active)
+[   16.303537][ T1421] 001: (sysmode_interpr) send_signal sig=10 current->comm=sysmode_interpr current->tgid=884 t->comm=lpc_timer t->tgid=884
+[   16.303648][ T1823] 003: (lpc_timer) handle_signal sig=10 current->comm=lpc_timer current->tgid=884
+[   16.384640][ T1195] 002: (17_OMX.dji.vide) hantrodec: close success!
+[   37.202834][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   37.203372][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   37.203403][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[   37.204512][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   37.204548][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[   40.209463][ T1659] 003: (low-power) hantrodec: close success!
+[   67.174759][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   67.175453][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   67.175494][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[   67.178219][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   67.178253][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[   70.187658][ T1659] 003: (low-power) hantrodec: close success!
+[   97.179109][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   97.179647][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   97.179674][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[   97.179988][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[   97.180006][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  100.183353][ T1659] 003: (low-power) hantrodec: close success!
+[  127.215977][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  127.216457][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  127.216488][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  127.216856][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  127.216882][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  130.223885][ T1659] 003: (low-power) hantrodec: close success!
+[  157.169933][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  157.170404][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  157.170431][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  157.170770][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  157.170795][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  160.180577][ T1659] 003: (low-power) hantrodec: close success!
+[  187.133824][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  187.134369][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  187.134397][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  187.134891][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  187.134916][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  190.136159][ T1659] 003: (low-power) hantrodec: close success!
+[  217.135984][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  217.136841][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  217.136874][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  217.137226][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  217.137251][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  220.144305][ T1659] 003: (low-power) hantrodec: close success!
+[  247.163259][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  247.163724][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  247.163756][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  247.164589][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  247.164616][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  250.173550][ T1659] 003: (low-power) hantrodec: close success!
+[  277.171859][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  277.173662][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  277.173704][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  277.174204][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  277.174240][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  280.184506][ T1659] 003: (low-power) hantrodec: close success!
+[  307.178822][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  307.179269][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  307.179298][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  307.179630][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  307.179653][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  310.183881][ T1659] 003: (low-power) hantrodec: close success!
+[  337.132753][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  337.133234][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  337.133265][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  337.133785][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  337.133817][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  340.134741][ T1659] 003: (low-power) hantrodec: close success!
+[  367.135744][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  367.136723][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  367.136775][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  367.137285][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  367.137326][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  370.142130][ T1659] 003: (low-power) hantrodec: close success!
+[  397.157497][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  397.158887][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  397.158919][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  397.159282][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  397.159311][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  400.169391][ T1659] 003: (low-power) hantrodec: close success!
+[  427.133594][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  427.134319][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  427.134353][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  427.135047][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  427.135085][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  430.142749][ T1659] 003: (low-power) hantrodec: close success!
+[  457.138373][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  457.138849][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  457.138877][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  457.139344][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  457.139373][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  460.142019][ T1659] 003: (low-power) hantrodec: close success!
+[  487.153385][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  487.153826][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  487.153854][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  487.154201][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  487.154228][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  490.155051][ T1659] 003: (low-power) hantrodec: close success!
+[  517.133414][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  517.133937][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  517.133968][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  517.134311][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  517.134339][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  520.139889][ T1659] 003: (low-power) hantrodec: close success!
+[  547.133868][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  547.134349][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  547.134380][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  547.134735][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  547.134759][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  550.138624][ T1659] 003: (low-power) hantrodec: close success!
+[  577.134157][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  577.134608][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  577.134638][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  577.134959][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  577.134983][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  580.142021][ T1659] 003: (low-power) hantrodec: close success!
+[  607.145496][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  607.145985][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  607.146014][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  607.146359][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  607.146385][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  610.152150][ T1659] 003: (low-power) hantrodec: close success!
+[  637.152636][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  637.153100][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  637.153131][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  637.153684][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  637.154574][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  640.154670][ T1659] 003: (low-power) hantrodec: close success!
+[  667.176371][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  667.176900][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  667.177002][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  667.177361][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  667.177387][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  670.183200][ T1659] 003: (low-power) hantrodec: close success!
+[  697.133659][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  697.134133][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  697.134165][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  697.134932][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  697.134964][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  700.142177][ T1659] 003: (low-power) hantrodec: close success!
+[  727.133504][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  727.134690][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  727.134723][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  727.135093][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  727.135122][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  730.143611][ T1659] 003: (low-power) hantrodec: close success!
+[  757.136402][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  757.136865][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  757.136895][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  757.137252][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  757.137279][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  760.144639][ T1659] 003: (low-power) hantrodec: close success!
+[  787.154426][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  787.155221][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  787.155261][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  787.156252][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  787.156302][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  790.163683][ T1659] 003: (low-power) hantrodec: close success!
+[  799.702428][ T1357] 001: (MB_BULK_Receive) dwc3 f9100000.usb: ep4out end transfer cmd delayed due to ep0 2 1
+[  817.133400][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  817.133934][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  817.133970][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  817.135092][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  817.135129][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  820.139743][ T1659] 003: (low-power) hantrodec: close success!
+[  847.133141][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  847.133587][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  847.133619][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  847.133975][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  847.134004][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  850.138910][ T1659] 003: (low-power) hantrodec: close success!
+[  877.146216][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  877.147467][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  877.147502][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  877.147864][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  877.147893][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  880.158384][ T1659] 003: (low-power) hantrodec: close success!
+[  907.133185][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  907.133716][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  907.133749][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  907.134145][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  907.134172][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  910.142213][ T1659] 003: (low-power) hantrodec: close success!
+[  937.133907][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  937.134420][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  937.134450][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  937.134772][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  937.134796][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  940.142975][ T1659] 003: (low-power) hantrodec: close success!
+[  967.157596][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  967.158630][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  967.158677][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  967.159155][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  967.159185][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  970.165481][ T1659] 003: (low-power) hantrodec: close success!
+[  997.165518][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  997.165963][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  997.165990][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[  997.166315][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[  997.166338][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1000.166831][ T1659] 003: (low-power) hantrodec: close success!
+[ 1027.182684][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1027.183264][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1027.183293][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1027.183664][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1027.183689][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1030.188475][ T1659] 003: (low-power) hantrodec: close success!
+[ 1057.134198][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1057.135281][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1057.135313][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1057.135804][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1057.135831][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1060.145621][ T1659] 003: (low-power) hantrodec: close success!
+[ 1087.132650][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1087.133668][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1087.133699][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1087.134089][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1087.134114][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1090.138262][ T1659] 003: (low-power) hantrodec: close success!
+[ 1117.146550][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1117.147006][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1117.147037][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1117.147395][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1117.147424][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1120.152991][ T1659] 003: (low-power) hantrodec: close success!
+[ 1147.132057][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1147.133188][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1147.133223][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1147.133564][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1147.133590][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1150.142419][ T1659] 003: (low-power) hantrodec: close success!
+[ 1177.132151][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1177.133135][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1177.133166][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1177.133510][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1177.133536][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1180.142450][ T1659] 003: (low-power) hantrodec: close success!
+[ 1207.135245][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1207.135721][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1207.135751][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1207.136078][ T1660] 003: (ImLd-Worker0) hantrodec: open success!
+[ 1207.136103][ T1660] 003: (ImLd-Worker0) hantrodec: close success!
+[ 1210.146214][ T1659] 003: (low-power) hantrodec: close success!
+[ 1211.568095][ T1718] 003: (file_trans_serv) send_signal sig=10 current->comm=file_trans_serv current->tgid=938 t->comm=trans_daemon_ti t->tgid=938
+[ 1211.568144][ T2518] 001: (trans_daemon_ti) handle_signal sig=10 current->comm=trans_daemon_ti current->tgid=938
+[ 1211.568423][ T1718] 003: (file_trans_serv) send_signal sig=10 current->comm=file_trans_serv current->tgid=938 t->comm=trans_ack_timer t->tgid=938
+[ 1211.568459][ T2517] 002: (trans_ack_timer) handle_signal sig=10 current->comm=trans_ack_timer current->tgid=938
+[ 1211.938331][ T1572] 003: (CompatibleTask) send_signal sig=10 current->comm=CompatibleTask current->tgid=887 t->comm=UpgradeStateTim t->tgid=887
+[ 1211.938416][ T2513] 003: (UpgradeStateTim) handle_signal sig=10 current->comm=UpgradeStateTim current->tgid=887
+[ 1246.220052][ T1718] 002: (file_trans_serv) send_signal sig=10 current->comm=file_trans_serv current->tgid=938 t->comm=trans_daemon_ti t->tgid=938
+[ 1246.220102][ T2525] 000: (trans_daemon_ti) handle_signal sig=10 current->comm=trans_daemon_ti current->tgid=938
+[ 1246.220340][ T1718] 002: (file_trans_serv) send_signal sig=10 current->comm=file_trans_serv current->tgid=938 t->comm=trans_ack_timer t->tgid=938
+[ 1246.220372][ T2524] 000: (trans_ack_timer) handle_signal sig=10 current->comm=trans_ack_timer current->tgid=938
+[ 1246.437969][ T1718] 000: (file_trans_serv) send_signal sig=10 current->comm=file_trans_serv current->tgid=938 t->comm=trans_daemon_ti t->tgid=938
+[ 1246.438016][ T2582] 001: (trans_daemon_ti) handle_signal sig=10 current->comm=trans_daemon_ti current->tgid=938
+[ 1246.438282][ T1718] 000: (file_trans_serv) send_signal sig=10 current->comm=file_trans_serv current->tgid=938 t->comm=trans_ack_timer t->tgid=938
+[ 1246.438318][ T2581] 001: (trans_ack_timer) handle_signal sig=10 current->comm=trans_ack_timer current->tgid=938
+[ 1248.958546][ T1572] 003: (CompatibleTask) send_signal sig=10 current->comm=CompatibleTask current->tgid=887 t->comm=UpgradeStateTim t->tgid=887
+[ 1248.958673][ T2520] 003: (UpgradeStateTim) handle_signal sig=10 current->comm=UpgradeStateTim current->tgid=887
+[ 1249.185732][ T2599] 000: (external_upgrad) send_signal sig=10 current->comm=external_upgrad current->tgid=938 t->comm=smooth_item_upd t->tgid=938
+[ 1249.185781][ T2616] 003: (smooth_item_upd) handle_signal sig=10 current->comm=smooth_item_upd current->tgid=938
+[ 1263.770441][ T2599] 002: (external_upgrad) send_signal sig=10 current->comm=external_upgrad current->tgid=938 t->comm=smooth_item_upd t->tgid=938
+[ 1263.770501][ T2627] 002: (smooth_item_upd) handle_signal sig=10 current->comm=smooth_item_upd current->tgid=938
+[ 1264.094343][ T2599] 000: (external_upgrad) send_signal sig=10 current->comm=external_upgrad current->tgid=938 t->comm=smooth_item_upd t->tgid=938
+[ 1264.094421][ T2663] 001: (smooth_item_upd) handle_signal sig=10 current->comm=smooth_item_upd current->tgid=938
+[ 1302.237217][ T2775] 000: (mmc_utils) : mmc_util: begin write bootarea to /dev/block/mmcblk0boot1
+[ 1302.441007][ T2775] 001: (mmc_utils) : mmc_util: get origin bootarea.img path=[/cache/bootarea.img] size=1127904 B
+[ 1302.584596][ T2775] 000: (mmc_utils) : mmc_util: origin boot file md5 is [207fab022f2ca1aaab06af0da2b28fc2], strlen=32
+[ 1302.617455][ T2775] 000: (mmc_utils) : mmc_util: readback boot file md5 is [207fab022f2ca1aaab06af0da2b28fc2], strlen=32
+[ 1302.665501][ T2775] 000: (mmc_utils) : mmc_util: md5 check pass!
+[ 1303.069549][ T2673] 003: (upgrade_one_mod) send_signal sig=10 current->comm=upgrade_one_mod current->tgid=938 t->comm=smooth_item_upd t->tgid=938
+[ 1303.069613][ T2691] 003: (smooth_item_upd) handle_signal sig=10 current->comm=smooth_item_upd current->tgid=938
+[ 1305.059748][    T1] 001: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.066186][    T1] 001: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.071595][    T1] 000: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.077361][    T1] 000: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.083199][    T1] 002: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.088483][    T1] 000: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.093758][    T1] 002: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.099030][    T1] 003: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.104240][    T1] 000: (init) send_signal sig=9 current->comm=init current->tgid=1 t->comm=dji_glasses t->tgid=887
+[ 1305.122196][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.132245][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.142319][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.152380][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.162430][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.172505][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.182558][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.192600][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.202642][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.212682][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.222732][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.232781][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.242834][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.252874][  T661] 000: (ddr_trace_0) write file failed, ret = -30
+[ 1305.262929][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.272992][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.273917][    T1] 002: (init) libprocessgroup: Failed to kill process cgroup uid 0 pid 887 in 214ms, 1 processes remain
+[ 1305.283051][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.293094][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.303147][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.313210][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.323271][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.330929][    T1] 002: (init) init: Could not store persistent property: Could not open temporary properties file: Read-only file system
+[ 1305.333325][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.343372][  T661] 001: (ddr_trace_0) write file failed, ret = -30
+[ 1305.363682][  T775] 001: (file-storage) start_out_transfer: queue return -ENOTCONN
+[ 1306.563667][    T1] 002: (init) reboot: Restarting system with command 'shell'

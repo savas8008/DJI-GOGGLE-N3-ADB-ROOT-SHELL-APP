@@ -1,0 +1,20 @@
+{
+	"version":	10,
+	"stress_param_num":	1,
+	"crc":	33253,
+	"core_mask":	1,
+	"platform":	"PP_PLATFORM_ASYNC_DSP_FRWK",
+	"input":	{
+		"width":	[640, 640],
+		"height":	[360, 360],
+		"width_alignment":	[256, 256],
+		"height_alignment":	[1, 1],
+		"depth":	[8, 8],
+		"black_level":	[16, 16],
+		"white_level":	[255, 255],
+		"ev":	[2, 0],
+		"file_name":	["cnn_parsing_eng0_FlterDmp_255912_640x360_4413684933.rgb", "cnn_parsing_eng0_FlterDmp_255914_640x360_4413718300.rgb"],
+		"format":	["rgb", "rgb"],
+		"planar":	["planar", "planar"]
+	}
+}

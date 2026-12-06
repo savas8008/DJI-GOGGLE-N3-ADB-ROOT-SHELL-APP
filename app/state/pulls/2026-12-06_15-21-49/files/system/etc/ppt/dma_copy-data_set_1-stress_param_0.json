@@ -1,0 +1,23 @@
+{
+	"version":	1,
+	"crc":	36322,
+	"cmodel_tag":	"0000000000000000000000000000000000000000",
+	"baseline":	{
+		"common":	{
+			"timeout_us":	628,
+			"timeout_ratio":	1.5
+		},
+		"eagle3_udp":	{
+			"timeout_us":	0,
+			"timeout_ratio":	1.5
+		},
+		"eagle3_wa234":	{
+			"timeout_us":	0,
+			"timeout_ratio":	1.5
+		}
+	},
+	"dma_copy":	{
+		"debug":	0,
+		"plane_ind":	-1
+	}
+}

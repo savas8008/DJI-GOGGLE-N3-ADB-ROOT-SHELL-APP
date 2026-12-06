@@ -1,0 +1,86 @@
+{
+    "common":{
+        "soc": "e3t",
+        "addr": "G-E3T",
+        "role": 1,
+        "product_info": {
+            "product" :    "ZV300",
+            "drone_type" : 135,
+            "soc_bb_addr": [
+                    {"addr":"G-E3T",  "host_type":29, "host_index":2}
+            ]
+        }
+    },
+    "core":[
+        {
+            "module": "dls_channel",
+            "configuration": {
+                "module_list": [
+                    {"name": "gls_flyctrl_rpc", "active": 1},
+                    {"name": "flyctrl_rpc", "active": 1},
+                    {"name": "diag_recorder", "active": 1}
+                ]
+            }
+        },
+        {
+            "module": "data_center",
+            "configuration": {
+                "task_interval_ms": 1000,
+                "data_list": [
+                    {"name": "boot_data", "update_interval": 0,
+                     "specific": {"sync_by_self":1, "property_name": "persist.sys.boot_index"}}
+                ]
+            }
+        },
+        {
+            "module": "bt_collector",
+            "configuration": {
+                "task_interval_ms": 2000,
+                "max_list_size": 100,
+                "skip_max_list_size":10,
+                "flight_skip_mode_on": 1
+            }
+        },
+        {
+            "module": "log_collector",
+            "configuration": {
+                "polling": [
+                    {"path": "/blackbox/flyctrl",                "module": "flyctrl",    "check_rm": 1},
+                    {"path": "/blackbox/gls_flyctrl",            "module": "gls_flyctrl","check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/ap_log",        "module": "sdrs",       "check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/dsp0_log",      "module": "sdrs",       "check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/dsp1_log",      "module": "sdrs",       "check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/dsp2_log",      "module": "sdrs",       "check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/dump_log",      "module": "sdrs",       "check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/rta7_log",      "module": "sdrs",       "check_rm": 1},
+                    {"path": "/blackbox/sdrs_log/serial_log",    "module": "sdrs",       "check_rm": 1}
+                ],
+                "necessity": [
+                    {"path": "/blackbox/system/",          "module": "system"},
+                    {"path": "/blackbox/info/",            "module": "info"  }
+                ]
+            }
+        }
+    ],
+    "application": [
+        {
+            "module": "spc_manager",
+            "configuration": {
+                "task_interval_ms": 30000,
+                "extra_monitoring_num": 20,
+                "alert_push_host": "0200",
+                "enable_log_clear_for_RED3_3": 1,
+                "monitoring_list": [
+                    {"name": "blackbox",   "active": 1, "path": "/blackbox",        "type": 1, "threshold_mb": 4000, "rate_monitor": 1},
+                    {"name": "data",       "active": 1, "path": "/data",            "type": 1, "threshold_mb": 500,  "rate_monitor": 0}
+                ]
+            }
+        },
+        {
+            "module": "log_exporter",
+            "configuration": {}
+        }
+    ],
+    "utility": [
+    ]
+}

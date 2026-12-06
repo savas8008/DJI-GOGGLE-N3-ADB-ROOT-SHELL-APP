@@ -1,0 +1,63 @@
+on init
+    # mount debugfs
+    mount debugfs /sys/kernel/debug /sys/kernel/debug mode=755
+
+    symlink /system/xbin/busybox /sbin/top
+
+    start watchdogd
+
+on early-fs
+    start init_part
+
+on fs
+    trigger mountprop
+    mount_all /vendor/etc/fstab.${ro.hardware} --early
+    setprop ro.crypto.fuse_sdcard false
+
+    # after setting as below, watermarks are:
+    #       min      3072
+    #       low      8551
+    #       high     9319
+    write /proc/sys/vm/extra_free_kbytes 61440
+    write /proc/sys/vm/min_free_kbytes 12288
+
+on post-fs
+    chmod 0666 /dev/ion
+
+on post-fs-data
+    mkdir /data/media 0770 media_rw media_rw
+    mkdir /data/property 0700 root root
+    mkdir /blackbox/system 0773 root log
+    mkdir /blackbox/system/storage_auto_analysis
+    copy /system/etc/auto_analysis_desc.json /blackbox/system/storage_auto_analysis/auto_analysis_desc.json
+    copy /system/bin/auto_analysis.py /blackbox/system/storage_auto_analysis/auto_analysis.py
+    copy /system/bin/storage_analysis_tool_usage_example.bat /blackbox/system/storage_auto_analysis/storage_analysis_tool_usage_example.bat
+
+# Set watchdog timer to 8 seconds and pet it every 2 seconds to get a 6 second margin
+service watchdogd /sbin/watchdogd 2 6
+    class core
+    oneshot
+    seclabel u:r:watchdogd:s0
+
+service start_dji_system /system/bin/start_dji_system.sh
+    class main
+    oneshot
+
+service kernel_log /system/bin/dji_kmsg -l 10M -d /blackbox/system/ -n 16 -f
+    disabled
+    user root
+
+service system_log /system/bin/logcat -f /blackbox/system/fatal.log -v threadtime -r32768 -n 4 -b system -b main *:E
+    disabled
+    user root
+
+service sys_perf_log /system/bin/sys_perf_monitor
+    disabled
+    user root
+    seclabel u:r:dji_services:s0
+
+service init_part /sbin/init_part 0
+    disabled
+    oneshot
+    user root
+    seclabel u:r:shell:s0

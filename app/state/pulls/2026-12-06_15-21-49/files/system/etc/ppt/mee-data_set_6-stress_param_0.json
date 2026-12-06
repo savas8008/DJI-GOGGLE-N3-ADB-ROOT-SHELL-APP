@@ -1,0 +1,50 @@
+{
+	"version":	10,
+	"crc":	10978,
+	"cmodel_tag":	"c8aca8a92c503c92e731510466df8413fb92aa39",
+	"baseline":	{
+		"common":	{
+			"timeout_us":	3873,
+			"timeout_ratio":	1.5
+		},
+		"e3t_hg212":	{
+			"timeout_us":	0,
+			"timeout_ratio":	1.5
+		}
+	},
+	"mee":	{
+		"debug_flag":	1,
+		"dump_step":	1,
+		"adj_dump_cfg_enable":	0,
+		"test_special_cases":	1,
+		"point_method":	0,
+		"light_normalize":	1,
+		"num_points":	200,
+		"roi_en":	0,
+		"radius":	32,
+		"iters":	10,
+		"mean_thresh":	16,
+		"std_thresh":	1,
+		"ecc_thresh":	0.5,
+		"coef_r":	77,
+		"coef_g":	150,
+		"min_inliers":	20,
+		"motion_type":	3,
+		"ransac_thresh":	1.1000000238418579,
+		"ransac_times":	35,
+		"modify_method":	0,
+		"num_matched":	152,
+		"num_inlier":	151,
+		"reproject_err":	0.16059105098247528,
+		"confidence":	0.99947386980056763,
+		"in_homo_guess":	[1, 0, 0, 0, 1, 0, 0, 0, 1],
+		"out_homo_mat":	[0.99922186136245728, 0.00021807187295053154, 0.21984055638313293, -0.000203619827516377, 1.001014232635498, 0.00059507094556465745, -1.0114816859640996e-06, 1.947169494087575e-06, 1],
+		"output_combination":	[0, 0, 0, 0, 0, 0, 0, 1],
+		"depth_dumpy":	[10, 10],
+		"roi":	[0, 0, 0, 0],
+		"confidence_thresh":	[0.5, 0],
+		"err_thresh":	[0.20000000298023224, 1.1000000238418579],
+		"modify_confidence_thresh":	[0.949999988079071, 0.600000023841858],
+		"adj_dump_cfg_file_path":	"/blackbox/cp_dump/"
+	}
+}

@@ -1,0 +1,76 @@
+{
+    "Nodes": [
+    {
+        "nodeId" : 0,
+        "name": "OMX.dji.container_demuxer.rtpts",
+        "role": "source",
+        "parameter" : {
+            "portDef":[
+            {"portIndex": 0, "height": 1080, "width": 1920},
+            {"portIndex": 1}
+            ]
+        }
+    },
+    {
+        "nodeId" : 1,
+        "name": "OMX.dji.video_decoder.avc.vc8000d",
+        "role": "codec",
+        "parameter" : {
+            "portDef": [
+            {"portIndex": 0, "height": 1080, "width": 1920},
+            {"portIndex": 1}
+            ]
+        }
+    },
+    {
+        "nodeId" : 2,
+        "name": "OMX.dji.camera_2d.yuv",
+        "role": "filter",
+        "parameter" : {
+            "portDef": [
+            {"portIndex": 0, "height": 1080, "width": 1920, "framerate": 30},
+            {"portIndex": 1, "height": 1080, "width": 1920, "framerate": 30, "colorFormat": "YUV420SP"}
+            ]
+        }
+    },
+    {
+        "nodeId" : 3,
+        "name": "OMX.dji.iv_renderer.yuv.overlay",
+        "role": "sink",
+        "parameter" : {
+            "portDef": [
+            {"portIndex": 0, "height": 1080, "width": 1920, "framerate": 30}
+            ]
+        }
+    },
+    {
+        "nodeId" : 4,
+        "name": "OMX.dji.audio_decoder.aac.ffmpeg",
+        "role": "codec",
+        "parameter" : {
+            "portDef": [
+            {"portIndex": 0},
+            {"portIndex": 1}
+            ]
+        }
+    },
+    {
+        "nodeId" : 5,
+        "name": "OMX.dji.audio_renderer.pcm.aserviceout",
+        "role": "sink",
+        "parameter" : {
+            "portDef": [
+            {"portIndex": 0},
+            {"portIndex": 1}
+            ]
+        }
+    }
+    ],
+        "Edges" : [
+        {"fromNode": 0, "toNode": 1, "fromPort": 0, "toPort": 0},
+        {"fromNode": 1, "toNode": 2, "fromPort": 1, "toPort": 0},
+        {"fromNode": 2, "toNode": 3, "fromPort": 1, "toPort": 0},
+        {"fromNode": 0, "toNode": 4, "fromPort": 1, "toPort": 0},
+        {"fromNode": 4, "toNode": 5, "fromPort": 1, "toPort": 0}
+    ]
+}

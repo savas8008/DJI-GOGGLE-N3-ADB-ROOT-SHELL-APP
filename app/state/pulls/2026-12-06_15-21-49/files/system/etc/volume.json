@@ -1,0 +1,20 @@
+{
+    "audio_vol_setting": [
+        {
+            "name": "headphone",
+            "saved_volume": {
+                "db_enable": 0,
+                "volume_L": 60,
+                "volume_R": 60
+            }
+        },
+        {
+            "name": "usb_out",
+            "saved_volume": {
+                "db_enable": 0,
+                "volume_L": 60,
+                "volume_R": 60
+            }
+        }
+    ]
+}

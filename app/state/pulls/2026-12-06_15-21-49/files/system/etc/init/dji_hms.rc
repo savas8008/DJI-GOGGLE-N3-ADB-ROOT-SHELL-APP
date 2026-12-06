@@ -1,0 +1,11 @@
+service dji_hms /system/bin/dji_hms
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.hms_service=1
+    start dji_hms
+
+on property:dji.hms_service=0
+    stop dji_hms

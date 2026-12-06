@@ -1,0 +1,104 @@
+{
+    "Name": "dji glass media player",
+    "ServiceCarrier": "MediaPlayer",
+    "NotifyFreq": 45,
+    "MaxInstances":1,
+    "Source": {
+        "EnableDirectOut": false,
+        "EnableMKV":true,
+        "Name": "OMX.dji.container_demuxer",
+        "VideoOutBufCnt":6
+    },
+    "FrameDumpConfig": {
+        "Enable": false,
+        "Path": "/blackbox/mediaDump/"
+    },
+    "Clock": "clock.binary",
+    "EnablePerfStats":true,
+    "CheckSlowMotion": false,
+    "IsVideoOnly": false,
+    "LogOutInterval":500,
+    "LogLevel":1,
+    "MediaPipes": [
+        {
+            "Decoder":  "video_decoder",
+            "MediaType": "Video",
+            "AllProfiles": [
+                {
+                    "Codec": "avc",
+                    "MaxPlaybackCaps":{
+                        "OutWidth": 4096,
+                        "OutHeight": 2160,
+                        "OutFps": 60
+                    }
+                },
+                {
+                    "Codec": "hevc",
+                    "MaxPlaybackCaps":{
+                        "OutWidth": 4096,
+                        "OutHeight": 2160,
+                        "OutFps": 120
+                    }
+                }
+            ],
+            "Render": {
+                "AllChannels": [
+                    "lcdc0_dsi",
+                    "left_eye_lcdc0_dsi",
+                    "right_eye_lcdc1_dsi",
+                    "panoramic_sink"
+                ],
+                "DefaultChannel": "lcdc0_dsi",
+                "EnableMultiOut": false,
+                "Name": "iv_renderer.yuv",
+                "NativeScreenConfig": [
+                    {
+                        "Channel":"lcdc0_dsi",
+                        "EnableCSC":true,
+                        "OutWidth": 1920,
+                        "OutHeight": 1080
+                    },
+                    {
+                        "Channel":"left_eye_lcdc0_dsi",
+                        "EnableCSC":true,
+                        "3DOutWidth": 1280,
+                        "3DOutHeight": 720
+                    },
+                    {
+                        "Channel":"right_eye_lcdc1_dsi",
+                        "3DOutWidth": 1280,
+                        "3DOutHeight": 720
+                    },
+                    {
+                        "Channel":"panoramic_sink",
+                        "OutWidth": 1920,
+                        "OutHeight": 1080
+                    }
+                ]
+            },
+            "Scheduler": "video_scheduler.binary",
+            "Splitter": "video_splitter.yuv",
+            "Scaler":  {
+                 "Name":"camera_2d.yuv",
+                 "OutWidth": 1920,
+                 "OutHeight": 1080
+            },
+            "3DPostProcessor": "OMX.dji.iv_processor.yuv.3d_splitter"
+        },
+        {
+            "Decoder": "audio_decoder.aac",
+            "MediaType": "Audio",
+            "Disabled": false,
+            "Render": {
+                "AllChannels": [
+                    "auto"
+                ],
+                "DefaultChannel": "auto",
+                "EnableMultiOut": false,
+                "DefaultVolume": 100,
+                "Name": "audio_renderer.pcm"
+            },
+            "Splitter": "audio_splitter.pcm"
+        }
+    ]
+}

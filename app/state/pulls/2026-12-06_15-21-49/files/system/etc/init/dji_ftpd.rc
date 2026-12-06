@@ -1,0 +1,11 @@
+service dji_ftpd /system/bin/dji_ftpd
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.ftpd_service=1
+    start dji_ftpd
+
+on property:dji.ftpd_service=0
+    stop dji_ftpd

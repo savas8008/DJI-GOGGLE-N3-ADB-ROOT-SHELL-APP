@@ -1,0 +1,20 @@
+{
+	"version":	10,
+	"stress_param_num":	1,
+	"crc":	23081,
+	"core_mask":	1,
+	"platform":	"PP_PLATFORM_ASYNC_DSP_FRWK",
+	"input":	{
+		"width":	[4000, 4000, 36],
+		"height":	[3000, 3000, 1],
+		"width_alignment":	[1, 1, 1],
+		"height_alignment":	[1, 1, 1],
+		"depth":	[16, 16, 0],
+		"black_level":	[4096, 4096, 0],
+		"white_level":	[65472, 65472, 0],
+		"ev":	[-2, -4, 0],
+		"file_name":	["im1_raw.bin", "im2_raw.bin", "H1.bin"],
+		"format":	["raw", "raw", "y"],
+		"planar":	["nonplanar", "nonplanar", "nonplanar"]
+	}
+}

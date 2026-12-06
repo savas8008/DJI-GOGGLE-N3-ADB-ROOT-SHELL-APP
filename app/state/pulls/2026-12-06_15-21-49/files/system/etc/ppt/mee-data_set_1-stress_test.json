@@ -1,0 +1,20 @@
+{
+	"version":	10,
+	"stress_param_num":	1,
+	"crc":	52599,
+	"core_mask":	1,
+	"platform":	"PP_PLATFORM_ASYNC_DSP_FRWK",
+	"input":	{
+		"width":	[1000, 1000],
+		"height":	[750, 750],
+		"width_alignment":	[1, 1],
+		"height_alignment":	[1, 1],
+		"depth":	[16, 16],
+		"black_level":	[0, 0],
+		"white_level":	[65535, 65535],
+		"ev":	[0, 0],
+		"file_name":	["im1_y.bin", "im2_y.bin"],
+		"format":	["y", "y"],
+		"planar":	["nonplanar", "nonplanar"]
+	}
+}

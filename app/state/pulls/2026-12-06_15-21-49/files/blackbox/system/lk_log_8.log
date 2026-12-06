@@ -1,0 +1,92 @@
+0:I:[LK_Time: 0.000241]: Enter lk_main
+
+0:I:zv300_board_v3 init
+0:I:bq25883 init done,charger_stat:d0
+0:I:reset mask reg is 0xffc0
+0:I:reset delay reg is 0x4
+0:I:reboot_reason number:23, str:glb_ap_sw
+0:I:Fc rev reg is 0x0
+0:I:the fc rst source is 0x10
+0:I:hw_ver 02.02.01.00 
+0:I:total num of pinmux: 3, board_id: 2 
+0:I:mmc init start!
+0:I:[LK_Time: 4803828.030183]: EMMC Send cmd1 start
+
+0:I:[LK_Time: 4803828.110345]: EMMC Send cmd1 end
+
+0:I:SDHC in HS mode
+0:I:Life Time Estimation: 0x1(Type A) 0x1(Type B)
+0:I:Boot partition: 2, boot ack: 1
+0:I:SDHC change to HS200 mode with last tuning result: 114
+0:I:Tuning result: 114
+ 0:I:mmc init end!
+0:I:ddr init start!
+0:I:ddr init end!
+0:I:power 2 core on
+0:I:power 3 core on
+0:I:version:
+	arch:     ARM64
+	platform: E3T
+	target:   E3T_ZV300
+	project:  E3T_ZV300_TEST
+	buildid:  P3P4C_LOCAL
+	buildtime:Mar 25 2026 12:24:11
+0:I:Boot from emmc[0], BootMode is emmc[0]
+0:I:vbat_vol_val:1200 ntc:910
+0:I:unrd success soc:66 exist:0x55 msoc:66
+0:I:soc:66 temp:25
+0:I:led_state:2,show_type:0
+0:I:hw: 0x10, sw: 0x0, vbus: 1, bootmode: normal
+0:I:set gpio for v3 board
+0:E:no match item(SecureDebug)
+0:E:fail to find SecureDebug's length in rmpb
+0:E:get SecureDebug failed
+0:E:partition_parser_init: inited
+2:I:gpt_pre_refine task pop to run
+0:I:power core1 on
+0:E:no match item(SecureDebug)
+0:E:fail to find SecureDebug's length in rmpb
+0:E:get SecureDebug failed
+0:E:antirollback call back err
+0:I:hw_ver 02.02.01.00
+0:I:dji_build_ver 10.00.59.41
+0:I:startup counter:677
+0:I:boot from SLOT_2
+0:I:current crash counter : 0
+0:I:[LK_Time: 4803829.833202]: LK Boot System Start.
+
+0:E:no match item(SecureDebug)
+0:E:fail to find SecureDebug's length in rmpb
+0:E:secure check get SecureDebug failed
+0:I:sec_debug disabled
+2:I:pass_args_to_m7 task pop to run
+2:I:LK boot M7 parameter:boot_mode:0, mp_state:242
+2:I:LK boot M7 parameter:hw_version:2
+2:I:unrd_write_to_sram task pop to run
+0:I:M7firmware image addr is 0xf2600000, size is 0x53377.
+3:I:m7fw_fast_reload task pop to run
+2:I:kick_off_fg task pop to run
+0:I:pcb_id: 2, get dtb off: 0x80000
+0:I:[LK_Time: 4803830.071128]: DTB proc start
+
+0:E:magic num check error
+0:E:crc check error
+0:E:no match item(DMVERITYDIS)
+0:E:fail to find DMVERITYDIS's length in rmpb
+0:E:get DMVERITYDIS failed
+0:E:verity debug call back err
+0:E:no match item(SecureDebug)
+0:E:fail to find SecureDebug's length in rmpb
+0:E:secure check get SecureDebug failed
+0:I:sec_debug disabled
+0:I:[LK_Time: 4803830.119127]: DTB proc end
+
+0:I:anti-rollback value: 0xdc610000
+0:I:LK Boot args:
+entry:3ee00000
+args0:3edfc000
+args1:3edfd000
+args2:0
+args3:0
+
+Sat Dec 5 21:11:34 GMT 2026

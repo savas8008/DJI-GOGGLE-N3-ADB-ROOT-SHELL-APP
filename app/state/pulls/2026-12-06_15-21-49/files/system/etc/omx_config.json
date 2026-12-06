@@ -1,0 +1,107 @@
+{
+    "component": [
+        {
+            "name": "libOmxFFDemuxer.so",
+            "log_level": "info"
+        },
+        {
+            "name": "libOmxPerfDemuxer.so",
+            "log_level": "info"
+        },
+        {
+            "name": "libOmxLiveDispSink.so"
+        },
+        {
+            "name": "libOmxFFmuxer.so"
+        },
+        {
+            "name": "libOmxMultiFileSource.so"
+        },
+        {
+            "name": "libOmxFFNetDemuxer.so"
+        },
+        {
+            "name": "libOmxFFCodec.so"
+        },
+        {
+            "name": "libOmxLastDurRemux.so"
+        },
+        {
+            "name": "libOmxLcdcWBSource.so"
+        },
+        {
+            "name": "libOmxWlVdecSource.so"
+        },
+        {
+            "name": "libOmxWlSink.so"
+        },
+        {
+            "name": "libOmxGdcProcessor.so"
+        },
+        {
+            "name": "libOmxMctfProcessor.so"
+        },
+        {
+            "name": "libOmxEagleC2d.so"
+        },
+        {
+            "name": "libOmxVC8000DCodec.so"
+        },
+        {
+            "name": "libOmxFFCodec.so"
+        },
+        {
+            "name": "libOmxVC8000Enc.so"
+        },
+        {
+            "name": "libOmxDispSink.so"
+        },
+        {
+            "name": "libOmxFakeVideoSink.so"
+        },
+        {
+            "name": "libOmxFileSource.so"
+        },
+        {
+            "name": "libOmxMipiRxSource.so"
+        },
+        {
+            "name": "libOmxSplitter.so"
+        },
+        {
+            "name": "libOmxClock.so"
+        },
+        {
+            "name": "libOmxVideoScheduler.so"
+        },
+        {
+            "name": "libOmxAudioServiceOutput.so"
+        },
+        {
+            "name": "libOmxThumbNailGen.so"
+        },
+        {
+            "name": "libOmxVsiJpegEncoder.so"
+        },
+        {
+            "name": "libOmxMdcSenderSink.so"
+        },
+        {
+            "name": "libOmxMdcSource.so"
+        },
+        {
+            "name": "libOmxC2dCompositor.so"
+        },
+        {
+            "name": "libOmxPanoVideoSink.so"
+        },
+        {
+            "name": "libOmxVideo3DSplitter.so"
+        },
+        {
+            "name": "libOmxDspProjector.so"
+        }
+    ],
+    "default_log_level": "info",
+    "log_device": "logcat"
+}

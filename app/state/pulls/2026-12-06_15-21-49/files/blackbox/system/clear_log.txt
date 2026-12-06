@@ -1,0 +1,2 @@
+clear_log_start:
+clear_log_end

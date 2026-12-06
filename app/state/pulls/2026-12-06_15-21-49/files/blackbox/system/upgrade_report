@@ -1,0 +1,88 @@
+12-03 12:29:23.542   946   946  I :release version = 01.00.1300
+12-03 20:17:39.895   946   946  F :Set upgrade status to upgrade_idle
+12-03 20:22:53.400   984   984  I :release version = 01.00.1300
+12-04 00:26:17.584   984   984  F :Set upgrade status to upgrade_idle
+12-04 00:40:10.553   946   946  I :release version = 01.00.1300
+12-04 00:41:46.005   946   946  F :Set upgrade status to upgrade_idle
+11-11 23:03:34.375   944   944  I :release version = 01.00.1300
+11-11 23:16:14.735   944   944  F :Set upgrade status to upgrade_idle
+11-11 23:05:56.464   944   944  I :release version = 01.00.1300
+11-12 20:20:16.818   944   944  F :Set upgrade status to upgrade_idle
+11-12 20:30:27.634   936   936  I :release version = 01.00.1300
+11-12 20:31:13.816   936   936  F :Set upgrade status to upgrade_idle
+11-12 20:31:55.127   938   938  I :release version = 01.00.1300
+11-12 20:32:18.755   938   938  F :Set upgrade status to upgrade_idle
+12-04 23:04:12.310   928   928  I :release version = 01.00.1300
+12-04 23:04:40.468   928   928  F :Set upgrade status to upgrade_idle
+12-04 23:05:32.156   927   927  I :release version = 01.00.1300
+12-04 23:05:52.786   927   927  F :Set upgrade status to upgrade_idle
+12-04 23:16:18.397   938   938  I :release version = 01.00.1300
+12-04 23:16:37.546   938   938  F :Set upgrade status to upgrade_idle
+12-04 23:36:37.304   938  1528  V :**********************************************************************
+12-04 23:36:37.305   938  1528  I :Get 0x83 enter upgrade from 0xa01
+12-04 23:36:38.863   938  1528  F :Set upgrade status to upgrade_start
+12-04 23:36:38.863   938  1528  I :enter upgrade success, action type 4
+12-04 23:36:38.894   938  1528  V :**********************************************************************
+12-04 23:36:38.894   938  1528  I :Get 0x84 upgrade negotiate from 0xa01
+12-04 23:36:38.895   938  1528  I :whole image size = 222144864, enc type = 0, package type = 1.
+12-04 23:36:39.997   938  1528  F :Set upgrade status to upgrade_transfer_data
+12-04 23:36:39.997   938  1528  I :upgrade_negotiate_upgrade_info success
+12-04 23:36:39.997   938  1528  V :**********************************************************************
+12-04 23:36:39.997   938  1528  V :Wait to transfer upgrade package
+12-04 23:37:15.062   938  1528  V :Upgrade package transfer success
+12-04 23:37:15.063   938  1528  V :**********************************************************************
+12-04 23:37:15.063   938  1528  I :Get 0x85 real start upgrade from 0xa01
+12-04 23:37:17.155   938  1528  F :Set upgrade status to upgrade_upgrading
+12-04 23:37:17.155   938  1528  I :Begin external upgrade without triggering sub devices now ...
+12-04 23:37:17.156   938  1528  I :Real start upgrade success
+12-04 23:37:17.156   938  1528  V :Upgrade package transfer success
+12-04 23:37:17.157   938  1528  V :**********************************************************************
+12-04 23:37:17.157   938  1528  I :Get 0x85 real start upgrade from 0xa01
+12-04 23:37:17.157   938  2599  I :<<<<<<<<<<<                                      >>>>>>>>>>>>>
+12-04 23:37:17.157   938  2599  I :<<<<<<<<<<<   Standard external upgrade start    >>>>>>>>>>>>>
+12-04 23:37:17.157   938  2599  I :<<<<<<<<<<<   retry=0, up_mode=1               >>>>>>>>>>>>>
+12-04 23:37:17.157   938  2599  I :<<<<<<<<<<<   up_state = upgrade_idle          >>>>>>>>>>>>>
+12-04 23:37:17.157   938  2599  I :<<<<<<<<<<<                                      >>>>>>>>>>>>>
+12-04 23:37:17.238   938  1528  I :Repeat upgrade_data_finish_check, just return success!
+12-04 23:37:17.239   938  1528  I :Real start upgrade success
+12-04 23:37:17.776   938  2599  I :Start to move firmware from /blackbox/upgrade/ to /blackbox/upgrade///signimgs/
+12-04 23:37:17.806   938  2599  I :Finish to move firmware.
+12-04 23:37:17.807   938  2599  I :Start to parse package.
+12-04 23:37:17.956   938  2599  I :release version = 01.00.0900
+12-04 23:37:20.686   938  2599  I :Finish to parse package.
+12-04 23:37:20.806   938  2599  I :Start to verify package.
+12-04 23:37:32.390   938  2599  I :Finish to verify package.
+12-04 23:37:32.715   938  2599  I :Upgrade prepare stage finish success
+12-04 23:37:32.761   938  2599  I : <<<<<<<<<       Module Upgrade begins      >>>>>>>>>>>>>
+12-04 23:37:32.848   938  2673  I :..... Start to upgrade ZV300_E3T .....
+12-04 23:37:35.770   938  2673  I :ZV300_E3T: different version! Now.Fw = 10.00.67.15, Now.Hw.Str: zv300 gl Ver.02, Targetr.Fw = 10.00.59.41, Targetr.Hw.Str 
+12-04 23:38:12.339   938  2673  I :All module ready for reboot upgrade center!
+12-04 23:38:12.358   938  2673  E :ZV300_E3T: allow to do reboot action. wait value = 0
+12-04 23:38:12.358   938  2673  I :[ZV300_E3T]: Request cold reboot!
+12-04 23:38:12.358   938  2673  F :Not set upgrade_center_coldreboot, this function must be setted!
+12-04 23:38:13.281   942   942  I :release version = 01.00.1300
+12-04 23:38:27.639   942   942  F :Set upgrade status to upgrade_continue
+12-04 23:38:27.641   942  1729  I :<<<<<<<<<<<                                      >>>>>>>>>>>>>
+12-04 23:38:27.641   942  1729  I :<<<<<<<<<<<   Standard external upgrade start    >>>>>>>>>>>>>
+12-04 23:38:27.641   942  1729  I :<<<<<<<<<<<   retry=0, up_mode=1               >>>>>>>>>>>>>
+12-04 23:38:27.642   942  1729  I :<<<<<<<<<<<   up_state = reboot          >>>>>>>>>>>>>
+12-04 23:38:27.642   942  1729  I :<<<<<<<<<<<                                      >>>>>>>>>>>>>
+12-04 23:38:28.161   942  1729  I :Continue the last upgrade.
+12-04 23:38:28.265   942  1729  I :release version = 01.00.0900
+12-04 23:38:31.225   942  1729  I :Upgrade prepare stage finish success
+12-04 23:38:31.272   942  1729  I : <<<<<<<<<       Module Upgrade begins      >>>>>>>>>>>>>
+12-04 23:38:31.368   942  1811  I :..... Start to upgrade ZV300_E3T .....
+12-04 23:38:31.664   942  1811  I :ZV300_E3T upgrade finish. Got ver.Fw = 10.00.59.41, got ver.Hw.Str: zv300 gl Ver.02
+12-04 23:38:31.665   942  1811  I :..... Succeed to upgrade ZV300_E3T ......
+12-04 23:38:32.468   942  1821  I :..... Start to upgrade 	ZV300_GFSK .....
+12-04 23:38:34.672   942  1821  F :Set upgrade status to upgrade_upgrading
+12-04 23:38:34.846   942  1821  I :	ZV300_GFSK: same version! Now.Fw = 48.00.07.47, Now.Hw.Str: zv300 gfsk v00, Targetr.Fw = 48.00.07.47, Targetr.Hw.Str 
+12-04 23:38:34.967   942  1821  I :..... Succeed to upgrade 	ZV300_GFSK ......
+12-04 23:38:35.628   942  1729  E : <<<<<<<<<       Module Upgrade success      >>>>>>>>>>>>>
+12-04 23:38:35.788   942  1729  I :Start to backup packages and cfg files.
+12-04 23:38:36.164   942  1729  I :release version = 01.00.0900
+12-04 23:38:36.562   942  1729  I :Finish to backup packages and cfg files
+12-04 23:38:37.037   942  1729  I :release version = 01.00.0900
+12-04 23:38:37.111   942  1554  I :release version = 01.00.0900
+12-04 23:38:37.803   942  1729  F :Set upgrade status to upgrade_success
+12-04 23:38:38.420   942  1729  F : ********************** All upgrade success **********************

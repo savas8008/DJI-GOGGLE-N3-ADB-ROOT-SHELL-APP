@@ -1,0 +1,116 @@
+{
+    "B_DO":
+    [
+        {"freq":1760, "duty":50, "delay":20}
+    ],
+    "B_RE":
+    [
+        {"freq":1760, "duty":50, "delay":20}
+    ],
+    "B_MI":
+    [
+        {"freq":2093, "duty":50, "delay":20}
+    ],
+    "B_FA":
+    [
+        {"freq":2489, "duty":50, "delay":20}
+    ],
+    "B_SO":
+    [
+        {"freq":2637, "duty":50, "delay":20}
+    ],
+    "B_LA":
+    [
+        {"freq":2900, "duty":50, "delay":20}
+    ],
+    "B_SI":
+    [
+        {"freq":3136, "duty":50, "delay":20}
+    ],
+    "B_DO1":
+    [
+        {"freq":3551, "duty":30, "delay":20}
+    ],
+    "B_RE1":
+    [
+        {"freq":3951, "duty":50, "delay":20}
+    ],
+    "B_DI":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_DIDI":
+    [
+        {"freq":2730, "duty":8, "delay":50},
+        {"freq":2730, "duty":0, "delay":30},
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_BOOT":
+    [
+        {"freq":2637, "duty":50, "delay":150},
+        {"freq":3136, "duty":50, "delay":150},
+        {"freq":3951, "duty":50, "delay":150}
+    ],
+    "B_SHUT_DOWN":
+    [
+        {"freq":3951, "duty":50, "delay":150},
+        {"freq":3136, "duty":50, "delay":150},
+        {"freq":2637, "duty":50, "delay":150}
+    ],
+    "B_PAIRED":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_PAIRING":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_PAIR_LOST":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_GALE":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_ADS_B":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_TURN_ON":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_TURN_OFF":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_OBSTACLE":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_START_RECORD":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_STOP_RECORD":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_BAT_LOW_POWER":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_BAT_OVERHEAT":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_WEAK_SIGNAL":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ],
+    "B_INVALID":
+    [
+        {"freq":2730, "duty":8, "delay":50}
+    ]
+}

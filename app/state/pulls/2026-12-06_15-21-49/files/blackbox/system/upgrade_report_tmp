@@ -1,0 +1,28 @@
+12-04 23:39:47.520   936   936  I :release version = 01.00.0900
+12-04 23:40:09.948   936   936  F :Set upgrade status to upgrade_idle
+11-11 23:36:16.404   933   933  I :release version = 01.00.0900
+11-11 23:36:40.790   933   933  F :Set upgrade status to upgrade_idle
+11-11 23:41:55.405   984   984  I :release version = 01.00.0900
+11-12 00:04:35.738   984   984  F :Set upgrade status to upgrade_idle
+11-12 00:07:24.052   954   954  I :release version = 01.00.0900
+11-12 00:07:46.775   954   954  F :Set upgrade status to upgrade_idle
+11-12 00:12:53.436   961   961  I :release version = 01.00.0900
+11-12 00:13:17.887   961   961  F :Set upgrade status to upgrade_idle
+11-12 00:25:46.609   979   979  I :release version = 01.00.0900
+11-12 18:56:05.011   979   979  F :Set upgrade status to upgrade_idle
+12-05 19:55:13.325   957   957  I :release version = 01.00.0900
+12-05 19:55:39.818   957   957  F :Set upgrade status to upgrade_idle
+12-05 20:01:17.268   959   959  I :release version = 01.00.0900
+12-05 20:01:33.557   959   959  F :Set upgrade status to upgrade_idle
+12-05 20:03:37.431   951   951  I :release version = 01.00.0900
+12-05 20:04:11.950   951   951  F :Set upgrade status to upgrade_idle
+12-05 21:11:34.333   936   936  I :release version = 01.00.0900
+12-05 21:12:12.771   936   936  F :Set upgrade status to upgrade_idle
+11-11 23:13:01.073   961   961  I :release version = 01.00.0900
+11-11 23:15:41.381   961   961  F :Set upgrade status to upgrade_idle
+11-11 23:17:12.353   969   969  I :release version = 01.00.0900
+11-12 03:02:36.828   969   969  F :Set upgrade status to upgrade_idle
+11-12 03:11:49.277   981   981  I :release version = 01.00.0900
+11-12 11:10:59.620   981   981  F :Set upgrade status to upgrade_idle
+11-12 11:12:26.257   944   944  I :release version = 01.00.0900
+11-12 12:09:46.770   944   944  F :Set upgrade status to upgrade_idle

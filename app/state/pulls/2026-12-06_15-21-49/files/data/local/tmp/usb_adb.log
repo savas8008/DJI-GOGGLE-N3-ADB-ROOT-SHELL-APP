@@ -1,0 +1,6 @@
+=== Wed Nov 11 22:59:52 GMT 2026 usb_adb start (uptime 31s) ===
+adbd=running usb_state=rndis,mass_storage,bulk,acm,adb ep2=yes ok=1 waited=0s
+=== Wed Nov 11 22:59:57 GMT 2026 usb_adb end ===
+=== Thu Nov 12 12:24:18 GMT 2026 usb_adb start (uptime 93s) ===
+adbd=running usb_state=rndis,mass_storage,bulk,acm,adb ep2=yes ok=1 waited=0s
+=== Thu Nov 12 12:24:22 GMT 2026 usb_adb end ===

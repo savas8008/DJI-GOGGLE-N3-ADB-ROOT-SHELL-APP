@@ -1,0 +1,31 @@
+{
+    "version":1,
+    "stress_param_num":1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK",
+    "input": {
+        "width":[5376, 5376, 5376, 5376],
+        "height":[3956, 3956, 3956, 3956],
+        "stride":[5376, 5376, 5376, 5376],
+        "format":["raw", "raw", "raw", "raw"],
+        "bitwidth": 16,
+        "depth":[16, 16, 16, 16],
+        "width_alignment":[1, 1, 1, 1],
+        "height_alignment":[1, 1, 1, 1],
+        "planar": ["nonplanar", "nonplanar", "nonplanar", "nonplanar"],
+        "pack":["unpack", "unpack", "unpack", "unpack"],
+        "tile":["raster", "raster", "raster", "raster"],
+        "endian":["little", "little", "little", "little"],
+        "label": ["image", "image", "image", "image"],
+        "sign":[0, 0, 0, 0],
+        "black_level":[16,16,16,16],
+        "white_level":[256,256,256,256],
+        "ev":       [-3.00000, -1.50000, 0.00000, 1.00000],
+        "lv":       [8, 8, 8, 8],
+        "iso":      [100,100,100,100],
+        "file_name":["cap3_rfus_input_frame_0.raw",
+                     "cap3_rfus_input_frame_1.raw",
+                     "cap3_rfus_input_frame_2.raw",
+                     "cap3_rfus_input_frame_3.raw"]
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "host_info": {
+        "vendor_name": "DJI",
+        "device_name": "E3T_ZV300",
+        "nego_version": "1.1",
+        "ptz_position_offset": 2,
+        "device_type": "GLASS",
+        "host_type": "MASTER",
+        "nego_type": "INVALID",
+        "rndis0_ip": "192.168.60.2"
+    },
+
+    "devices": {
+        "tables": [
+        ]
+    },
+
+    "carrier_routes": {
+    },
+
+    "ip": {
+
+    }
+}

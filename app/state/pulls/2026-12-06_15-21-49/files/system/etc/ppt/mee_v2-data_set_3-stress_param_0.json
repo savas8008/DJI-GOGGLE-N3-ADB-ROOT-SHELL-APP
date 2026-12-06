@@ -1,0 +1,75 @@
+{
+    "version": 8,
+    "timeout_ms": 0,
+    "cmodel_tag": "d7f80db72434add3bfc4f1f9c3cdc631a56e1a46",
+    "mee": {
+        "in_crc": 0,
+        "adj_dump_cfg_enable": 0,
+        "adj_dump_cfg_file_path": "/blackbox/cp_dump/",
+        "test_special_cases": 1,
+        "in_homo_guess": [1, 0, 0, 0, 1, 0, 0, 0, 1],
+        "out_homo_mat": [1, 0, 0, 0, 1, 0, 0, 0, 1],
+        "num_matched": 100,
+        "num_inlier": 100,
+        "reproject_err": 0,
+        "confidence": 1,
+        "output_combination": [0, 0, 0, 0, 0, 0, 0, 1],
+        "enable_flag": 1,
+        "debug_flag": 0,
+        "dump_step": 1,
+        "point_method": 0,
+        "motion_type": 3,
+        "light_normalize": 1,
+        "confidence_thresh": [0.5,0.0],
+        "radius": 32,
+        "iters": 10,
+        "num_points": 100,
+        "depth_dumpy": [
+            10,
+            10
+        ],
+        "mean_thresh": 16,
+        "std_thresh": 1,
+        "ecc_thresh": 0.5,
+        "coef_r": 77,
+        "coef_g": 150,
+        "min_inliers": 20,
+        "ransac_thresh": 1.1,
+        "ransac_times": 35,
+        "err_thresh": [0.2, 1.1],
+        "modify_method": 0,
+        "modify_confidence_thresh": [0.95, 0.6],
+        "ev": [
+            0,
+            -2
+        ],
+        "depth": [
+            10,
+            10
+        ],
+        "black_level": [
+            0,
+            0
+        ],
+        "white_level": [
+            1023,
+            1023
+        ],
+        "fc_gb_status": 0,
+        "flight_height": 0,
+        "x_speed": 0,
+        "y_speed": 0,
+        "z_speed": 0,
+        "horiz_hover_state": 0,
+        "vert_hover_state": 0,
+        "fsm_flight_state": 0,
+        "gimbal_yaw": 0,
+        "gimbal_roll": 0,
+        "gimbal_pitch": 0,
+        "yaw_accurate_level": 1,
+        "timestamp": 0,
+        "roi_en": 0,
+        "roi": [0, 0, 0, 0]
+    },
+    "crc": 0
+}

@@ -1,0 +1,14 @@
+Filesystem            1K-blocks    Used Available Use% Mounted on
+rootfs                   224712   10828    213884   5% /
+devtmpfs                 224712     324    224388   1% /dev
+tmpfs                    230116       0    230116   0% /mnt
+/dev/block/dm-0          607576  365232    242344  61% /system
+/dev/block/mmcblk0p16    141024   18572    122452  14% /vendor
+/dev/block/mmcblk0p22    499656   21004    478652   5% /data
+/dev/block/mmcblk0p21   4030656 3664092    366564  91% /blackbox
+/dev/block/mmcblk0p5      11760     952     10808   9% /cali
+/dev/block/mmcblk0p20    316888    1424    315464   1% /cache
+/dev/block/mmcblk0p4      11760      52     11708   1% /factory_data
+/dev/block/mmcblk0p23    600440  217424    383016  37% /blackbox/upgrade
+tmpfs                     32768      12     32756   1% /tmp
+/dev/block/mmcblk0p24    143104   98944     44160  70% /mnt/media_rw/emulated

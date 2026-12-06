@@ -1,0 +1,29 @@
+{
+    "stress_param_num":1,
+    "version": 1,
+    "input":
+    {
+        "frame_number":4,
+        "width":[5280,5280,5280],
+        "height":[3956,3956,3956],
+        "stride":[5280,5280,5280],
+        "width_alignment": [1, 1, 1],
+        "height_alignment": [1, 1, 1],
+        "depth": [16, 16, 16],
+        "format":["rgb", "raw", "raw"],
+        "file_name":[
+                      "rgb_in_16b.raw",
+                      "gain_drc.raw",
+                      "wt_sum.raw"
+                    ],
+        "ev":[-3.9999969999999996,-2.0000029999999995,0],
+        "iso":[100,102,102],
+        "wb":[2.2451171875,1.8928222656250002, 1],
+        "black_level":[0,0,0],
+        "white_level":[65535,65535,65535],
+        "planar": ["planar", "nonplanar", "nonplanar"],
+        "pack": ["unpack","unpack","unpack"]
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK"
+}

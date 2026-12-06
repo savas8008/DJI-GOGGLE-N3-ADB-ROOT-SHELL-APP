@@ -1,0 +1,199 @@
+{
+	"cam_thread_mgr":[
+		{
+			"type":"rcam_dev",
+			"thread":[
+				{
+					"name":"AETsk",
+					"match":"all",
+					"desc":"Running is triggered by ae stat, which is related to the frame rate, but may skip frames. Each rcam_dev has an ae task.",
+					"work_freq":"related to the frame rate, but may skip frames"
+				},
+				{
+					"name":"AWBTsk",
+					"match":"all",
+					"desc":"Running is triggered by awb stat, which is related to the frame rate, but may skip frames. Each rcam_dev has an awb task.",
+					"work_freq":"related to the frame rate, but may skip frames"
+				},
+				{
+					"name":"AFTsk",
+					"match":"all",
+					"desc":"Running is triggered by af stat, which is related to the frame rate, but may skip frames. Each rcam_dev has an af task.",
+					"work_freq":"related to the frame rate, but may skip frames"
+				},
+				{
+					"name":"AdjTsk",
+					"match":"all",
+					"desc":"related to the frame rate, but may skip frames. Each rcam_dev has an adj task.",
+					"work_freq":"related to the frame rate, but may skip frames"
+				},
+				{
+					"name":"TimeCodeTsk",
+					"match":"all",
+					"desc":"Running is triggered by sof, related to the frame rate. Each rcam_dev has an timecode task.",
+					"work_freq":"frame rate"
+				},
+				{
+					"name":"adj_stprvd_tsk",
+					"match":"all",
+					"desc":"The adj algo may produce results and throw them to the thread to trigger its work, so the working freq of the thread is related to the corresponding adj algo; for example, auto lsc works at 30fps, which will trigger the thread to work at 30fps; if there are multi algo that require to trigger it work, the working freq of the thread is the sum of the working freq of multi algo.",
+					"work_freq":"refer to the desc"
+				},
+				{
+					"name":"snsr_stprd_proc",
+					"match":"all",
+					"desc":"TODO",
+					"work_freq":"TODO"
+				},
+				{
+					"name":"expm_.*",
+					"match":"regular",
+					"desc":"TODO",
+					"work_freq":"frame rate"
+				},
+				{
+					"name":"rcam_data_co",
+					"match":"all",
+					"desc":"TODO",
+					"work_freq":"frame rate"
+				}
+			]
+		},
+		{
+			"type":"service",
+			"thread":[
+				{
+					"name":"single_uml",
+					"match":"all",
+					"desc":"Running is triggered when recording the buf status for example, which is related to the event of recording buf status.",
+					"work_freq":"related to the event of recording buf status"
+				},
+				{
+					"name":"cam_svc",
+					"match":"all",
+					"desc":"Running is triggered when cs_service init or deinit.",
+					"work_freq":"related to cs_service init and deinit"
+				},
+				{
+					"name":"dbt_msg_thread",
+					"match":"all",
+					"desc":"Running is triggered when using camera debug tool.",
+					"work_freq":"related to the use of camera debug tool"
+				},
+				{
+					"name":"Cam_dbg_skt_rx",
+					"match":"all",
+					"desc":"related to camera debug tool, is used to receive message from lock socket.",
+					"work_freq":"related to the use of camera debug tool"
+				},
+				{
+					"name":"cam_usm",
+					"match":"all",
+					"desc":"Running is triggered by usm save usersetting from ddr to file.",
+					"work_freq":"every 10s"
+				},
+				{
+					"name":"fst_dji_cs_fst",
+					"match":"all",
+					"desc":"Running is triggered by fst event, such as switching state.",
+					"work_freq":"refer to fst event"
+				},
+				{
+					"name":"camdev_.*",
+					"match":"regular",
+					"desc":"Running is triggered by camdev event, but it has a timer to publish recording time when start recording",
+					"work_freq":"refer to camdev event, freq is RECORDING_TIME_PUSH_FREQ when recording"
+				},
+				{
+					"name":"audiodev_.*",
+					"match":"regular",
+					"desc":"Running is triggered by audiodev event",
+					"work_freq":"refer to audiodev event"
+				},
+				{
+					"name":"audio_asr",
+					"match":"all",
+					"desc":"Running is triggered by speech recognition event",
+					"work_freq":"refer to speech recognition event"
+				},
+				{
+					"name":"audio_wl_mic",
+					"match":"all",
+					"desc":"Running is triggered by wl_mic event",
+					"work_freq":"refer to wl_mic event"
+				},
+				{
+					"name":"sm_client_sys_power_thread",
+					"match":"all",
+					"desc":"Running is triggered when set sysmode",
+					"work_freq":"refer to sysmode event"
+				},
+				{
+					"name":"cs_capability_.*",
+					"match":"regular",
+					"desc":"Running is triggered by capability event.",
+					"work_freq":"refer to capability event"
+				},
+				{
+					"name":"evt_track_rptr",
+					"match":"all",
+					"desc":"Running is triggered when event track reporter",
+					"work_freq":"refer to event track reporter"
+				},
+				{
+					"name":"strg_.*",
+					"match":"regular",
+					"desc":"Running is triggered by storage_dev event",
+					"work_freq":"refer to storage_dev event, but it's video frame + audio frame when recording"
+				},
+				{
+					"name":"misc_dev_mgr",
+					"match":"all",
+					"desc":"Running is triggered by usb event",
+					"work_freq":"10Hz"
+				},
+				{
+					"name":"duss_proxy_duss_proxy",
+					"match":"all",
+					"desc":"Running is triggered by duss_proxy event, but it has 3 timer: subscribe app status, subscribe rtk data, subscribe gimbal status",
+					"work_freq":"refer to duss_proxy event, 3 timer freq: DN_SUBSCRIBE_TIMER_FREQ, RTK_DATA_SUBSCRIBER_FREQ, GIMBAL_COND_SUBSCRIBER_FREQ"
+				},
+				{
+					"name":"binder_proxy",
+					"match":"all",
+					"desc":"Running is triggered by speech recognition event",
+					"work_freq":"refer to speech recognition event"
+				},
+				{
+					"name":"ts_server",
+					"match":"all",
+					"desc":"1.Other products only run after entering playback, cam_ent may run in liveview or photo. 2.If large file download, the freq is 200ms, else if small file download, the app will immediately trigger the next file after downloading",
+					"work_freq":"refer to APP"
+				},
+				{
+					"name":"subscribe_mgr",
+					"match":"all",
+					"desc":"Running is triggered when other module subscribe cam_info",
+					"work_freq":"refer to other module assign subscribe freq"
+				},
+				{
+					"name":"client_entry",
+					"match":"all",
+					"desc":"Running is triggered before machine learning network initialization",
+					"work_freq":"Once"
+				}
+			]
+		},
+		{
+			"type":"frwk",
+			"thread":[
+				{
+					"name":"sgm_.*",
+					"match":"regular",
+					"desc":"Running is triggered by stream group manager event",
+					"work_freq":"refer to stream group manager event"
+				}
+			]
+		}
+	]
+}

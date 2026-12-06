@@ -1,0 +1,79 @@
+{
+    "plugins": [
+        {
+            "name": "dcf",
+            "desc": "Digital Camera naming rule",
+            "dl_path": "/system/lib64/libmf_fnm_dcf2.so",
+            "creator": "dcf_fname_mgr_v2_create"
+        },
+        {
+            "name": "ent",
+            "desc": "Enterprise naming rule",
+            "dl_path": "/system/lib64/libmf_fnm_ent2.so",
+            "creator": "ent_dcf_fname_mgr_v2_create"
+        },
+        {
+            "name": "cinema",
+            "desc": "Cinema naming rule",
+            "dl_path": "/system/lib64/libmf_fnm_cinema2.so",
+            "creator": "cinema_dcf_fname_mgr_v2_create"
+        }
+    ],
+    "rules": [
+        {
+            "name"            : "dcf",
+            "dir_prefix"      : "",
+            "dir_postfix"     : "MEDIA",
+            "file_prefix"     : "DJI_",
+            "file_postfix"    : "",
+            "file_no_upper"   : 9999,
+            "file_no_lower"   : 1,
+            "l1_dir_no_upper" : 999,
+            "l1_dir_no_lower" : 100,
+            "l2_dir_no_upper" : 0,
+            "l2_dir_no_lower" : 0,
+            "l3_dir_no_upper" : 0,
+            "l3_dir_no_lower" : 0
+        },
+        {
+            "name"            : "cinema",
+            "dir_prefix"      : "",
+            "dir_postfix"     : "MEDIA",
+            "file_prefix"     : "DJI_",
+            "file_postfix"    : "",
+            "file_no_upper"   : 9999,
+            "file_no_lower"   : 1,
+            "l1_dir_no_upper" : 999,
+            "l1_dir_no_lower" : 1,
+            "l2_dir_no_upper" : 90,
+            "l2_dir_no_lower" : 65,
+            "l3_dir_no_upper" : 1679615,
+            "l3_dir_no_lower" : 0
+        },
+        {
+            "name"            : "ent",
+            "dir_prefix"      : "",
+            "dir_postfix"     : "MEDIA",
+            "file_prefix"     : "DJI_",
+            "file_postfix"    : "",
+            "file_no_upper"   : 9999,
+            "file_no_lower"   : 1,
+            "l1_dir_no_upper" : 999,
+            "l1_dir_no_lower" : 1,
+            "l2_dir_no_upper" : 0,
+            "l2_dir_no_lower" : 0,
+            "l3_dir_no_upper" : 0,
+            "l3_dir_no_lower" : 0
+        }
+    ],
+    "capability" : {
+        "image": [".jpg", ".JPG", ".jpeg", ".JPEG", ".dng", ".DNG"],
+        "video": [".mp4", ".MP4", ".mov", ".MOV"],
+        "audio": []
+    },
+    "policy": {
+        "delete_relate_file": false,
+        "only_dji_products": false,
+        "do_file_recover": true
+    }
+}

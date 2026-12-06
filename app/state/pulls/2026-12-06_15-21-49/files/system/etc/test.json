@@ -1,0 +1,894 @@
+
+{
+    "log": {
+        "default_level": "error",
+        "default_channel": "android_log",
+        "default_mask": "enable_all",
+        "default_format": [
+            "basic"
+        ],
+        "default_module": [
+            "unknow",
+            "osal",
+            "mb",
+            "tm",
+            "event",
+            "sketch",
+            "hal",
+            "wl"
+        ]
+    },
+    "mb_diagnosis": {
+        "active": 0,
+        "soc": "E2",
+        "timebase": "global",
+        "buf_number": 256,
+        "log_channel": "diag_recorder",
+        "filter_mode": "whitelist",
+        "filter_list": [
+            {"src_mach": "0", "src_host": "0x200", "dst_mach": "0", "dst_host": "0x802", "msg_id": "0x2a"},
+            {"src_mach": "0", "src_host": "0x200", "dst_mach": "0", "dst_host": "0x802", "msg_id": "0x83"},
+            {"src_mach": "0", "src_host": "0x200", "dst_mach": "0", "dst_host": "0x802", "msg_id": "0x84"},
+            {"src_mach": "0", "src_host": "0x802", "dst_mach": "0", "dst_host": "0x200", "msg_id": "0x2a"},
+            {"src_mach": "0", "src_host": "0x802", "dst_mach": "0", "dst_host": "0x200", "msg_id": "0x83"},
+            {"src_mach": "0", "src_host": "0x802", "dst_mach": "0", "dst_host": "0x200", "msg_id": "0x84"},
+            {"src_mach": "0", "src_host": "0xd00", "dst_mach": "0", "dst_host": "0x802", "msg_id": "0x85"},
+            {"src_mach": "0", "src_host": "0xd00", "dst_mach": "0", "dst_host": "0x802", "msg_id": "0x42"},
+            {"src_mach": "0", "src_host": "0x802", "dst_mach": "0", "dst_host": "0xd00", "msg_id": "0x85"},
+            {"src_mach": "0", "src_host": "0x802", "dst_mach": "0", "dst_host": "0xd00", "msg_id": "0x42"}
+        ]
+    },
+    "blackbox": {
+        "flow_stat_info"    : 0,
+        "cache_stat_info"   : 0,
+        "bb_service":{
+            "channels":[
+                {"name":"sys_info",    "id":1, "active":1, "max_flow":7000, "input":"",         "output":["sys_profile"]},
+                {"name":"flyctrl_rpc", "id":2, "active":1, "max_flow":7000, "input":"fly_rtos", "output":["fly_ctrl"], "latency":200},
+                {"name":"gimbal_rpc",  "id":3, "active":1, "max_flow":7000, "input":"gimb",     "output":["gimb-e2"]},
+                {"name":"diag_recorder",  "id":4, "active":1, "max_flow":7000, "input":"",      "output":["diag_recorder"]}
+            ]
+        },
+        "duss_log":{
+            "channels":[
+                {"name":"txt_log",     "id":1, "active":1, "max_flow":1000, "input":"",          "output":["txt_log_file"]}
+            ]
+        },
+        "dji_perception":{
+            "need_sub_flight":1,
+            "channels":[
+                {"name":"v1_flyctrl",     "id":1, "active":1, "max_flow":7000, "input":"",          "output":["big_fly"]}
+            ]
+        },
+        "nn_service":{
+            "channels":[
+                  {"name":"nn_server","id":1,         "active":1,"max_flow":8000,"input":"","output":["nn_server"]},
+                  {"name":"nnf_log","id":2,           "active":1,"max_flow":8000,"input":"","output":["nnf_log"]},
+                  {"name":"nn_profiler","id":3,       "active":1,"max_flow":8000,"input":"","output":["nn_profiler"]}
+          ]
+      },
+      "light_sensor":{
+            "viewer_cfg":"/etc/light_sensor_cfg.json",
+            "channels":[
+                {"name":"ls_value",     "id":1, "active":1, "max_flow":7000, "input":"",          "output":["ls_val_out"]}
+            ]
+      },
+      "dji_dsp":{
+            "channels":[
+                  {"name":"dspf_log","id":1,         "active":1,"max_flow":8000,"input":"","output":["dspf_log"]}
+          ]
+        },
+        "testbb":{
+            "viewer_cfg":"/etc/viewer_cfg.json",
+            "channels":[
+                {"name":"c1",             "id":4, "active":1, "max_flow":1000,"input":"",         "output":["big_fly"]},
+                {"name":"c2",             "id":4, "active":1, "max_flow":280000,"input":"",         "output":["big_fly"]}
+            ]
+        },
+        "ml_service":{
+            "viewer_cfg":"/system/vendor/model/navigation/vpf_storage.json",
+            "channels":[
+                  {"name":"vpf_log","id":1,            "active":1,"max_flow":8000,"input":"","output":["vpf_log"]},
+                  {"name":"profiler","id":2,           "active":1,"max_flow":8000,"input":"","output":["profiler"]},
+                  {"name":"ros_image","id":3,          "active":1,"max_flow":8000,"input":"","output":["ros_image"]},
+                  {"name":"ros_log","id":4,            "active":1,"max_flow":8000,"input":"","output":["ros_log"]},
+                  {"name":"ml_dsp0","id":5,            "active":1,"max_flow":8000,"input":"","output":["ml_dsp0"]},
+                  {"name":"ml_dsp1","id":6,            "active":1,"max_flow":8000,"input":"","output":["ml_dsp1"]},
+                  {"name":"ml_dsp2","id":7,            "active":1,"max_flow":8000,"input":"","output":["ml_dsp2"]},
+                  {"name":"ml_dsp3","id":8,            "active":1,"max_flow":8000,"input":"","output":["ml_dsp3"]},
+                  {"name":"ml_dsp4","id":9,            "active":1,"max_flow":8000,"input":"","output":["ml_dsp4"]}
+            ]
+        },
+        "storage":{
+            "dir_layout":"by_flight",
+            "prefix_name":"flight",
+            "flight_limit":9999,
+            "partitions":[
+            {"name":"blackbox", "id":1, "root_dir":"/blackbox",   "space_limit":10000},
+            {"name":"usb-ssd",  "id":2, "root_dir":"/tmp/exfat",  "space_limit":21200}
+            ]
+        },
+        "output_info": [
+            {"name": "fly_ctrl", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"flyctrl",   "prefix": "FLY", "ext":"DAT", "high_priority": 23, "dio" : 0, "file_num_limit":99, "file_max_size": 500,  "space_limit": 2000, "cache_size": 4096, "burst_size": 16}},
+            {"name": "gimb-e2", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"gimb",   "prefix": "GIM",   "ext":"DAT", "dio" : 0, "file_num_limit":99, "file_max_size":50,  "space_limit": 270, "cache_size": 512, "burst_size": 4}},
+            {"name": "txt_log_file",  "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"", "prefix": "SYS", "dio" : 0, "encrypt":0, "file_num_limit":99, "file_max_size": 100,  "space_limit": 300, "cache_size": 512, "burst_size": 4}},
+            {"name": "len_out",  "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"", "prefix": "LEN", "dio" : 0, "encrypt":0, "file_num_limit":99, "file_max_size": 100,  "space_limit": 200, "cache_size": 32, "burst_size": 4}},
+            {"name": "big_fly", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"", "fname":"", "prefix": "BIGFLY","ext":"DAT", "dio" : 1, "file_num_limit":100, "file_max_size": 500,  "space_limit": 22000, "cache_size": 8192, "burst_size": 32}},
+            {"name": "sys_profile", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"",       "prefix": "SYSP",    "dio" : 0, "file_num_limit":100, "file_max_size": 50,  "space_limit": 220, "cache_size": 64, "burst_size": 1}},
+            {"name": "nn_server", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"dji_nn_server",   "prefix": "server", "muxed" : 1, "file_num_limit":100, "file_max_size": 2,  "space_limit": 5, "cache_size": 0}},
+            {"name": "nnf_log", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"dji_nn_server",   "prefix": "nnf", "muxed" : 1, "file_num_limit":100, "file_max_size": 2,  "space_limit": 5, "cache_size": 0}},
+            {"name": "nn_profiler", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"dji_nn_server",   "prefix": "profiler", "muxed" : 1, "file_num_limit":100, "file_max_size": 10,  "space_limit": 30, "cache_size": 512}},
+            {"name": "dspf_log", "active": 1, "type":"file",
+                     "file":{"storage":"blackbox", "mod_dir":"dji_dsp",   "prefix": "dsp", "muxed" : 1, "file_num_limit":100, "file_max_size": 100,  "space_limit": 400, "cache_size": 1024}},
+            {"name": "vpf_log", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "VPF", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "profiler", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "PROF", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "ros_image", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "YUV", "dio": 1,   "muxed" : 1, "file_num_limit":99, "file_max_size": 500,  "space_limit": 2200, "cache_size": 2048}},
+            {"name": "ros_log", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "ROS", "muxed" : 1, "file_num_limit":99, "file_max_size": 100,  "space_limit": 300, "cache_size": 1024}},
+            {"name": "ml_dsp0", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "DSP0", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "ml_dsp1", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "DSP1", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "ml_dsp2", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "DSP2", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "ml_dsp3", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "DSP3", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "ml_dsp4", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"dji_ml",   "prefix": "DSP4", "muxed" : 1, "file_num_limit":100, "file_max_size": 50,  "space_limit": 2200, "cache_size": 1024}},
+            {"name": "ls_val_out", "active": 1, "type":"file",
+                        "file":{"storage":"blackbox", "mod_dir":"light_sensor",   "prefix": "LS",   "ext":"DAT", "dio" : 0, "file_num_limit":99, "file_max_size":50,  "space_limit": 170, "cache_size": 512, "burst_size": 4}},
+            {"name": "pcie_out","active": 1, "type":"pcie",
+                     "pcie":{"interface": "/dev/", "": ""}},
+            {"name": "icc_out", "active": 1, "type":"icc",
+                    "icc":{"ch-name": "icc_dev:ap3-ap0-0.0", "cache_size": 32768}},
+            {"name": "socket_out", "active": 1, "type":"socket",
+                    "socket":{"protocol": "udp", "port": "2000"}},
+            {"name": "diag_recorder",  "active": 1, "type":"file",
+                    "file":{"storage":"blackbox", "mod_dir":"diag", "prefix": "diag", "dio" : 0, "encrypt":0, "file_num_limit":99, "file_max_size": 50,  "space_limit": 300, "cache_size": 64, "burst_size": 4}}
+        ],
+        "input_info": [
+            {"name": "fly_rtos", "active": 1, "type":"rtos_rpc",
+                     "rtos_rpc":{"host_type":3, "host_index":0}},
+            {"name": "gimb", "active": 1, "type":"rtos_rpc",
+                     "rtos_rpc":{"host_type":4, "host_index":0}},
+            {"name": "prcp_pic", "active": 1, "type":"icc",
+                     "icc":{"ch-name":"icc_dev:ap0-ap3-0.0"}},
+            {"name": "v1_len", "active": 1, "type":"v1",
+                    "v1":{"host_type":1, "host_index":5}}
+        ]
+    },
+    "platform": {
+        "name": "common",
+        "dev_info": "E2 WM265M AC",
+        "hw_str": "WM265M AC",
+        "module_need_time_sync": [
+            {"name": "e1e",       "host": 15, "index": 1},
+            {"name": "pigeon_tx", "host": 9,  "index": 1},
+            {"name": "pigeon_rx", "host": 10, "index": 1},
+            {"name": "relay_gnd", "host": 16, "index": 1},
+            {"name": "blackbox",  "host": 29, "index": 0}
+        ],
+        "system_init": "sys_platform_e2_wm265_init"
+    },
+    "hal": {
+        "device_list": [
+            {"name": "/dev/dji_c2d0",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d1",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d2",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d3",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d4",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d5",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d6",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/dji_c2d7",   "attach": "duss_hal_attach_c2d",          "detach": "duss_hal_detach_c2d"         },
+            {"name": "/dev/icc_dev:ap0-ap3-0.0", "attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap3-ap0-0.0", "attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-dsp0-0.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:dsp0-ap0-0.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-dsp1-1.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:dsp1-ap0-1.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-dsp2-1.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:dsp2-ap0-1.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-dsp0-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:dsp0-ap0-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-dsp1-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:dsp1-ap0-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-dsp2-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:dsp2-ap0-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-ap3-1.0", "attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap3-ap0-1.0", "attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-mcu0-0.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:mcu0-ap0-0.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-mcu0-1.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:mcu0-ap0-1.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-mcu0-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:mcu0-ap0-2.0","attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap0-ap3-2.0", "attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/icc_dev:ap3-ap0-2.0", "attach": "duss_hal_attach_linux_icc",    "detach": "duss_hal_detach_linux_icc" },
+            {"name": "/dev/ion_dsh",             "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/ion_codec:j2k_enc",   "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/ion_codec:jxr_dec",   "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/ion_codec:jxr_enc",   "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/ion_codec:ms_enc",    "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/ion_codec:prores_enc","attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/mem",                 "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/dcamhal_mem",         "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/dcampp_mem",          "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/dcamlcdc_mem",        "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/pygen_mem",           "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/mctf_mem",            "attach": "duss_hal_attach_ion_mem",      "detach": "duss_hal_detach_ion_mem"   },
+            {"name": "/dev/dji_display",         "attach": "duss_hal_attach_disp",         "detach": "duss_hal_detach_disp"      },
+            {"name": "/sys/class/gpio",          "attach": "duss_hal_attach_linux_gpio",   "detach": "duss_hal_detach_linux_gpio"  },
+            {"name": "/bulk/e1e",                "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+            {"name": "/bulk/pc",                 "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+            {"name": "/bulk/relay",              "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+            {"name": "/bulk/high_speed_to_e1e",  "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+            {"name": "/bulk/libwlm_liveview_to_e1e",  "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+            {"name": "/bulk/libwlm_download_to_e1e",  "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  },
+            {"name": "/dev/ttyS0",               "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyS1",               "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyS2",               "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyS3",               "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyS4",               "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyACM0",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyACM1",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyGS0",              "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyUSB0",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyUSB1",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyUSB2",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyUSB3",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/ttyUSB4",             "attach": "duss_hal_attach_linux_tty",    "detach": "duss_hal_detach_linux_tty"   },
+            {"name": "/dev/i2c-12",              "attach": "duss_hal_attach_linux_i2c",    "detach": "duss_hal_detach_linux_i2c"   },
+            {"name": "/dev/i2c-13",              "attach": "duss_hal_attach_linux_i2c",    "detach": "duss_hal_detach_linux_i2c"   },
+            {"name": "/dev/dsp_core0",           "attach": "duss_hal_attach_linux_dsp",    "detach": "duss_hal_detach_linux_dsp"   },
+            {"name": "/dev/dsp_core1",           "attach": "duss_hal_attach_linux_dsp",    "detach": "duss_hal_detach_linux_dsp"   },
+            {"name": "/dev/dsp_core2",           "attach": "duss_hal_attach_linux_dsp",    "detach": "duss_hal_detach_linux_dsp"   },
+            {"name": "/sys/bus/platform/drivers/omc-v1/f8153000.omc", "attach": "duss_hal_attach_linux_omc",   "detach": "duss_hal_detach_linux_omc"  },
+            {"name": "/dev/bulk_perception_e1e", "attach": "duss_hal_attach_linux_bulk",   "detach": "duss_hal_detach_linux_bulk"  }
+        ]
+    },
+    "process": {
+        "dji_upgrade": {
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_upgrade",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 8,
+                "cache_size_m"      : 1,
+                "output_port"       : 8916
+            }
+        },
+        "dji_sec": {
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_system",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 8,
+                "cache_size_m"      : 1,
+                "output_port"       : 8916
+            }
+        },
+        "dji_sys": {
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic", "function", "line"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_system",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8906
+            },
+            "sysmode": {
+                "is_sysmode_enable": 1,
+                "is_sysmode_master": 0,
+                "is_detect_usb_event": 1,
+                "sysmode_master": "0x0F01",
+                "subscribe_event": [
+                    {"domain": "upgrade", "topic": "wm265m_upgrade_status"},
+                    {"domain": "flight",  "topic": "fs/osd_motor_blade"}
+                ],
+                "state": ["standy_state"],
+                "standy_state": {
+                    "scene": ["init", "active", "usb", "upgrade", "factory", "fly"],
+                    "init": [
+                        {"event": "scene_sync",     "next": ["standy_state", "active"]},
+                        {"event": "start_factory",  "next": ["standy_state", "factory"]}
+                    ],
+                    "active": [
+                        {"event": "start_factory",  "next": ["standy_state", "factory"]},
+                        {"event": "usb_connect",    "next": ["standy_state", "usb"]},
+                        {"event": "usb_disconnect", "next": ["standy_state", "active"]},
+                        {"event": "start_upgrade",  "next": ["standy_state", "upgrade"]},
+                        {"event": "stop_upgrade",   "next": ["standy_state", "active"]},
+                        {"event": "start_fly",      "next": ["standy_state",    "fly"]}
+                    ],
+                    "usb": [
+                        {"event": "start_factory",  "next": ["standy_state", "factory"]},
+                        {"event": "usb_disconnect", "next": ["standy_state", "active"]},
+                        {"event": "start_upgrade",  "next": ["standy_state", "upgrade"]}
+                    ],
+                    "upgrade": [
+                        {"event": "start_factory",  "next": ["standy_state", "factory"]},
+                        {"event": "stop_upgrade",   "next": ["standy_state", "active"]}
+                    ],
+                    "factory": [
+                        {"event": "stop_factory",    "next": ["standy_state", "active"]}
+                    ],
+                    "fly": [
+                        {"event": "start_factory",  "next": ["standy_state", "factory"]},
+                        {"event": "stop_fly",       "next": ["standy_state", "active"]}
+                    ]
+                }
+            },
+            "power_control": {
+                "is_camera_service_lowpower_control_enable": 0,
+                "is_perception_service_lowpower_control_enable": 0,
+                "is_navigation_service_lowpower_control_enable": 0,
+                "is_system_control_center_enable": 1,
+                "is_system_control_center": 0,
+                "is_has_hms": 0,
+                "exception_log_freq": 60,
+                "normal_log_freq": 5,
+                "is_temp_action_version": 0,
+                "is_detect_connect_invalid": 0,
+                "set_normal_send_times": 5,
+                "master_host": 15,
+                "master_index": 1
+            },
+            "temperature_class1": {
+                "is_fan_control_enable": 0,
+                "is_local_ap_fan_control_enable": 0,
+                "is_detect_fan_invalid": 0,
+                "e2_temperature_group": {
+                    "is_local_update_temperature_enable": 1,
+                    "current_temp_group_temp_type": 33,
+                    "is_temp_ctrl_on_this_group": 0,
+                    "omc_node": "/sys/bus/platform/drivers/omc-v1/f8153000.omc",
+                    "is_fan_ctrl_on_this_group": 0,
+                    "is_relay_other_fan_state": 0,
+                    "is_communication_version": 1,
+                    "set_disconnect_times": 30,
+                    "host": 8,
+                    "index": 1,
+                    "local_chan": {
+                        "thm_chan": 5,
+                        "vol_chan": []
+                    },
+                    "e2_temperature_range": [
+                        {"temp_low": -2730, "temp_high": 3000,  "hysteresis": 50,  "fan": 0,  "warning": 0, "exception": 0}
+                    ]
+                },
+                "fb_temperature_group": {
+                    "is_local_update_temperature_enable": 1,
+                    "current_temp_group_temp_type": 33,
+                    "is_communication_version": 1,
+                    "omc_node": "/sys/bus/platform/drivers/omc-v1/f8153000.omc",
+                    "host": 0,
+                    "index": 5,
+                    "local_chan": {
+                        "thm_chan": 0,
+                        "vol_chan": [
+                            "0"
+                        ]
+                    },
+                    "fb_temperature_range": [
+                        {"temp_low": -2730, "temp_high": 3000,  "hysteresis": 50,  "fan": 0,  "warning": 0, "exception": 0}
+                    ]
+                },
+                "cb_temperature_group": {
+                    "is_local_update_temperature_enable": 1,
+                    "current_temp_group_temp_type": 33,
+                    "is_communication_version": 1,
+                    "omc_node": "/sys/bus/platform/drivers/omc-v1/f8153000.omc",
+                    "host": 0,
+                    "index": 6,
+                    "local_chan": {
+                        "thm_chan": 0,
+                        "vol_chan": [
+                            "1"
+                        ]
+                    },
+                    "cb_temperature_range": [
+                        {"temp_low": -2730, "temp_high": 3000,  "hysteresis": 50,  "fan": 0,  "warning": 0, "exception": 0}
+                    ]
+                }
+            }
+        },
+        "dji_lte": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_lte",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 4,
+                "cache_size_m"      : 1,
+                "output_port"       : 8910
+            }
+        },
+        "dji_wlm_slave": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_wlm_slave",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 4,
+                "cache_size_m"      : 1,
+                "output_port"       : 8910
+            }
+        },
+        "dji_mb_ctrl": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_mb_ctrl",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 4,
+                "cache_size_m"      : 1,
+                "output_port"       : 8910
+            }
+        },
+        "dji_sdrs_agent":{
+            "log":{
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                  "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_sdrs_agent",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 4,
+                "cache_size_m"      : 1,
+                "output_port"       : 8923
+            }
+        },
+        "dji_dsp":{
+            "log":{
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                  "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_dsp",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 1,
+                "space_limit_m"     : 4,
+                "cache_size_m"      : 1,
+                "output_port"       : 8923
+            }
+        },
+        "dji_nn_server": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_nn_server",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8911
+            }
+        },
+        "dji_perception": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/bb_perception",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8911
+            }
+        },
+        "dji_ml": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/bb_ml",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8911
+            }
+        },
+        "dji_rcam": {
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_system_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_rcam",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8912
+            }
+        },
+        "dji_amt": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_system",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8918
+            }
+        },
+        "dji_camera3": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_system_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_camera3",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8913
+            }
+        },
+        "dji_camera_upgrade": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_system_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_camera_upgrade",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8913
+            }
+        },
+        "dji_cht": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_system_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_cht",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8913
+            }
+        },
+        "dji_cst": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_system_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_cst",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8913
+            }
+        },
+        "dji_blackbox": {
+            "log": {
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 1,
+                "base_dir"          : "/blackbox",
+                "prefix"            : "FLY",
+                "demuxed"           : 1,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 700,
+                "space_limit_m"     : 2200,
+                "cache_size_m"      : 4,
+                "output_port"       : 8914
+            }
+        },
+        "dji_hms":{
+            "log":{
+                "default_level": "warning",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_hms",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 4,
+                "space_limit_m"     : 20,
+                "cache_size_m"      : 1,
+                "output_port"       : 8924
+            }
+        },
+        "upgrade_test":{
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_system",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8906
+            },
+            "configuration":{
+                "upgrade_info_path": "/cache/upgrade_test/",
+                "test_result_path": "/blackbox/system/",
+                "test_result_file": "upgrade_test_result.log",
+                "default_config": {
+                    "client_domain": "test",
+                    "client_role": "diag",
+                    "upcenter_domain": "upgrade_service",
+                    "upcenter_role": "sec_upgrade"
+                }
+            }
+        },
+        "dji_network": {
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_network",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8925
+            }
+        },
+        "dji_sw_uav": {
+            "log": {
+                "default_level": "info",
+                "default_channel": "android_log",
+                "default_mask": "enable_all",
+                "default_format": [
+                    "basic"
+                ]
+            },
+            "blackbox": {
+                "active"            : 0,
+                "base_dir"          : "/blackbox/dji_sw_uav",
+                "prefix"            : "",
+                "demuxed"           : 0,
+                "file_num_limit"    : 100,
+                "file_max_size_m"   : 2,
+                "space_limit_m"     : 16,
+                "cache_size_m"      : 1,
+                "output_port"       : 8926
+            }
+        }
+    },
+    "router_control": {
+      "wl_route_switch":{
+            "wlm_hostid": {"host": 9, "index": 7},
+            "request_count": 3,
+            "request_timeout_us": 1000000
+            }
+      },
+	"test_host": {
+        "mb_route_table": {
+            "host_a": {
+                "host": "whoami", "index": 1,
+                "02": {"status": 1, "target": "whoami", "index": 2, "channel": "local", "distance": 0, "protocol": "logic",
+                       "local": {"direct_host": "whoami", "index": 2}},
+                "03": {"status": 1, "target": "whoami", "index": 3, "channel": "bulk", "distance": 0, "protocol": "logic",
+                        "route_control": {"auto_switch": 1, "uevent_path": "/sys/bus/usb/devices/1-1/1-1.1"},
+                        "bulk": {"dev": "/bulk/e1e", "host": 1, "reconnect": 1, "ep_in": 133, "ep_out": 4, "vid": 11427, "pid": 31, "interface": 4, "open_by_device": 1}}
+            },
+            "host_b": {
+                "host": "whoami", "index": 2,
+                "01": {"status": 1, "target": "whoami", "index": 1, "channel": "local", "distance": 0, "protocol": "logic",
+                       "local": {"direct_host": "whoami", "index": 1}}
+            },
+            "host_c": {
+                "host": "whoami", "index": 3,
+                "01": {"status": 1, "target": "whoami", "index": 1, "channel": "bulk", "distance": 0, "protocol": "logic",
+                        "bulk": {"dev": "/bulk/e3t", "host": 0, "reconnect": 0, "ep_in": 0, "ep_out": 0, "vid": 0, "pid": 0, "interface": 4}}
+            }
+        }
+    },
+	"test_host_shm": {
+        "mb_route_table": {
+            "host_a": {
+                "host": "whoami", "index": 1,
+                "04": {"status": 1, "target": "whoami", "index": 4, "channel": "shm", "distance": 0, "protocol": "logic",
+                       "shm": {"direct_host": "whoami", "index": 4}}
+            },
+            "host_d": {
+                "host": "whoami", "index": 4,
+                "01": {"status": 1, "target": "whoami", "index": 1, "channel": "shm", "distance": 0, "protocol": "logic",
+                       "shm": {"direct_host": "whoami", "index": 1}}
+            }
+        }
+    }
+}

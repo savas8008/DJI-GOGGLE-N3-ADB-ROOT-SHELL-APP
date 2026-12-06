@@ -1,0 +1,25 @@
+{
+    "master_device": "STORAGE_MGR_DEV_INDEX_INTERNAL",
+    "storage_dev_list": [
+        {
+            "storage_type": "STORAGE_MGR_DEV_TYPE_EMMC",
+            "dev_index": "STORAGE_MGR_DEV_INDEX_EXTERNAL0",
+            "root": "/mnt/media_rw/emulated",
+            "reserved": 10240,
+            "vold_client_id": "DUSS_STORAGE_EMMC0",
+            "check_speed": false,
+            "visibility": false
+        },
+        {
+            "storage_type": "STORAGE_MGR_DEV_TYPE_SDCARD0",
+            "dev_index": "STORAGE_MGR_DEV_INDEX_INTERNAL",
+            "root": "/mnt/media_rw/sdcard0",
+            "reserved": 204800,
+            "vold_client_id": "DUSS_STORAGE_UNKNOWN",
+            "check_speed": true,
+            "rqstd_class_min": "DUSS_HAL_SPEED_CLASS_0",
+            "rqstd_uhs_min": "DUSS_HAL_UHS_SPEED_GRADE_10MB_MORE",
+            "visibility": true
+        }
+    ]
+}

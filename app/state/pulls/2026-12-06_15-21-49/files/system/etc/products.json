@@ -1,0 +1,315 @@
+{
+    "local": {
+        "supported_products": [ 152, 159, 182, 158, 124, 140, 141, 120, 185, 126, 183 ]
+    },
+    "products": [
+        {
+            "product_code": 73,
+            "properties": {
+                "name": "wm170",
+                "type": "fpv",
+                "sdr_type": 61
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 1
+                },
+                "features": ["flight_record", "turn_turtle"]
+            }
+        },
+        {
+            "product_code": 75,
+            "properties": {
+                "name": "wm232",
+                "type": "common_drone",
+                "sdr_type": 66
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "features": ["flight_record"]
+            }
+        },
+        {
+            "product_code": 77,
+            "properties": {
+                "name": "wm260",
+                "type": "common_drone",
+                "sdr_type": 68
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c1", "ver": "0x01000B00"}
+                ],
+                "features": ["flight_record", "gohome_route", "scenic_height"]
+            }
+        },
+        {
+            "product_code": 103,
+            "properties": {
+                "name": "wm162",
+                "type": "common_drone",
+                "sdr_type": 73
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 41
+                },
+                "features": ["flight_record"]
+            }
+        },
+        {
+            "product_code": 110,
+            "properties": {
+                "name": "wm2605",
+                "type": "common_drone",
+                "sdr_type": 86
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c1", "ver": "0x01000400"}
+                ],
+                "features": ["flight_record", "gohome_route", "scenic_height"]
+            }
+        },
+        {
+            "product_code": 111,
+            "properties": {
+                "name": "wm261",
+                "type": "common_drone",
+                "sdr_type": 84
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c2", "ver": "0x01010200"}
+                ],
+                "features": ["flight_record", "gohome_route", "scenic_height"]
+            }
+        },
+        {
+            "product_code": 120,
+            "properties": {
+                "name": "wa233",
+                "type": "common_drone",
+                "sdr_type": 90
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c1", "ver": "0x01000400"}
+                ],
+                "features": ["flight_record", "gohome_route", "scenic_height"]
+            }
+        },
+        {
+            "product_code": 121,
+            "properties": {
+                "name": "wm169",
+                "type": "fpv",
+                "sdr_type": 75
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "features": ["flight_record", "turn_turtle", "no_sdr_2.4G"]
+            }
+        },
+        {
+            "product_code": 124,
+            "properties": {
+                "name": "wm169unit",
+                "type": "unit",
+                "sdr_type": 80
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "features": ["auto_lowpower", "no_sdr_2.4G"]
+            }
+        },
+        {
+            "product_code": 125,
+            "properties": {
+                "name": "wm150",
+                "type": "unit",
+                "sdr_type": 253
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                }
+            },
+            "features": ["no_sdr_2.4G"]
+        },
+        {
+            "product_code": 126,
+            "properties": {
+                "name": "wa140",
+                "type": "common_drone",
+                "sdr_type": 93
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c0", "ver": "0"},
+                    {"type": "certify_c1", "ver": "0"}
+                ],
+                "features": ["flight_record", "gohome_route"]
+            }
+        },
+        {
+            "product_code": 140,
+            "properties": {
+                "name": "za530",
+                "type": "unit",
+                "sdr_type": 113
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "features": ["auto_lowpower", "no_sdr_2.4G"]
+            }
+        },
+        {
+            "product_code": 141,
+            "properties": {
+                "name": "za5305",
+                "type": "unit",
+                "sdr_type": 114
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "features": ["auto_lowpower", "no_sdr_2.4G"]
+            }
+        },
+        {
+            "product_code": 152,
+            "properties": {
+                "name": "wa520",
+                "type": "fpv",
+                "sdr_type": 94
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "certifications": [
+                    {"type": "certify_c1", "ver": "0x00020802"},
+                    {"type": "fancy_mode", "ver": "0"}
+                ],
+                "features": ["flight_record", "turn_turtle", "flight_tutorial"]
+            }
+        },
+        {
+            "product_code": 158,
+            "properties": {
+                "name": "wa020",
+                "type": "fpv",
+                "sdr_type": 124
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c0", "ver": "0"},
+                    {"type": "fancy_mode", "ver": "0x01000000"}
+                ],
+                "features": ["flight_record", "flight_tutorial"]
+            }
+        },
+        {
+            "product_code": 159,
+            "properties": {
+                "name": "wa530",
+                "type": "fpv",
+                "sdr_type": 127
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c1", "ver": "0"},
+                    {"type": "fancy_mode", "ver": "0"}
+                ],
+                "fov": {
+                    "fov_h": 90,
+                    "fov_v": 90
+                },
+                "features": ["flight_record"]
+            }
+        },
+        {
+            "product_code": 182,
+            "properties": {
+                "name": "wa521",
+                "type": "fpv",
+                "sdr_type": 104
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "certifications": [
+                    {"type": "certify_c0", "ver": "0"},
+                    {"type": "fancy_mode", "ver": "0"}
+                ],
+                "features": ["flight_record", "flight_tutorial"]
+            }
+        },
+        {
+            "product_code": 183,
+            "properties": {
+                "name": "wa141",
+                "type": "fpv",
+                "sdr_type": 102
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 0
+                },
+                "certifications": [
+                    {"type": "certify_c0", "ver": "0"}
+                ],
+                "features": ["flight_record"]
+            }
+        },
+        {
+            "product_code": 185,
+            "properties": {
+                "name": "wa234",
+                "type": "common_drone",
+                "sdr_type": 105
+            },
+            "attributes": {
+                "fc": {
+                    "bvision": 63
+                },
+                "certifications": [
+                    {"type": "certify_c1", "ver": "0"}
+                ],
+                "features": ["flight_record", "gohome_route", "scenic_height"]
+            }
+        }
+    ]
+}

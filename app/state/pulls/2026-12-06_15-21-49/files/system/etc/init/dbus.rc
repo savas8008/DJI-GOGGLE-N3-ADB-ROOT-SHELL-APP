@@ -1,0 +1,11 @@
+service dbus /system/bin/dbus-daemon --system --nofork
+    class core
+    socket dbus stream 0660 root root
+    user root
+    group root
+
+on property:hbl.dbus_service=1
+    start   dbus
+
+on property:hbl.dbus_service=0
+    stop    dbus

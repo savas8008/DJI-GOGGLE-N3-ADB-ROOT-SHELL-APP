@@ -1,0 +1,11 @@
+service dji_media_server /system/bin/dji_media_server
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.media_server=1
+    start dji_media_server
+
+on property:dji.media_server=0
+    stop dji_media_server

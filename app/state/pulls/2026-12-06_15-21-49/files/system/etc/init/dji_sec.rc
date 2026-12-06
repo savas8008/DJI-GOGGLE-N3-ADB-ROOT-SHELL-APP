@@ -1,0 +1,11 @@
+service dji_sec /system/bin/dji_sec
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.sec_service=1
+    start dji_sec
+
+on property:dji.sec_service=0
+    stop dji_sec

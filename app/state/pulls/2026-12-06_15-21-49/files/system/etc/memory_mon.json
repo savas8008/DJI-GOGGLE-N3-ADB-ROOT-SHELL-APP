@@ -1,0 +1,18 @@
+{
+    "anon": [
+        {
+            "name": "dji_csdk_server",
+            "mon_period": 3,
+            "mem_limit": 80,
+            "sysak_duration": 10
+        }
+    ],
+    "slab": [
+        {
+            "name": "",
+            "mon_period": 0,
+            "mem_limit": 0,
+            "sysak_duration": 0
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "algo": "gftt",
+    "method":0,
+    "version": 1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_DSP_FRWK",
+    "stress_param_num":4,
+    "input":
+    {
+        "width": [1024],
+        "height": [768],
+        "stride": [1024],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "format": ["y"],
+        "depth": [8],
+        "file_name": ["input_1024x768_400.yuv"]
+    }
+}

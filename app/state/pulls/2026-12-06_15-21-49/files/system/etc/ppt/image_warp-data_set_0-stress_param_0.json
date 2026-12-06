@@ -1,0 +1,20 @@
+{
+    "version": 1,
+    "crc": 36663,
+    "cmodel_tag": "dfda5e93ea468c172a07037bfa7fc78358fc5ca2",
+    "baseline":
+    {
+        "common":
+        {
+            "timeout_us": 0,
+            "timeout_ratio": 2
+        }
+    },
+    "image_warp":
+    {
+        "debug": 0,
+        "bit_width": 16,
+        "black_level": 0,
+        "warp_mode": "RGB_WARP_OUT_RGB"
+    }
+}

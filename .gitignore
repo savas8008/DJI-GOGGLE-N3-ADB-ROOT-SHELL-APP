@@ -24,3 +24,7 @@ sdk/dist/
 mods/**/*.o
 .pytest_cache/
 dist/
+
+app/state/*
+!app/state/evidence/
+!app/state/pulls/

@@ -1,0 +1,28 @@
+{
+    "dds_agent": {
+        "mb_route_table": {
+            "host_agent": {
+                "host": "test", "index": 1,
+                "1": {"status": 1, "target": "test", "index": 2, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 2}}
+            },
+            "host_2": {
+                "host": "test", "index": 2,
+                "2": {"status": 1, "target": "test", "index": 1, "channel": "local", "distance": 0, "protocol": "logic",
+                        "local": {"direct_host": "test", "index": 1}}
+            }
+        }
+      },
+    "dds_node": {
+           "domain": {
+               "camera"             :1,
+               "flight"             :2,
+               "navi"               :3,
+               "imu"                :4,
+               "gps"                :5
+            },
+            "remote_peerlist": [{"ipaddr": "192.168.100.4"}],
+            "local_whitelist": [{"ipaddr": "192.168.100.3"}]
+
+     }
+}

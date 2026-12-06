@@ -1,0 +1,11 @@
+service dji_agent /system/bin/dji_agent
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.agent_service=1
+    start dji_agent
+
+on property:dji.agent_service=0
+    stop dji_agent

@@ -1,0 +1,21 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_ASYNC_DSP_FRWK",
+    "input": {
+        "file_name": ["luma.raw"],
+        "width": [4032],
+        "height": [3024],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [16],
+        "stride": [4032],
+        "format": ["raw"],
+        "planar": ["nonplanar"],
+        "pack": ["unpack"],
+        "black_level": [0],
+        "white_level": [65535],
+        "lv": [-1]
+    }
+}

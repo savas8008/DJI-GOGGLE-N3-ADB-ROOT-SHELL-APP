@@ -1,0 +1,111 @@
+{
+    "venc": {
+	"debug_enable": 0,
+        "debug_enable_comments": "this is Debug master control switch, If you want to use the following debugging feature of the video encoder, you must set it to 1",
+        "dump_yuv": 
+        {
+            "enable": 0, 
+            "codec_name": "all", 
+            "enc_mode": "all",
+            "enc_width": 0,
+            "enc_height": 0,
+            "dump_start_idx": 1,
+            "dump_end_idx": 2
+        },
+        "dump_yuv_comments": 
+        {
+            "enable": "The master switch of input_yuv_dump enable or not ", 
+            "codec_name": "can be set as all/h265/h264, Perform the input_yuv_dump only when the encoding type  matches. all means ignore this control options", 
+            "enc_mode": "can be set as all/storage/playback/liveview/msliceliveview/ondi_liveview/auxliveview/low_bandwidth/iqv, Perform the input_yuv_dump only when the encoding mode matches. all means ignore this control options. ",
+            "enc_width": "Perform the input_yuv_dump only when the enc_width matches , 0 means ignore this control options  ",
+            "enc_height": "Perform the input_yuv_dump only when the enc_height matches , 0 means ignore this control options  ",
+            "dump_start_idx": "which frame to begin dump yuv frame ",
+            "dump_end_idx": "which frame to end dump yuv framem  "
+        },
+ 
+        "dump_stream": 
+        {
+            "enable": 0, 
+            "codec_name": "all", 
+            "enc_mode": "all", 
+            "enc_width": 0,
+            "enc_height": 0
+        },
+        "dump_stream_comments": 
+        {
+            "enable": "The master switch of output_stream_dump enable or not  ", 
+            "codec_name": "can be set as all/h265/h264, Perform the output_stream_dump only when the encoding type  matches. all means ignore this control options", 
+            "enc_mode": "can be set as all/storage/playback/liveview/msliceliveview/ondi_liveview/auxliveview/low_bandwidth/iqv, Perform the output_stream_dump only when the encoding mode matches. all means ignore this control options. ",
+            "enc_width": "Perform the output_stream_dump only when the enc_width matches , 0 means ignore this control options  ",
+            "enc_height": "Perform the output_stream_dump only when the enc_height matches , 0 means ignore this control options  "
+        },
+
+        "dump_stat": 
+        {
+            "enable": 0, 
+            "codec_name": "all", 
+            "enc_mode": "all"
+        },
+        "dump_stat_comments": 
+        {
+            "enable": "The master switch of encoded_statistics_dump enable or not ", 
+            "codec_name":  "can be set as all/h265/h264, Perform encoded_statistics_dump only when the encoding type  matches. all means ignore this control options", 
+            "enc_mode": "can be set as all/storage/playback/liveview/msliceliveview/ondi_liveview/auxliveview/low_bandwidth/iqv, Perform the encoded_statistics_dump only when the encoding mode matches. all means ignore this control options. "
+        },
+
+        "iq_debug": 
+        {
+            "enable": 0, 
+            "codec_name": "all", 
+            "enc_mode": "all",
+            "enc_width": 0,
+            "enc_height": 0,
+            "dump_start_idx": 1,
+            "dump_end_idx": 4
+        },          
+        "iq_debug_comments": 
+        {
+            "enable": "The master switch of venc iq_debug tools enable or not", 
+            "codec_name": "can be set as all/h265/h264, Perform the venc iq_debug tools only when the encoding type  matches. all means ignore this control options", 
+            "enc_mode": "can be set as all/storage/playback/liveview/msliceliveview/ondi_liveview/auxliveview/low_bandwidth/iqv, Perform the venc iq_debug tools enable only when the encoding mode matches. all means ignore this control options. ",
+            "enc_width": "Perform venc iq_debug tools only when the enc_width matches , 0 means ignore this control options  ",
+            "enc_height": "Perform venc iq_debug tools only when the enc_height matches , 0 means ignore this control options  ",
+            "start_idx": "witch frame to begin enable venc iq_debug tools ",
+            "end_idx": "which frame to begin disable venc iq_debug tools "
+        },
+
+        "rc_mode": 
+        {
+            "enable": 0,
+            "codec_name": "all", 
+            "enc_mode": "all",
+            "enc_width": 0,
+            "enc_height": 0,
+            "mode": "cbr"
+        },
+        "rc_mode_comments": 
+        {
+            "enable": "The master switch of venc rc_method control or not ", 
+            "codec_name": "can be set as all/h265/h264, Perform venc rc_method control setting only when the encoding type  matches. all means ignore this control options", 
+            "enc_mode": "can be set as all/storage/playback/liveview/msliceliveview/ondi_liveview/auxliveview/low_bandwidth/iqv, Perform the venc rc_method control setting only when the encoding mode matches. all means ignore this control options. ",
+            "enc_width": "Perform the venc rc_method control only when the enc_width matches , 0 means ignore this control options  ",
+            "enc_height": "Perform the venc rc_method control only when the enc_height matches , 0 means ignore this control options  ",
+            "mode": "can be set as cqp/cbr/abr/cfs/svbr,  Perform the rc_mode setting  "
+        },
+
+        "hal_log": 
+        {
+            "enable": 0,
+            "codec_name": "all", 
+            "enc_mode": "all",
+            "level": "all"
+        },
+        "hal_log_comments": 
+        {
+            "enable": "The master switch of venc log control", 
+            "codec_name": "can be set as all/h265/h264, Perform the venc log control setting only when the encoding type matches. all means ignore this control options", 
+            "enc_mode": "can be set as all/storage/playback/liveview/msliceliveview/ondi_liveview/auxliveview/low_bandwidth/iqv, Perform the venc log control setting only when the encoding mode matches. all means ignore this control options. ",
+            "level": "can be set as all/enc/buf_q/rt_cfg,  Perform the venc trace log level setting .  all means setting level as enc||buf_q||rt_cfg "
+        }
+    }
+}

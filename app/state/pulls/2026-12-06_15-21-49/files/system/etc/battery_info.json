@@ -1,0 +1,11 @@
+{
+    "mb_ctrl": 1,
+    "route_info": {
+        "role_in_service": "diag",
+        "target_type": 25,
+        "target_idx": 2,
+        "cmd_set": 13,
+        "cmd_id": 26,
+        "data": "00"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "crc": 42781,
+    "timeout_ms": 0,
+    "cmodel_tag": "0000000000000000000000000000000000000000",
+    "image_rotate":
+    {
+        "debug": 0,
+        "rotate_angle": 0.269641
+    }
+}

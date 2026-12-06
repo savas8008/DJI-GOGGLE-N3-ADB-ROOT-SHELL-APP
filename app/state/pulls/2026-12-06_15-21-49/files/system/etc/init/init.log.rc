@@ -1,0 +1,18 @@
+service kernel_log /system/bin/dji_kmsg -l 10M -d /blackbox/system/ -n 8
+    disabled
+    user root
+    override
+
+service upgrade_log /system/bin/logcat -v threadtime -f /blackbox/system/upgrade.log -r4096 -n7 DUSS63:I FTP:V *:S
+    disabled
+    user root
+
+service system_log /system/bin/logcat -v threadtime -f /blackbox/system/system.log -r65536 -n5 DUSS85*:I OMX*:I DjiPlayer*:I OmxPlayer*:I DUSS75*:I DUSS7F:I DUSS12*:I DUSS11*:I DUSS5D*:I DUSS52*:I SysMode*:I DUSS5A*:I DUSS70*:I DUSS4A*:I DLNA*:I vold:I VoldClt:D *:E DUSS73:I DUSS80:I wpa_supplicant*:I DUSS53*:I DUSS5C*:I hostapd*:I ENGPC*:I lbluez_app*:I
+    disabled
+    user root
+    override
+
+service vold_log /system/bin/logcat vold*:I *:S -f /blackbox/system/vold.log -r4096 -n4
+    disabled
+    user root
+

@@ -1,0 +1,11 @@
+service dji_media_player /system/bin/dji_media_player
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.media_player=1
+    start dji_media_player
+
+on property:dji.media_player=0
+    stop dji_media_player

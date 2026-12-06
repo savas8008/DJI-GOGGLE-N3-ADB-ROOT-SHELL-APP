@@ -1,0 +1,216 @@
+{
+    "version": 1,
+    "cmodel_tag": "c9c1220f708d86e5ab886f886f9ea4f8f8a0bf0f",
+    "rdns": {
+        "enable": 1,
+        "debug": 0,
+        "lsc_gain_enable": 0,
+        "n_levels": 5,
+        "hfspot": 0,
+        "hf_blend_ctrl_gain": 128,
+        "mf_blend_ctrl_gain": 19,
+        "hf_clamp_gain": 64,
+        "amount": 16,
+        "base_oi": 35,
+        "frame_number": 3,
+        "ev": [
+            -1.9999999999999996,
+            0,
+            2.001924514770508,
+            1
+        ],
+        "iso": [
+            124,
+            248,
+            415.6666666666667,
+            0
+        ],
+        "wb": [
+            1.76025390625,
+            1.669677734375
+        ],
+        "radius": [
+            5,
+            7,
+            7,
+            7,
+            7
+        ],
+        "np_target": [
+            112548,
+            101,
+            127838,
+            99,
+            128530,
+            100,
+            115338,
+            101
+        ],
+        "np_gr_groups": [
+            63035,
+            63035,
+            127838,
+            225403
+        ],
+        "str": [
+            16,
+            24,
+            37,
+            56,
+            84
+        ],
+        "ob_ratio": [
+            18,
+            75,
+            100,
+            115,
+            128
+        ],
+        "hf_gain_level_ctrl_str": [
+            64,
+            128,
+            90
+        ],
+        "hf_gain_level_ctrl_knot": [
+            1,
+            12
+        ],
+        "hf_gain_level_ctrl_delta": [
+            2,
+            3
+        ],
+        "sigma_w_lenght": 8,
+        "sigma_w_w_gain": [
+            20,
+            19,
+            18,
+            16,
+            16,
+            11,
+            8,
+            5
+        ],
+        "sigma_w_w_lut": [
+            -24,
+            -16,
+            -8,
+            -4,
+            0,
+            4,
+            8,
+            16
+        ],
+        "grain_w_gain_lenght": 8,
+        "grain_w_gain_w_gain": [
+            6,
+            12,
+            15,
+            16,
+            16,
+            16,
+            16,
+            16
+        ],
+        "grain_w_gain_w_lut": [
+            -24,
+            -16,
+            -8,
+            -4,
+            0,
+            4,
+            8,
+            16
+        ],
+        "iso_removal_ob_ratio_gain_lenght": 8,
+        "iso_removal_ob_ratio_gain_w_gain": [
+            0,
+            0,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+        ],
+        "iso_removal_ob_ratio_gain_w_lut": [
+            -24,
+            -16,
+            -8,
+            -4,
+            0,
+            4,
+            8,
+            16
+        ],
+        "ob_w_ratio_gain_lenght": 8,
+        "ob_w_ratio_w_gain": [
+            0,
+            11,
+            23,
+            36,
+            128,
+            128,
+            128,
+            128
+        ],
+        "ob_w_ratio_w_lut": [
+            -24,
+            -16,
+            -8,
+            -4,
+            0,
+            4,
+            8,
+            16
+        ],
+        "ob_luma_w_ratio": [
+            2,
+            3,
+            13,
+            19,
+            22,
+            22,
+            25,
+            25,
+            26,
+            28,
+            28,
+            34,
+            43,
+            49,
+            64,
+            69,
+            73,
+            75,
+            76,
+            77,
+            81,
+            86,
+            88,
+            89,
+            90,
+            92,
+            102,
+            111,
+            112,
+            120,
+            122,
+            124,
+            125
+        ],
+        "dbpc_flat_th": [
+            5,
+            2,
+            0
+        ],
+        "dbpc_y_coeff": [
+            1,
+            3,
+            9
+        ]
+    },
+    "cap3_rdns": {
+        "hfspot": 0
+    },
+    "crc": 18053
+}

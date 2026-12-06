@@ -1,0 +1,19 @@
+{
+    "Cgroups": [
+        {
+            "Controller": "cpu",
+            "Path": "/dev/cpuctl",
+            "Mode": "0777"
+        },
+        {
+            "Controller": "memory",
+            "Path": "/dev/memcg",
+            "Mode": "0777"
+        },
+        {
+            "Controller": "cpuacct",
+            "Path": "/acct",
+            "Mode":"0777"
+        }
+    ]
+}

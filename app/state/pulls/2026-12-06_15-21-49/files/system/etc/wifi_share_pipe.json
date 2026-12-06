@@ -1,0 +1,48 @@
+{
+    "Edges": [
+        {
+            "fromNode": 0,
+            "fromPort": 0,
+            "toNode": 1,
+            "toPort": 0
+        }
+    ],
+    "Nodes": [
+        {
+            "name": "OMX.dji.video_reader.mdc",
+            "nodeId": 0,
+            "parameter": {
+                "threadPriority": 3,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920,
+                        "bufferCount": 7
+                    }
+                ],
+                "url": "{\"channel_id\":1,\"device\":\"local_mdc\",\"name\":\"zv900_liveview_lcdc_chn\",\"type\":0}"
+            },
+            "role": "source"
+        },
+        {
+            "name": "OMX.dji.iv_renderer.yuv.wl_encode",
+            "nodeId": 1,
+            "parameter": {
+                "threadPriority": 3,
+                "url": "/etc/wifi_share_cfg.json",
+                "replaceBufferEnable": 1,
+                "portDef": [
+                    {
+                        "colorFormat": "YUV420SP",
+                        "height": 1080,
+                        "portIndex": 0,
+                        "width": 1920
+                    }
+                ]
+            },
+            "role": "sink"
+        }
+    ]
+}

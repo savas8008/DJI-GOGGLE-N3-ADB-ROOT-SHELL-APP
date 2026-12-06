@@ -1,0 +1,11 @@
+service dji_sys /system/bin/dji_sys
+    disabled
+    class core
+    user root
+    group root
+
+on property:dji.system_service=1
+    start dji_sys
+
+on property:dji.system_service=0
+    stop dji_sys

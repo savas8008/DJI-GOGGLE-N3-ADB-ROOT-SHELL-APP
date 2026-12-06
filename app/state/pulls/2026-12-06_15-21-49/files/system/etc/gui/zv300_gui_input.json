@@ -1,0 +1,35 @@
+{
+    "version":      "EW.PLATFORM.INPUT.CFG.VERSION_0_0",
+    "device_num":   5,
+    "device_list": [
+        {
+            "name": "gpio_keys",
+            "type": "KEY"
+        },
+        {
+            "name": "omc_keys",
+            "type": "KEY"
+        },
+        {
+            "name": "wheel_keys",
+            "type": "KEY"
+        },
+        {
+            "name": "ext_touch",
+            "type": "CURSOR"
+        },
+        {
+            "name": "ext_key",
+            "type": "KEY"
+        }
+    ],
+
+    "key_mapping": [
+        {"LinuxKey": 158, "Ewkey": 201 },
+        {"LinuxKey": 28,  "Ewkey": 209 },
+        {"LinuxKey": 108, "Ewkey": 206 },
+        {"LinuxKey": 103, "Ewkey": 205 },
+        {"LinuxKey": 106, "Ewkey": 207 },
+        {"LinuxKey": 105, "Ewkey": 208 }
+    ]
+}

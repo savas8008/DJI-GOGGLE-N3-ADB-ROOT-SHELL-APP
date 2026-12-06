@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "stress_param_num": 1,
+    "input":
+    {
+        "file_name": ["input_gamma.rgb"],
+        "width": [4000],
+        "height": [3000],
+        "width_alignment": [1],
+        "height_alignment": [1],
+        "depth": [16],
+        "stride": [8000],
+        "format" : ["rgb"]
+    },
+    "core_mask": 1,
+    "platform": "PP_PLATFORM_DSP_FRWK"
+}
